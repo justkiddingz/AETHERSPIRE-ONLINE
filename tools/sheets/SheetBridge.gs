@@ -12,7 +12,7 @@
  *   { "token": "...", "action": "list" }                        -> { ok, sheets: [names] }
  *   { "token": "...", "action": "delete", "sheet": "Old" }
  */
-const TOKEN = 'Rgl4YHiRayeUh9_irBataoMHfFIuChiw';
+const TOKEN = 'CHANGE-ME-to-a-long-random-secret'; // real value lives only in the Apps Script editor + tools/sheets/sheet.local.json
 
 function doPost(e) {
   try {
