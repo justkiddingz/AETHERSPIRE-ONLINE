@@ -1,0 +1,53 @@
+---
+name: design-decisions
+description: "Aetherspire Online design decisions the user has locked (world, boss, combat, stats, loot, auto hunt, monetization)"
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: df67483f-9fec-40cd-ae6b-a4dd40b42e57
+  modified: 2026-11-30T14:05:22.160Z
+---
+
+Locked by user on 2026-11-30:
+
+World / server
+- Barrier opens per player (per-character progression).
+- Random matchmaking, ignore level. 12 players per server.
+- Boss respawn: 15 minutes. Players below the level requirement CANNOT enter/fight the boss (gate the boss arena).
+- Players can walk back freely to earlier floors; cannot enter floors they don't qualify for.
+- Floor 0 = village (start + respawn point). Village has teleport to floors already cleared. Death: no penalty, respawn at village.
+- Floor themes: SAO-inspired feel but must avoid SAO names/IP; nature, snow, lava, rain, desert, etc.
+
+- Map layout (user sketch 2026-11-30): linear chain of areas joined by bridges, going "up": Village(Floor 0) -> bridge -> Floor 1 farm area -> bridge -> Floor 1 boss arena -> ... next floor. Village is in the SAME map, seamless (walk out of village straight into Floor 1).
+- Boss HP is FIXED (no scaling by player count); more players = faster kill.
+- Floor names/themes approved: 0 Dawnhollow Village, 1 Verdant Glade (Grovewarden), 2 Mistfen Marsh (Bogmaw), 3 Sunscar Dunes (Sandcoil), 4 Frostveil Peaks (Rimefang), 5 Cinder Depths (Magmaw), 6 Stormreach Ruins (Tempest Roc), 7 Aether Sanctum (The Spire Sovereign). Floor 1 boss uses "Spore Breath" cone instead of fire.
+- Dash (Q): cooldown 4s. CHANGED 2026-11-30: dash now HAS i-frames (~0.37 s) so players can dodge through attacks/boss telegraphs.
+- Sword skills: 1 Power Slash (360° spin), 2 Flame Wave (instant forward fire wave, no charge — user wants fast skill chaining), 3 Leap Slam (jump + ground slam, lava rocks), 4 Parry (2 s invulnerable guard, counter 3 hits if struck). All 2.5x damage for now. Effects all fire/red tone.
+- Boss arena sits on the main path: players who already cleared it walk through freely (gates stay open for them; boss doesn't target passers-by).
+- Return home: warp pedestal (on floors) teleports back to village; village has pedestal to warp to cleared floors.
+- Each floor sits slightly higher than the last (gentle climb up the spire).
+
+Combat
+- WASD movement + mouse click to select target; ring under selected monster.
+- EXP: normal monster = any hit gives 100% EXP. Boss = need >=10% damage. Party system deferred.
+- Boss: shared HP. Loot is personal per participant; better-item chance scales with % damage. Boss fight is manual only (auto hunt disabled).
+- Boss/monster SKILLS cannot be evaded/blocked — must physically dodge. Their basic attacks can be evaded/blocked.
+- Block: sword only (sword+shield later). Everyone dashes with Q; agile weapons may get double-dash skills later.
+- Target dies: manual -> stop; auto hunt -> next target. 4 skills per weapon at launch.
+- MP: passive regen + MP potions (HP potions too). MP is used.
+- Monster anti-kite counter: mainly dash, a few energy projectiles.
+
+Stats / items
+- STR / DEX / INT, 3 points per level. Core stats give NO bonuses at all — they exist ONLY as item equip requirements. All power (attack, HP, MP, crit...) comes from gear/level.
+- Stat reset costs Gold. 8 gear slots locked. Affixes mostly flat, % only crit & attack speed.
+- Items require level AND stat requirements.
+- Monster loot: personal, drops on the ground with an effect + owner name shown; others see it but can't pick up.
+- Enhancement (+1..+10) later. No player trading for now. Inventory 40 slots, expandable with Gold.
+
+Auto hunt / monetization
+- Auto Sell: Robux only. Accept Roblox ~20 min idle kick.
+- 1 free character slot (more with Robux). Monetization: cosmetics (skins, wings), maybe temporary EXP boost. No pay-to-win.
+- PvP uses same stats as PvE. Endgame: gear hunting/builds -> PvP, future patches.
+- Mobile: ignore for now; get PC Roblox working first.
+
+Related: [[game-brief-summary]], [[design-phase-no-dev]], [[asset-pipeline-split]].

@@ -1,0 +1,18 @@
+# Blender backups / temp
+*.blend1
+*.blend2
+__pycache__/
+*.pyc
+
+# Roblox local copies / Studio autosaves (the real place lives in the Roblox cloud)
+*.rbxl.lock
+*.rbxlx.lock
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+
+# Claude Code local settings (machine-specific)
+.claude/settings.local.json

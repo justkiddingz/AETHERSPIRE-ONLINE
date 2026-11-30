@@ -1,0 +1,8 @@
+- [Dev permission status](design-phase-no-dev.md) — Phase 1 prototype approved, build directly in Studio via MCP; Phase 2+ needs approval
+- [Progress log](progress.md) — READ FIRST: what's built, bow work in progress, next steps
+- [Progress log on command](progress-log-on-command.md) — update progress.md only when user types "จดความคืบหน้า"
+- [Restart Play after edits](restart-play-after-edits.md) — always end a change by starting a fresh Studio Play session for the user
+- [Game brief summary](game-brief-summary.md) — condensed full design brief: world, floors, combat, gear, bosses, auto hunt, scope
+- [Design decisions](design-decisions.md) — all locked choices (world, Floor 0 village, boss 15min, loot, combat, Q dash, stats, monetization)
+- [Asset pipeline split](asset-pipeline-split.md) — Blender for models/weapons/VFX, Studio for maps; Blender 5.3 installed
+- [Monster standard = Thornback Bear](feedback-monster-models.md) — every new monster follows the bear: ref → Blender low-poly script, 3 colours, Idle/Attack/Death(+walk) poses in code
