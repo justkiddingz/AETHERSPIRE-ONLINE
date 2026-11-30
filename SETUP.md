@@ -76,6 +76,16 @@ exec(compile(open(p, encoding="utf-8").read(), p, "exec"), {"__name__": "__main_
 3. ถ้าเครื่องใหม่ไม่ได้ใช้ path `C:\Users\taego\Desktop\AETHERSPIRE ONLINE` ให้แก้ path ในไฟล์ความจำให้ตรง
 4. ไฟล์ `progress.md` เก่ากว่าหัวข้อ "Current state" ใน `CLAUDE.md` ให้ถือ CLAUDE.md เป็นข้อมูลล่าสุด
 
+## 6b. เชื่อม Google Sheet (ตารางข้อมูลระบบ)
+ตัวสคริปต์ใน Google Sheet ติดตั้งไว้แล้ว ไม่ต้องทำซ้ำ ที่เครื่องใหม่แค่สร้างไฟล์ลับ (ไฟล์นี้ไม่อยู่ใน git)
+`tools/sheets/sheet.local.json`:
+```json
+{ "url": "<Web app URL ลงท้าย /exec>", "token": "<TOKEN ที่ตั้งใน SheetBridge.gs>" }
+```
+- **URL:** ดูได้ที่ Google Sheet → ส่วนขยาย → Apps Script → การทำให้ใช้งานได้ → จัดการการทำให้ใช้งานได้
+- **TOKEN:** อยู่บรรทัด `const TOKEN = ...` ในหน้า Apps Script เดียวกัน
+- ตรวจสอบ: `python tools/sheets/sheet.py list` ต้องได้ `{'ok': True, 'sheets': [...]}`
+
 ## 7. ตรวจขั้นสุดท้าย
 - [ ] Studio เปิด place ได้ และกด Play แล้วเห็นหมู่บ้านใหม่ (น้ำพุ ธารน้ำ ต้นไม้) และ output ขึ้น `[Aetherspire] server ready`
 - [ ] Claude เห็นทั้ง Roblox Studio MCP และ Blender MCP

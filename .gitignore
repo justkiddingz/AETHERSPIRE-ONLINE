@@ -16,3 +16,6 @@ desktop.ini
 
 # Claude Code local settings (machine-specific)
 .claude/settings.local.json
+
+# Sheet bridge secret (web app URL + token) - never commit
+tools/sheets/sheet.local.json

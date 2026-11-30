@@ -21,6 +21,15 @@ A Roblox MMORPG prototype (Aetherspire Online). Design brief, locked decisions a
 
 To change the game, open the place in Roblox Studio (from Roblox, not from a file) and use the Studio MCP tools.
 
+## Design data spreadsheet (Google Sheets)
+System tables (monsters, bosses, weapons, skills, player, floors, day/night, assets, pre-publish checklist) live in
+https://docs.google.com/spreadsheets/d/11ni7i0P8--9YPzmSBjdlOa_l7tLjYbUpx9eR_hbxq9E/edit
+- Claude reads and writes it through an Apps Script web app: `tools/sheets/SheetBridge.gs` (installed in the sheet) and `tools/sheets/sheet.py`.
+- `python tools/sheets/sheet.py list | read <Tab> | push tools/sheets/tables.json`
+- The URL and token live in `tools/sheets/sheet.local.json`. This file is **not in git**, so ask the user for them (SETUP.md step 6b).
+- Keep the sheet in sync: when you change a value in the game's `Config`, update `tables.json` and push it.
+  If the user edits the sheet, `read` the tab and apply the change to `Config`.
+
 ## Working rules (short — full versions in docs/claude-memory/)
 - The user speaks Thai, so answer in Thai.
 - After every change in Studio: stop Play → edit → test in Play → **start a fresh Play** for the user to try.
