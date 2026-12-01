@@ -8,14 +8,18 @@ Run inside Blender -> collection "FountainV2" (+ "FountainV2_Preview"). Writes F
 import bpy, math, random, json, os
 from mathutils import Vector, Matrix
 
+REPO = os.environ.get("AETHERSPIRE_REPO", r"C:\Users\taego\Desktop\AETHERSPIRE ONLINE")
+# FOUNTAIN_NO_FIGURE = True before exec(): plinth only; the figure is the separate knight statue (knight_statues.py K2)
+
 DH_KIT_ONLY = True
-exec(open(r"C:\Users\admin\Desktop\AETHERSPIRE-ONLINE\Assets\Blender\scripts\inn_v2.py", encoding="utf-8").read(), globals())
+exec(open(os.path.join(REPO, "Assets", "Blender", "scripts", "inn_v2.py"), encoding="utf-8").read(), globals())
 
 random.seed(5)
 PAL.update({"marble": hexc("E8E2D6"), "marbleShade": hexc("C2B9AA"), "water": hexc("5BB8F0"),
             "clothRed": hexc("D9463E"), "aetherTop": hexc("73E5FF"), "aetherBlade": hexc("8BEBFF")})
 GLOW.update({"aetherTop", "aetherBlade"})
 COLL, PREVIEW = "FountainV2", "FountainV2_Preview"
+KNIGHT_SCALE = 1.4  # the knight statue (metres) is scaled 1.4x on the plinth
 
 
 def rz(deg):
@@ -76,6 +80,8 @@ def statue(k, z0):
     k.cyl("stoneDark", (0, 0, z0 - 0.55), 0.72, 0.55, segs=8, r_top=0.6)
     k.ring("gold", (0, 0, z0 - 0.32), 0.66, 0.6, 0.09, segs=8)
     k.cyl("stone", (0, 0, z0 - 0.05), 0.7, 0.08, segs=8)
+    if globals().get("FOUNTAIN_NO_FIGURE"):
+        return None
     # boots + legs (left foot forward)
     for s, fy in ((-1, -0.14), (1, 0.06)):
         x = s * 0.19
@@ -162,7 +168,10 @@ def build_fountain():
     waterfalls(k, 1.15, 3.4, 1.95, 6, 0.55)
     # statue on its plinth
     crystal = statue(k, 3.95)
-    k.gem("aetherTop", crystal, (0.2, 0.2, 0.36), segs=6, rings=4)
+    if crystal is None:  # knight statue v3: its crystal floats above the head
+        crystal = Vector((0, 0.1, 3.95 + 2.45 * KNIGHT_SCALE))
+    else:
+        k.gem("aetherTop", crystal, (0.2, 0.2, 0.36), segs=6, rings=4)
     # the statue faces -Y, so its own right hand is +X: mirror everything in X (the fountain itself is symmetric)
     for bm in k.acc.values():
         bmesh.ops.scale(bm, vec=Vector((-1, 1, 1)), verts=bm.verts)
@@ -179,7 +188,7 @@ def build_fountain():
 coll = reset_collection(COLL)
 k = build_fountain()
 objs = k.finish()
-out = r"C:\Users\admin\Desktop\AETHERSPIRE-ONLINE\Assets\Blender\FountainV2"
+out = os.path.join(REPO, "Assets", "Blender", "FountainV2")
 os.makedirs(out, exist_ok=True)
 with open(os.path.join(out, "fountain_v2_meta.json"), "w") as f:
     json.dump({"colliders": k.colliders, "anchors": {a: [round(v, 3) for v in p] for a, p in k.anchors.items()}}, f, indent=1)

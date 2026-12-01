@@ -30,6 +30,11 @@ https://docs.google.com/spreadsheets/d/11ni7i0P8--9YPzmSBjdlOa_l7tLjYbUpx9eR_hbx
 - Keep the sheet in sync: when you change a value in the game's `Config`, update `tables.json` and push it.
   If the user edits the sheet, `read` the tab and apply the change to `Config`.
 
+## Animation + VFX standard (read before any attack / skill / effect work)
+Project skill **`.claude/skills/anim-vfx-standard/`** (`SKILL.md` + `reference.md`). The Galewind Spear basic attack
+(2026-12-01) is the QUALITY bar, not a template: reuse the method (design brief, anticipation/strike/recovery, 5-stage
+VFX, size caps, strike-time sync, video test), never the spear's look. Every skill gets its own identity.
+
 ## Working rules (short — full versions in docs/claude-memory/)
 - The user speaks Thai, so answer in Thai.
 - After every change in Studio: stop Play → edit → test in Play → **start a fresh Play** for the user to try.
@@ -45,7 +50,17 @@ https://docs.google.com/spreadsheets/d/11ni7i0P8--9YPzmSBjdlOa_l7tLjYbUpx9eR_hbx
 - Before publishing the game: turn off `Config.Debug.ShowHitboxes` and `Config.Debug.NoSkillCooldowns`, and restore
   the Config player HP/MP values (test values are 9999).
 
-## Newest (2026-12-01 night) — see docs/claude-memory/progress.md "NEWEST" section
+## Newest (2026-12-02) — see docs/claude-memory/progress.md "NEWEST (2026-12-02)" section
+- **Skills + VFX done for 2 weapons, quality bar set by the 3rd**: Ember Greatsword and Stormcaller Bow each have all 11 skills
+  (moves authored in Blender → `Assets/Blender/SwordCombo/`, `BowSkills/` → `Shared.SwordMoves` / `Shared.BowMoves`; FX in `SkillFXClient`).
+  Galewind Spear: stance + 3-hit combo + wind FX (= the quality bar), no skills yet. Standard: `.claude/skills/anim-vfx-standard/`.
+- **Floor 1 monster roster complete** (8 monsters, 4 zones) via the baked-clip pipeline `monster_lib.py` → `export_monster.py`.
+- **AUTO hunt** (`AutoHuntClient`, key G): range circle, STAY/FOLLOW, skill slots + Save MP %, target filter, no kill-stealing,
+  potions/loot = placeholders until the inventory exists. Settings key O. **UI clicks never walk the character** (`Shared.UiHit`).
+- Fountain angel statue (`angel_faceted.py`), crystal kit (`crystal_kit.py`), warp FX + synthesized sounds (`tools/audio/warp_sounds.py`),
+  warp cooldown 10 s server-side.
+
+## Earlier (2026-12-01 night)
 - **Answer in Thai in every message**, including short status lines and final summaries.
 - **Hornhare** monster (`hornhare_lowpoly.py`, asset 81849154394298): 20 in Floor 1's Sunlit Meadow, random level 1-4
   per zone (`Config.MonsterZones` + invisible `MonsterZone` parts), passive, idle wander, "!" alert, leash 60 studs

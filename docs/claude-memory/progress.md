@@ -1,6 +1,6 @@
 ---
 name: progress
-description: "Aetherspire Online build progress log — what exists in the Studio place, what is in progress, what's next. Read first when resuming work."
+description: "Aetherspire Online build progress log — what exists in the Studio place, what is in progress, what's next. Read first when resuming work (updated 2026-12-02)."
 metadata:
   node_type: memory
   type: project
@@ -8,9 +8,72 @@ metadata:
   modified: 2026-12-01T10:35:57.389Z
 ---
 
-# Aetherspire Online — Progress (updated 2026-12-01 night: Hornhare + monster AI, warp network, HUD, training yard)
+# Aetherspire Online — Progress (updated 2026-12-02: Floor 1 roster, AUTO hunt, skills/VFX for 3 weapons, angel fountain, crystals)
 
-## NEWEST (2026-12-01 night) — read this first, then the older sections below
+## NEWEST (2026-12-02) — read this first
+**Answer in Thai in every message.** Place is in the Roblox cloud — the user must Ctrl+S in Studio; all Luau lives there, NOT in git.
+Work continues on another machine (office): follow CLAUDE.md / SETUP.md, memory snapshot is in `docs/claude-memory/`.
+
+### Combat: weapons, skills, animation + VFX (2026-12-01 → 02)
+- **Quality standard** = project skill `.claude/skills/anim-vfx-standard/` (SKILL.md + reference.md): design brief → anticipation/strike/recovery
+  → 5-stage VFX (anticipation, hero mesh shape, secondary, impact, dissipation) → size caps → everything synced to StrikeAt → video test.
+  Sound section 4b: every skill gets its OWN signature sound (prep/charge → attack → impact → tail, ≤3 layers). See [[feedback-anim-vfx-standard]].
+- **Galewind Spear** (= the QUALITY BAR, green wind/leaf): model `spear_lowpoly.py`, guard stance + 3-thrust basic combo `spear_combo.py`
+  (`spear_anim_common.py` IK) → `Assets/Blender/SpearMoves/*.lua` → SwordMoves; FX meshes `spear_fx_kit.py` → `SpearFX.glb`. Spear has NO skills yet.
+- **Ember Greatsword** (fire red/orange) — all 11 skills built (5-slot system, see [[skill-system-plan]]):
+  Damage PowerSlash, ChargeSlash(=Flame Wave), LeapSlam, CinderCleave, SearingUppercut, GrabThrow; Buff BlazingBlade, BattleFocus, EmberHeart;
+  Defense Parry, BulwarkBlock. Moves: `sword_combo.py`, `power_slash_v2.py`, `flame_wave_v2.py`, `leap_slam_v2.py`, `cinder_cleave.py`,
+  `searing_uppercut.py`, `grab_throw.py`, `parry_v2.py`, `greatsword_buffs.py` (helper `skill_anim_common.py`) → `Assets/Blender/SwordCombo/*_move.lua`.
+  Buff/block meshes `buff_fx_kit.py` → `BuffFX/`.
+- **Stormcaller Bow** (blue storm light; no spear-like moves) — all 11 skills built:
+  Damage ArrowShower, StormNova, PiercingGale, TripleBolt, Thunderfall, ChainLightning; Buff RapidFire, StaticCharge, RicochetShot;
+  Defense ShadowParry (blue light theme), GaleStep. Moves `bow_anim_common.py` + one script per skill (`storm_nova.py`, `piercing_gale.py`,
+  `triple_bolt.py`, `thunderfall.py`, `chain_lightning.py`, `arrow_shower_v2.py`, `bow_buffs.py`) → `BowSkills/*_move.lua` →
+  `pack_bow_moves.py` → ModuleScript `Shared.BowMoves`. Arrow mesh (crescent-chevron head + wake) `arrow_fx_kit.py` → `ArrowFX/`.
+- Client FX all in `SkillFXClient` (bowFX / sword / spear blocks); status icons `StatusIconClient`; hit reactions `Shared.HitReaction` +
+  `HitReactionClient` (launch/throw only on people tagged ReactsToSkills; monsters/dummies = stun stars); Shock DoT `Enemies.Shock`.
+- **Skill menu** K (`SkillMenuClient`, `Shared.Loadout`, `LoadoutService`, swap in town only). Skill icons drawn in code:
+  `tools/icons/skill_icons.py`, `sword_icons.py` → `Assets/Icons/`.
+- **Warp FX + sound**: `warp_anim.py` (WarpOut 2.0 s channel / WarpIn 0.9 s), `warp_fx_kit.py` → `WarpFX/`, synthesized original sounds
+  `tools/audio/warp_sounds.py` (Warp_Charge / Warp_Ascend / Warp_Land), client `WarpFXClient`.
+  **Warp cooldown 10 s, server-enforced** (`Config.Warp.Cooldown`, GateService `WarpReadyAt`).
+
+### World / art (2026-12-01 → 02)
+- **Fountain statue** = faceted angel (`angel_lush.py` → `angel_faceted.py`, exporter `export_guardian.py`), coloured like the fountain stone,
+  star on the chest glows. Model `Fountain_Angel`. Older studies (knights `knight_statues.py`, stags `stag_*.py`, `statue_v3.py`,
+  `guardian_statues.py`) kept. [[queue-fountain-statue]] is DONE.
+- **Crystals** after `ref/crystals.jpg`: `crystal_kit.py` (8 shapes × 3 tones) → `ReplicatedStorage.Assets.Crystals` (CR1–8). Shrine = red,
+  warp pedestals = original active/inactive colours (`WaystoneClient` InactiveColor per part). Fountain crystal ring removed (angel replaced it).
+- Nature: style study `tree_styles.py` → user picked **Lush Stylized** `lush_kit.py` ([[nature-prop-style]]); `props_v2.py` upgraded
+  rocks/trees/bushes → `Floor1/PropsV2.glb`. Shrine bushes replaced with lush ones.
+- Character creator kit (`character_kit.py`, `face_gen.py`, `hair_gen.py`, `outfit_gen.py`, menu stage `stage_gen.py`) — `Shared.CharacterLook`, `CharacterMenuClient`.
+
+### Floor 1 monsters — ALL IN GAME ([[floor1-monsters-import-spec]])
+- Roster: zone1 Meadow Hornhare + Puff Slime | zone2 Mosswood Sproutling + Thornback Bear (Lv5) | zone3 Hollow Capshroom (ranged spores) +
+  Rotboar | zone4 Ruins Mossguard (ranged boulder throw) + Thornwolf (bite). ONE basic attack each.
+- Pipeline: `monster_lib.py` (shared bear-standard kit + Animator) → `<name>_lowpoly.py` → `export_monster.py` (GLB + parts JSON + baked clip)
+  → `ReplicatedStorage.Assets.Monsters.<Name>.<Variant>` + `ReplicatedStorage.MonsterClips.<Name>`; MonsterVisualClient "Baked" visual plays them.
+- Ranged: AttackRange = bow range (26), red circle where the target stood, projectile timed by server attrs LaunchAt / AttackAt.
+- Spawns raised (user: map looked empty): Sproutling 16, Bear 5, Capshroom 11, Rotboar 11, Mossguard 5, Thornwolf 12, Puff Slime 9.
+
+### AUTO hunt (2026-12-02, Ragnarok-style) — `StarterPlayerScripts.AutoHuntClient`
+- AUTO button bottom-right (icon `menu_icons.py` auto(), asset 104075560035442) + key-hint badge; key **G** (rebindable "AutoHunt").
+- Window: 1 range 6–34 studs | 2 mode STAY (remember start point, walk back when clear) / FOLLOW | 3 skill slots on/off (empty = locked) +
+  "Save MP" % | 4 potions HP/MP (placeholder until inventory; item Type HPPotion/MPPotion) | 5 auto loot by rarity (placeholder) |
+  6 targets = monster types inside the circle | 7 don't take monsters others hit in the last 6 s (`LastHitBy`/`LastHitAt` attrs set in Enemies.Damage).
+- Ground ring shows while auto is on AND whenever the window is open (raycast to the real ground). Manual click/move/skill pauses auto 3 s.
+  Off in town / boss arena / dead / warping. AUTO settings are NOT saved yet (per session).
+- Hooks: CombatClient `player.AutoHuntCmd` (BindableEvent target/move/clear), SkillFXClient `player.SkillApi` (BindableFunction slots/cast) —
+  the same actions as manual play, so the server validates everything.
+- **UI never clicks through**: `Shared.UiHit` ([[feedback-ui-click-through]]). Settings window got shortcut **O** + badge (Logout has none).
+
+### NEXT / open
+- AUTO: save its settings per character; potions + loot once inventory / item drops exist; mobile buttons.
+- Spear skills (11, wind theme) not designed yet. Real sounds are still placeholders for most skills (standard 4b).
+- Seen once in testing: clicking ⋯ opened Settings directly (maybe only the MCP test click) — check if the user reports it.
+- BEFORE PUBLISH: Config.Debug.ShowHitboxes=false, NoSkillCooldowns=false, AntiTeleport=true, SkillUnlockAll=false, Player HP/MP back from 9999.
+
+## EARLIER (2026-12-01 night)
 **Answer the user in Thai in EVERY message** (they complained twice when I drifted to English) — see [[feedback-thai-always]].
 - **Hornhare** (Floor 1 zone 1 monster): Blender `hornhare_lowpoly.py` (+ Idle/Walk-hop/Attack-lunge/Death in Blender), `export_hornhare_glb.py`, asset 81849154394298 → `Assets.Monsters.Hornhare.{Brown,Grey,White}` at 3.3 studs/m (random colour per spawn). Client poses ported per channel (body/legs/ears) in `MonsterVisualClient` (newHare). Passive (`Aggressive=false`).
 - **Monster system (MonsterService)**: zone Parts tagged `MonsterZone` (attr ZoneId) in `Map.Floor1.MonsterZones` (only Zone_Meadow so far); `Config.MonsterZones` level ranges (Meadow 1-4, Mosswood 5-8, Hollow 9-12, Ruins 13-15) → random level per (re)spawn, stats = Lv1 + `PerLevel`. Spawn points: attrs MonsterType, Count (1-2), SpawnRadius (6). Meadow: 14 points / 20 hares. Respawn 5 s. "!" alert pop (`MonsterAlertClient`, model attr AlertAt). Leash 60 studs from its spawn spot (or target > leash+aggro, or stuck 3 s) → walk home; HP refills ONLY on arriving home; re-locks players met on the way (HP not reset). `Aggressive` true/false/chance. Idle wander within `WanderRadius` (6) at 45% speed, pauses `WanderPause` {2,5}. Fixed: client visuals never built for monsters streamed in late (StreamingEnabled).

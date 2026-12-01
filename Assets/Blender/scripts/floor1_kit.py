@@ -16,7 +16,9 @@ import bpy, bmesh, math, random
 from mathutils import Vector, Matrix
 
 DH_KIT_ONLY = True
-exec(open(r"C:\Users\admin\Desktop\AETHERSPIRE-ONLINE\Assets\Blender\scripts\inn_v2.py", encoding="utf-8").read(), globals())
+import os
+REPO = os.environ.get("AETHERSPIRE_REPO", r"C:\Users\taego\Desktop\AETHERSPIRE ONLINE")
+exec(open(os.path.join(REPO, "Assets", "Blender", "scripts", "inn_v2.py"), encoding="utf-8").read(), globals())
 
 PAL.update({
     "leafLight": hexc("8CC152"), "leaf": hexc("5E9E45"), "leafDark": hexc("3F7A3A"), "pine": hexc("2F6E4F"), "pineDark": hexc("24563F"),

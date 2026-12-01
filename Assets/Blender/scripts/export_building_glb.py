@@ -45,7 +45,7 @@ for coll_name, glb_path in EXPORT:
         cp.select_set(True)
     os.makedirs(os.path.dirname(glb_path), exist_ok=True)
     bpy.ops.export_scene.gltf(filepath=glb_path, export_format="GLB", use_selection=True, export_apply=True,
-                              export_cameras=False, export_lights=False)
+                              export_cameras=False, export_lights=False, use_active_scene=True)
     with open(os.path.splitext(glb_path)[0] + "_parts.json", "w") as f:
         json.dump(parts, f, indent=1)
     for cp, _ in copies:
