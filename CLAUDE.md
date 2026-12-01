@@ -45,6 +45,26 @@ https://docs.google.com/spreadsheets/d/11ni7i0P8--9YPzmSBjdlOa_l7tLjYbUpx9eR_hbx
 - Before publishing the game: turn off `Config.Debug.ShowHitboxes` and `Config.Debug.NoSkillCooldowns`, and restore
   the Config player HP/MP values (test values are 9999).
 
+## Newest (2026-12-01 night) — see docs/claude-memory/progress.md "NEWEST" section
+- **Answer in Thai in every message**, including short status lines and final summaries.
+- **Hornhare** monster (`hornhare_lowpoly.py`, asset 81849154394298): 20 in Floor 1's Sunlit Meadow, random level 1-4
+  per zone (`Config.MonsterZones` + invisible `MonsterZone` parts), passive, idle wander, "!" alert, leash 60 studs
+  (HP refills only back at its spawn spot).
+- **Warp network**: press E at a pedestal → HUD warp window; pedestals must be discovered (orange until visited);
+  everything checked on the server + anti-teleport speed check (`GateService.NoteTeleport` for server-side moves).
+- **Controls**: right-click = MOBA walk (pathfinding around obstacles), left-click = lock, X / Esc / HUD X = un-lock.
+- **HUD** compact (HP/MP/EXP bars, yellow EXP %), nameplates for monsters + players (Title line reserved),
+  damage-number kinds in `Config.DamageNumbers` (Normal / Critical / PlayerHurt; crit chance is a placeholder).
+- **Floor 0**: training yard with 3 immortal straw dummies + DPS plate (`training_yard.py`, `TrainingService`),
+  fence round the whole village, flat bridge colliders. Roblox grass off → Blender ground cover (`groundcover_kit.py`).
+
+## Earlier (2026-12-01 evening)
+- **Floor 1 environment done:** Terrain from `ServerStorage.WorldGen.Floor1Terrain` (port of `floor1_layout.py`), 377 props
+  from `floor1_kit.py`, layered cliff walls (unclimbable invisible walls), new floor bridges (`bridge_v2.py`),
+  camp at (0,305) with campfire HP/MP regen + monster safe zone (`camp_v2.py`, CampService, Shared.SafeZones),
+  fireflies, per-player gate holograms (GateHologramClient). Blue ore kept in ServerStorage.FutureAssets.
+- **Next: Floor 1 monsters** — roster not decided yet; MonsterService needs invisible zone Parts (ground is Terrain now).
+
 ## Latest (2026-12-01, later) — see docs/claude-memory/progress.md "LATEST" section
 - **Dawnhollow v2:** every village structure rebuilt in a chunky stylized style (scripts `inn_v2.py` kit, `shrine_v2.py`,
   `village_v2.py`, `fountain_v2.py`, `export_building_glb.py`), new spacious layout, cobblestone roads/borders painted

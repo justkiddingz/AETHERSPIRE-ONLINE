@@ -1,0 +1,530 @@
+{
+ "K__Hair__Fluffy__Head__Hair__Hair": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Hair__Curtain__Head__Hair__Hair": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Hair__Spiky__Head__Hair__Hair": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Hair__SideSwept__Head__Hair__Hair": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Hair__Emo__Head__Hair__Hair": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Hair__Bob__Head__Hair__Hair": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Hair__LongCat__Head__Hair__Hair": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Hair__Windy__Head__Hair__Hair": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Hair__Waves__Head__Hair__Hair": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Hair__LayeredCat__Head__Hair__Hair": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Hair__Ponytail__Head__Hair__Hair": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Hair__TwinTails__Head__Hair__Hair": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Faces__Calm__Head__Eye__Iris": {
+  "tint": "Eye",
+  "color": null
+ },
+ "K__Faces__Calm__Head__EyeLight__IrisLight": {
+  "tint": "EyeLight",
+  "color": null
+ },
+ "K__Faces__Calm__Head__None__Shine": {
+  "tint": "",
+  "color": [
+   250,
+   250,
+   252
+  ]
+ },
+ "K__Faces__Calm__Head__None__Lash": {
+  "tint": "",
+  "color": [
+   26,
+   22,
+   30
+  ]
+ },
+ "K__Faces__Calm__Head__Hair__Brow": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Faces__Calm__Head__None__Mouth": {
+  "tint": "",
+  "color": [
+   112,
+   46,
+   52
+  ]
+ },
+ "K__Faces__Bright__Head__Eye__Iris": {
+  "tint": "Eye",
+  "color": null
+ },
+ "K__Faces__Bright__Head__EyeLight__IrisLight": {
+  "tint": "EyeLight",
+  "color": null
+ },
+ "K__Faces__Bright__Head__None__Shine": {
+  "tint": "",
+  "color": [
+   250,
+   250,
+   252
+  ]
+ },
+ "K__Faces__Bright__Head__None__Lash": {
+  "tint": "",
+  "color": [
+   26,
+   22,
+   30
+  ]
+ },
+ "K__Faces__Bright__Head__Hair__Brow": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Faces__Bright__Head__None__Mouth": {
+  "tint": "",
+  "color": [
+   112,
+   46,
+   52
+  ]
+ },
+ "K__Faces__Cool__Head__Eye__Iris": {
+  "tint": "Eye",
+  "color": null
+ },
+ "K__Faces__Cool__Head__EyeLight__IrisLight": {
+  "tint": "EyeLight",
+  "color": null
+ },
+ "K__Faces__Cool__Head__None__Shine": {
+  "tint": "",
+  "color": [
+   250,
+   250,
+   252
+  ]
+ },
+ "K__Faces__Cool__Head__None__Lash": {
+  "tint": "",
+  "color": [
+   26,
+   22,
+   30
+  ]
+ },
+ "K__Faces__Cool__Head__Hair__Brow": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Faces__Cool__Head__None__Mouth": {
+  "tint": "",
+  "color": [
+   112,
+   46,
+   52
+  ]
+ },
+ "K__Faces__Fierce__Head__Eye__Iris": {
+  "tint": "Eye",
+  "color": null
+ },
+ "K__Faces__Fierce__Head__EyeLight__IrisLight": {
+  "tint": "EyeLight",
+  "color": null
+ },
+ "K__Faces__Fierce__Head__None__Shine": {
+  "tint": "",
+  "color": [
+   250,
+   250,
+   252
+  ]
+ },
+ "K__Faces__Fierce__Head__None__Lash": {
+  "tint": "",
+  "color": [
+   26,
+   22,
+   30
+  ]
+ },
+ "K__Faces__Fierce__Head__Hair__Brow": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Faces__Fierce__Head__None__Mouth": {
+  "tint": "",
+  "color": [
+   112,
+   46,
+   52
+  ]
+ },
+ "K__Faces__Gentle__Head__Eye__Iris": {
+  "tint": "Eye",
+  "color": null
+ },
+ "K__Faces__Gentle__Head__EyeLight__IrisLight": {
+  "tint": "EyeLight",
+  "color": null
+ },
+ "K__Faces__Gentle__Head__None__Shine": {
+  "tint": "",
+  "color": [
+   250,
+   250,
+   252
+  ]
+ },
+ "K__Faces__Gentle__Head__None__Lash": {
+  "tint": "",
+  "color": [
+   26,
+   22,
+   30
+  ]
+ },
+ "K__Faces__Gentle__Head__Hair__Brow": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Faces__Gentle__Head__None__Mouth": {
+  "tint": "",
+  "color": [
+   112,
+   46,
+   52
+  ]
+ },
+ "K__Faces__Gentle__Head__None__Blush": {
+  "tint": "",
+  "color": [
+   236,
+   150,
+   140
+  ]
+ },
+ "K__Faces__Wink__Head__Eye__Iris": {
+  "tint": "Eye",
+  "color": null
+ },
+ "K__Faces__Wink__Head__EyeLight__IrisLight": {
+  "tint": "EyeLight",
+  "color": null
+ },
+ "K__Faces__Wink__Head__None__Shine": {
+  "tint": "",
+  "color": [
+   250,
+   250,
+   252
+  ]
+ },
+ "K__Faces__Wink__Head__None__Lash": {
+  "tint": "",
+  "color": [
+   26,
+   22,
+   30
+  ]
+ },
+ "K__Faces__Wink__Head__Hair__Brow": {
+  "tint": "Hair",
+  "color": null
+ },
+ "K__Faces__Wink__Head__None__Mouth": {
+  "tint": "",
+  "color": [
+   112,
+   46,
+   52
+  ]
+ },
+ "K__Outfits__ShirtShort__UpperTorso__Shirt__Body": {
+  "tint": "Shirt",
+  "color": null
+ },
+ "K__Outfits__ShirtShort__UpperTorso__ShirtDark__Hem": {
+  "tint": "ShirtDark",
+  "color": null
+ },
+ "K__Outfits__ShirtShort__UpperTorso__ShirtDark__Collar": {
+  "tint": "ShirtDark",
+  "color": null
+ },
+ "K__Outfits__ShirtShort__UpperTorso__ShirtDark__Placket": {
+  "tint": "ShirtDark",
+  "color": null
+ },
+ "K__Outfits__ShirtShort__UpperTorso__ShirtDark__Pocket": {
+  "tint": "ShirtDark",
+  "color": null
+ },
+ "K__Outfits__ShirtShort__RightUpperArm__Shirt__RightSleeve": {
+  "tint": "Shirt",
+  "color": null
+ },
+ "K__Outfits__ShirtShort__RightUpperArm__ShirtDark__RightCuff": {
+  "tint": "ShirtDark",
+  "color": null
+ },
+ "K__Outfits__ShirtShort__LeftUpperArm__Shirt__LeftSleeve": {
+  "tint": "Shirt",
+  "color": null
+ },
+ "K__Outfits__ShirtShort__LeftUpperArm__ShirtDark__LeftCuff": {
+  "tint": "ShirtDark",
+  "color": null
+ },
+ "K__Outfits__ShirtLong__UpperTorso__Shirt__Body": {
+  "tint": "Shirt",
+  "color": null
+ },
+ "K__Outfits__ShirtLong__UpperTorso__ShirtDark__Hem": {
+  "tint": "ShirtDark",
+  "color": null
+ },
+ "K__Outfits__ShirtLong__UpperTorso__ShirtDark__Collar": {
+  "tint": "ShirtDark",
+  "color": null
+ },
+ "K__Outfits__ShirtLong__UpperTorso__ShirtDark__Placket": {
+  "tint": "ShirtDark",
+  "color": null
+ },
+ "K__Outfits__ShirtLong__UpperTorso__ShirtDark__Pocket": {
+  "tint": "ShirtDark",
+  "color": null
+ },
+ "K__Outfits__ShirtLong__RightUpperArm__Shirt__RightSleeve": {
+  "tint": "Shirt",
+  "color": null
+ },
+ "K__Outfits__ShirtLong__RightLowerArm__Shirt__RightForearm": {
+  "tint": "Shirt",
+  "color": null
+ },
+ "K__Outfits__ShirtLong__RightLowerArm__ShirtDark__RightCuff": {
+  "tint": "ShirtDark",
+  "color": null
+ },
+ "K__Outfits__ShirtLong__LeftUpperArm__Shirt__LeftSleeve": {
+  "tint": "Shirt",
+  "color": null
+ },
+ "K__Outfits__ShirtLong__LeftLowerArm__Shirt__LeftForearm": {
+  "tint": "Shirt",
+  "color": null
+ },
+ "K__Outfits__ShirtLong__LeftLowerArm__ShirtDark__LeftCuff": {
+  "tint": "ShirtDark",
+  "color": null
+ },
+ "K__Outfits__PantsShort__LowerTorso__Pants__Hips": {
+  "tint": "Pants",
+  "color": null
+ },
+ "K__Outfits__PantsShort__LowerTorso__None__Belt": {
+  "tint": "",
+  "color": [
+   78,
+   52,
+   36
+  ]
+ },
+ "K__Outfits__PantsShort__LowerTorso__None__Buckle": {
+  "tint": "",
+  "color": [
+   212,
+   172,
+   80
+  ]
+ },
+ "K__Outfits__PantsShort__RightUpperLeg__Pants__RightThigh": {
+  "tint": "Pants",
+  "color": null
+ },
+ "K__Outfits__PantsShort__RightUpperLeg__PantsDark__RightCuff": {
+  "tint": "PantsDark",
+  "color": null
+ },
+ "K__Outfits__PantsShort__RightLowerLeg__None__RightBootShaft": {
+  "tint": "",
+  "color": [
+   74,
+   54,
+   42
+  ]
+ },
+ "K__Outfits__PantsShort__LeftUpperLeg__Pants__LeftThigh": {
+  "tint": "Pants",
+  "color": null
+ },
+ "K__Outfits__PantsShort__LeftUpperLeg__PantsDark__LeftCuff": {
+  "tint": "PantsDark",
+  "color": null
+ },
+ "K__Outfits__PantsShort__LeftLowerLeg__None__LeftBootShaft": {
+  "tint": "",
+  "color": [
+   74,
+   54,
+   42
+  ]
+ },
+ "K__Outfits__PantsLong__LowerTorso__Pants__Hips": {
+  "tint": "Pants",
+  "color": null
+ },
+ "K__Outfits__PantsLong__LowerTorso__None__Belt": {
+  "tint": "",
+  "color": [
+   78,
+   52,
+   36
+  ]
+ },
+ "K__Outfits__PantsLong__LowerTorso__None__Buckle": {
+  "tint": "",
+  "color": [
+   212,
+   172,
+   80
+  ]
+ },
+ "K__Outfits__PantsLong__RightUpperLeg__Pants__RightThigh": {
+  "tint": "Pants",
+  "color": null
+ },
+ "K__Outfits__PantsLong__RightLowerLeg__Pants__RightShin": {
+  "tint": "Pants",
+  "color": null
+ },
+ "K__Outfits__PantsLong__RightLowerLeg__PantsDark__RightHem": {
+  "tint": "PantsDark",
+  "color": null
+ },
+ "K__Outfits__PantsLong__RightUpperLeg__PantsDark__RightKneePatch": {
+  "tint": "PantsDark",
+  "color": null
+ },
+ "K__Outfits__PantsLong__LeftUpperLeg__Pants__LeftThigh": {
+  "tint": "Pants",
+  "color": null
+ },
+ "K__Outfits__PantsLong__LeftLowerLeg__Pants__LeftShin": {
+  "tint": "Pants",
+  "color": null
+ },
+ "K__Outfits__PantsLong__LeftLowerLeg__PantsDark__LeftHem": {
+  "tint": "PantsDark",
+  "color": null
+ },
+ "K__Outfits__PantsLong__LeftUpperLeg__PantsDark__LeftKneePatch": {
+  "tint": "PantsDark",
+  "color": null
+ },
+ "K__Outfits__Shoes__RightFoot__None__RightBoot": {
+  "tint": "",
+  "color": [
+   74,
+   54,
+   42
+  ]
+ },
+ "K__Outfits__Shoes__RightFoot__None__RightSole": {
+  "tint": "",
+  "color": [
+   36,
+   30,
+   28
+  ]
+ },
+ "K__Outfits__Shoes__RightFoot__None__RightLaces": {
+  "tint": "",
+  "color": [
+   206,
+   194,
+   170
+  ]
+ },
+ "K__Outfits__Shoes__LeftFoot__None__LeftBoot": {
+  "tint": "",
+  "color": [
+   74,
+   54,
+   42
+  ]
+ },
+ "K__Outfits__Shoes__LeftFoot__None__LeftSole": {
+  "tint": "",
+  "color": [
+   36,
+   30,
+   28
+  ]
+ },
+ "K__Outfits__Shoes__LeftFoot__None__LeftLaces": {
+  "tint": "",
+  "color": [
+   206,
+   194,
+   170
+  ]
+ },
+ "Anchor_O": {
+  "tint": "",
+  "color": [
+   255,
+   0,
+   255
+  ]
+ },
+ "Anchor_X": {
+  "tint": "",
+  "color": [
+   255,
+   0,
+   255
+  ]
+ },
+ "Anchor_F": {
+  "tint": "",
+  "color": [
+   255,
+   0,
+   255
+  ]
+ }
+}

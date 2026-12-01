@@ -15,7 +15,7 @@ for coll_name, glb_path in EXPORT:
     bpy.context.scene.collection.children.link(tmp)
     parts = {}
     copies = []
-    for ob in src.objects:
+    for ob in src.all_objects:     # includes child collections (e.g. the F1Kit prop collections)
         if ob.type != "MESH":
             continue
         me = ob.data.copy()
@@ -34,7 +34,7 @@ for coll_name, glb_path in EXPORT:
         parts[ob.name] = {"center": [round(rel.x, 4), round(rel.y, 4), round(rel.z, 4)],
                           "size": [round(hi.x - lo.x, 4), round(hi.y - lo.y, 4), round(hi.z - lo.z, 4)]}
     # exported mesh names must match the original names
-    for ob in src.objects:
+    for ob in src.all_objects:
         ob.name = ob.name + "_src"
     for cp, name in copies:
         cp.name = name
@@ -53,7 +53,7 @@ for coll_name, glb_path in EXPORT:
         bpy.data.objects.remove(cp, do_unlink=True)
         bpy.data.meshes.remove(me)
     bpy.data.collections.remove(tmp)
-    for ob in src.objects:
+    for ob in src.all_objects:
         if ob.name.endswith("_src"):
             ob.name = ob.name[:-4]
     print("[EXPORT]", coll_name, "->", glb_path, len(parts), "parts")

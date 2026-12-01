@@ -1,0 +1,122 @@
+{
+ "S__Slate__Tier1": {
+  "material": "Slate",
+  "color": [
+   66,
+   62,
+   76
+  ]
+ },
+ "S__Slate__Tier2": {
+  "material": "Slate",
+  "color": [
+   92,
+   88,
+   102
+  ]
+ },
+ "S__Slate__Tier3": {
+  "material": "Slate",
+  "color": [
+   126,
+   122,
+   136
+  ]
+ },
+ "S__Slate__TopFace": {
+  "material": "Slate",
+  "color": [
+   140,
+   136,
+   150
+  ]
+ },
+ "S__Metal__GoldRing": {
+  "material": "Metal",
+  "color": [
+   214,
+   170,
+   72
+  ]
+ },
+ "S__Neon__RuneRing": {
+  "material": "Neon",
+  "color": [
+   120,
+   205,
+   255
+  ]
+ },
+ "S__Neon__Runes": {
+  "material": "Neon",
+  "color": [
+   120,
+   205,
+   255
+  ]
+ },
+ "S__Neon__TierGlow": {
+  "material": "Neon",
+  "color": [
+   120,
+   205,
+   255
+  ]
+ },
+ "S__Slate__Steps": {
+  "material": "Slate",
+  "color": [
+   92,
+   88,
+   102
+  ]
+ },
+ "S__Slate__Arch": {
+  "material": "Slate",
+  "color": [
+   92,
+   88,
+   102
+  ]
+ },
+ "S__Neon__ArchRunes": {
+  "material": "Neon",
+  "color": [
+   120,
+   205,
+   255
+  ]
+ },
+ "S__Neon__Crystals": {
+  "material": "Neon",
+  "color": [
+   110,
+   190,
+   255
+  ]
+ },
+ "S__Glass__CrystalsDeep": {
+  "material": "Glass",
+  "color": [
+   70,
+   120,
+   230
+  ]
+ },
+ "S__Slate__Rocks": {
+  "material": "Slate",
+  "color": [
+   66,
+   62,
+   76
+  ]
+ },
+ "S__Grass__Moss": {
+  "material": "Grass",
+  "color": [
+   86,
+   120,
+   70
+  ]
+ }
+}
