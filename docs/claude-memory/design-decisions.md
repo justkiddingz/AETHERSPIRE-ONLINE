@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: df67483f-9fec-40cd-ae6b-a4dd40b42e57
-  modified: 2026-11-30T14:05:22.160Z
+  modified: 2026-12-01T04:50:17.800Z
 ---
 
 Locked by user on 2026-11-30:
@@ -19,6 +19,7 @@ World / server
 - Floor themes: SAO-inspired feel but must avoid SAO names/IP; nature, snow, lava, rain, desert, etc.
 
 - Map layout (user sketch 2026-11-30): linear chain of areas joined by bridges, going "up": Village(Floor 0) -> bridge -> Floor 1 farm area -> bridge -> Floor 1 boss arena -> ... next floor. Village is in the SAME map, seamless (walk out of village straight into Floor 1).
+- 2026-12-01: I proposed switching to a hub + separate floor-island zones; user REJECTED it — keep the linear chain. Towns may later be inserted between floors along the chain (shift later floors / Config.Floors MaxZ when that happens).
 - Boss HP is FIXED (no scaling by player count); more players = faster kill.
 - Floor names/themes approved: 0 Dawnhollow Village, 1 Verdant Glade (Grovewarden), 2 Mistfen Marsh (Bogmaw), 3 Sunscar Dunes (Sandcoil), 4 Frostveil Peaks (Rimefang), 5 Cinder Depths (Magmaw), 6 Stormreach Ruins (Tempest Roc), 7 Aether Sanctum (The Spire Sovereign). Floor 1 boss uses "Spore Breath" cone instead of fire.
 - Dash (Q): cooldown 4s. CHANGED 2026-11-30: dash now HAS i-frames (~0.37 s) so players can dodge through attacks/boss telegraphs.

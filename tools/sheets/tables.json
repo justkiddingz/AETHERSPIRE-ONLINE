@@ -17,7 +17,7 @@
  ]},
  "Bosses": {"rows": [
   ["Key", "ชื่อ", "Floor", "เลเวลขั้นต่ำ", "HP", "Damage", "ระยะโจมตี", "ตีทุก (วิ)", "เดิน", "EXP", "ต้องทำดาเมจ ≥", "เกิดใหม่", "ลาน (กลาง / รัศมี)", "ฟื้นเลือดเมื่อไม่มีใครสู้"],
-  ["Grovewarden", "Grovewarden", 1, 15, 4000, 15, 10, 2.0, 10, 1500, "10%", "15 นาที", "(0, 6, 315) / 50", "10 วิ"],
+  ["Grovewarden", "Grovewarden", 1, 15, 4000, 15, 10, 2.0, 10, 1500, "10%", "15 นาที", "(0, 6, 615) / 50", "10 วิ"],
   [],
   ["บอส", "สกิล", "รัศมี", "เตือน (วิ)", "Damage", "Cooldown", "หมายเหตุ"],
   ["Grovewarden", "Ground Explosion", 20, 3, 60, 10, "ต้องหลบเอง (บล็อก/พาร์รีไม่ได้ตามดีไซน์)"]
@@ -59,7 +59,7 @@
  "Floors": {"rows": [
   ["Floor", "ชื่อ", "ช่วงเลเวล", "ธีม", "มอนสเตอร์", "บอส", "สถานะ"],
   [0, "Dawnhollow Village", "-", "หมู่บ้าน (จุดเกิด/ฟื้นคืนชีพ)", "-", "-", "ทำแล้ว: อาคาร 11 หลัง, ธารน้ำ, กลางวัน/กลางคืน"],
-  [1, "Verdant Glade", "1-15", "ป่า / ธรรมชาติ", "Moss Slime, Thornback Bear", "Grovewarden (Spore Breath, Ground Explosion)", "เล่นได้ (แผนที่ยังเป็นบล็อก)"],
+  [1, "Verdant Glade", "1-15", "ป่า / ธรรมชาติ", "(ยังไม่กำหนด — ปิดมอนสเตอร์ไว้)", "Grovewarden (Spore Breath, Ground Explosion)", "พื้นที่ขยายเป็น 312x440 studs (ผืนผ้า ~6 เท่าหมู่บ้าน), ยังเป็นบล็อก"],
   [2, "Mistfen Marsh", "16-30", "หนองน้ำ / หมอก", "-", "Bogmaw", "stub"],
   [3, "Sunscar Dunes", "31-45", "ทะเลทราย", "-", "Sandcoil", "ยังไม่ทำ"],
   [4, "Frostveil Peaks", "46-60", "ภูเขาหิมะ", "-", "Rimefang", "ยังไม่ทำ"],
@@ -70,7 +70,7 @@
   ["วาร์ป", "ตำแหน่ง", "เงื่อนไข"],
   ["Village", "(0, 3, -20)", "-"],
   ["Floor1", "(0, 6, 100)", "-"],
-  ["Floor2", "(0, 12, 420)", "ต้องผ่าน Floor 1 (Cleared_1)"]
+  ["Floor2", "(0, 12, 720)", "ต้องผ่าน Floor 1 (Cleared_1)"]
  ]},
  "DayNight": {"rows": [
   ["ค่า", "ค่า", "หมายเหตุ"],
@@ -95,7 +95,11 @@
   ["Ember Greatsword", "อาวุธ", "117264214995804", "greatsword_lowpoly.py", "Assets.Weapons.Sword", ""],
   ["Stormcaller Bow", "อาวุธ", "87603776326685", "bow_lowpoly.py", "Assets.Weapons.Bow", ""],
   ["Stormcaller Quiver", "อาวุธ", "110691211767122", "quiver_lowpoly.py", "Assets.Weapons.Quiver", ""],
-  ["Dawnhollow Village", "แผนที่", "138047100437744", "village_lowpoly.py", "Workspace.Map.Village.Buildings", "11 อาคาร + ของตกแต่ง"],
+  ["Dawnhollow Village (v1)", "แผนที่", "138047100437744", "village_lowpoly.py", "ServerStorage.AssetPreview (*_v1)", "ชุดเดิม เลิกใช้แล้ว"],
+  ["Dawnhollow Village v2 Kit", "แผนที่", "127592028533060", "village_v2.py", "Workspace.Map.Village.Buildings", "Shop, Tailor, Blacksmith, House A/B/C, Gate, Warp, Fountain, NoticeBoard, Stall, Lamp x12, Bench, Props"],
+  ["Dawnhollow Inn v2", "แผนที่", "116715801315289", "inn_v2.py", "Workspace.Map.Village.Buildings.Inn", "สไตล์ใหม่ Chunky + ชุดสีหมู่บ้าน v2"],
+  ["Dawnhollow Shrine v2", "แผนที่", "128618893698296", "shrine_v2.py", "Workspace.Map.Village.Buildings.Shrine", "ไม่มีหลังคา คริสตัล Aether ลอย"],
+  ["Dawnhollow Fountain v2", "แผนที่", "123106633024655", "fountain_v2.py", "Workspace.Map.Village.Buildings.Fountain", "3 ชั้น + รูปปั้นนักรบ; น้ำ = Terrain Water + Particle น้ำตก (FX.Fountain_Waterfalls)"],
   ["Nature Kit", "แผนที่", "92929665915629", "nature_lowpoly.py", "Assets.Nature", "ต้นไม้ 3 แบบ, พุ่ม, หิน, ดอกไม้, กก, สะพาน"],
   ["Lava Rocks", "VFX", "(ยังไม่อัปโหลด)", "lava_rocks.py", "-", "ในเกมยังใช้บล็อก CrackedLava"]
  ]},
@@ -106,5 +110,25 @@
   ["คืนค่า HP/MP ผู้เล่น", "BaseHP 9999, BaseMP 9999, ต่อเลเวล 0", "100 / 20, 50 / 5", "Config.Player"],
   ["ตัดสินใจ Parry กับสกิลบอส", "Parry กันสกิลบอสได้", "? (ดีไซน์บอกว่าสกิลบอสต้องหลบเอง)", "SkillService"],
   ["DataStore", "ไม่มีการเซฟข้อมูลผู้เล่น", "ทำระบบเซฟ", "-"]
+ ]},
+ "Floor1 Zones": {"note": "แผนโซนของ Floor 1 (ยังไม่สร้าง) — มอนสเตอร์ยังเป็นข้อเสนอ รอผู้ใช้ตัดสินใจ", "rows": [
+  ["โซน", "ตำแหน่ง (ใน Floor 1 312x440, z 85..525)", "เลเวล", "ภูมิประเทศ", "มอนสเตอร์ (ข้อเสนอ)", "สถานะ"],
+  ["① Sunlit Meadow", "ใต้ (ติดสะพานหมู่บ้าน) ~110 studs", "1-4", "ทุ่งหญ้าเปิด เนินเตี้ย ดอกไม้ ลำธาร + ค่ายพัก (วาร์ป/บอร์ดเควส/กองไฟ)", "Puff Slime (มีแล้ว), Hornhare กระต่ายเขา", "ยังไม่ปั้น"],
+  ["② Mosswood", "กลาง-ตะวันออก ~200 studs", "5-8", "ป่าทึบ หินมอส ขอนไม้ แสงลอดใบไม้", "Sproutling ต้นอ่อนเดินได้, Thornback Bear (มีแล้ว)", "ยังไม่ปั้น"],
+  ["③ Sporecap Hollow", "กลาง-ตะวันตก ~200 studs", "9-12", "แอ่งต่ำ เห็ดยักษ์เรืองแสง หมอกสปอร์", "Capshroom (ยิงไกลตัวเดียวของชั้น), Rotboar", "ยังไม่ปั้น"],
+  ["④ Rootbound Ruins", "เหนือ หน้าประตูบอส ~130 studs", "13-15", "ซากวิหารหิน รากไม้ยักษ์ คริสตัล Aether", "Mossguard ยามหินมอส, Thornwolf หมาป่าหนาม", "ยังไม่ปั้น"],
+  ["เรื่องราว", "-", "-", "ยิ่งใกล้บอส ป่ายิ่งถูกสปอร์ของ Grovewarden กลืน", "-", "-"],
+  ["ความหนาแน่น", "-", "-", "โซนละ 8-10 ตัว เกิดเป็นกลุ่ม 2-3 ตัว เว้นทางเดินหลักโล่ง", "-", "-"]
+ ]},
+ "Progress": {"note": "สรุปความคืบหน้าล่าสุด (อัปเดตเมื่อผู้ใช้สั่งจด)", "rows": [
+  ["วันที่", "งาน", "รายละเอียด", "สถานะ"],
+  ["2026-12-01", "Dawnhollow v2 — ทุกอาคารสไตล์ใหม่", "Chunky low-poly + ชุดสีเดียวกันทั้งหมู่บ้าน: Inn, Shrine(ไม่มีหลังคา), Shop, Tailor, Blacksmith, House A/B/C, Gate, Warp, NoticeBoard, Stall, Props", "เสร็จ"],
+  ["2026-12-01", "ผังหมู่บ้านใหม่", "กระจายเป็นย่านรอบลานกลาง, ถนน/ลานเป็น Terrain Cobblestone, ขอบกันหญ้ารอบอาคาร, GrassLength 0.45", "เสร็จ"],
+  ["2026-12-01", "น้ำพุใหม่", "3 ชั้น + รูปปั้นนักรบชูดาบ Aether/โล่ + คริสตัลลอย, น้ำ Terrain + Particle น้ำตก, เอาม้านั่งออก", "เสร็จ"],
+  ["2026-12-01", "หิงห้อยแทนเสาไฟ", "30 ฝูงทั่ว Floor 0 ติดเฉพาะกลางคืน (NightParticle + DNLight), เว้นมุมมืด; ภาพหิงห้อยที่วาด (FX/firefly.png) ยังอัปโหลดไม่ได้ (auto mode ปฏิเสธ Decal)", "เสร็จ (ใช้ภาพในตัว Roblox)"],
+  ["2026-12-01", "โฮโลแกรม", "QUEST (! สีทอง) เหนือบอร์ดเควส, WARP (คริสตัลเพชร+วงแหวน) เหนือแท่นวาร์ป; WorldFXClient รองรับ BobSeed", "เสร็จ"],
+  ["2026-12-01", "Floor 1 ขยาย", "150x140 → 312x440 studs, ลานบอส/Floor 2 เลื่อน +300 Z, Config Zones/Arena/Warp อัปเดต, ปิดจุดเกิดมอนสเตอร์ 12 จุด (บอสยังอยู่)", "เสร็จ"],
+  ["ถัดไป", "ปั้นภูมิประเทศ Floor 1 4 โซน", "ตามแท็บ Floor1 Zones แล้วค่อยออกแบบมอนสเตอร์ทีละตัว (เริ่ม Hornhare)", "รอทำ"],
+  ["ถัดไป", "ตัดสินใจมอนสเตอร์ Floor 1", "ผู้ใช้ยังคิดไม่ตก", "รอผู้ใช้"]
  ]}
 }

@@ -5,10 +5,28 @@ metadata:
   node_type: memory
   type: project
   originSessionId: df67483f-9fec-40cd-ae6b-a4dd40b42e57
-  modified: 2026-11-30T14:58:13.021Z
+  modified: 2026-12-01T05:07:09.053Z
 ---
 
-# Aetherspire Online — Progress (updated 2026-11-30, after bow work)
+# Aetherspire Online — Progress (updated 2026-12-01, Dawnhollow v2 + Floor 1 resize)
+
+## LATEST (2026-12-01) — read this first
+**Dawnhollow village v2 (all done, in Studio):** every structure rebuilt in the chunky style of `inn_v2.py` (kit + shared palette: plaster F1E2C4, wood A8643A/5E3A24, stone A9A3B0/7C7688, roofs red C2553A / blue 4F63A8 / slate 5C6175, accent 4C5FA8).
+- Scripts: `inn_v2.py` (kit; `DH_KIT_ONLY=True` before exec = helpers only), `shrine_v2.py` (open-air, no roof, floating crystal), `village_v2.py` (Shop, Tailor, Blacksmith, HouseA/B/C, Gate, Warp, NoticeBoard, Stall1, Lamp, Bench, Props), `fountain_v2.py` (3 tiers + marble warrior statue, sword right hand after X-mirror), `export_building_glb.py` (GLB + parts JSON of centres relative to `dh_origin`), `dawnhollow_layout_v2.py` (plan blockout).
+- Assets: Inn 116715801315289, Shrine 128618893698296, Village kit 127592028533060, Fountain 123106633024655. In Studio each part: Size×2.85, CFrame = pivot * CFrame.new(-x, z, y)*2.85; colliders/FX anchors from meta JSON.
+- Layout (studs): Inn (50,4) faces W; Shop (30,-34); Tailor (-30,-34); Blacksmith (-52,3); Shrine (-62,-32); HouseA (36,32); HouseB (-50,28); HouseC (62,-31); Stall1 (24,-14); NoticeBoard (14,28). Fixed: Fountain (0,0), Spawn (0,-15), Gate (0,42), Warp (-17,28.5).
+- Terrain surface is y≈2 → all buildings/colliders/FX raised +2. Plaza + roads = terrain Cobblestone (132,122,112), footpaths Ground; non-grass border painted around every structure; Terrain.GrassLength 0.45.
+- Lamps removed (parked) → 30 firefly swarms `FX.FirefliesN` (NightParticle emitter + DNLight Day0/Night 0.5-0.95, Pulse), ~30% empty cells for dark pockets. Custom sprite `Assets/Blender/FX/firefly.png` NOT uploaded (auto-mode classifier denied Decal upload) → uses rbxasset sparkles.
+- Fountain water: lower pool = Terrain Water + blue bed part; bowls = Glass discs; `FX.Fountain_Waterfalls` = 14 gravity particle streams + splashes. Benches removed.
+- Holograms: `FX.Hologram_Quest` (gold "!" + QUEST label over NoticeBoard), `FX.Hologram_Warp` (cyan diamond + ring, WARP label). WorldFXClient now reads attr `BobSeed` so grouped Spin parts bob in sync. (First warp icon used crossed chevrons that looked like an offensive symbol → replaced; avoid crossed diagonal bars in rotating icons.)
+- Everything replaced is parked in ServerStorage.AssetPreview (*_v1, Lamps_v1/v2, Collision_v1, Fountain_v2kit, Floor1_v1...).
+**Floor 1:** Ground part now 312×440 (x ±156, z 85..525, top y3). Boss arena/Floor 2/bridges/gates/WarpPad_Floor2/bounds shifted +300 Z total. Config: Zones MaxZ 45/525/665, Grovewarden ArenaCenter (0,6,615), WarpPoints.Floor2 (0,12,720); gate attrs MaxZ updated. All 12 monster spawns untagged + parked (attr WasMonsterSpawn) → no normal monsters; boss still spawns.
+**User decisions today:** keep the LINEAR floor chain (rejected hub/zone-islands idea; towns may be inserted between floors later). Floor 1 should be a long rectangle for many players.
+**NEXT:** sculpt Floor 1 terrain into 4 zones (sheet tab "Floor1 Zones": ① Sunlit Meadow Lv1-4 + camp, ② Mosswood Lv5-8 east, ③ Sporecap Hollow Lv9-12 west, ④ Rootbound Ruins Lv13-15 north). Monster roster still undecided by user (proposal: Puff Slime, Hornhare, Sproutling, Thornback Bear, Capshroom, Rotboar, Mossguard, Thornwolf). Sheet also has tab "Progress".
+**Git:** pushed 2026-12-01 (References/ images and the deleted SheetBridge.gs left uncommitted on purpose).
+
+---
+(older log below)
 
 Studio place: "AETHERSPIRE ONLINE" placeId 125960142708655, universe 10779974869, owner userId 3891890328.
 Everything is built directly in Studio via MCP (no Rojo/git). Prototype Phase 1 approved. See [[design-decisions]], [[game-brief-summary]], [[asset-pipeline-split]], [[restart-play-after-edits]], [[progress-log-on-command]].
@@ -42,7 +60,7 @@ Workflow rules: after each change → stop Play, edit, test, then start a fresh 
 
 ## PENDING / KNOWN
 - BEFORE PUBLISH: set Config.Debug.ShowHitboxes = false AND Config.Debug.NoSkillCooldowns = false AND restore Config.Player HP/MP (TESTING 9999: real BaseHP 100, HPPerLevel 20, BaseMP 50, MPPerLevel 5).
-- Blender lava rocks built (Assets/Blender/LavaRocks/LavaRocks.glb, script scripts/lava_rocks.py) but NOT uploaded: user must approve upload dir `C:\Users\taego\Desktop\AETHERSPIRE ONLINE\Assets\Blender` in Studio Assistant Settings → MCP Permissions. In-game lava rocks are still CrackedLava blocks.
+- Blender lava rocks built (Assets/Blender/LavaRocks/LavaRocks.glb, script scripts/lava_rocks.py) but NOT uploaded: user must approve upload dir `C:\Users\admin\Desktop\AETHERSPIRE-ONLINE\Assets\Blender` in Studio Assistant Settings → MCP Permissions. In-game lava rocks are still CrackedLava blocks.
 - Parry currently also blocks boss telegraph skills (conflicts with "boss skills must be dodged"); asked, no answer.
 - SkillFXClient has dead code: _empoweredArrowCrescent, chargeFX (unused).
 - Possible perf concern: arrow VFX heavy with many players / Rapid Fire.

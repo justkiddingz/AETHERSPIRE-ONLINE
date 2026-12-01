@@ -45,7 +45,16 @@ https://docs.google.com/spreadsheets/d/11ni7i0P8--9YPzmSBjdlOa_l7tLjYbUpx9eR_hbx
 - Before publishing the game: turn off `Config.Debug.ShowHitboxes` and `Config.Debug.NoSkillCooldowns`, and restore
   the Config player HP/MP values (test values are 9999).
 
-## Current state (2026-12-01) — newer than docs/claude-memory/progress.md
+## Latest (2026-12-01, later) — see docs/claude-memory/progress.md "LATEST" section
+- **Dawnhollow v2:** every village structure rebuilt in a chunky stylized style (scripts `inn_v2.py` kit, `shrine_v2.py`,
+  `village_v2.py`, `fountain_v2.py`, `export_building_glb.py`), new spacious layout, cobblestone roads/borders painted
+  into Terrain, lamps replaced by night-only firefly swarms, fountain with warrior statue + real water, QUEST/WARP holograms.
+- **Floor 1** enlarged to 312×440 studs (boss arena / Floor 2 shifted north, Config zones/arena/warp updated);
+  normal monster spawns are switched off until the Floor 1 monster roster is decided. Next: sculpt Floor 1's 4 zones
+  (Sheet tab "Floor1 Zones"). Sheet tab "Progress" has the dated log.
+- Old models are parked in `ServerStorage.AssetPreview` (not deleted).
+
+## Earlier state (2026-12-01) — newer than the older parts of progress.md
 `progress.md` was last written before the items below. These were done after it:
 - **Thornback Bear v2** (Blender, `bear_lowpoly.py`, asset 128297355632589): Brown/Black/White via `Config.Monsters.Bear.Variant`. Idle/Walk/Attack/Death in `MonsterVisualClient`.
 - **Slime v2** (`slime_v2.py`, asset 83069406655523): Blue/Green/Purple, modelled expressions (eyes, brows, `> <` hurt face, X eyes).
