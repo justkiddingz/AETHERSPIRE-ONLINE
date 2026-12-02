@@ -61,6 +61,12 @@ sets in Blender scene `GearT1` (`Assets/Blender/scripts/gear_t1.py`, 2026-12-02)
 - Before publishing the game: turn off `Config.Debug.ShowHitboxes` and `Config.Debug.NoSkillCooldowns`, and restore
   the Config player HP/MP values (test values are 9999).
 
+## Newest (2026-12-03) — see docs/claude-memory/progress.md "NEWEST (2026-12-03)" section
+- **Basic-attack VFX upgraded** for SwordShield (holy gold-white), Staff (frost cyan), Grimoire (purple), Bow (navy-black + white, no cast circle). SkillFXClient is at the 200-local limit: new code goes in its own `;(function() ... end)()`.
+- **Speed stats:** Attack Speed cap +200%, Combat Speed (physical skills) cap +50%, Cast Speed (magic: Staff/Grimoire) cap +100% = instant. Config in `Config.Combat`; test gloves in `Items.TestBoots` (remove before publishing).
+- **Class/skill structure the user wants:** `docs/claude-memory/design-class-skill-structure.md`.
+- Character-select menu: window frame + per-weapon idle from the bag's equipped weapon.
+
 ## Newest (2026-12-02 evening) — see docs/claude-memory/progress.md "NEWEST" section
 - **Gear + wardrobe:** 21 sets (`gear_floors.py`), skins per floor in `Assets.Skins`, wardrobe U (`SkinClient`/`SkinService`).
 - **Passive tree P** (`tools/design/passive_tree.py` → `Shared.PassiveTree`), STR/DEX/INT in the bag; all costs 0 Gold while testing.
