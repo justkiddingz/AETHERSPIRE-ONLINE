@@ -1,0 +1,2663 @@
+{
+ "nodes": [
+  {
+   "id": "START",
+   "kind": "start",
+   "ring": 0,
+   "deg": 0,
+   "stats": {},
+   "name": "",
+   "wedge": null,
+   "desc": ""
+  },
+  {
+   "id": "GS_r1",
+   "kind": "small",
+   "ring": 1,
+   "deg": -90,
+   "stats": {
+    "fire": 10.0
+   },
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_r2a",
+   "kind": "attr",
+   "ring": 2,
+   "deg": -99,
+   "stats": {},
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_r2b",
+   "kind": "small",
+   "ring": 2,
+   "deg": -81,
+   "stats": {
+    "hp": 8.0
+   },
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_r3a",
+   "kind": "small",
+   "ring": 3,
+   "deg": -105,
+   "stats": {
+    "area": 10.0
+   },
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_r3b",
+   "kind": "small",
+   "ring": 3,
+   "deg": -90,
+   "stats": {
+    "thunder": 10.0,
+    "area": 5.0
+   },
+   "name": "",
+   "wedge": "GS",
+   "desc": "element pocket"
+  },
+  {
+   "id": "GS_r3c",
+   "kind": "small",
+   "ring": 3,
+   "deg": -75,
+   "stats": {
+    "def": 12.0
+   },
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_r4a",
+   "kind": "notable",
+   "ring": 4,
+   "deg": -102,
+   "stats": {
+    "fire": 15.0,
+    "phys": 15.0
+   },
+   "name": "Ember Might",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_r4b",
+   "kind": "small",
+   "ring": 4,
+   "deg": -89,
+   "stats": {
+    "speed": 4.0
+   },
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_r4c",
+   "kind": "attr",
+   "ring": 4,
+   "deg": -76,
+   "stats": {},
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_r5a",
+   "kind": "small",
+   "ring": 5,
+   "deg": -105,
+   "stats": {
+    "melee": 10.0
+   },
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_r5b",
+   "kind": "small",
+   "ring": 5,
+   "deg": -90,
+   "stats": {
+    "hp": 8.0
+   },
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_r5c",
+   "kind": "small",
+   "ring": 5,
+   "deg": -75,
+   "stats": {
+    "ms": 4.0
+   },
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_m0",
+   "kind": "mastery",
+   "ring": 6,
+   "deg": -98,
+   "stats": {
+    "w_GS": 10.0
+   },
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_m1",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": -104,
+   "stats": {
+    "as": 4.0
+   },
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_m2",
+   "kind": "mastery",
+   "ring": 7.2,
+   "deg": -100,
+   "stats": {
+    "w_GS": 10.0
+   },
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_m3",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": -91,
+   "stats": {
+    "area": 10.0
+   },
+   "name": "",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_mN",
+   "kind": "mnotable",
+   "ring": 7.8,
+   "deg": -96,
+   "stats": {
+    "w_GS": 20,
+    "fire": 15.0
+   },
+   "name": "Cinder Edge",
+   "wedge": "GS",
+   "desc": "Converts 30% physical damage to fire"
+  },
+  {
+   "id": "GS_dN",
+   "kind": "notable",
+   "ring": 6,
+   "deg": -77,
+   "stats": {
+    "hp": 8,
+    "def": 18,
+    "res": 6
+   },
+   "name": "Iron Hearth",
+   "wedge": "GS",
+   "desc": ""
+  },
+  {
+   "id": "GS_K",
+   "kind": "keystone",
+   "ring": 8.8,
+   "deg": -87,
+   "stats": {},
+   "name": "Unbreakable",
+   "wedge": "GS",
+   "desc": "+30% HP, +40% Defense, -10% move & attack speed"
+  },
+  {
+   "id": "SP_r1",
+   "kind": "small",
+   "ring": 1,
+   "deg": -45,
+   "stats": {
+    "wind": 10.0
+   },
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_r2a",
+   "kind": "attr",
+   "ring": 2,
+   "deg": -54,
+   "stats": {},
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_r2b",
+   "kind": "small",
+   "ring": 2,
+   "deg": -36,
+   "stats": {
+    "res": 10.0
+   },
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_r3a",
+   "kind": "small",
+   "ring": 3,
+   "deg": -60,
+   "stats": {
+    "critdmg": 12.0
+   },
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_r3b",
+   "kind": "small",
+   "ring": 3,
+   "deg": -45,
+   "stats": {
+    "frost": 10.0,
+    "critdmg": 6.0
+   },
+   "name": "",
+   "wedge": "SP",
+   "desc": "element pocket"
+  },
+  {
+   "id": "SP_r3c",
+   "kind": "small",
+   "ring": 3,
+   "deg": -30,
+   "stats": {
+    "def": 12.0
+   },
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_r4a",
+   "kind": "notable",
+   "ring": 4,
+   "deg": -57,
+   "stats": {
+    "wind": 15.0,
+    "phys": 15.0
+   },
+   "name": "Gale Thrust",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_r4b",
+   "kind": "small",
+   "ring": 4,
+   "deg": -44,
+   "stats": {
+    "speed": 4.0
+   },
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_r4c",
+   "kind": "attr",
+   "ring": 4,
+   "deg": -31,
+   "stats": {},
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_r5a",
+   "kind": "small",
+   "ring": 5,
+   "deg": -60,
+   "stats": {
+    "melee": 10.0
+   },
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_r5b",
+   "kind": "small",
+   "ring": 5,
+   "deg": -45,
+   "stats": {
+    "eva": 12.0
+   },
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_r5c",
+   "kind": "small",
+   "ring": 5,
+   "deg": -30,
+   "stats": {
+    "cdr": 3.3
+   },
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_m0",
+   "kind": "mastery",
+   "ring": 6,
+   "deg": -53,
+   "stats": {
+    "w_SP": 10.0
+   },
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_m1",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": -59,
+   "stats": {
+    "as": 4.0
+   },
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_m2",
+   "kind": "mastery",
+   "ring": 7.2,
+   "deg": -55,
+   "stats": {
+    "w_SP": 10.0
+   },
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_m3",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": -46,
+   "stats": {
+    "critdmg": 12.0
+   },
+   "name": "",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_mN",
+   "kind": "mnotable",
+   "ring": 7.8,
+   "deg": -51,
+   "stats": {
+    "w_SP": 20,
+    "wind": 15.0
+   },
+   "name": "Piercing Gale",
+   "wedge": "SP",
+   "desc": "Converts 30% physical damage to wind"
+  },
+  {
+   "id": "SP_dN",
+   "kind": "notable",
+   "ring": 6,
+   "deg": -32,
+   "stats": {
+    "hp": 8,
+    "def": 18,
+    "res": 6
+   },
+   "name": "Windguard",
+   "wedge": "SP",
+   "desc": ""
+  },
+  {
+   "id": "SP_K",
+   "kind": "keystone",
+   "ring": 8.8,
+   "deg": -42,
+   "stats": {},
+   "name": "Wind Walker",
+   "wedge": "SP",
+   "desc": "+1% damage per 1% move speed above base"
+  },
+  {
+   "id": "XB_r1",
+   "kind": "small",
+   "ring": 1,
+   "deg": 0,
+   "stats": {
+    "phys": 10.0
+   },
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_r2a",
+   "kind": "attr",
+   "ring": 2,
+   "deg": -9,
+   "stats": {},
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_r2b",
+   "kind": "small",
+   "ring": 2,
+   "deg": 9,
+   "stats": {
+    "hp": 8.0
+   },
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_r3a",
+   "kind": "small",
+   "ring": 3,
+   "deg": -15,
+   "stats": {
+    "pen": 5.0
+   },
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_r3b",
+   "kind": "small",
+   "ring": 3,
+   "deg": 0,
+   "stats": {
+    "fire": 10.0,
+    "pen": 2.5
+   },
+   "name": "",
+   "wedge": "XB",
+   "desc": "element pocket"
+  },
+  {
+   "id": "XB_r3c",
+   "kind": "small",
+   "ring": 3,
+   "deg": 15,
+   "stats": {
+    "eva": 12.0
+   },
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_r4a",
+   "kind": "notable",
+   "ring": 4,
+   "deg": -12,
+   "stats": {
+    "phys": 15.0,
+    "critdmg": 18.0
+   },
+   "name": "Bolt Breaker",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_r4b",
+   "kind": "small",
+   "ring": 4,
+   "deg": 1,
+   "stats": {
+    "speed": 4.0
+   },
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_r4c",
+   "kind": "attr",
+   "ring": 4,
+   "deg": 14,
+   "stats": {},
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_r5a",
+   "kind": "small",
+   "ring": 5,
+   "deg": -15,
+   "stats": {
+    "proj": 10.0
+   },
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_r5b",
+   "kind": "small",
+   "ring": 5,
+   "deg": 0,
+   "stats": {
+    "def": 12.0
+   },
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_r5c",
+   "kind": "small",
+   "ring": 5,
+   "deg": 15,
+   "stats": {
+    "mp": 16.0
+   },
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_m0",
+   "kind": "mastery",
+   "ring": 6,
+   "deg": -8,
+   "stats": {
+    "w_XB": 10.0
+   },
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_m1",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": -14,
+   "stats": {
+    "as": 4.0
+   },
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_m2",
+   "kind": "mastery",
+   "ring": 7.2,
+   "deg": -10,
+   "stats": {
+    "w_XB": 10.0
+   },
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_m3",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": -1,
+   "stats": {
+    "pen": 5.0
+   },
+   "name": "",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_mN",
+   "kind": "mnotable",
+   "ring": 7.8,
+   "deg": -6,
+   "stats": {
+    "w_XB": 20,
+    "pen": 7.5
+   },
+   "name": "Siege Bolt",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_dN",
+   "kind": "notable",
+   "ring": 6,
+   "deg": 13,
+   "stats": {
+    "hp": 8,
+    "eva": 18,
+    "res": 6
+   },
+   "name": "Steady Stance",
+   "wedge": "XB",
+   "desc": ""
+  },
+  {
+   "id": "XB_K",
+   "kind": "keystone",
+   "ring": 8.8,
+   "deg": 3,
+   "stats": {},
+   "name": "Deadeye",
+   "wedge": "XB",
+   "desc": "Projectiles always pierce; -20% attack speed"
+  },
+  {
+   "id": "BW_r1",
+   "kind": "small",
+   "ring": 1,
+   "deg": 45,
+   "stats": {
+    "thunder": 10.0
+   },
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_r2a",
+   "kind": "attr",
+   "ring": 2,
+   "deg": 36,
+   "stats": {},
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_r2b",
+   "kind": "small",
+   "ring": 2,
+   "deg": 54,
+   "stats": {
+    "res": 10.0
+   },
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_r3a",
+   "kind": "small",
+   "ring": 3,
+   "deg": 30,
+   "stats": {
+    "crit": 1.5
+   },
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_r3b",
+   "kind": "small",
+   "ring": 3,
+   "deg": 45,
+   "stats": {
+    "frost": 10.0,
+    "crit": 0.8
+   },
+   "name": "",
+   "wedge": "BW",
+   "desc": "element pocket"
+  },
+  {
+   "id": "BW_r3c",
+   "kind": "small",
+   "ring": 3,
+   "deg": 60,
+   "stats": {
+    "eva": 12.0
+   },
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_r4a",
+   "kind": "notable",
+   "ring": 4,
+   "deg": 33,
+   "stats": {
+    "thunder": 15.0,
+    "critdmg": 18.0
+   },
+   "name": "Storm Volley",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_r4b",
+   "kind": "small",
+   "ring": 4,
+   "deg": 46,
+   "stats": {
+    "speed": 4.0
+   },
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_r4c",
+   "kind": "attr",
+   "ring": 4,
+   "deg": 59,
+   "stats": {},
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_r5a",
+   "kind": "small",
+   "ring": 5,
+   "deg": 30,
+   "stats": {
+    "proj": 10.0
+   },
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_r5b",
+   "kind": "small",
+   "ring": 5,
+   "deg": 45,
+   "stats": {
+    "hp": 8.0
+   },
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_r5c",
+   "kind": "small",
+   "ring": 5,
+   "deg": 60,
+   "stats": {
+    "ms": 4.0
+   },
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_m0",
+   "kind": "mastery",
+   "ring": 6,
+   "deg": 37,
+   "stats": {
+    "w_BW": 10.0
+   },
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_m1",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": 31,
+   "stats": {
+    "as": 4.0
+   },
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_m2",
+   "kind": "mastery",
+   "ring": 7.2,
+   "deg": 35,
+   "stats": {
+    "w_BW": 10.0
+   },
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_m3",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": 44,
+   "stats": {
+    "crit": 1.5
+   },
+   "name": "",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_mN",
+   "kind": "mnotable",
+   "ring": 7.8,
+   "deg": 39,
+   "stats": {
+    "w_BW": 20,
+    "thunder": 15.0
+   },
+   "name": "Thunder Arrow",
+   "wedge": "BW",
+   "desc": "Converts 30% physical damage to thunder"
+  },
+  {
+   "id": "BW_dN",
+   "kind": "notable",
+   "ring": 6,
+   "deg": 58,
+   "stats": {
+    "hp": 8,
+    "eva": 18,
+    "res": 6
+   },
+   "name": "Fleetfoot",
+   "wedge": "BW",
+   "desc": ""
+  },
+  {
+   "id": "BW_K",
+   "kind": "keystone",
+   "ring": 8.8,
+   "deg": 48,
+   "stats": {},
+   "name": "Glass Edge",
+   "wedge": "BW",
+   "desc": "Crit damage x2, -40% max HP"
+  },
+  {
+   "id": "DG_r1",
+   "kind": "small",
+   "ring": 1,
+   "deg": 90,
+   "stats": {
+    "phys": 10.0
+   },
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_r2a",
+   "kind": "attr",
+   "ring": 2,
+   "deg": 81,
+   "stats": {},
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_r2b",
+   "kind": "small",
+   "ring": 2,
+   "deg": 99,
+   "stats": {
+    "hp": 8.0
+   },
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_r3a",
+   "kind": "small",
+   "ring": 3,
+   "deg": 75,
+   "stats": {
+    "ailment": 10.0
+   },
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_r3b",
+   "kind": "small",
+   "ring": 3,
+   "deg": 90,
+   "stats": {
+    "fire": 10.0,
+    "ailment": 5.0
+   },
+   "name": "",
+   "wedge": "DG",
+   "desc": "element pocket"
+  },
+  {
+   "id": "DG_r3c",
+   "kind": "small",
+   "ring": 3,
+   "deg": 105,
+   "stats": {
+    "eva": 12.0
+   },
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_r4a",
+   "kind": "notable",
+   "ring": 4,
+   "deg": 78,
+   "stats": {
+    "phys": 15.0,
+    "dot": 15.0
+   },
+   "name": "Venom Dance",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_r4b",
+   "kind": "small",
+   "ring": 4,
+   "deg": 91,
+   "stats": {
+    "speed": 4.0
+   },
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_r4c",
+   "kind": "attr",
+   "ring": 4,
+   "deg": 104,
+   "stats": {},
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_r5a",
+   "kind": "small",
+   "ring": 5,
+   "deg": 75,
+   "stats": {
+    "melee": 10.0
+   },
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_r5b",
+   "kind": "small",
+   "ring": 5,
+   "deg": 90,
+   "stats": {
+    "ward": 12.0
+   },
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_r5c",
+   "kind": "small",
+   "ring": 5,
+   "deg": 105,
+   "stats": {
+    "cdr": 3.3
+   },
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_m0",
+   "kind": "mastery",
+   "ring": 6,
+   "deg": 82,
+   "stats": {
+    "w_DG": 10.0
+   },
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_m1",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": 76,
+   "stats": {
+    "as": 4.0
+   },
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_m2",
+   "kind": "mastery",
+   "ring": 7.2,
+   "deg": 80,
+   "stats": {
+    "w_DG": 10.0
+   },
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_m3",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": 89,
+   "stats": {
+    "ailment": 10.0
+   },
+   "name": "",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_mN",
+   "kind": "mnotable",
+   "ring": 7.8,
+   "deg": 84,
+   "stats": {
+    "w_DG": 20,
+    "dot": 15.0
+   },
+   "name": "Hemorrhage",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_dN",
+   "kind": "notable",
+   "ring": 6,
+   "deg": 103,
+   "stats": {
+    "hp": 8,
+    "eva": 18,
+    "res": 6
+   },
+   "name": "Shadow Veil",
+   "wedge": "DG",
+   "desc": ""
+  },
+  {
+   "id": "DG_K",
+   "kind": "keystone",
+   "ring": 8.8,
+   "deg": 93,
+   "stats": {},
+   "name": "Shadow Step",
+   "wedge": "DG",
+   "desc": "After a dash your next hit always crits"
+  },
+  {
+   "id": "ST_r1",
+   "kind": "small",
+   "ring": 1,
+   "deg": 135,
+   "stats": {
+    "frost": 10.0
+   },
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_r2a",
+   "kind": "attr",
+   "ring": 2,
+   "deg": 126,
+   "stats": {},
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_r2b",
+   "kind": "small",
+   "ring": 2,
+   "deg": 144,
+   "stats": {
+    "res": 10.0
+   },
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_r3a",
+   "kind": "small",
+   "ring": 3,
+   "deg": 120,
+   "stats": {
+    "area": 10.0
+   },
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_r3b",
+   "kind": "small",
+   "ring": 3,
+   "deg": 135,
+   "stats": {
+    "thunder": 10.0,
+    "area": 5.0
+   },
+   "name": "",
+   "wedge": "ST",
+   "desc": "element pocket"
+  },
+  {
+   "id": "ST_r3c",
+   "kind": "small",
+   "ring": 3,
+   "deg": 150,
+   "stats": {
+    "ward": 12.0
+   },
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_r4a",
+   "kind": "notable",
+   "ring": 4,
+   "deg": 123,
+   "stats": {
+    "frost": 15.0,
+    "spell": 15.0
+   },
+   "name": "Frostbloom",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_r4b",
+   "kind": "small",
+   "ring": 4,
+   "deg": 136,
+   "stats": {
+    "speed": 4.0
+   },
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_r4c",
+   "kind": "attr",
+   "ring": 4,
+   "deg": 149,
+   "stats": {},
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_r5a",
+   "kind": "small",
+   "ring": 5,
+   "deg": 120,
+   "stats": {
+    "spell": 10.0
+   },
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_r5b",
+   "kind": "small",
+   "ring": 5,
+   "deg": 135,
+   "stats": {
+    "hp": 8.0
+   },
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_r5c",
+   "kind": "small",
+   "ring": 5,
+   "deg": 150,
+   "stats": {
+    "mp": 16.0
+   },
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_m0",
+   "kind": "mastery",
+   "ring": 6,
+   "deg": 127,
+   "stats": {
+    "w_ST": 10.0
+   },
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_m1",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": 121,
+   "stats": {
+    "cast": 4.0
+   },
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_m2",
+   "kind": "mastery",
+   "ring": 7.2,
+   "deg": 125,
+   "stats": {
+    "w_ST": 10.0
+   },
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_m3",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": 134,
+   "stats": {
+    "area": 10.0
+   },
+   "name": "",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_mN",
+   "kind": "mnotable",
+   "ring": 7.8,
+   "deg": 129,
+   "stats": {
+    "w_ST": 20,
+    "frost": 15.0
+   },
+   "name": "Glacial Focus",
+   "wedge": "ST",
+   "desc": "Converts 30% physical damage to frost"
+  },
+  {
+   "id": "ST_dN",
+   "kind": "notable",
+   "ring": 6,
+   "deg": 148,
+   "stats": {
+    "hp": 8,
+    "ward": 18,
+    "res": 6
+   },
+   "name": "Aether Mantle",
+   "wedge": "ST",
+   "desc": ""
+  },
+  {
+   "id": "ST_K",
+   "kind": "keystone",
+   "ring": 8.8,
+   "deg": 138,
+   "stats": {},
+   "name": "Aether Heart",
+   "wedge": "ST",
+   "desc": "50% of damage taken hits MP first"
+  },
+  {
+   "id": "OR_r1",
+   "kind": "small",
+   "ring": 1,
+   "deg": 180,
+   "stats": {
+    "elem": 10.0
+   },
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_r2a",
+   "kind": "attr",
+   "ring": 2,
+   "deg": 171,
+   "stats": {},
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_r2b",
+   "kind": "small",
+   "ring": 2,
+   "deg": 189,
+   "stats": {
+    "hp": 8.0
+   },
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_r3a",
+   "kind": "small",
+   "ring": 3,
+   "deg": 165,
+   "stats": {
+    "orb": 10.0
+   },
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_r3b",
+   "kind": "small",
+   "ring": 3,
+   "deg": 180,
+   "stats": {
+    "wind": 10.0,
+    "orb": 5.0
+   },
+   "name": "",
+   "wedge": "OR",
+   "desc": "element pocket"
+  },
+  {
+   "id": "OR_r3c",
+   "kind": "small",
+   "ring": 3,
+   "deg": 195,
+   "stats": {
+    "ward": 12.0
+   },
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_r4a",
+   "kind": "notable",
+   "ring": 4,
+   "deg": 168,
+   "stats": {
+    "elem": 15.0,
+    "crit": 2.2
+   },
+   "name": "Orbital Chorus",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_r4b",
+   "kind": "small",
+   "ring": 4,
+   "deg": 181,
+   "stats": {
+    "speed": 4.0
+   },
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_r4c",
+   "kind": "attr",
+   "ring": 4,
+   "deg": 194,
+   "stats": {},
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_r5a",
+   "kind": "small",
+   "ring": 5,
+   "deg": 165,
+   "stats": {
+    "orb": 10.0
+   },
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_r5b",
+   "kind": "small",
+   "ring": 5,
+   "deg": 180,
+   "stats": {
+    "eva": 12.0
+   },
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_r5c",
+   "kind": "small",
+   "ring": 5,
+   "deg": 195,
+   "stats": {
+    "ms": 4.0
+   },
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_m0",
+   "kind": "mastery",
+   "ring": 6,
+   "deg": 172,
+   "stats": {
+    "w_OR": 10.0
+   },
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_m1",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": 166,
+   "stats": {
+    "cast": 4.0
+   },
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_m2",
+   "kind": "mastery",
+   "ring": 7.2,
+   "deg": 170,
+   "stats": {
+    "w_OR": 10.0
+   },
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_m3",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": 179,
+   "stats": {
+    "orb": 10.0
+   },
+   "name": "",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_mN",
+   "kind": "mnotable",
+   "ring": 7.8,
+   "deg": 174,
+   "stats": {
+    "w_OR": 20,
+    "elem": 15.0
+   },
+   "name": "Twin Satellites",
+   "wedge": "OR",
+   "desc": "Converts 30% physical damage to elem"
+  },
+  {
+   "id": "OR_dN",
+   "kind": "notable",
+   "ring": 6,
+   "deg": 193,
+   "stats": {
+    "hp": 8,
+    "ward": 18,
+    "res": 6
+   },
+   "name": "Warding Orbs",
+   "wedge": "OR",
+   "desc": ""
+  },
+  {
+   "id": "OR_K",
+   "kind": "keystone",
+   "ring": 8.8,
+   "deg": 183,
+   "stats": {},
+   "name": "Legion",
+   "wedge": "OR",
+   "desc": "+2 orbs, each orb deals -35% damage"
+  },
+  {
+   "id": "SH_r1",
+   "kind": "small",
+   "ring": 1,
+   "deg": 225,
+   "stats": {
+    "phys": 10.0
+   },
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_r2a",
+   "kind": "attr",
+   "ring": 2,
+   "deg": 216,
+   "stats": {},
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_r2b",
+   "kind": "small",
+   "ring": 2,
+   "deg": 234,
+   "stats": {
+    "res": 10.0
+   },
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_r3a",
+   "kind": "small",
+   "ring": 3,
+   "deg": 210,
+   "stats": {
+    "block": 2.5
+   },
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_r3b",
+   "kind": "small",
+   "ring": 3,
+   "deg": 225,
+   "stats": {
+    "wind": 10.0,
+    "block": 1.2
+   },
+   "name": "",
+   "wedge": "SH",
+   "desc": "element pocket"
+  },
+  {
+   "id": "SH_r3c",
+   "kind": "small",
+   "ring": 3,
+   "deg": 240,
+   "stats": {
+    "def": 12.0
+   },
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_r4a",
+   "kind": "notable",
+   "ring": 4,
+   "deg": 213,
+   "stats": {
+    "phys": 15.0
+   },
+   "name": "Bulwark Strike",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_r4b",
+   "kind": "small",
+   "ring": 4,
+   "deg": 226,
+   "stats": {
+    "speed": 4.0
+   },
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_r4c",
+   "kind": "attr",
+   "ring": 4,
+   "deg": 239,
+   "stats": {},
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_r5a",
+   "kind": "small",
+   "ring": 5,
+   "deg": 210,
+   "stats": {
+    "melee": 10.0
+   },
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_r5b",
+   "kind": "small",
+   "ring": 5,
+   "deg": 225,
+   "stats": {
+    "ward": 12.0
+   },
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_r5c",
+   "kind": "small",
+   "ring": 5,
+   "deg": 240,
+   "stats": {
+    "cdr": 3.3
+   },
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_m0",
+   "kind": "mastery",
+   "ring": 6,
+   "deg": 217,
+   "stats": {
+    "w_SH": 10.0
+   },
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_m1",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": 211,
+   "stats": {
+    "as": 4.0
+   },
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_m2",
+   "kind": "mastery",
+   "ring": 7.2,
+   "deg": 215,
+   "stats": {
+    "w_SH": 10.0
+   },
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_m3",
+   "kind": "mastery",
+   "ring": 6.6,
+   "deg": 224,
+   "stats": {
+    "block": 2.5
+   },
+   "name": "",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_mN",
+   "kind": "mnotable",
+   "ring": 7.8,
+   "deg": 219,
+   "stats": {
+    "w_SH": 20,
+    "block": 3.8
+   },
+   "name": "Shield Bash",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_dN",
+   "kind": "notable",
+   "ring": 6,
+   "deg": 238,
+   "stats": {
+    "hp": 8,
+    "def": 18,
+    "res": 6
+   },
+   "name": "Sanctified Wall",
+   "wedge": "SH",
+   "desc": ""
+  },
+  {
+   "id": "SH_K",
+   "kind": "keystone",
+   "ring": 8.8,
+   "deg": 228,
+   "stats": {},
+   "name": "Holy Bulwark",
+   "wedge": "SH",
+   "desc": "Block also works against spells"
+  }
+ ],
+ "edges": [
+  [
+   "BW_K",
+   "BW_dN"
+  ],
+  [
+   "BW_K",
+   "BW_mN"
+  ],
+  [
+   "BW_dN",
+   "BW_r5b"
+  ],
+  [
+   "BW_dN",
+   "BW_r5c"
+  ],
+  [
+   "BW_m0",
+   "BW_m1"
+  ],
+  [
+   "BW_m0",
+   "BW_m3"
+  ],
+  [
+   "BW_m0",
+   "BW_r5a"
+  ],
+  [
+   "BW_m0",
+   "BW_r5b"
+  ],
+  [
+   "BW_m1",
+   "BW_m2"
+  ],
+  [
+   "BW_m2",
+   "BW_mN"
+  ],
+  [
+   "BW_r1",
+   "BW_r2a"
+  ],
+  [
+   "BW_r1",
+   "BW_r2b"
+  ],
+  [
+   "BW_r1",
+   "START"
+  ],
+  [
+   "BW_r2a",
+   "BW_r3a"
+  ],
+  [
+   "BW_r2a",
+   "BW_r3b"
+  ],
+  [
+   "BW_r2b",
+   "BW_r3b"
+  ],
+  [
+   "BW_r2b",
+   "BW_r3c"
+  ],
+  [
+   "BW_r3a",
+   "BW_r4a"
+  ],
+  [
+   "BW_r3a",
+   "XB_r3c"
+  ],
+  [
+   "BW_r3b",
+   "BW_r4b"
+  ],
+  [
+   "BW_r3c",
+   "BW_r4c"
+  ],
+  [
+   "BW_r3c",
+   "DG_r3a"
+  ],
+  [
+   "BW_r4a",
+   "BW_r5a"
+  ],
+  [
+   "BW_r4a",
+   "BW_r5b"
+  ],
+  [
+   "BW_r4b",
+   "BW_r5b"
+  ],
+  [
+   "BW_r4c",
+   "BW_r5c"
+  ],
+  [
+   "BW_r5a",
+   "XB_r5c"
+  ],
+  [
+   "BW_r5c",
+   "DG_r5a"
+  ],
+  [
+   "DG_K",
+   "DG_dN"
+  ],
+  [
+   "DG_K",
+   "DG_mN"
+  ],
+  [
+   "DG_dN",
+   "DG_r5b"
+  ],
+  [
+   "DG_dN",
+   "DG_r5c"
+  ],
+  [
+   "DG_m0",
+   "DG_m1"
+  ],
+  [
+   "DG_m0",
+   "DG_m3"
+  ],
+  [
+   "DG_m0",
+   "DG_r5a"
+  ],
+  [
+   "DG_m0",
+   "DG_r5b"
+  ],
+  [
+   "DG_m1",
+   "DG_m2"
+  ],
+  [
+   "DG_m2",
+   "DG_mN"
+  ],
+  [
+   "DG_r1",
+   "DG_r2a"
+  ],
+  [
+   "DG_r1",
+   "DG_r2b"
+  ],
+  [
+   "DG_r1",
+   "START"
+  ],
+  [
+   "DG_r2a",
+   "DG_r3a"
+  ],
+  [
+   "DG_r2a",
+   "DG_r3b"
+  ],
+  [
+   "DG_r2b",
+   "DG_r3b"
+  ],
+  [
+   "DG_r2b",
+   "DG_r3c"
+  ],
+  [
+   "DG_r3a",
+   "DG_r4a"
+  ],
+  [
+   "DG_r3b",
+   "DG_r4b"
+  ],
+  [
+   "DG_r3c",
+   "DG_r4c"
+  ],
+  [
+   "DG_r3c",
+   "ST_r3a"
+  ],
+  [
+   "DG_r4a",
+   "DG_r5a"
+  ],
+  [
+   "DG_r4a",
+   "DG_r5b"
+  ],
+  [
+   "DG_r4b",
+   "DG_r5b"
+  ],
+  [
+   "DG_r4c",
+   "DG_r5c"
+  ],
+  [
+   "DG_r5c",
+   "ST_r5a"
+  ],
+  [
+   "GS_K",
+   "GS_dN"
+  ],
+  [
+   "GS_K",
+   "GS_mN"
+  ],
+  [
+   "GS_dN",
+   "GS_r5b"
+  ],
+  [
+   "GS_dN",
+   "GS_r5c"
+  ],
+  [
+   "GS_m0",
+   "GS_m1"
+  ],
+  [
+   "GS_m0",
+   "GS_m3"
+  ],
+  [
+   "GS_m0",
+   "GS_r5a"
+  ],
+  [
+   "GS_m0",
+   "GS_r5b"
+  ],
+  [
+   "GS_m1",
+   "GS_m2"
+  ],
+  [
+   "GS_m2",
+   "GS_mN"
+  ],
+  [
+   "GS_r1",
+   "GS_r2a"
+  ],
+  [
+   "GS_r1",
+   "GS_r2b"
+  ],
+  [
+   "GS_r1",
+   "START"
+  ],
+  [
+   "GS_r2a",
+   "GS_r3a"
+  ],
+  [
+   "GS_r2a",
+   "GS_r3b"
+  ],
+  [
+   "GS_r2b",
+   "GS_r3b"
+  ],
+  [
+   "GS_r2b",
+   "GS_r3c"
+  ],
+  [
+   "GS_r3a",
+   "GS_r4a"
+  ],
+  [
+   "GS_r3a",
+   "SH_r3c"
+  ],
+  [
+   "GS_r3b",
+   "GS_r4b"
+  ],
+  [
+   "GS_r3c",
+   "GS_r4c"
+  ],
+  [
+   "GS_r3c",
+   "SP_r3a"
+  ],
+  [
+   "GS_r4a",
+   "GS_r5a"
+  ],
+  [
+   "GS_r4a",
+   "GS_r5b"
+  ],
+  [
+   "GS_r4b",
+   "GS_r5b"
+  ],
+  [
+   "GS_r4c",
+   "GS_r5c"
+  ],
+  [
+   "GS_r5a",
+   "SH_r5c"
+  ],
+  [
+   "GS_r5c",
+   "SP_r5a"
+  ],
+  [
+   "OR_K",
+   "OR_dN"
+  ],
+  [
+   "OR_K",
+   "OR_mN"
+  ],
+  [
+   "OR_dN",
+   "OR_r5b"
+  ],
+  [
+   "OR_dN",
+   "OR_r5c"
+  ],
+  [
+   "OR_m0",
+   "OR_m1"
+  ],
+  [
+   "OR_m0",
+   "OR_m3"
+  ],
+  [
+   "OR_m0",
+   "OR_r5a"
+  ],
+  [
+   "OR_m0",
+   "OR_r5b"
+  ],
+  [
+   "OR_m1",
+   "OR_m2"
+  ],
+  [
+   "OR_m2",
+   "OR_mN"
+  ],
+  [
+   "OR_r1",
+   "OR_r2a"
+  ],
+  [
+   "OR_r1",
+   "OR_r2b"
+  ],
+  [
+   "OR_r1",
+   "START"
+  ],
+  [
+   "OR_r2a",
+   "OR_r3a"
+  ],
+  [
+   "OR_r2a",
+   "OR_r3b"
+  ],
+  [
+   "OR_r2b",
+   "OR_r3b"
+  ],
+  [
+   "OR_r2b",
+   "OR_r3c"
+  ],
+  [
+   "OR_r3a",
+   "OR_r4a"
+  ],
+  [
+   "OR_r3a",
+   "ST_r3c"
+  ],
+  [
+   "OR_r3b",
+   "OR_r4b"
+  ],
+  [
+   "OR_r3c",
+   "OR_r4c"
+  ],
+  [
+   "OR_r3c",
+   "SH_r3a"
+  ],
+  [
+   "OR_r4a",
+   "OR_r5a"
+  ],
+  [
+   "OR_r4a",
+   "OR_r5b"
+  ],
+  [
+   "OR_r4b",
+   "OR_r5b"
+  ],
+  [
+   "OR_r4c",
+   "OR_r5c"
+  ],
+  [
+   "OR_r5a",
+   "ST_r5c"
+  ],
+  [
+   "OR_r5c",
+   "SH_r5a"
+  ],
+  [
+   "SH_K",
+   "SH_dN"
+  ],
+  [
+   "SH_K",
+   "SH_mN"
+  ],
+  [
+   "SH_dN",
+   "SH_r5b"
+  ],
+  [
+   "SH_dN",
+   "SH_r5c"
+  ],
+  [
+   "SH_m0",
+   "SH_m1"
+  ],
+  [
+   "SH_m0",
+   "SH_m3"
+  ],
+  [
+   "SH_m0",
+   "SH_r5a"
+  ],
+  [
+   "SH_m0",
+   "SH_r5b"
+  ],
+  [
+   "SH_m1",
+   "SH_m2"
+  ],
+  [
+   "SH_m2",
+   "SH_mN"
+  ],
+  [
+   "SH_r1",
+   "SH_r2a"
+  ],
+  [
+   "SH_r1",
+   "SH_r2b"
+  ],
+  [
+   "SH_r1",
+   "START"
+  ],
+  [
+   "SH_r2a",
+   "SH_r3a"
+  ],
+  [
+   "SH_r2a",
+   "SH_r3b"
+  ],
+  [
+   "SH_r2b",
+   "SH_r3b"
+  ],
+  [
+   "SH_r2b",
+   "SH_r3c"
+  ],
+  [
+   "SH_r3a",
+   "SH_r4a"
+  ],
+  [
+   "SH_r3b",
+   "SH_r4b"
+  ],
+  [
+   "SH_r3c",
+   "SH_r4c"
+  ],
+  [
+   "SH_r4a",
+   "SH_r5a"
+  ],
+  [
+   "SH_r4a",
+   "SH_r5b"
+  ],
+  [
+   "SH_r4b",
+   "SH_r5b"
+  ],
+  [
+   "SH_r4c",
+   "SH_r5c"
+  ],
+  [
+   "SP_K",
+   "SP_dN"
+  ],
+  [
+   "SP_K",
+   "SP_mN"
+  ],
+  [
+   "SP_dN",
+   "SP_r5b"
+  ],
+  [
+   "SP_dN",
+   "SP_r5c"
+  ],
+  [
+   "SP_m0",
+   "SP_m1"
+  ],
+  [
+   "SP_m0",
+   "SP_m3"
+  ],
+  [
+   "SP_m0",
+   "SP_r5a"
+  ],
+  [
+   "SP_m0",
+   "SP_r5b"
+  ],
+  [
+   "SP_m1",
+   "SP_m2"
+  ],
+  [
+   "SP_m2",
+   "SP_mN"
+  ],
+  [
+   "SP_r1",
+   "SP_r2a"
+  ],
+  [
+   "SP_r1",
+   "SP_r2b"
+  ],
+  [
+   "SP_r1",
+   "START"
+  ],
+  [
+   "SP_r2a",
+   "SP_r3a"
+  ],
+  [
+   "SP_r2a",
+   "SP_r3b"
+  ],
+  [
+   "SP_r2b",
+   "SP_r3b"
+  ],
+  [
+   "SP_r2b",
+   "SP_r3c"
+  ],
+  [
+   "SP_r3a",
+   "SP_r4a"
+  ],
+  [
+   "SP_r3b",
+   "SP_r4b"
+  ],
+  [
+   "SP_r3c",
+   "SP_r4c"
+  ],
+  [
+   "SP_r3c",
+   "XB_r3a"
+  ],
+  [
+   "SP_r4a",
+   "SP_r5a"
+  ],
+  [
+   "SP_r4a",
+   "SP_r5b"
+  ],
+  [
+   "SP_r4b",
+   "SP_r5b"
+  ],
+  [
+   "SP_r4c",
+   "SP_r5c"
+  ],
+  [
+   "SP_r5c",
+   "XB_r5a"
+  ],
+  [
+   "START",
+   "ST_r1"
+  ],
+  [
+   "START",
+   "XB_r1"
+  ],
+  [
+   "ST_K",
+   "ST_dN"
+  ],
+  [
+   "ST_K",
+   "ST_mN"
+  ],
+  [
+   "ST_dN",
+   "ST_r5b"
+  ],
+  [
+   "ST_dN",
+   "ST_r5c"
+  ],
+  [
+   "ST_m0",
+   "ST_m1"
+  ],
+  [
+   "ST_m0",
+   "ST_m3"
+  ],
+  [
+   "ST_m0",
+   "ST_r5a"
+  ],
+  [
+   "ST_m0",
+   "ST_r5b"
+  ],
+  [
+   "ST_m1",
+   "ST_m2"
+  ],
+  [
+   "ST_m2",
+   "ST_mN"
+  ],
+  [
+   "ST_r1",
+   "ST_r2a"
+  ],
+  [
+   "ST_r1",
+   "ST_r2b"
+  ],
+  [
+   "ST_r2a",
+   "ST_r3a"
+  ],
+  [
+   "ST_r2a",
+   "ST_r3b"
+  ],
+  [
+   "ST_r2b",
+   "ST_r3b"
+  ],
+  [
+   "ST_r2b",
+   "ST_r3c"
+  ],
+  [
+   "ST_r3a",
+   "ST_r4a"
+  ],
+  [
+   "ST_r3b",
+   "ST_r4b"
+  ],
+  [
+   "ST_r3c",
+   "ST_r4c"
+  ],
+  [
+   "ST_r4a",
+   "ST_r5a"
+  ],
+  [
+   "ST_r4a",
+   "ST_r5b"
+  ],
+  [
+   "ST_r4b",
+   "ST_r5b"
+  ],
+  [
+   "ST_r4c",
+   "ST_r5c"
+  ],
+  [
+   "XB_K",
+   "XB_dN"
+  ],
+  [
+   "XB_K",
+   "XB_mN"
+  ],
+  [
+   "XB_dN",
+   "XB_r5b"
+  ],
+  [
+   "XB_dN",
+   "XB_r5c"
+  ],
+  [
+   "XB_m0",
+   "XB_m1"
+  ],
+  [
+   "XB_m0",
+   "XB_m3"
+  ],
+  [
+   "XB_m0",
+   "XB_r5a"
+  ],
+  [
+   "XB_m0",
+   "XB_r5b"
+  ],
+  [
+   "XB_m1",
+   "XB_m2"
+  ],
+  [
+   "XB_m2",
+   "XB_mN"
+  ],
+  [
+   "XB_r1",
+   "XB_r2a"
+  ],
+  [
+   "XB_r1",
+   "XB_r2b"
+  ],
+  [
+   "XB_r2a",
+   "XB_r3a"
+  ],
+  [
+   "XB_r2a",
+   "XB_r3b"
+  ],
+  [
+   "XB_r2b",
+   "XB_r3b"
+  ],
+  [
+   "XB_r2b",
+   "XB_r3c"
+  ],
+  [
+   "XB_r3a",
+   "XB_r4a"
+  ],
+  [
+   "XB_r3b",
+   "XB_r4b"
+  ],
+  [
+   "XB_r3c",
+   "XB_r4c"
+  ],
+  [
+   "XB_r4a",
+   "XB_r5a"
+  ],
+  [
+   "XB_r4a",
+   "XB_r5b"
+  ],
+  [
+   "XB_r4b",
+   "XB_r5b"
+  ],
+  [
+   "XB_r4c",
+   "XB_r5c"
+  ]
+ ]
+}

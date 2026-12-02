@@ -5,12 +5,96 @@ metadata:
   node_type: memory
   type: project
   originSessionId: df67483f-9fec-40cd-ae6b-a4dd40b42e57
-  modified: 2026-12-01T10:35:57.389Z
+  modified: 2026-12-02T10:24:46.621Z
 ---
 
-# Aetherspire Online — Progress (updated 2026-12-02: Floor 1 roster, AUTO hunt, skills/VFX for 3 weapons, angel fountain, crystals)
+# Aetherspire Online — Progress (updated 2026-12-02 evening: gear/skins, passive tree, stats/elements, bag, loot, UI pass)
 
-## NEWEST (2026-12-02) — read this first
+## NEWEST (2026-12-02 afternoon-evening, office machine) — read this first
+Studio place edited live via MCP (all Luau in the cloud) — **user must Ctrl+S**. Studio user "devil230hours", char "JKDz" Lv 21.
+
+### Gear + skins
+- 21 gear sets (7 floors x STR/DEX/INT) in Blender: `gear_t1.py` kit (+`layer_push` anti z-fight), `gear_floors.py` (SETS21 F1S..F7I),
+  `gear_mix.py`. Square-ish helmets. Normal gear NEVER glows (glow = future paid skins) -> [[feedback-gear-no-glow]].
+- Skins exported per floor `gear_skin_export.py` -> `Assets/Blender/Skins/skins_F<n>.glb` (assets F1 114236574810812 ... F7 104299702865198)
+  -> `ReplicatedStorage.Assets.Skins` (126 pieces). Wardrobe window (U, `SkinClient` + server `SkinService`, `Shared.Skins`):
+  unlock = item ever obtained (server), wear per piece / Wear set / Take off all, Starter Outfit row, necklace + ring skins, skins work with
+  nothing equipped, starter clothes come off under armour, no pants slot. `Config.Skins.UnlockAllForTesting = true` (turn off before publish).
+### Passive tree + attributes
+- `tools/design/passive_tree.py` (153 nodes, POE2-like, balance +-10%) -> `export_passive_lua.py` -> `Shared.PassiveTree`; window P
+  (`PassiveClient`, `PassiveService`). 57 points (1 / 2 levels + 1 per floor boss). Refund per node / Reset all with OK popup.
+  STR/DEX/INT: 2 points per level, spent in the bag Status panel (amount box, +, MAX, Reset stats). All costs 0 Gold for testing
+  (`Config.Passive` RefundGoldPerLevel / ResetAllGoldPerLevel / AttrResetGold = 0 -> set real prices before publish).
+- Items POE2-style plan (base + 3 prefix + 3 suffix, rarity by affix count, crafting names) in design-decisions; crafting NOT built.
+### Combat numbers
+- Stats really apply (PlayerService / Enemies / CombatService / SkillService). Element damage: weapon is the base source (flat element
+  on weapons), `Enemies.splitHit`; monster armour `Config.MonsterArmor` (Lv x 0.012, cap 0.35, physical only). Floor 1 monsters no element.
+- HUDClient damage numbers: text only (no icons), one per element, crit = gold + pop + camera shake; world-space TOTAL above the
+  monster, each number flies into it and it rolls up; "DEFEATED" on death. Hit sounds `Hit_Normal` / `Hit_Crit` (`tools/audio/hit_sounds.py`).
+### Bag (InventoryClient / InventoryService)
+- Big sectioned tooltips (BASE / PREFIX 3 / SUFFIX 3), category tabs filter, drag ghost = whole slot, lock (L) / delete (Delete) hotkeys.
+- Multi-select: Lock / Delete mode -> click several -> [Lock N] / [Delete N] / Cancel (server `LockMany`, `DeleteMany`).
+- Drag an item OUTSIDE the window = drop: confirm popup -> server `Drop` -> becomes your own loot bag at your feet (LootService
+  sets `InventoryService.DropHook`). Status list scrolls; STR/DEX/INT block pinned at the bottom.
+### Loot (LootService / LootClient)
+- Bags half size, taller beams. "[V] Pick up" key prompt on your bags (nearest bright). Hold V = keep collecting; left-click a bag picks
+  it up (CombatClient asks `LootClient.ClickPickup` first). Despawn `Config.Loot.DespawnTime = 180`.
+- Pickup crouch fixed: now a `SwordMoves` move "Pickup" (FullBody). Test-spawn loot from execute_luau needs a temp Script in
+  ServerScriptService (execute_luau's require gives a separate module instance).
+### UI pass
+- `UiTextClient`: every ScreenGui text mapped to 14/16/18/22, steps down if it doesn't fit; opt out with attribute `UiTextKeep`.
+- `Shared.ConfirmDialog` (+ `BindF`): **F confirms every popup** (also bag delete + character delete; ignored while typing).
+- Window frame = gold edge + blue band (`Shared.WindowFrame`). REJECTED + parked in `ServerStorage.AssetPreview.Rejected_*`: bronze
+  stats_01-style 9-slice frames. Stat icons: 3D set, painted medallions, ref crops all rejected -> removed (StatIcons.Images = {}).
+  See [[feedback-ui-text-and-frames]]. Cursor back to Roblox default (`Config.Cursor` = ""; glove art kept in `tools/icons/cursor_glove.py`).
+- Target bar 230x38, name left-aligned; small pill "Press [X] to cancel attack" under it (also under the boss bar).
+- Player panel: angular slanted HP/MP/EXP bars (`tools/icons/hud_bars.py`, assets back 100224153148154 / fill 124681686198638),
+  EXP shows "1,272 / 1,794 (70.9%)", weapon name + "T to swap" removed (T still swaps). Zone name moved down to y 70.
+- Character select cards: name, Lv, HP, MP, EXP (DataService saves MaxHP/MaxMP on capture). Round-edged head: Blender scene
+  "RoundHead" -> `Assets/Blender/Character/RoundHead.glb` (asset 115877371512057) -> `Assets.Character.RoundHead`, used by CharacterLook.
+- Dash v2 (`SwordMoves.Dash`, FullBody): low sprinter lunge -> brake slide -> recover. User hasn't judged it yet.
+### NEXT / open
+- User feedback on Dash v2; boss bar has no angular style / target bar not angular (offer).
+- Hint line at the bottom still says "T: swap weapon". Before publish: Skins.UnlockAllForTesting off, real Gold prices, HP/MP test values.
+- `tools/sheets/SheetBridge.gs` shows as deleted in the working tree (not committed as a deletion) — restore with git if needed.
+
+## PREVIOUS (2026-12-02, office machine, late morning)
+Machine: `C:\Users\admin\Desktop\AETHERSPIRE-ONLINE` (git pulled to 108df69; memory synced from docs/claude-memory). Blender 5.3 + Studio MCP
+connected. numpy/scipy were pip-installed here. Studio user "devil230hours". **Remind the user to Ctrl+S in Studio** (not confirmed saved yet).
+
+### Thornwolf + Rotboar reworked ANGULAR (user: "too round, make it edgy/pointed, cool") — IN GAME
+- `monster_lib.blob()` got optional per-shape segments `(center, radii, rot|None, (u, v))` + `segs=`/`planar=` kwargs: low segments
+  ((6,4) hex gem, (4,2) diamond/octahedron) give hard facets. Default unchanged -> other monsters unaffected.
+- `thornwolf_lowpoly.py`: faceted chest with keel, shoulder hackle ridge, wedge snout, 3-sided blade ears, cheek tufts (CheekL0/1,R0/1),
+  elbow spurs (SpurFL/FR on the front legs). `rotboar_lowpoly.py`: faceted body, dorsal ridge + brow ridge, 8-spike bristle mane (Mane0-7),
+  longer sharper tusks, blade ears, cheek bristles (CheekL/R). Same part names/pivots/animations as before.
+- New assets: Thornwolf **90432341316888**, Rotboar **95294518774209** (SPM kept 3.5 / 4.42). Old round versions backed up in
+  `ServerStorage.AssetPreview.{Thornwolf,Rotboar}_v1_round` + `_v1_clips`. Sheet Assets/Monsters updated.
+- `export_monster.py` now writes the in-game COMPACT clip format directly (Step 3, "x,y,z,qx,qy,qz" strings, qw>=0).
+- Import recipe (Studio HTTP to localhost is blocked): upload GLB (Open Cloud Model) -> `InsertService:LoadAsset(id)` named `<Name>Src` in
+  ServerStorage -> paste `require(ServerStorage.BakedMonsterBuilder)(NAME, SPM, clipModuleSource, PARTS, VARS)` into execute_luau
+  (PARTS/VARS generated from `<name>_parts.json`; colours 0-255 + glow flag) -> delete `<Name>Src`.
+- Blender gotcha: building several monster scripts in ONE .blend collides on object names (Brown_Root, Body...) and animations go to the
+  wrong objects. Build one, prefix its scene's objects/collections with "<Scene>." before the next; strip the prefix before export_monster.
+
+### Background music — IN GAME (user request: original, SAO-like mood, NOT copied)
+- `tools/audio/bgm_compose.py`: composes + synthesizes in numpy (no samples): `floor_0_dawnhollow` (D major, 72 BPM, 48 bars, 2:40) and
+  `floor_1_adventure_field` (E minor, 86 BPM, 56 bars, 2:36). Seamless loops (tail wrapped onto the start). Output
+  `Assets/Audio/BGM/*.wav` (+ `.ogg` for Roblox). Synth timbre = not real orchestra (told the user).
+- Audio assets: Village **97959238525580**, Field **118939473193714** (moderation was "Reviewing" at upload; plays in Studio for the owner).
+  Upload folder `Assets/Audio/BGM` approved in MCP Permissions.
+- `Config.Music = { Village = {Id, Volume 0.5, MaxZ 45}, Field = {Id, Volume 0.5, MaxZ inf} }`. `SoundClient` picks the first track whose
+  MaxZ >= player Z (village also on the character menu), 2.5 s cross-fade; a `Boss` entry (no MaxZ) would play near a living boss (none yet).
+- Volume: existing Settings slider **Music** (SoundGroup "Music" = `PlayerSettings.MusicVolume`), **default now 0.3** (user). The user's
+  own account still has a saved 0.6 -> told them Reset to defaults + Save.
+- Tested in Play: village <-> Floor 1 switching works both ways.
+
+### NEXT / open (newest)
+- User to listen to both tracks and give feedback (tempo / balance / melody). Boss theme not made yet.
+- Other monsters may also want the angular look (user said "all are too round") - only wolf + boar done so far; ask before redoing others.
+- Uncommitted git changes: monster scripts, monster_lib, export_monster, bgm_compose, Assets/Audio, Monsters GLB/JSON/clips, tables.json.
+
+## PREVIOUS (2026-12-02, home machine)
 **Answer in Thai in every message.** Place is in the Roblox cloud — the user must Ctrl+S in Studio; all Luau lives there, NOT in git.
 Work continues on another machine (office): follow CLAUDE.md / SETUP.md, memory snapshot is in `docs/claude-memory/`.
 

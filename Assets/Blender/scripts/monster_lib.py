@@ -104,18 +104,20 @@ def lowpoly(ob, faces, planar_deg=7.0):
     return ob
 
 
-def blob(name, shapes, voxel=0.015, origin=None, faces=None, col=None, floor=None):
-    """Union of ellipsoids [(center, radii[, (rotX, rotY, rotZ) deg])] fused by voxel remesh.
+def blob(name, shapes, voxel=0.015, origin=None, faces=None, col=None, floor=None, segs=(32, 20), planar=7.0):
+    """Union of ellipsoids [(center, radii[, (rotX, rotY, rotZ) deg[, (u, v) segments]])] fused by voxel remesh.
+    Low segments (e.g. (4, 2) = octahedron, (6, 4)) give hard-edged, angular shapes instead of round ones.
     faces -> lowpoly(); col -> finish(); floor = clamp z (world) so feet sit flat on the ground."""
     bm = bmesh.new()
     for s in shapes:
         c, r = s[0], s[1]
         rot = Matrix.Identity(3)
-        if len(s) > 2:
+        if len(s) > 2 and s[2] is not None:
             rx, ry, rz = s[2] if isinstance(s[2], (tuple, list)) else (s[2], 0, 0)
             rot = (Matrix.Rotation(math.radians(rz), 3, "Z") @ Matrix.Rotation(math.radians(ry), 3, "Y")
                    @ Matrix.Rotation(math.radians(rx), 3, "X"))
-        g = bmesh.ops.create_uvsphere(bm, u_segments=32, v_segments=20, radius=1.0)
+        u, v = s[3] if len(s) > 3 else segs
+        g = bmesh.ops.create_uvsphere(bm, u_segments=u, v_segments=v, radius=1.0)
         for v in g["verts"]:
             v.co = rot @ Vector((v.co.x * r[0], v.co.y * r[1], v.co.z * r[2])) + Vector(c)
     me = bpy.data.meshes.new(name)
@@ -135,7 +137,7 @@ def blob(name, shapes, voxel=0.015, origin=None, faces=None, col=None, floor=Non
         ob.data.transform(Matrix.Translation(-o))
         ob.location = o
     if faces:
-        lowpoly(ob, faces)
+        lowpoly(ob, faces, planar)
     if col:
         finish(ob, col)
     return ob

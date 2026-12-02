@@ -1,17 +1,23 @@
 - [Dev permission status](design-phase-no-dev.md) — Phase 1 prototype approved, build directly in Studio via MCP; Phase 2+ needs approval
-- [Progress log](progress.md) — READ FIRST: 2026-12-02 Floor 1 roster in game, AUTO hunt, sword+bow 11 skills each, spear combo, angel fountain; next = AUTO save, spear skills
+- [Progress log](progress.md) — READ FIRST: 2026-12-02 evening: gear/skins, passive tree, stats/elements, bag multi-select + drop, loot prompts, UI text standard, angular HUD bars, round head; next = Dash v2 feedback
 - [Progress log on command](progress-log-on-command.md) — update progress.md only when user types "จดความคืบหน้า"
 - [Restart Play after edits](restart-play-after-edits.md) — always end a change by starting a fresh Studio Play session for the user
 - [Game brief summary](game-brief-summary.md) — condensed full design brief: world, floors, combat, gear, bosses, auto hunt, scope
 - [Design decisions](design-decisions.md) — all locked choices (world, Floor 0 village, boss 15min, loot, combat, Q dash, stats, monetization)
 - [Asset pipeline split](asset-pipeline-split.md) — Blender for models/weapons/VFX, Studio for maps; Blender 5.3 installed
-- [Monster standard = Thornback Bear](feedback-monster-models.md) — every new monster follows the bear: ref → Blender low-poly script, 3 colours, Idle/Attack/Death(+walk) poses in code
+- [Monster method](feedback-monster-models.md) — NEW (2026-12-02): faceted edge-loop low-poly via facet_lib.py (Thornwolf/Rotboar v3 approved); skills+cooldowns in Config Attacks
 - [Test: pick character + PLAY first](feedback-test-character-select.md) — Studio Play tests must go through the character menu; how to click/test with user_mouse_input
 - [Stats plan (parked)](stats-plan-pending.md) — 13-stat system saved in Sheet tab "Stats (แผน)", build later; magic weapons will come
 - [Skill system plan (5 slots)](skill-system-plan.md) — 3 dmg/1 buff/1 defensive slots, 11 skills per weapon; Sheet tab "Skills (แผน)"; greatsword set proposed
 - [Anim/VFX standard](feedback-anim-vfx-standard.md) — load skill `.claude/skills/anim-vfx-standard` for ANY attack/skill anim, VFX or SOUND; spear = quality bar, not template
 - [Nature prop style](nature-prop-style.md) — Lush Stylized (leaf cards, lush_kit.py) chosen; Layered Foliage kept for fantasy floors
 - [QUEUE: fountain statue](queue-fountain-statue.md) — DONE 2026-12-02 (faceted angel chosen)
-- [Always answer in Thai](feedback-thai-always.md) — every message incl. status lines & summaries; user complained when I drifted to English
+- [Always answer in Thai](feedback-thai-always.md) — every message, status line AND tool-call description in Thai; user complained 4 times
 - [Floor 1 monsters (imported)](floor1-monsters-import-spec.md) — full roster in game via baked-clip pipeline (export_monster.py); ranged = bow range + red circle
 - [UI clicks never hit the world](feedback-ui-click-through.md) — Shared.UiHit blocks clicks on windows; new panels need solid bg, overlays ClickThrough attr
+- [UI: gold-bordered buttons](feedback-ui-gold-buttons.md) — every button gets the gold window frame; equal slot sizes; gains/uses in right-side item feed (+/-)
+- [Gear design standard](feedback-gear-design.md) — equipment on the real character mannequin, anime MMO by stat; skill gear-design-standard; GearT1 = quality bar
+- [Normal gear = no glow](feedback-gear-no-glow.md) — floor/drop gear never glows; glow reserved for future paid skins
+- [UI character preview = idle](feedback-ui-character-preview.md) — previews use Shared.PreviewModel (looping idle, not frozen); buttons get UI_Click sound automatically
+- [Asset art direction](feedback-asset-art-direction.md) — every icon/illustration = Stylized 3D Blender render per docs/ASSET_ART_DIRECTION.md; never flat vector
+- [UI text standard + rejected frames](feedback-ui-text-and-frames.md) — text 14/16/18/22 via UiTextClient; Status list scrolls, STR/DEX/INT pinned; bronze frames + stat icons rejected

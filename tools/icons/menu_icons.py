@@ -132,7 +132,75 @@ def auto():
     return glowing(img, s)
 
 
-ICONS = {"menu_more": more, "menu_close": close, "menu_settings": settings, "menu_logout": logout, "menu_auto": auto}
+def bag():
+    """Inventory (user 2026-12-02): a leather satchel - body, top handle, front flap with a gold buckle."""
+    img = badge()
+    s = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(s)
+    col = CORE + (255,)
+    # handle (arc above the body)
+    d.arc((176, 136, 336, 236), start=180, end=360, fill=col, width=22)
+    # body
+    d.rounded_rectangle((146, 186, 366, 378), radius=46, fill=col)
+    # flap (darker, a little lower) + its outline
+    d.rounded_rectangle((146, 186, 366, 286), radius=46, fill=(205, 190, 165, 255))
+    d.rectangle((146, 240, 366, 286), fill=(205, 190, 165, 255))
+    d.line([(150, 288), (362, 288)], fill=(120, 100, 80, 255), width=8)
+    # gold buckle on the flap edge
+    d.rounded_rectangle((226, 262, 286, 318), radius=10, fill=GOLD + (255,))
+    d.rounded_rectangle((242, 276, 270, 304), radius=6, fill=(120, 90, 50, 255))
+    return glowing(img, s)
+
+
+def wardrobe():
+    """Skins / wardrobe (user 2026-12-02): a coat on a hanger - hook, hanger bar, jacket with lapels + gold buttons."""
+    img = badge()
+    s = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(s)
+    col = CORE + (255,)
+    # hook + hanger triangle
+    d.arc((232, 104, 280, 152), start=180, end=450, fill=GOLD + (255,), width=12)
+    d.line([(256, 152), (256, 170)], fill=GOLD + (255,), width=12)
+    d.line([(256, 170), (140, 226)], fill=GOLD + (255,), width=14)
+    d.line([(256, 170), (372, 226)], fill=GOLD + (255,), width=14)
+    # coat: shoulders, body, sleeves
+    d.polygon([(150, 222), (362, 222), (392, 300), (360, 312), (350, 270), (350, 392), (162, 392), (162, 270),
+               (152, 312), (120, 300)], fill=col)
+    # lapels (darker V) + gold buttons
+    sh = (205, 190, 165, 255)
+    d.polygon([(214, 222), (256, 300), (298, 222), (278, 222), (256, 262), (234, 222)], fill=sh)
+    d.line([(256, 300), (256, 392)], fill=(120, 100, 80, 255), width=6)
+    for y in (322, 356):
+        d.ellipse((268, y - 9, 286, y + 9), fill=GOLD + (255,))
+    return glowing(img, s)
+
+
+def passive():
+    """Passive tree (user 2026-12-02): a small constellation - centre node, 5 branches with nodes, one gold notable."""
+    import math as _m
+    img = badge()
+    s = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(s)
+    col = CORE + (255,)
+    cx, cy = 256, 262
+    pts = []
+    for k in range(5):
+        a = _m.radians(-90 + k * 72)
+        p1 = (cx + 70 * _m.cos(a), cy + 70 * _m.sin(a))
+        p2 = (cx + 140 * _m.cos(a + 0.25), cy + 140 * _m.sin(a + 0.25))
+        d.line([(cx, cy), p1], fill=col, width=12)
+        d.line([p1, p2], fill=col, width=10)
+        pts += [(p1, 20, col), (p2, 16, col)]
+    for (x, y), r, c in pts:
+        d.ellipse((x - r, y - r, x + r, y + r), fill=c)
+    gx, gy = pts[1][0]
+    d.ellipse((gx - 30, gy - 30, gx + 30, gy + 30), fill=GOLD + (255,))
+    d.ellipse((cx - 34, cy - 34, cx + 34, cy + 34), fill=GOLD + (255,))
+    d.ellipse((cx - 18, cy - 18, cx + 18, cy + 18), fill=(120, 90, 50, 255))
+    return glowing(img, s)
+
+
+ICONS = {"menu_passive": passive, "menu_wardrobe": wardrobe, "menu_bag": bag, "menu_more": more, "menu_close": close, "menu_settings": settings, "menu_logout": logout, "menu_auto": auto}
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)

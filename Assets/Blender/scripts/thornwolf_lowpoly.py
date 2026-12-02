@@ -22,15 +22,19 @@ LIB = dict(scene="Thornwolf",
            glow=("eye",))
 exec(open(os.path.join(REPO, "Assets", "Blender", "scripts", "monster_lib.py"), encoding="utf-8").read())
 
-# ---------- body: deep chest, lean waist, head held forward
+# ---------- body: deep chest, lean waist, head held forward. ANGULAR (user 2026-12-02: "too round - make it
+# edgy and pointed, cool"): low-segment hulls -> hard facets, a keel under the chest, a ridge on the shoulders,
+# a wedge snout. (6, 4) = hexagonal gem, (4, 4) / (4, 2) = diamond.
 body = blob("Body", [
-    ((0, -0.18, 0.62), (0.22, 0.28, 0.25)),      # chest
-    ((0, 0.18, 0.62), (0.17, 0.3, 0.18)),        # waist / hips
-    ((0, 0.36, 0.64), (0.17, 0.14, 0.17)),       # haunch
-    ((0, -0.4, 0.78), (0.15, 0.16, 0.17), (20, 0, 0)),   # neck
-    ((0, -0.56, 0.86), (0.16, 0.17, 0.14)),      # head
-    ((0, -0.74, 0.82), (0.075, 0.13, 0.065)),    # upper snout
-], faces=360, col="fur")
+    ((0, -0.2, 0.63), (0.21, 0.3, 0.27), None, (6, 4)),          # chest (deep, keel below)
+    ((0, 0.14, 0.65), (0.14, 0.3, 0.16), None, (6, 4)),          # lean waist (tucked)
+    ((0, 0.36, 0.66), (0.16, 0.15, 0.18), None, (6, 4)),         # haunch
+    ((0, -0.42, 0.8), (0.14, 0.16, 0.16), (25, 0, 0), (6, 4)),   # neck
+    ((0, -0.57, 0.87), (0.15, 0.15, 0.12), None, (6, 4)),        # skull
+    ((0, -0.76, 0.82), (0.06, 0.16, 0.06), None, (4, 4)),        # wedge snout (pointed tip)
+    ((0, -0.26, 0.86), (0.09, 0.26, 0.11), None, (4, 2)),        # hackle ridge over the shoulders
+    ((0, -0.2, 0.38), (0.06, 0.2, 0.1), None, (4, 2)),           # chest keel
+], voxel=0.01, faces=240, planar=14, col="fur")
 # ruff of darker fur at the chest
 decal("Ruff", "cream", body, 0, 0.6, (0.13, 0, 0.16), segs=10, rings=5)
 decal("Muzzle", "cream", body, 0, 0.81, (0.07, 0, 0.05), segs=8, rings=4)
@@ -42,8 +46,12 @@ for side, s in (("L", -1), ("R", 1)):
     bars("EyeX" + side, "dark", xp, xn, 0.03, 0.008, (45, -45))
     gem("Eye" + side, "eye", xp + xn * 0.005, (0.03, 0.012, 0.02), segs=6, rings=4, rot=(0, s * 20, 0))
     decal("Brow" + side, "furDark", body, s * 0.085, 0.935, (0.045, 0, 0.012), roll=-s * 25, segs=8, rings=3)
-    ear = spike("Ear" + side, "furDark", (s * 0.08, -0.52, 0.97), (s * 0.35, 0.25, 1), 0.15, 0.05, sides=4)
-    set_origin(ear, (s * 0.08, -0.52, 0.97))
+    ear = spike("Ear" + side, "furDark", (s * 0.08, -0.52, 0.95), (s * 0.3, 0.35, 1), 0.22, 0.055, sides=3)
+    set_origin(ear, (s * 0.08, -0.52, 0.95))
+    # cheek fur: two sharp tufts sweeping back from the jaw line
+    for j, (dz, ln) in enumerate(((0.06, 0.13), (0.0, 0.1))):
+        p, n = hit_dir(body, (s * 2.0, -0.56, 0.8 + dz), (-s, 0, 0))
+        spike(f"Cheek{side}{j}", "furDark", p - n * 0.02, (s * 0.6, 1, 0.15 - j * 0.3), ln, 0.035, sides=3)
 # lower jaw (hinged, opens for the bite) + fangs
 jaw_hinge = Vector((0, -0.6, 0.79))
 jaw = blob("Jaw", [((0, -0.72, 0.76), (0.06, 0.11, 0.035))], voxel=0.01, origin=jaw_hinge, faces=50, col="cream")
@@ -76,12 +84,16 @@ for k, (x, y, top) in LEGS.items():
               ((x, y - 0.03, 0.035), (0.055, 0.075, 0.035))]
     if back:
         shapes.insert(0, ((x, y - 0.02, 0.5), (0.09, 0.12, 0.13)))
-    blob("Leg" + k, shapes, voxel=0.011, origin=(x, y, top), faces=80, col="furDark", floor=-top)
+    blob("Leg" + k, shapes, voxel=0.01, origin=(x, y, top), faces=70, col="furDark", floor=-top, segs=(5, 4), planar=14)
+    if not back:  # sharp fur spur behind the elbow
+        spike("Spur" + k, "furDark", (x, y + 0.05, 0.4), (0, 1, -0.5), 0.1, 0.03, sides=3)
+        parent_to("Spur" + k, "Leg" + k)
     decal("Paw" + k, "cream", bpy.data.objects["Leg" + k], x, 0.04, (0.05, 0, 0.03), segs=6, rings=3)
     parent_to("Paw" + k, "Leg" + k)
 
 par = (["Ruff", "Muzzle", "Nose", "EyeL", "EyeR", "EyeXL", "EyeXR", "BrowL", "BrowR", "EarL", "EarR", "Jaw", "Tail",
-        "SideThorn-1", "SideThorn1"] + [f"Thorn{i}" for i in range(7)] + ["Fang-1", "Fang1"])
+        "SideThorn-1", "SideThorn1"] + [f"Thorn{i}" for i in range(7)] + ["Fang-1", "Fang1"]
+       + [f"Cheek{sd}{j}" for sd in "LR" for j in range(2)])
 finalize(body, (0, 0.0, 0.62), par)
 for n in ("MouthIn", "JawFang-1", "JawFang1"):
     parent_to(n, "Jaw")

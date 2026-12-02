@@ -21,14 +21,17 @@ LIB = dict(scene="Rotboar",
                    "dark": (0.12, 0.09, 0.09), "white": (0.98, 0.97, 0.93)})
 exec(open(os.path.join(REPO, "Assets", "Blender", "scripts", "monster_lib.py"), encoding="utf-8").read())
 
-# ---------- body: hump-shouldered barrel + big head
+# ---------- body: hump-shouldered barrel + wedge head. ANGULAR (user 2026-12-02: "too round - make it edgy and
+# pointed, cool"): low-segment hulls -> hard facets, a ridge along the spine, a bristle mane of spikes.
 body = blob("Body", [
-    ((0, 0.12, 0.5), (0.29, 0.42, 0.27)),       # barrel
-    ((0, -0.2, 0.6), (0.31, 0.3, 0.31)),        # shoulder hump
-    ((0, -0.5, 0.5), (0.21, 0.22, 0.2)),        # head
-    ((0, -0.66, 0.45), (0.13, 0.12, 0.11)),     # snout base
-    ((0, 0.42, 0.52), (0.2, 0.16, 0.2)),        # rump
-], faces=380, col="fur")
+    ((0, 0.12, 0.5), (0.27, 0.42, 0.26), None, (6, 4)),        # barrel
+    ((0, -0.2, 0.62), (0.3, 0.3, 0.32), None, (6, 4)),         # shoulder hump
+    ((0, -0.5, 0.5), (0.2, 0.22, 0.19), None, (6, 4)),         # head
+    ((0, -0.66, 0.45), (0.13, 0.13, 0.11), None, (6, 4)),      # snout base
+    ((0, 0.42, 0.52), (0.19, 0.16, 0.2), None, (6, 4)),        # rump
+    ((0, -0.12, 0.8), (0.1, 0.42, 0.15), None, (4, 2)),        # dorsal ridge (hump -> back)
+    ((0, -0.48, 0.62), (0.15, 0.12, 0.08), None, (4, 2)),      # heavy brow ridge
+], voxel=0.01, faces=260, planar=14, col="fur")
 # snout disc + nostrils
 sp, sn = hit(body, 0, 0.45)
 snout = gem("Snout", "snout", sp + Vector((0, -0.02, 0)), (0.11, 0.04, 0.085), segs=8, rings=4, rot=(90, 0, 0))
@@ -43,10 +46,13 @@ for side, s in (("L", -1), ("R", 1)):
     gem("Shine" + side, "white", ep + en * 0.01, (0.008, 0.005, 0.008), segs=6, rings=4)
     decal("Brow" + side, "furDark", body, s * 0.11, 0.645, (0.06, 0, 0.016), roll=-s * 26, segs=8, rings=3)
     # tusks curling up and out from the mouth corners
-    spike("Tusk" + side, "tusk", sp + Vector((s * 0.09, 0.02, -0.06)), (s * 0.35, -0.35, 1), 0.17, 0.028, sides=5,
-          curl=-45 * s, curl_axis=(0, 1, 0))
-    # ears: pointed, flopping out
-    ear = spike("Ear" + side, "furDark", (s * 0.15, -0.42, 0.66), (s * 0.8, 0.3, 0.6), 0.14, 0.05, sides=4)
+    spike("Tusk" + side, "tusk", sp + Vector((s * 0.09, 0.02, -0.06)), (s * 0.4, -0.45, 1), 0.24, 0.036, sides=4,
+          curl=-60 * s, curl_axis=(0, 1, 0))
+    # cheek bristles: sharp tufts sweeping back
+    p, n = hit_dir(body, (s * 2.0, -0.5, 0.45), (-s, 0, 0))
+    spike(f"Cheek{side}", "furDark", p - n * 0.02, (s * 0.7, 1, -0.2), 0.14, 0.045, sides=3)
+    # ears: pointed blades, out to the side
+    ear = spike("Ear" + side, "furDark", (s * 0.15, -0.42, 0.66), (s * 0.8, 0.35, 0.7), 0.17, 0.055, sides=3)
     set_origin(ear, (s * 0.15, -0.42, 0.66))  # pivot at the ear base (ears flick)
 # fungus + moss on the back (the "rot")
 bp = []
@@ -56,19 +62,27 @@ for i, (x, y) in enumerate(((-0.12, -0.18), (0.1, -0.08), (-0.05, 0.12), (0.14, 
     if i in (0, 2, 3):
         st = spike(f"ShroomStem{i}", "shroom", p, n, 0.07 + 0.02 * (i % 2), 0.018, sides=5)
         gem(f"ShroomCap{i}", "shroomTop", p + n * (0.075 + 0.02 * (i % 2)), (0.05, 0.05, 0.025), segs=7, rings=4)
+# bristle mane: a row of sharp spikes down the ridge, tallest over the hump
+MANE = 8
+for i in range(MANE):
+    t = i / (MANE - 1)
+    y = -0.4 + 0.62 * t
+    p, n = hit_dir(body, (0, y, 2.0), (0, 0, -1))
+    ln = 0.2 * (1 - 0.55 * abs(t - 0.3))
+    spike(f"Mane{i}", "furDark", p - n * 0.03, (0, 0.7, 1), ln, 0.04, sides=3, curl=20, curl_axis=(1, 0, 0))
 # tail: little curl
 spike("Tail", "furDark", (0, 0.56, 0.58), (0, 1, 0.4), 0.1, 0.02, sides=4, curl=120, curl_axis=(1, 0, 0))
 # ---------- legs (carried): stubby, hooves
 LEGS = {"FL": (-0.15, -0.26), "FR": (0.15, -0.26), "BL": (-0.15, 0.34), "BR": (0.15, 0.34)}
 for k, (x, y) in LEGS.items():
     top = (x, y, 0.38)
-    blob("Leg" + k, [((x, y, 0.24), (0.08, 0.085, 0.16)), ((x, y - 0.01, 0.08), (0.07, 0.075, 0.08))], voxel=0.012, origin=top,
-         faces=70, col="furDark", floor=-0.38)
+    blob("Leg" + k, [((x, y, 0.24), (0.08, 0.085, 0.16)), ((x, y - 0.01, 0.08), (0.07, 0.075, 0.08))], voxel=0.01, origin=top,
+         faces=60, col="furDark", floor=-0.38, segs=(5, 4), planar=14)
     gem("Hoof" + k, "hoof", (x, y - 0.02, 0.03), (0.07, 0.075, 0.035), segs=7, rings=4)
     parent_to("Hoof" + k, "Leg" + k)
 
 par = ["Snout", "Nostril-1", "Nostril1", "EyeL", "EyeR", "EyeXL", "EyeXR", "ShineL", "ShineR", "BrowL", "BrowR", "TuskL", "TuskR",
-       "EarL", "EarR", "Tail"] + [f"Moss{i}" for i in range(5)] + [f"ShroomStem{i}" for i in (0, 2, 3)] + [f"ShroomCap{i}" for i in (0, 2, 3)]
+       "EarL", "EarR", "Tail", "CheekL", "CheekR"] + [f"Mane{i}" for i in range(MANE)] + [f"Moss{i}" for i in range(5)] + [f"ShroomStem{i}" for i in (0, 2, 3)] + [f"ShroomCap{i}" for i in (0, 2, 3)]
 finalize(body, (0, 0.0, 0.5), par)
 make_variants(1.6)
 

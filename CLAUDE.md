@@ -35,6 +35,17 @@ Project skill **`.claude/skills/anim-vfx-standard/`** (`SKILL.md` + `reference.m
 (2026-12-01) is the QUALITY bar, not a template: reuse the method (design brief, anticipation/strike/recovery, 5-stage
 VFX, size caps, strike-time sync, video test), never the spear's look. Every skill gets its own identity.
 
+## Asset art direction (read before ANY icon / illustration / rendered image)
+**`docs/ASSET_ART_DIRECTION.md`** + project skill **`.claude/skills/asset-art-direction/`** (user 2026-12-02): every
+visual asset is a **Stylized 3D Game Asset Illustration** made in Blender (3/4 camera, top-left key light, rim light,
+material-correct Cycles render), checked at real in-game size, never flat vector. Old flat icons get replaced only
+after the user approves each new set.
+
+## Equipment design standard (read before any armor / clothing / accessory work)
+Project skill **`.claude/skills/gear-design-standard/`**. Gear is built on the REAL in-game character (outfit_gen.py
+SIZES/REST + real R15 body meshes), Modern Anime MMORPG style, sets themed by STR / DEX / INT. Quality bar = Tier 1
+sets in Blender scene `GearT1` (`Assets/Blender/scripts/gear_t1.py`, 2026-12-02).
+
 ## Working rules (short — full versions in docs/claude-memory/)
 - The user speaks Thai, so answer in Thai.
 - After every change in Studio: stop Play → edit → test in Play → **start a fresh Play** for the user to try.
@@ -50,7 +61,22 @@ VFX, size caps, strike-time sync, video test), never the spear's look. Every ski
 - Before publishing the game: turn off `Config.Debug.ShowHitboxes` and `Config.Debug.NoSkillCooldowns`, and restore
   the Config player HP/MP values (test values are 9999).
 
-## Newest (2026-12-02) — see docs/claude-memory/progress.md "NEWEST (2026-12-02)" section
+## Newest (2026-12-02 evening) — see docs/claude-memory/progress.md "NEWEST" section
+- **Gear + wardrobe:** 21 sets (`gear_floors.py`), skins per floor in `Assets.Skins`, wardrobe U (`SkinClient`/`SkinService`).
+- **Passive tree P** (`tools/design/passive_tree.py` → `Shared.PassiveTree`), STR/DEX/INT in the bag; all costs 0 Gold while testing.
+- **Stats + elements really apply**; damage numbers text-only with a world-space TOTAL above the monster.
+- **Bag:** multi-select Lock/Delete, drag out of the window = drop as your own loot bag. **Loot:** "[V] Pick up", hold V, click bag, 3 min.
+- **UI:** `UiTextClient` text standard 14/16/18/22 (`UiTextKeep` opts out), **F confirms every popup** (`ConfirmDialog.BindF`),
+  angular HP/MP/EXP bars, "Press [X] to cancel attack", default cursor, round-edged head (`Assets.Character.RoundHead`).
+- **Rejected (don't redo unasked):** bronze stats_01 frames, all stat-icon sets. See `feedback-ui-text-and-frames.md`.
+
+## Earlier (2026-12-02, later)
+- **Thornwolf + Rotboar reworked angular** (faceted bodies, spikes; `monster_lib.blob` low-segment shapes). Assets 90432341316888 / 95294518774209.
+  `export_monster.py` now writes the in-game compact clip format; import via `ServerStorage.BakedMonsterBuilder`.
+- **Background music per floor**: `tools/audio/bgm_compose.py` → `Assets/Audio/BGM/`; `Config.Music` (Village / Field by Z, cross-fade in
+  `SoundClient`); Settings slider Music, default 30% (`PlayerSettings.Defaults.MusicVolume = 0.3`).
+
+## Earlier (2026-12-02) — see docs/claude-memory/progress.md "PREVIOUS (2026-12-02, home machine)" section
 - **Skills + VFX done for 2 weapons, quality bar set by the 3rd**: Ember Greatsword and Stormcaller Bow each have all 11 skills
   (moves authored in Blender → `Assets/Blender/SwordCombo/`, `BowSkills/` → `Shared.SwordMoves` / `Shared.BowMoves`; FX in `SkillFXClient`).
   Galewind Spear: stance + 3-hit combo + wind FX (= the quality bar), no skills yet. Standard: `.claude/skills/anim-vfx-standard/`.
