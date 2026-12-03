@@ -1,0 +1,17 @@
+{
+  "_note": "3D icon renders (consumable_icons_3d.py). t1..t4 = potion tiers (higher tier = more restore / longer). Old flat ones replaced: potion_hp 136815779257655, potion_mp 108458324762355, gold_pouch 101282923184168, loot_sack 92055377081961",
+  "potion_hp_t1": 104577750175368,
+  "potion_hp_t2": 139631635893470,
+  "potion_hp_t3": 81777378763688,
+  "potion_hp_t4": 129486973461081,
+  "potion_mp_t1": 83034271457694,
+  "potion_mp_t2": 71520902186713,
+  "potion_mp_t3": 74955425992809,
+  "potion_mp_t4": 90039783091664,
+  "potion_exp_t1": 90982828978925,
+  "potion_exp_t2": 134285183075618,
+  "potion_exp_t3": 85505991417646,
+  "potion_exp_t4": 119566759197827,
+  "gold_pouch": 99305185719565,
+  "loot_sack": 71163479919699
+}

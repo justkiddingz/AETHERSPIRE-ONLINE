@@ -35,12 +35,16 @@ STONES = [  # name, group, what, rarity (draft)
     ("Aether Tear", "ตัวเลข", "สุ่มตัวเลขทุก affix ใหม่ (affix เดิม)", "Epic"),
     ("Corrupt Ember", "Corrupt", "① ไม่เกิดอะไร ② ตัวเลขทะลุ/ลดลง ③ +1 affix แถวที่ 7 (ตัวทอง)\nแล้วล็อค ห้ามใช้หินอื่นอีก", "Legendary"),
 ]
-MATS = [  # monster, material, status
-    ("Hornhare", "Hare Horn", "ชื่อเสนอ"), ("Puff Slime", "Slime Gel", "ชื่อเสนอ"),
-    ("Sproutling", "Sprout Leaf", "ชื่อเสนอ"), ("Thornback Bear", "Bear Claw", "ชื่อเสนอ"),
-    ("Capshroom", "Glowing Spore", "มีในเกม"), ("Rotboar", "Rotboar Tusk", "มีในเกม"),
-    ("Mossguard", "Moss Core", "ชื่อเสนอ"), ("Thornwolf", "Thornwolf Pelt", "มีในเกม"),
-    ("Grovewarden (บอส)", "Warden Heartwood", "ชื่อเสนอ"),
+MATS = [  # monster, material, in-game status, icon status (2026-12-03: all Floor 1 material icons are the new 3D style)
+    ("Hornhare", "Hare Horn", "มีในเกม · ดรอปแล้ว 40%", "✅ 3D ใหม่"),
+    ("Puff Slime", "Slime Gel", "มีในเกม · ดรอปแล้ว 40%", "✅ 3D ใหม่"),
+    ("Sproutling", "Sprout Leaf", "มีในเกม · ดรอปแล้ว 40%", "✅ 3D ใหม่"),
+    ("Thornback Bear", "Bear Claw", "มีในเกม · ดรอปแล้ว 40%", "✅ 3D ใหม่"),
+    ("Capshroom", "Glowing Spore", "มีในเกม · ดรอปแล้ว 40%", "✅ 3D ใหม่ (แทนแบบแบน)"),
+    ("Rotboar", "Rotboar Tusk", "มีในเกม · ดรอปแล้ว 40%", "✅ 3D ใหม่ (แทนแบบแบน)"),
+    ("Mossguard", "Moss Core", "มีในเกม · ดรอปแล้ว 40%", "✅ 3D ใหม่"),
+    ("Thornwolf", "Thornwolf Pelt", "มีในเกม · ดรอปแล้ว 40%", "✅ 3D ใหม่ (แทนแบบแบน)"),
+    ("Grovewarden (บอส)", "Warden Heartwood", "ชื่อเสนอ · ยังไม่ทำ (บอสไว้ทีหลัง)", "❌ ยังไม่ทำ"),
 ]
 RCOL = {"Common": "#868e96", "Uncommon": "#2f9e44", "Rare": "#1971c2", "Epic": "#7048e8", "Legendary": "#e8590c"}
 
@@ -134,8 +138,23 @@ Y += 50
 
 # ================= 3. materials
 Y = section(Y, "③ วัตถุดิบ — มอนทุกตัวมีของตัวเอง (ไว้คราฟยา HP / MP / EXP และอื่นๆ ในอนาคต)", "#2f9e44")
-Y = table(40, Y, [("มอนสเตอร์ (ชั้น 1)", 340), ("วัตถุดิบ", 340), ("สถานะ", 300)], MATS, "#2f9e44", "#ebfbee")
+Y = table(40, Y, [("มอนสเตอร์ (ชั้น 1)", 340), ("วัตถุดิบ", 340), ("สถานะในเกม", 400), ("ไอคอน", 400)], MATS, "#2f9e44", "#ebfbee")
 text(40, Y + 16, "ชั้น 2–7: วัตถุดิบของทุกมอนอยู่ในตารางมอนสเตอร์ (หัวข้อ 5)", 15, "#868e96")
+Y += 56
+text(40, Y, "สถานะไอคอนทั้งเกม — แบบใหม่ (3D เรนเดอร์ใน Blender) vs แบบเก่า (แบน)  ·  ผู้ใช้สั่ง 2026-12-03: ไอคอนแบบแบนเก่าเอาออกทั้งหมด (ทำใหม่แล้วค่อยลบ)", 16, "#343a40")
+Y += 34
+ICONS_STATUS = [
+    ("เกียร์ F1–F7 (126 ชิ้น)", "✅ แบบใหม่ 3D", "item_icons_3d.py · Assets/Icons/Items/F<n>/ · GEAR_ICON ใน Shared.ItemSystem"),
+    ("วัตถุดิบ ชั้น 1 (8 ชนิด)", "✅ แบบใหม่ 3D", "mat_icons_3d.py · Assets/Icons/Items/Mats/ · Shared.Items · ไฟล์แบนเก่า 3 ชิ้นลบแล้ว"),
+    ("ไอคอนมอนสเตอร์ ชั้น 1 (8 ตัว)", "✅ แบบใหม่ 3D", "mon_icons_3d.py (เรนเดอร์โมเดลจริง สีหลัก) · Assets/Icons/Monsters/ · Config.MonsterIcons · ใช้ในเกมแล้ว: หน้า AUTO (รายการเป้าหมาย) + หน้าหลอดเลือดเป้าหมายบนจอ · หน้า index ยังไม่ทำ"),
+    ("ไอคอนอาวุธ (6 ชนิด x 7 ชั้น = 42)", "✅ แบบใหม่ 3D", "weapon_floors.py + weapon_icons_3d.py · Assets/Icons/Items/Weapons/ · WEAPON_ICON ใน Shared.ItemSystem · ไอคอนเก่า (sword_ember / bow_storm / spear_gale) ลบแล้ว 2026-12-03"),
+    ("ยา HP / MP / ขวด EXP (4 ระดับ x 3 = 12)", "✅ 3D ใหม่", "Assets/Icons/Items/Consumables/ · t1-t4 · ในเกมมี item แล้ว (potion_hp/mp_2-4, potion_exp_1-4) ยังไม่ขาย/ไม่ดรอป"),
+    ("ถุงทอง · ถุงดรอป (icon + โมเดล 3D ตอนดรอป)", "✅ 3D ใหม่", "icon 3D + โมเดล Assets.Loot.GoldPouch / LootSack ใช้ตอนไอเทมดรอป (ของเก่าเก็บใน ServerStorage.AssetPreview)"),
+    ("ไอคอนสกิล (ดาบ / ธนู) + แดช", "⏸ เอาของเก่าออกแล้ว", "ลบไฟล์ + Config.Skills.*.Icon แล้ว · ยังไม่ทำใหม่ (ช่องสกิลว่างไว้ก่อน)"),
+    ("ไอคอนดาเมจ 6 ธาตุ", "❓ มีชุด 3D แล้ว", "Assets/Icons/Damage/3d/ · ยังไม่ได้ตรวจว่าเกมใช้ชุดไหนอยู่"),
+    ("ไอคอนสเตตัส", "🎨 แบบวาด (ตั้งใจ)", "medallion วาดมือ ตามที่ผู้ใช้เลือก (ASSET_ART_DIRECTION 4b) · ไม่นับเป็นแบบแบนเก่า"),
+]
+Y = table(40, Y, [("หมวด", 420), ("สถานะ", 300), ("รายละเอียด / ไฟล์", 1000)], ICONS_STATUS, "#2f9e44", "#ebfbee")
 
 Y += 80
 # ================= 4. enhancement (user 2026-12-03, plan only)

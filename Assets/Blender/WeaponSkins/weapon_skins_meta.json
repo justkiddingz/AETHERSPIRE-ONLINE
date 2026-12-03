@@ -1,0 +1,13799 @@
+{
+"parts": [
+{
+"set": "F1S",
+"tpl": "Greatsword",
+"part": "ember",
+"obj": "F1S_Greatsword_ember",
+"c": [
+0.0,
+0.0,
+0.66
+],
+"d": [
+0.03168,
+0.033,
+0.7656
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "Greatsword",
+"part": "gold",
+"obj": "F1S_Greatsword_gold",
+"c": [
+0.0,
+0.0,
+0.03696
+],
+"d": [
+0.0561,
+0.066,
+0.35376
+],
+"rgb": [
+158,
+133,
+92
+],
+"metal": true
+},
+{
+"set": "F1S",
+"tpl": "Greatsword",
+"part": "iron",
+"obj": "F1S_Greatsword_iron",
+"c": [
+0.0,
+0.0,
+0.33553
+],
+"d": [
+0.4473,
+0.08768,
+1.17265
+],
+"rgb": [
+59,
+68,
+56
+],
+"metal": true
+},
+{
+"set": "F1S",
+"tpl": "Greatsword",
+"part": "leather",
+"obj": "F1S_Greatsword_leather",
+"c": [
+0.0,
+0.0,
+-0.0066
+],
+"d": [
+0.04634,
+0.04634,
+0.3036
+],
+"rgb": [
+56,
+72,
+48
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "Greatsword",
+"part": "o_acc",
+"obj": "F1S_Greatsword_o_acc",
+"c": [
+0.0,
+0.0,
+0.26073
+],
+"d": [
+0.53388,
+0.0792,
+0.15175
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "Greatsword",
+"part": "o_main",
+"obj": "F1S_Greatsword_o_main",
+"c": [
+0.0,
+0.0,
+0.2508
+],
+"d": [
+0.0396,
+0.09504,
+0.0792
+],
+"rgb": [
+92,
+122,
+76
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "Greatsword",
+"part": "ruby",
+"obj": "F1S_Greatsword_ruby",
+"c": [
+0.0,
+0.0,
+-0.03795
+],
+"d": [
+0.0396,
+0.07392,
+0.4851
+],
+"rgb": [
+136,
+224,
+114
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "Greatsword",
+"part": "steel",
+"obj": "F1S_Greatsword_steel",
+"c": [
+0.0,
+0.0,
+0.7392
+],
+"d": [
+0.1716,
+0.02904,
+1.1088
+],
+"rgb": [
+154,
+156,
+161
+],
+"metal": true
+},
+{
+"set": "F1S",
+"tpl": "DawnSword",
+"part": "gold",
+"obj": "F1S_Sword_gold",
+"c": [
+-0.0,
+0.0,
+-0.1128
+],
+"d": [
+0.44573,
+0.08943,
+0.4656
+],
+"rgb": [
+158,
+133,
+92
+],
+"metal": true
+},
+{
+"set": "F1S",
+"tpl": "DawnSword",
+"part": "leather",
+"obj": "F1S_Sword_leather",
+"c": [
+-0.0,
+0.0,
+-0.084
+],
+"d": [
+0.05322,
+0.05322,
+0.312
+],
+"rgb": [
+56,
+72,
+48
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "DawnSword",
+"part": "o_acc",
+"obj": "F1S_Sword_o_acc",
+"c": [
+-0.0,
+0.0,
+0.16653
+],
+"d": [
+0.5395,
+0.0984,
+0.15175
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "DawnSword",
+"part": "o_main",
+"obj": "F1S_Sword_o_main",
+"c": [
+-0.0,
+0.0,
+0.1566
+],
+"d": [
+0.0396,
+0.11424,
+0.0792
+],
+"rgb": [
+92,
+122,
+76
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "DawnSword",
+"part": "skyglow",
+"obj": "F1S_Sword_skyglow",
+"c": [
+-0.0,
+0.0,
+0.2958
+],
+"d": [
+0.0384,
+0.1008,
+1.3284
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "DawnSword",
+"part": "steel",
+"obj": "F1S_Sword_steel",
+"c": [
+-0.0,
+0.0,
+0.63
+],
+"d": [
+0.12,
+0.0336,
+1.02
+],
+"rgb": [
+154,
+156,
+161
+],
+"metal": true
+},
+{
+"set": "F1S",
+"tpl": "DawnShield",
+"part": "gold",
+"obj": "F1S_Shield_gold",
+"c": [
+0.0,
+-0.061,
+0.0012
+],
+"d": [
+0.50428,
+0.066,
+0.5624
+],
+"rgb": [
+158,
+133,
+92
+],
+"metal": true
+},
+{
+"set": "F1S",
+"tpl": "DawnShield",
+"part": "iron",
+"obj": "F1S_Shield_iron",
+"c": [
+0.0,
+0.075,
+0.0
+],
+"d": [
+0.22,
+0.034,
+0.03
+],
+"rgb": [
+59,
+68,
+56
+],
+"metal": true
+},
+{
+"set": "F1S",
+"tpl": "DawnShield",
+"part": "leather",
+"obj": "F1S_Shield_leather",
+"c": [
+0.0,
+0.047,
+-0.0075
+],
+"d": [
+0.32,
+0.026,
+0.295
+],
+"rgb": [
+56,
+72,
+48
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "DawnShield",
+"part": "navy",
+"obj": "F1S_Shield_navy",
+"c": [
+0.0,
+-0.04,
+-0.02909
+],
+"d": [
+0.4872,
+0.02,
+0.62617
+],
+"rgb": [
+79,
+105,
+66
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "DawnShield",
+"part": "o_acc",
+"obj": "F1S_Shield_o_acc",
+"c": [
+0.0,
+-0.0695,
+0.39378
+],
+"d": [
+0.61448,
+0.015,
+0.17244
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "DawnShield",
+"part": "o_main",
+"obj": "F1S_Shield_o_main",
+"c": [
+0.0,
+-0.074,
+0.3825
+],
+"d": [
+0.045,
+0.024,
+0.09
+],
+"rgb": [
+92,
+122,
+76
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "DawnShield",
+"part": "skyglow",
+"obj": "F1S_Shield_skyglow",
+"c": [
+0.0,
+-0.088,
+0.065
+],
+"d": [
+0.05889,
+0.032,
+0.068
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1S",
+"tpl": "DawnShield",
+"part": "steel",
+"obj": "F1S_Shield_steel",
+"c": [
+0.0,
+0.0,
+-0.02084
+],
+"d": [
+0.58,
+0.068,
+0.74168
+],
+"rgb": [
+154,
+156,
+161
+],
+"metal": true
+},
+{
+"set": "F1D",
+"tpl": "NightfangR",
+"part": "darksteel",
+"obj": "F1D_DaggerR_darksteel",
+"c": [
+0.00383,
+0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+71,
+69,
+51
+],
+"metal": true
+},
+{
+"set": "F1D",
+"tpl": "NightfangR",
+"part": "iron",
+"obj": "F1D_DaggerR_iron",
+"c": [
+0.0,
+0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+57,
+60,
+46
+],
+"metal": true
+},
+{
+"set": "F1D",
+"tpl": "NightfangR",
+"part": "leather",
+"obj": "F1D_DaggerR_leather",
+"c": [
+0.0,
+0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+48,
+72,
+54
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "NightfangR",
+"part": "o_acc",
+"obj": "F1D_DaggerR_o_acc",
+"c": [
+0.0,
+0.0,
+0.11126
+],
+"d": [
+0.26351,
+0.0572,
+0.07587
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "NightfangR",
+"part": "o_main",
+"obj": "F1D_DaggerR_o_main",
+"c": [
+0.0,
+0.0,
+0.1063
+],
+"d": [
+0.0198,
+0.06512,
+0.0396
+],
+"rgb": [
+76,
+133,
+92
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "NightfangR",
+"part": "violet",
+"obj": "F1D_DaggerR_violet",
+"c": [
+0.00884,
+0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "NightfangL",
+"part": "darksteel",
+"obj": "F1D_DaggerL_darksteel",
+"c": [
+-0.00383,
+0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+71,
+69,
+51
+],
+"metal": true
+},
+{
+"set": "F1D",
+"tpl": "NightfangL",
+"part": "iron",
+"obj": "F1D_DaggerL_iron",
+"c": [
+-0.0,
+0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+57,
+60,
+46
+],
+"metal": true
+},
+{
+"set": "F1D",
+"tpl": "NightfangL",
+"part": "leather",
+"obj": "F1D_DaggerL_leather",
+"c": [
+-0.0,
+0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+48,
+72,
+54
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "NightfangL",
+"part": "o_acc",
+"obj": "F1D_DaggerL_o_acc",
+"c": [
+-0.0,
+0.0,
+0.11126
+],
+"d": [
+0.26351,
+0.0572,
+0.07587
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "NightfangL",
+"part": "o_main",
+"obj": "F1D_DaggerL_o_main",
+"c": [
+-0.0,
+0.0,
+0.1063
+],
+"d": [
+0.0198,
+0.06512,
+0.0396
+],
+"rgb": [
+76,
+133,
+92
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "NightfangL",
+"part": "violet",
+"obj": "F1D_DaggerL_violet",
+"c": [
+-0.00884,
+0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Bow",
+"part": "Blade",
+"obj": "F1D_Bow_Blade",
+"c": [
+0.0,
+0.14365,
+0.0
+],
+"d": [
+0.0969,
+0.33323,
+1.72421
+],
+"rgb": [
+62,
+102,
+73
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Bow",
+"part": "Caps",
+"obj": "F1D_Bow_Caps",
+"c": [
+0.0,
+0.0,
+0.0
+],
+"d": [
+0.08952,
+0.10295,
+0.31008
+],
+"rgb": [
+163,
+136,
+99
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Bow",
+"part": "Crystal",
+"obj": "F1D_Bow_Crystal",
+"c": [
+0.0,
+-0.04845,
+0.12112
+],
+"d": [
+0.05035,
+0.06783,
+0.0969
+],
+"rgb": [
+189,
+255,
+172
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Bow",
+"part": "Handle",
+"obj": "F1D_Bow_Handle",
+"c": [
+0.0,
+0.0,
+0.0
+],
+"d": [
+0.05909,
+0.06446,
+0.17442
+],
+"rgb": [
+48,
+72,
+54
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Bow",
+"part": "Inlay",
+"obj": "F1D_Bow_Inlay",
+"c": [
+0.0,
+0.129,
+0.0
+],
+"d": [
+0.03049,
+0.2955,
+1.64479
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Bow",
+"part": "Orn_o_acc",
+"obj": "F1D_Bow_Orn_o_acc",
+"c": [
+0.0,
+0.12654,
+0.0
+],
+"d": [
+0.0127,
+0.60181,
+1.96106
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Bow",
+"part": "Orn_o_main",
+"obj": "F1D_Bow_Orn_o_main",
+"c": [
+0.0,
+0.15294,
+0.0
+],
+"d": [
+0.01563,
+0.34193,
+1.7531
+],
+"rgb": [
+76,
+133,
+92
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Bow",
+"part": "String",
+"obj": "F1D_Bow_String",
+"c": [
+0.0,
+0.2907,
+0.0
+],
+"d": [
+0.00895,
+0.00895,
+1.47288
+],
+"rgb": [
+224,
+215,
+203
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Bow",
+"part": "TipCrystals",
+"obj": "F1D_Bow_TipCrystals",
+"c": [
+0.0,
+0.1405,
+0.0
+],
+"d": [
+0.04264,
+0.08721,
+1.73839
+],
+"rgb": [
+189,
+255,
+172
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Spear",
+"part": "cloth",
+"obj": "F1D_Spear_cloth",
+"c": [
+0.04315,
+0.0,
+0.79
+],
+"d": [
+0.15652,
+0.07021,
+0.42
+],
+"rgb": [
+102,
+158,
+92
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Spear",
+"part": "clothDark",
+"obj": "F1D_Spear_clothDark",
+"c": [
+-0.09126,
+-0.00567,
+0.83
+],
+"d": [
+0.15692,
+0.0634,
+0.34
+],
+"rgb": [
+69,
+102,
+65
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Spear",
+"part": "gold",
+"obj": "F1D_Spear_gold",
+"c": [
+0.0,
+0.0,
+0.265
+],
+"d": [
+0.09239,
+0.09239,
+1.89
+],
+"rgb": [
+224,
+219,
+199
+],
+"metal": true
+},
+{
+"set": "F1D",
+"tpl": "Spear",
+"part": "jade",
+"obj": "F1D_Spear_jade",
+"c": [
+0.0,
+0.0,
+1.405
+],
+"d": [
+0.04,
+0.12,
+0.61
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Spear",
+"part": "o_acc",
+"obj": "F1D_Spear_o_acc",
+"c": [
+0.0,
+0.0,
+0.83402
+],
+"d": [
+0.41614,
+0.12,
+1.05997
+],
+"rgb": [
+153,
+255,
+128
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Spear",
+"part": "o_main",
+"obj": "F1D_Spear_o_main",
+"c": [
+0.0,
+0.0,
+0.81225
+],
+"d": [
+0.051,
+0.132,
+0.9845
+],
+"rgb": [
+76,
+133,
+92
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Spear",
+"part": "steel",
+"obj": "F1D_Spear_steel",
+"c": [
+0.0,
+0.0,
+1.461
+],
+"d": [
+0.63,
+0.06,
+0.802
+],
+"rgb": [
+126,
+167,
+137
+],
+"metal": true
+},
+{
+"set": "F1D",
+"tpl": "Spear",
+"part": "wood",
+"obj": "F1D_Spear_wood",
+"c": [
+0.0,
+0.0,
+0.28
+],
+"d": [
+0.06098,
+0.06098,
+1.6
+],
+"rgb": [
+45,
+65,
+50
+],
+"metal": false
+},
+{
+"set": "F1D",
+"tpl": "Spear",
+"part": "wrap",
+"obj": "F1D_Spear_wrap",
+"c": [
+0.0,
+0.0,
+0.215
+],
+"d": [
+0.07206,
+0.07206,
+0.65
+],
+"rgb": [
+48,
+72,
+54
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "AetherStaff",
+"part": "arcane",
+"obj": "F1I_Staff_arcane",
+"c": [
+0.0,
+0.0,
+1.29
+],
+"d": [
+0.12471,
+0.144,
+0.29
+],
+"rgb": [
+153,
+255,
+140
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "AetherStaff",
+"part": "arcane2",
+"obj": "F1I_Staff_arcane2",
+"c": [
+0.0226,
+-0.0313,
+1.3148
+],
+"d": [
+0.34677,
+0.32417,
+0.4664
+],
+"rgb": [
+199,
+255,
+192
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "AetherStaff",
+"part": "gold",
+"obj": "F1I_Staff_gold",
+"c": [
+0.0,
+0.0,
+0.29075
+],
+"d": [
+0.20278,
+0.20278,
+2.45851
+],
+"rgb": [
+107,
+158,
+92
+],
+"metal": true
+},
+{
+"set": "F1I",
+"tpl": "AetherStaff",
+"part": "leather",
+"obj": "F1I_Staff_leather",
+"c": [
+0.0,
+0.0,
+0.0
+],
+"d": [
+0.085,
+0.085,
+0.34
+],
+"rgb": [
+94,
+100,
+83
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "AetherStaff",
+"part": "o_acc",
+"obj": "F1I_Staff_o_acc",
+"c": [
+0.0,
+0.0,
+1.40879
+],
+"d": [
+0.65459,
+0.062,
+0.21842
+],
+"rgb": [
+153,
+255,
+140
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "AetherStaff",
+"part": "o_main",
+"obj": "F1I_Staff_o_main",
+"c": [
+0.0,
+0.0,
+1.3945
+],
+"d": [
+0.057,
+0.0848,
+0.114
+],
+"rgb": [
+219,
+214,
+189
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "AetherStaff",
+"part": "wood",
+"obj": "F1I_Staff_wood",
+"c": [
+0.0,
+0.0,
+0.12
+],
+"d": [
+0.07399,
+0.07399,
+1.8
+],
+"rgb": [
+80,
+87,
+71
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoire",
+"part": "Back_cover",
+"obj": "F1I_GrimoireBack_cover",
+"c": [
+0.005,
+0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+139,
+141,
+121
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoire",
+"part": "Back_gold",
+"obj": "F1I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+107,
+158,
+92
+],
+"metal": true
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoire",
+"part": "Back_ink",
+"obj": "F1I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+76,
+84,
+68
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_acc",
+"obj": "F1I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.0502,
+0.21252
+],
+"d": [
+0.30417,
+0.0084,
+0.09657
+],
+"rgb": [
+153,
+255,
+140
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_main",
+"obj": "F1I_GrimoireBack_o_main",
+"c": [
+-0.0895,
+0.05272,
+0.2062
+],
+"d": [
+0.0252,
+0.01344,
+0.0504
+],
+"rgb": [
+219,
+214,
+189
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoire",
+"part": "Back_pages",
+"obj": "F1I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+233,
+219,
+180
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoire",
+"part": "Back_ribbon",
+"obj": "F1I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+107,
+153,
+92
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoire",
+"part": "Front_cover",
+"obj": "F1I_GrimoireFront_cover",
+"c": [
+-0.1715,
+-0.15,
+0.0
+],
+"d": [
+0.016,
+0.3,
+0.4
+],
+"rgb": [
+139,
+141,
+121
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoire",
+"part": "Front_gold",
+"obj": "F1I_GrimoireFront_gold",
+"c": [
+-0.1505,
+-0.158,
+0.0
+],
+"d": [
+0.114,
+0.322,
+0.406
+],
+"rgb": [
+107,
+158,
+92
+],
+"metal": true
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoire",
+"part": "Front_pages",
+"obj": "F1I_GrimoireFront_pages",
+"c": [
+-0.153,
+-0.156,
+0.0
+],
+"d": [
+0.033,
+0.28,
+0.37
+],
+"rgb": [
+233,
+219,
+180
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoire",
+"part": "Front_sigil",
+"obj": "F1I_GrimoireFront_sigil",
+"c": [
+-0.16515,
+-0.1815,
+0.0
+],
+"d": [
+0.0687,
+0.283,
+0.22
+],
+"rgb": [
+153,
+255,
+140
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_cover",
+"obj": "F1I_GrimoireBack_cover",
+"c": [
+0.005,
+0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+139,
+141,
+121
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_gold",
+"obj": "F1I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+107,
+158,
+92
+],
+"metal": true
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ink",
+"obj": "F1I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+76,
+84,
+68
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_acc",
+"obj": "F1I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.0502,
+0.21252
+],
+"d": [
+0.30417,
+0.0084,
+0.09657
+],
+"rgb": [
+153,
+255,
+140
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_main",
+"obj": "F1I_GrimoireBack_o_main",
+"c": [
+-0.0895,
+0.05272,
+0.2062
+],
+"d": [
+0.0252,
+0.01344,
+0.0504
+],
+"rgb": [
+219,
+214,
+189
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_pages",
+"obj": "F1I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+233,
+219,
+180
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ribbon",
+"obj": "F1I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+107,
+153,
+92
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_cover",
+"obj": "F1I_ClosedFront_cover",
+"c": [
+0.0105,
+-0.032,
+0.0
+],
+"d": [
+0.3,
+0.016,
+0.4
+],
+"rgb": [
+139,
+141,
+121
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_gold",
+"obj": "F1I_ClosedFront_gold",
+"c": [
+0.0185,
+-0.011,
+0.0
+],
+"d": [
+0.322,
+0.114,
+0.406
+],
+"rgb": [
+107,
+158,
+92
+],
+"metal": true
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_pages",
+"obj": "F1I_ClosedFront_pages",
+"c": [
+0.0165,
+-0.0135,
+0.0
+],
+"d": [
+0.28,
+0.033,
+0.37
+],
+"rgb": [
+233,
+219,
+180
+],
+"metal": false
+},
+{
+"set": "F1I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_sigil",
+"obj": "F1I_ClosedFront_sigil",
+"c": [
+0.042,
+-0.02565,
+0.0
+],
+"d": [
+0.283,
+0.0687,
+0.22
+],
+"rgb": [
+153,
+255,
+140
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "Greatsword",
+"part": "ember",
+"obj": "F2S_Greatsword_ember",
+"c": [
+0.0,
+-0.0,
+0.66
+],
+"d": [
+0.03168,
+0.033,
+0.7656
+],
+"rgb": [
+89,
+255,
+217
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "Greatsword",
+"part": "gold",
+"obj": "F2S_Greatsword_gold",
+"c": [
+0.0,
+-0.0,
+0.03696
+],
+"d": [
+0.0561,
+0.066,
+0.35376
+],
+"rgb": [
+153,
+117,
+76
+],
+"metal": true
+},
+{
+"set": "F2S",
+"tpl": "Greatsword",
+"part": "iron",
+"obj": "F2S_Greatsword_iron",
+"c": [
+0.0,
+-0.0,
+0.33553
+],
+"d": [
+0.4473,
+0.08768,
+1.17265
+],
+"rgb": [
+44,
+53,
+55
+],
+"metal": true
+},
+{
+"set": "F2S",
+"tpl": "Greatsword",
+"part": "leather",
+"obj": "F2S_Greatsword_leather",
+"c": [
+0.0,
+-0.0,
+-0.0066
+],
+"d": [
+0.04634,
+0.04634,
+0.3036
+],
+"rgb": [
+41,
+55,
+57
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "Greatsword",
+"part": "o_acc",
+"obj": "F2S_Greatsword_o_acc",
+"c": [
+0.0,
+0.00164,
+0.1452
+],
+"d": [
+0.03262,
+0.03102,
+0.0396
+],
+"rgb": [
+89,
+255,
+217
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "Greatsword",
+"part": "o_dark",
+"obj": "F2S_Greatsword_o_dark",
+"c": [
+0.0,
+-0.0,
+0.1287
+],
+"d": [
+0.42636,
+0.0924,
+0.0858
+],
+"rgb": [
+25,
+33,
+36
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "Greatsword",
+"part": "o_trim",
+"obj": "F2S_Greatsword_o_trim",
+"c": [
+0.0,
+-0.0,
+0.1419
+],
+"d": [
+0.35904,
+0.10296,
+0.0132
+],
+"rgb": [
+153,
+117,
+76
+],
+"metal": true
+},
+{
+"set": "F2S",
+"tpl": "Greatsword",
+"part": "ruby",
+"obj": "F2S_Greatsword_ruby",
+"c": [
+0.0,
+-0.0,
+-0.03795
+],
+"d": [
+0.0396,
+0.07392,
+0.4851
+],
+"rgb": [
+80,
+222,
+190
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "Greatsword",
+"part": "steel",
+"obj": "F2S_Greatsword_steel",
+"c": [
+0.0,
+-0.0,
+0.7392
+],
+"d": [
+0.1716,
+0.02904,
+1.1088
+],
+"rgb": [
+143,
+156,
+156
+],
+"metal": true
+},
+{
+"set": "F2S",
+"tpl": "DawnSword",
+"part": "gold",
+"obj": "F2S_Sword_gold",
+"c": [
+-0.0,
+-0.0,
+-0.1128
+],
+"d": [
+0.44573,
+0.08943,
+0.4656
+],
+"rgb": [
+153,
+117,
+76
+],
+"metal": true
+},
+{
+"set": "F2S",
+"tpl": "DawnSword",
+"part": "leather",
+"obj": "F2S_Sword_leather",
+"c": [
+-0.0,
+-0.0,
+-0.084
+],
+"d": [
+0.05322,
+0.05322,
+0.312
+],
+"rgb": [
+41,
+55,
+57
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "DawnSword",
+"part": "o_acc",
+"obj": "F2S_Sword_o_acc",
+"c": [
+-0.0,
+0.00164,
+0.051
+],
+"d": [
+0.03262,
+0.03102,
+0.0396
+],
+"rgb": [
+89,
+255,
+217
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "DawnSword",
+"part": "o_dark",
+"obj": "F2S_Sword_o_dark",
+"c": [
+-0.0,
+-0.0,
+0.0345
+],
+"d": [
+0.4332,
+0.1116,
+0.0858
+],
+"rgb": [
+25,
+33,
+36
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "DawnSword",
+"part": "o_trim",
+"obj": "F2S_Sword_o_trim",
+"c": [
+-0.0,
+-0.0,
+0.0477
+],
+"d": [
+0.3648,
+0.12216,
+0.0132
+],
+"rgb": [
+153,
+117,
+76
+],
+"metal": true
+},
+{
+"set": "F2S",
+"tpl": "DawnSword",
+"part": "skyglow",
+"obj": "F2S_Sword_skyglow",
+"c": [
+-0.0,
+-0.0,
+0.2958
+],
+"d": [
+0.0384,
+0.1008,
+1.3284
+],
+"rgb": [
+89,
+255,
+217
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "DawnSword",
+"part": "steel",
+"obj": "F2S_Sword_steel",
+"c": [
+-0.0,
+-0.0,
+0.63
+],
+"d": [
+0.12,
+0.0336,
+1.02
+],
+"rgb": [
+143,
+156,
+156
+],
+"metal": true
+},
+{
+"set": "F2S",
+"tpl": "DawnShield",
+"part": "gold",
+"obj": "F2S_Shield_gold",
+"c": [
+0.0,
+-0.061,
+0.0012
+],
+"d": [
+0.50428,
+0.066,
+0.5624
+],
+"rgb": [
+153,
+117,
+76
+],
+"metal": true
+},
+{
+"set": "F2S",
+"tpl": "DawnShield",
+"part": "iron",
+"obj": "F2S_Shield_iron",
+"c": [
+0.0,
+0.075,
+0.0
+],
+"d": [
+0.22,
+0.034,
+0.03
+],
+"rgb": [
+44,
+53,
+55
+],
+"metal": true
+},
+{
+"set": "F2S",
+"tpl": "DawnShield",
+"part": "leather",
+"obj": "F2S_Shield_leather",
+"c": [
+0.0,
+0.047,
+-0.0075
+],
+"d": [
+0.32,
+0.026,
+0.295
+],
+"rgb": [
+41,
+55,
+57
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "DawnShield",
+"part": "navy",
+"obj": "F2S_Shield_navy",
+"c": [
+0.0,
+-0.04,
+-0.02909
+],
+"d": [
+0.4872,
+0.02,
+0.62617
+],
+"rgb": [
+64,
+89,
+89
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "DawnShield",
+"part": "o_acc",
+"obj": "F2S_Shield_o_acc",
+"c": [
+0.0,
+-0.06014,
+0.2625
+],
+"d": [
+0.03706,
+0.03525,
+0.045
+],
+"rgb": [
+89,
+255,
+217
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "DawnShield",
+"part": "o_dark",
+"obj": "F2S_Shield_o_dark",
+"c": [
+0.0,
+-0.07325,
+0.24375
+],
+"d": [
+0.494,
+0.0225,
+0.0975
+],
+"rgb": [
+25,
+33,
+36
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "DawnShield",
+"part": "o_trim",
+"obj": "F2S_Shield_o_trim",
+"c": [
+0.0,
+-0.07625,
+0.25875
+],
+"d": [
+0.416,
+0.0285,
+0.015
+],
+"rgb": [
+153,
+117,
+76
+],
+"metal": true
+},
+{
+"set": "F2S",
+"tpl": "DawnShield",
+"part": "skyglow",
+"obj": "F2S_Shield_skyglow",
+"c": [
+0.0,
+-0.088,
+0.065
+],
+"d": [
+0.05889,
+0.032,
+0.068
+],
+"rgb": [
+89,
+255,
+217
+],
+"metal": false
+},
+{
+"set": "F2S",
+"tpl": "DawnShield",
+"part": "steel",
+"obj": "F2S_Shield_steel",
+"c": [
+0.0,
+-0.0,
+-0.02084
+],
+"d": [
+0.58,
+0.068,
+0.74168
+],
+"rgb": [
+143,
+156,
+156
+],
+"metal": true
+},
+{
+"set": "F2D",
+"tpl": "NightfangR",
+"part": "darksteel",
+"obj": "F2D_DaggerR_darksteel",
+"c": [
+0.00383,
+-0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+53,
+58,
+62
+],
+"metal": true
+},
+{
+"set": "F2D",
+"tpl": "NightfangR",
+"part": "iron",
+"obj": "F2D_DaggerR_iron",
+"c": [
+0.0,
+-0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+36,
+39,
+43
+],
+"metal": true
+},
+{
+"set": "F2D",
+"tpl": "NightfangR",
+"part": "leather",
+"obj": "F2D_DaggerR_leather",
+"c": [
+0.0,
+-0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+14,
+15,
+18
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "NightfangR",
+"part": "o_acc",
+"obj": "F2D_DaggerR_o_acc",
+"c": [
+0.0,
+0.00082,
+0.0535
+],
+"d": [
+0.01631,
+0.01551,
+0.0198
+],
+"rgb": [
+51,
+255,
+224
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "NightfangR",
+"part": "o_dark",
+"obj": "F2D_DaggerR_o_dark",
+"c": [
+0.0,
+-0.0,
+0.04525
+],
+"d": [
+0.209,
+0.0638,
+0.0429
+],
+"rgb": [
+10,
+10,
+13
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "NightfangR",
+"part": "o_trim",
+"obj": "F2D_DaggerR_o_trim",
+"c": [
+0.0,
+-0.0,
+0.05185
+],
+"d": [
+0.176,
+0.06908,
+0.0066
+],
+"rgb": [
+36,
+107,
+107
+],
+"metal": true
+},
+{
+"set": "F2D",
+"tpl": "NightfangR",
+"part": "violet",
+"obj": "F2D_DaggerR_violet",
+"c": [
+0.00884,
+-0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+51,
+255,
+224
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "NightfangL",
+"part": "darksteel",
+"obj": "F2D_DaggerL_darksteel",
+"c": [
+-0.00383,
+-0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+53,
+58,
+62
+],
+"metal": true
+},
+{
+"set": "F2D",
+"tpl": "NightfangL",
+"part": "iron",
+"obj": "F2D_DaggerL_iron",
+"c": [
+-0.0,
+-0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+36,
+39,
+43
+],
+"metal": true
+},
+{
+"set": "F2D",
+"tpl": "NightfangL",
+"part": "leather",
+"obj": "F2D_DaggerL_leather",
+"c": [
+-0.0,
+-0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+14,
+15,
+18
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "NightfangL",
+"part": "o_acc",
+"obj": "F2D_DaggerL_o_acc",
+"c": [
+-0.0,
+0.00082,
+0.0535
+],
+"d": [
+0.01631,
+0.01551,
+0.0198
+],
+"rgb": [
+51,
+255,
+224
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "NightfangL",
+"part": "o_dark",
+"obj": "F2D_DaggerL_o_dark",
+"c": [
+-0.0,
+-0.0,
+0.04525
+],
+"d": [
+0.209,
+0.0638,
+0.0429
+],
+"rgb": [
+10,
+10,
+13
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "NightfangL",
+"part": "o_trim",
+"obj": "F2D_DaggerL_o_trim",
+"c": [
+-0.0,
+-0.0,
+0.05185
+],
+"d": [
+0.176,
+0.06908,
+0.0066
+],
+"rgb": [
+36,
+107,
+107
+],
+"metal": true
+},
+{
+"set": "F2D",
+"tpl": "NightfangL",
+"part": "violet",
+"obj": "F2D_DaggerL_violet",
+"c": [
+-0.00884,
+-0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+51,
+255,
+224
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Bow",
+"part": "Blade",
+"obj": "F2D_Bow_Blade",
+"c": [
+0.0,
+0.14365,
+0.0
+],
+"d": [
+0.0969,
+0.33323,
+1.72421
+],
+"rgb": [
+18,
+20,
+24
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Bow",
+"part": "Caps",
+"obj": "F2D_Bow_Caps",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.08952,
+0.10295,
+0.31008
+],
+"rgb": [
+163,
+177,
+186
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Bow",
+"part": "Crystal",
+"obj": "F2D_Bow_Crystal",
+"c": [
+0.0,
+-0.04845,
+0.12112
+],
+"d": [
+0.05035,
+0.06783,
+0.0969
+],
+"rgb": [
+122,
+255,
+235
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Bow",
+"part": "Handle",
+"obj": "F2D_Bow_Handle",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.05909,
+0.06446,
+0.17442
+],
+"rgb": [
+14,
+15,
+18
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Bow",
+"part": "Inlay",
+"obj": "F2D_Bow_Inlay",
+"c": [
+0.0,
+0.129,
+0.0
+],
+"d": [
+0.03049,
+0.2955,
+1.64479
+],
+"rgb": [
+51,
+255,
+224
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Bow",
+"part": "Orn_o_acc",
+"obj": "F2D_Bow_Orn_o_acc",
+"c": [
+0.0,
+0.15555,
+0.0
+],
+"d": [
+0.02969,
+0.39875,
+1.67547
+],
+"rgb": [
+51,
+255,
+224
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Bow",
+"part": "Orn_o_dark",
+"obj": "F2D_Bow_Orn_o_dark",
+"c": [
+0.0,
+0.116,
+0.0
+],
+"d": [
+0.0254,
+0.45293,
+1.58982
+],
+"rgb": [
+10,
+10,
+13
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Bow",
+"part": "Orn_o_metal",
+"obj": "F2D_Bow_Orn_o_metal",
+"c": [
+0.0,
+0.15443,
+0.0
+],
+"d": [
+0.02149,
+0.4077,
+1.78022
+],
+"rgb": [
+153,
+168,
+179
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Bow",
+"part": "Orn_o_trim",
+"obj": "F2D_Bow_Orn_o_trim",
+"c": [
+0.0,
+-0.0,
+-0.03304
+],
+"d": [
+0.01856,
+0.18605,
+0.01202
+],
+"rgb": [
+36,
+107,
+107
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Bow",
+"part": "String",
+"obj": "F2D_Bow_String",
+"c": [
+0.0,
+0.2907,
+0.0
+],
+"d": [
+0.00895,
+0.00895,
+1.47288
+],
+"rgb": [
+224,
+229,
+232
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Bow",
+"part": "TipCrystals",
+"obj": "F2D_Bow_TipCrystals",
+"c": [
+0.0,
+0.1405,
+0.0
+],
+"d": [
+0.04264,
+0.08721,
+1.73839
+],
+"rgb": [
+122,
+255,
+235
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Spear",
+"part": "cloth",
+"obj": "F2D_Spear_cloth",
+"c": [
+0.04315,
+-0.0,
+0.79
+],
+"d": [
+0.15652,
+0.07021,
+0.42
+],
+"rgb": [
+31,
+76,
+82
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Spear",
+"part": "clothDark",
+"obj": "F2D_Spear_clothDark",
+"c": [
+-0.09126,
+-0.00567,
+0.83
+],
+"d": [
+0.15692,
+0.0634,
+0.34
+],
+"rgb": [
+20,
+43,
+47
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Spear",
+"part": "gold",
+"obj": "F2D_Spear_gold",
+"c": [
+0.0,
+-0.0,
+0.265
+],
+"d": [
+0.09239,
+0.09239,
+1.89
+],
+"rgb": [
+36,
+107,
+107
+],
+"metal": true
+},
+{
+"set": "F2D",
+"tpl": "Spear",
+"part": "jade",
+"obj": "F2D_Spear_jade",
+"c": [
+0.0,
+-0.0,
+1.405
+],
+"d": [
+0.04,
+0.12,
+0.61
+],
+"rgb": [
+51,
+255,
+224
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Spear",
+"part": "o_acc",
+"obj": "F2D_Spear_o_acc",
+"c": [
+0.0,
+0.00211,
+0.7047
+],
+"d": [
+0.04201,
+0.03995,
+0.8766
+],
+"rgb": [
+51,
+255,
+224
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Spear",
+"part": "o_dark",
+"obj": "F2D_Spear_o_dark",
+"c": [
+0.0,
+-0.0,
+0.69635
+],
+"d": [
+0.2185,
+0.13,
+0.9103
+],
+"rgb": [
+10,
+10,
+13
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Spear",
+"part": "o_trim",
+"obj": "F2D_Spear_o_trim",
+"c": [
+0.0,
+-0.0,
+0.69722
+],
+"d": [
+0.184,
+0.138,
+0.84905
+],
+"rgb": [
+36,
+107,
+107
+],
+"metal": true
+},
+{
+"set": "F2D",
+"tpl": "Spear",
+"part": "steel",
+"obj": "F2D_Spear_steel",
+"c": [
+0.0,
+-0.0,
+1.461
+],
+"d": [
+0.63,
+0.06,
+0.802
+],
+"rgb": [
+165,
+179,
+188
+],
+"metal": true
+},
+{
+"set": "F2D",
+"tpl": "Spear",
+"part": "wood",
+"obj": "F2D_Spear_wood",
+"c": [
+0.0,
+-0.0,
+0.28
+],
+"d": [
+0.06098,
+0.06098,
+1.6
+],
+"rgb": [
+13,
+14,
+17
+],
+"metal": false
+},
+{
+"set": "F2D",
+"tpl": "Spear",
+"part": "wrap",
+"obj": "F2D_Spear_wrap",
+"c": [
+0.0,
+-0.0,
+0.215
+],
+"d": [
+0.07206,
+0.07206,
+0.65
+],
+"rgb": [
+14,
+15,
+18
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "AetherStaff",
+"part": "arcane",
+"obj": "F2I_Staff_arcane",
+"c": [
+0.0,
+-0.0,
+1.29
+],
+"d": [
+0.12471,
+0.144,
+0.29
+],
+"rgb": [
+179,
+153,
+255
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "AetherStaff",
+"part": "arcane2",
+"obj": "F2I_Staff_arcane2",
+"c": [
+0.0226,
+-0.0313,
+1.3148
+],
+"d": [
+0.34677,
+0.32417,
+0.4664
+],
+"rgb": [
+213,
+199,
+255
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "AetherStaff",
+"part": "gold",
+"obj": "F2I_Staff_gold",
+"c": [
+0.0,
+-0.0,
+0.29075
+],
+"d": [
+0.20278,
+0.20278,
+2.45851
+],
+"rgb": [
+140,
+199,
+194
+],
+"metal": true
+},
+{
+"set": "F2I",
+"tpl": "AetherStaff",
+"part": "leather",
+"obj": "F2I_Staff_leather",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.085,
+0.085,
+0.34
+],
+"rgb": [
+45,
+39,
+63
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "AetherStaff",
+"part": "o_acc",
+"obj": "F2I_Staff_o_acc",
+"c": [
+0.0,
+0.00236,
+1.2425
+],
+"d": [
+0.04695,
+0.04465,
+0.057
+],
+"rgb": [
+179,
+153,
+255
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "AetherStaff",
+"part": "o_dark",
+"obj": "F2I_Staff_o_dark",
+"c": [
+0.0,
+-0.0,
+1.21875
+],
+"d": [
+0.475,
+0.081,
+0.1235
+],
+"rgb": [
+25,
+23,
+36
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "AetherStaff",
+"part": "o_trim",
+"obj": "F2I_Staff_o_trim",
+"c": [
+0.0,
+-0.0,
+1.23775
+],
+"d": [
+0.4,
+0.0962,
+0.019
+],
+"rgb": [
+140,
+199,
+194
+],
+"metal": true
+},
+{
+"set": "F2I",
+"tpl": "AetherStaff",
+"part": "wood",
+"obj": "F2I_Staff_wood",
+"c": [
+0.0,
+-0.0,
+0.12
+],
+"d": [
+0.07399,
+0.07399,
+1.8
+],
+"rgb": [
+40,
+35,
+56
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoire",
+"part": "Back_cover",
+"obj": "F2I_GrimoireBack_cover",
+"c": [
+0.005,
+-0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+62,
+52,
+86
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoire",
+"part": "Back_gold",
+"obj": "F2I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+140,
+199,
+194
+],
+"metal": true
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoire",
+"part": "Back_ink",
+"obj": "F2I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+39,
+34,
+54
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_acc",
+"obj": "F2I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.04704,
+0.139
+],
+"d": [
+0.02076,
+0.01974,
+0.0252
+],
+"rgb": [
+179,
+153,
+255
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_dark",
+"obj": "F2I_GrimoireBack_o_dark",
+"c": [
+-0.0895,
+0.0523,
+0.1285
+],
+"d": [
+0.228,
+0.0126,
+0.0546
+],
+"rgb": [
+25,
+23,
+36
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_trim",
+"obj": "F2I_GrimoireBack_o_trim",
+"c": [
+-0.0895,
+0.05398,
+0.1369
+],
+"d": [
+0.192,
+0.01596,
+0.0084
+],
+"rgb": [
+140,
+199,
+194
+],
+"metal": true
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoire",
+"part": "Back_pages",
+"obj": "F2I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+217,
+202,
+172
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoire",
+"part": "Back_ribbon",
+"obj": "F2I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+-0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+66,
+107,
+112
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoire",
+"part": "Front_cover",
+"obj": "F2I_GrimoireFront_cover",
+"c": [
+-0.1715,
+-0.15,
+0.0
+],
+"d": [
+0.016,
+0.3,
+0.4
+],
+"rgb": [
+62,
+52,
+86
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoire",
+"part": "Front_gold",
+"obj": "F2I_GrimoireFront_gold",
+"c": [
+-0.1505,
+-0.158,
+0.0
+],
+"d": [
+0.114,
+0.322,
+0.406
+],
+"rgb": [
+140,
+199,
+194
+],
+"metal": true
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoire",
+"part": "Front_pages",
+"obj": "F2I_GrimoireFront_pages",
+"c": [
+-0.153,
+-0.156,
+0.0
+],
+"d": [
+0.033,
+0.28,
+0.37
+],
+"rgb": [
+217,
+202,
+172
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoire",
+"part": "Front_sigil",
+"obj": "F2I_GrimoireFront_sigil",
+"c": [
+-0.16515,
+-0.1815,
+0.0
+],
+"d": [
+0.0687,
+0.283,
+0.22
+],
+"rgb": [
+179,
+153,
+255
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_cover",
+"obj": "F2I_GrimoireBack_cover",
+"c": [
+0.005,
+-0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+62,
+52,
+86
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_gold",
+"obj": "F2I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+140,
+199,
+194
+],
+"metal": true
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ink",
+"obj": "F2I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+39,
+34,
+54
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_acc",
+"obj": "F2I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.04704,
+0.139
+],
+"d": [
+0.02076,
+0.01974,
+0.0252
+],
+"rgb": [
+179,
+153,
+255
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_dark",
+"obj": "F2I_GrimoireBack_o_dark",
+"c": [
+-0.0895,
+0.0523,
+0.1285
+],
+"d": [
+0.228,
+0.0126,
+0.0546
+],
+"rgb": [
+25,
+23,
+36
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_trim",
+"obj": "F2I_GrimoireBack_o_trim",
+"c": [
+-0.0895,
+0.05398,
+0.1369
+],
+"d": [
+0.192,
+0.01596,
+0.0084
+],
+"rgb": [
+140,
+199,
+194
+],
+"metal": true
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_pages",
+"obj": "F2I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+217,
+202,
+172
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ribbon",
+"obj": "F2I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+-0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+66,
+107,
+112
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_cover",
+"obj": "F2I_ClosedFront_cover",
+"c": [
+0.0105,
+-0.032,
+0.0
+],
+"d": [
+0.3,
+0.016,
+0.4
+],
+"rgb": [
+62,
+52,
+86
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_gold",
+"obj": "F2I_ClosedFront_gold",
+"c": [
+0.0185,
+-0.011,
+0.0
+],
+"d": [
+0.322,
+0.114,
+0.406
+],
+"rgb": [
+140,
+199,
+194
+],
+"metal": true
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_pages",
+"obj": "F2I_ClosedFront_pages",
+"c": [
+0.0165,
+-0.0135,
+0.0
+],
+"d": [
+0.28,
+0.033,
+0.37
+],
+"rgb": [
+217,
+202,
+172
+],
+"metal": false
+},
+{
+"set": "F2I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_sigil",
+"obj": "F2I_ClosedFront_sigil",
+"c": [
+0.042,
+-0.02565,
+0.0
+],
+"d": [
+0.283,
+0.0687,
+0.22
+],
+"rgb": [
+179,
+153,
+255
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "Greatsword",
+"part": "ember",
+"obj": "F3S_Greatsword_ember",
+"c": [
+0.0,
+-0.0,
+0.66
+],
+"d": [
+0.03168,
+0.033,
+0.7656
+],
+"rgb": [
+255,
+191,
+76
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "Greatsword",
+"part": "gold",
+"obj": "F3S_Greatsword_gold",
+"c": [
+0.0,
+-0.0,
+0.03696
+],
+"d": [
+0.0561,
+0.066,
+0.35376
+],
+"rgb": [
+242,
+199,
+87
+],
+"metal": true
+},
+{
+"set": "F3S",
+"tpl": "Greatsword",
+"part": "iron",
+"obj": "F3S_Greatsword_iron",
+"c": [
+0.0,
+-0.0,
+0.33553
+],
+"d": [
+0.4473,
+0.08768,
+1.17265
+],
+"rgb": [
+115,
+74,
+43
+],
+"metal": true
+},
+{
+"set": "F3S",
+"tpl": "Greatsword",
+"part": "leather",
+"obj": "F3S_Greatsword_leather",
+"c": [
+0.0,
+-0.0,
+-0.0066
+],
+"d": [
+0.04634,
+0.04634,
+0.3036
+],
+"rgb": [
+125,
+83,
+49
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "Greatsword",
+"part": "o_acc",
+"obj": "F3S_Greatsword_o_acc",
+"c": [
+0.0,
+0.00191,
+0.1914
+],
+"d": [
+0.04892,
+0.03619,
+0.0594
+],
+"rgb": [
+255,
+191,
+76
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "Greatsword",
+"part": "o_dark",
+"obj": "F3S_Greatsword_o_dark",
+"c": [
+0.0,
+-0.0,
+0.1914
+],
+"d": [
+0.1254,
+0.11088,
+0.1254
+],
+"rgb": [
+92,
+51,
+31
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "Greatsword",
+"part": "o_trim",
+"obj": "F3S_Greatsword_o_trim",
+"c": [
+0.0,
+-0.0,
+0.1914
+],
+"d": [
+0.2244,
+0.0924,
+0.2244
+],
+"rgb": [
+242,
+199,
+87
+],
+"metal": true
+},
+{
+"set": "F3S",
+"tpl": "Greatsword",
+"part": "ruby",
+"obj": "F3S_Greatsword_ruby",
+"c": [
+0.0,
+-0.0,
+-0.03795
+],
+"d": [
+0.0396,
+0.07392,
+0.4851
+],
+"rgb": [
+231,
+170,
+70
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "Greatsword",
+"part": "steel",
+"obj": "F3S_Greatsword_steel",
+"c": [
+0.0,
+-0.0,
+0.7392
+],
+"d": [
+0.1716,
+0.02904,
+1.1088
+],
+"rgb": [
+224,
+188,
+120
+],
+"metal": true
+},
+{
+"set": "F3S",
+"tpl": "DawnSword",
+"part": "gold",
+"obj": "F3S_Sword_gold",
+"c": [
+-0.0,
+-0.0,
+-0.1128
+],
+"d": [
+0.44573,
+0.08943,
+0.4656
+],
+"rgb": [
+242,
+199,
+87
+],
+"metal": true
+},
+{
+"set": "F3S",
+"tpl": "DawnSword",
+"part": "leather",
+"obj": "F3S_Sword_leather",
+"c": [
+-0.0,
+-0.0,
+-0.084
+],
+"d": [
+0.05322,
+0.05322,
+0.312
+],
+"rgb": [
+125,
+83,
+49
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "DawnSword",
+"part": "o_acc",
+"obj": "F3S_Sword_o_acc",
+"c": [
+-0.0,
+0.00191,
+0.0972
+],
+"d": [
+0.04892,
+0.03619,
+0.0594
+],
+"rgb": [
+255,
+191,
+76
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "DawnSword",
+"part": "o_dark",
+"obj": "F3S_Sword_o_dark",
+"c": [
+-0.0,
+-0.0,
+0.0972
+],
+"d": [
+0.1254,
+0.13008,
+0.1254
+],
+"rgb": [
+92,
+51,
+31
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "DawnSword",
+"part": "o_trim",
+"obj": "F3S_Sword_o_trim",
+"c": [
+-0.0,
+-0.0,
+0.0972
+],
+"d": [
+0.2244,
+0.1116,
+0.2244
+],
+"rgb": [
+242,
+199,
+87
+],
+"metal": true
+},
+{
+"set": "F3S",
+"tpl": "DawnSword",
+"part": "skyglow",
+"obj": "F3S_Sword_skyglow",
+"c": [
+-0.0,
+-0.0,
+0.2958
+],
+"d": [
+0.0384,
+0.1008,
+1.3284
+],
+"rgb": [
+255,
+191,
+76
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "DawnSword",
+"part": "steel",
+"obj": "F3S_Sword_steel",
+"c": [
+-0.0,
+-0.0,
+0.63
+],
+"d": [
+0.12,
+0.0336,
+1.02
+],
+"rgb": [
+224,
+188,
+120
+],
+"metal": true
+},
+{
+"set": "F3S",
+"tpl": "DawnShield",
+"part": "gold",
+"obj": "F3S_Shield_gold",
+"c": [
+0.0,
+-0.061,
+0.0012
+],
+"d": [
+0.50428,
+0.066,
+0.5624
+],
+"rgb": [
+242,
+199,
+87
+],
+"metal": true
+},
+{
+"set": "F3S",
+"tpl": "DawnShield",
+"part": "iron",
+"obj": "F3S_Shield_iron",
+"c": [
+0.0,
+0.075,
+0.0
+],
+"d": [
+0.22,
+0.034,
+0.03
+],
+"rgb": [
+115,
+74,
+43
+],
+"metal": true
+},
+{
+"set": "F3S",
+"tpl": "DawnShield",
+"part": "leather",
+"obj": "F3S_Shield_leather",
+"c": [
+0.0,
+0.047,
+-0.0075
+],
+"d": [
+0.32,
+0.026,
+0.295
+],
+"rgb": [
+125,
+83,
+49
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "DawnShield",
+"part": "navy",
+"obj": "F3S_Shield_navy",
+"c": [
+0.0,
+-0.04,
+-0.02909
+],
+"d": [
+0.4872,
+0.02,
+0.62617
+],
+"rgb": [
+176,
+131,
+76
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "DawnShield",
+"part": "o_acc",
+"obj": "F3S_Shield_o_acc",
+"c": [
+0.0,
+-0.05983,
+0.315
+],
+"d": [
+0.0556,
+0.04112,
+0.0675
+],
+"rgb": [
+255,
+191,
+76
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "DawnShield",
+"part": "o_dark",
+"obj": "F3S_Shield_o_dark",
+"c": [
+0.0,
+-0.0785,
+0.315
+],
+"d": [
+0.1425,
+0.033,
+0.1425
+],
+"rgb": [
+92,
+51,
+31
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "DawnShield",
+"part": "o_trim",
+"obj": "F3S_Shield_o_trim",
+"c": [
+0.0,
+-0.07325,
+0.315
+],
+"d": [
+0.255,
+0.0225,
+0.255
+],
+"rgb": [
+242,
+199,
+87
+],
+"metal": true
+},
+{
+"set": "F3S",
+"tpl": "DawnShield",
+"part": "skyglow",
+"obj": "F3S_Shield_skyglow",
+"c": [
+0.0,
+-0.088,
+0.065
+],
+"d": [
+0.05889,
+0.032,
+0.068
+],
+"rgb": [
+255,
+191,
+76
+],
+"metal": false
+},
+{
+"set": "F3S",
+"tpl": "DawnShield",
+"part": "steel",
+"obj": "F3S_Shield_steel",
+"c": [
+0.0,
+-0.0,
+-0.02084
+],
+"d": [
+0.58,
+0.068,
+0.74168
+],
+"rgb": [
+224,
+188,
+120
+],
+"metal": true
+},
+{
+"set": "F3D",
+"tpl": "NightfangR",
+"part": "darksteel",
+"obj": "F3D_DaggerR_darksteel",
+"c": [
+0.00383,
+-0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+119,
+91,
+57
+],
+"metal": true
+},
+{
+"set": "F3D",
+"tpl": "NightfangR",
+"part": "iron",
+"obj": "F3D_DaggerR_iron",
+"c": [
+0.0,
+-0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+102,
+75,
+49
+],
+"metal": true
+},
+{
+"set": "F3D",
+"tpl": "NightfangR",
+"part": "leather",
+"obj": "F3D_DaggerR_leather",
+"c": [
+0.0,
+-0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+113,
+86,
+62
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "NightfangR",
+"part": "o_acc",
+"obj": "F3D_DaggerR_o_acc",
+"c": [
+0.0,
+0.00096,
+0.0766
+],
+"d": [
+0.02446,
+0.0181,
+0.0297
+],
+"rgb": [
+255,
+179,
+76
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "NightfangR",
+"part": "o_dark",
+"obj": "F3D_DaggerR_o_dark",
+"c": [
+0.0,
+-0.0,
+0.0766
+],
+"d": [
+0.0627,
+0.07304,
+0.0627
+],
+"rgb": [
+76,
+51,
+36
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "NightfangR",
+"part": "o_trim",
+"obj": "F3D_DaggerR_o_trim",
+"c": [
+0.0,
+-0.0,
+0.0766
+],
+"d": [
+0.1122,
+0.0638,
+0.1122
+],
+"rgb": [
+163,
+76,
+51
+],
+"metal": true
+},
+{
+"set": "F3D",
+"tpl": "NightfangR",
+"part": "violet",
+"obj": "F3D_DaggerR_violet",
+"c": [
+0.00884,
+-0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+255,
+179,
+76
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "NightfangL",
+"part": "darksteel",
+"obj": "F3D_DaggerL_darksteel",
+"c": [
+-0.00383,
+-0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+119,
+91,
+57
+],
+"metal": true
+},
+{
+"set": "F3D",
+"tpl": "NightfangL",
+"part": "iron",
+"obj": "F3D_DaggerL_iron",
+"c": [
+-0.0,
+-0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+102,
+75,
+49
+],
+"metal": true
+},
+{
+"set": "F3D",
+"tpl": "NightfangL",
+"part": "leather",
+"obj": "F3D_DaggerL_leather",
+"c": [
+-0.0,
+-0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+113,
+86,
+62
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "NightfangL",
+"part": "o_acc",
+"obj": "F3D_DaggerL_o_acc",
+"c": [
+-0.0,
+0.00096,
+0.0766
+],
+"d": [
+0.02446,
+0.0181,
+0.0297
+],
+"rgb": [
+255,
+179,
+76
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "NightfangL",
+"part": "o_dark",
+"obj": "F3D_DaggerL_o_dark",
+"c": [
+-0.0,
+-0.0,
+0.0766
+],
+"d": [
+0.0627,
+0.07304,
+0.0627
+],
+"rgb": [
+76,
+51,
+36
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "NightfangL",
+"part": "o_trim",
+"obj": "F3D_DaggerL_o_trim",
+"c": [
+-0.0,
+-0.0,
+0.0766
+],
+"d": [
+0.1122,
+0.0638,
+0.1122
+],
+"rgb": [
+163,
+76,
+51
+],
+"metal": true
+},
+{
+"set": "F3D",
+"tpl": "NightfangL",
+"part": "violet",
+"obj": "F3D_DaggerL_violet",
+"c": [
+-0.00884,
+-0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+255,
+179,
+76
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Bow",
+"part": "Blade",
+"obj": "F3D_Bow_Blade",
+"c": [
+0.0,
+0.14365,
+0.0
+],
+"d": [
+0.0969,
+0.33323,
+1.72421
+],
+"rgb": [
+156,
+127,
+92
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Bow",
+"part": "Caps",
+"obj": "F3D_Bow_Caps",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.08952,
+0.10295,
+0.31008
+],
+"rgb": [
+223,
+191,
+122
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Bow",
+"part": "Crystal",
+"obj": "F3D_Bow_Crystal",
+"c": [
+0.0,
+-0.04845,
+0.12112
+],
+"d": [
+0.05035,
+0.06783,
+0.0969
+],
+"rgb": [
+255,
+205,
+139
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Bow",
+"part": "Handle",
+"obj": "F3D_Bow_Handle",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.05909,
+0.06446,
+0.17442
+],
+"rgb": [
+113,
+86,
+62
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Bow",
+"part": "Inlay",
+"obj": "F3D_Bow_Inlay",
+"c": [
+0.0,
+0.129,
+0.0
+],
+"d": [
+0.03049,
+0.2955,
+1.64479
+],
+"rgb": [
+255,
+179,
+76
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Bow",
+"part": "Orn_o_acc",
+"obj": "F3D_Bow_Orn_o_acc",
+"c": [
+0.0,
+0.13826,
+0.0
+],
+"d": [
+0.03464,
+0.3144,
+1.70377
+],
+"rgb": [
+255,
+179,
+76
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Bow",
+"part": "Orn_o_dark",
+"obj": "F3D_Bow_Orn_o_dark",
+"c": [
+0.0,
+0.13323,
+0.0
+],
+"d": [
+0.02149,
+0.38061,
+1.55034
+],
+"rgb": [
+76,
+51,
+36
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Bow",
+"part": "Orn_o_trim",
+"obj": "F3D_Bow_Orn_o_trim",
+"c": [
+0.0,
+0.12335,
+0.0
+],
+"d": [
+0.01465,
+0.45096,
+1.60092
+],
+"rgb": [
+163,
+76,
+51
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Bow",
+"part": "String",
+"obj": "F3D_Bow_String",
+"c": [
+0.0,
+0.2907,
+0.0
+],
+"d": [
+0.00895,
+0.00895,
+1.47288
+],
+"rgb": [
+244,
+234,
+211
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Bow",
+"part": "TipCrystals",
+"obj": "F3D_Bow_TipCrystals",
+"c": [
+0.0,
+0.1405,
+0.0
+],
+"d": [
+0.04264,
+0.08721,
+1.73839
+],
+"rgb": [
+255,
+205,
+139
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Spear",
+"part": "cloth",
+"obj": "F3D_Spear_cloth",
+"c": [
+0.04315,
+-0.0,
+0.79
+],
+"d": [
+0.15652,
+0.07022,
+0.42
+],
+"rgb": [
+179,
+92,
+56
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Spear",
+"part": "clothDark",
+"obj": "F3D_Spear_clothDark",
+"c": [
+-0.09126,
+-0.00567,
+0.83
+],
+"d": [
+0.15692,
+0.0634,
+0.34
+],
+"rgb": [
+128,
+71,
+46
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Spear",
+"part": "gold",
+"obj": "F3D_Spear_gold",
+"c": [
+0.0,
+-0.0,
+0.265
+],
+"d": [
+0.09239,
+0.09239,
+1.89
+],
+"rgb": [
+163,
+76,
+51
+],
+"metal": true
+},
+{
+"set": "F3D",
+"tpl": "Spear",
+"part": "jade",
+"obj": "F3D_Spear_jade",
+"c": [
+0.0,
+-0.0,
+1.405
+],
+"d": [
+0.04,
+0.12,
+0.61
+],
+"rgb": [
+255,
+179,
+76
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Spear",
+"part": "o_acc",
+"obj": "F3D_Spear_o_acc",
+"c": [
+0.0,
+0.00246,
+0.75238
+],
+"d": [
+0.06301,
+0.04661,
+0.92575
+],
+"rgb": [
+255,
+179,
+76
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Spear",
+"part": "o_dark",
+"obj": "F3D_Spear_o_dark",
+"c": [
+0.0,
+-0.0,
+0.76313
+],
+"d": [
+0.1615,
+0.144,
+0.98925
+],
+"rgb": [
+76,
+51,
+36
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Spear",
+"part": "o_trim",
+"obj": "F3D_Spear_o_trim",
+"c": [
+0.0,
+-0.0,
+0.77925
+],
+"d": [
+0.289,
+0.13,
+1.0845
+],
+"rgb": [
+163,
+76,
+51
+],
+"metal": true
+},
+{
+"set": "F3D",
+"tpl": "Spear",
+"part": "steel",
+"obj": "F3D_Spear_steel",
+"c": [
+0.0,
+-0.0,
+1.461
+],
+"d": [
+0.63,
+0.06,
+0.802
+],
+"rgb": [
+224,
+192,
+125
+],
+"metal": true
+},
+{
+"set": "F3D",
+"tpl": "Spear",
+"part": "wood",
+"obj": "F3D_Spear_wood",
+"c": [
+0.0,
+-0.0,
+0.28
+],
+"d": [
+0.06098,
+0.06098,
+1.6
+],
+"rgb": [
+103,
+77,
+55
+],
+"metal": false
+},
+{
+"set": "F3D",
+"tpl": "Spear",
+"part": "wrap",
+"obj": "F3D_Spear_wrap",
+"c": [
+0.0,
+-0.0,
+0.215
+],
+"d": [
+0.07206,
+0.07206,
+0.65
+],
+"rgb": [
+113,
+86,
+62
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "AetherStaff",
+"part": "arcane",
+"obj": "F3I_Staff_arcane",
+"c": [
+0.0,
+-0.0,
+1.29
+],
+"d": [
+0.12471,
+0.144,
+0.29
+],
+"rgb": [
+102,
+242,
+229
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "AetherStaff",
+"part": "arcane2",
+"obj": "F3I_Staff_arcane2",
+"c": [
+0.0226,
+-0.0313,
+1.3148
+],
+"d": [
+0.34677,
+0.32417,
+0.4664
+],
+"rgb": [
+171,
+248,
+241
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "AetherStaff",
+"part": "gold",
+"obj": "F3I_Staff_gold",
+"c": [
+0.0,
+-0.0,
+0.29075
+],
+"d": [
+0.20278,
+0.20278,
+2.45851
+],
+"rgb": [
+242,
+194,
+82
+],
+"metal": true
+},
+{
+"set": "F3I",
+"tpl": "AetherStaff",
+"part": "leather",
+"obj": "F3I_Staff_leather",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.085,
+0.085,
+0.34
+],
+"rgb": [
+105,
+120,
+113
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "AetherStaff",
+"part": "o_acc",
+"obj": "F3I_Staff_o_acc",
+"c": [
+0.0,
+0.00275,
+1.309
+],
+"d": [
+0.07042,
+0.05209,
+0.0855
+],
+"rgb": [
+102,
+242,
+229
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "AetherStaff",
+"part": "o_dark",
+"obj": "F3I_Staff_o_dark",
+"c": [
+0.0,
+-0.0,
+1.309
+],
+"d": [
+0.1805,
+0.1076,
+0.1805
+],
+"rgb": [
+51,
+82,
+92
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "AetherStaff",
+"part": "o_trim",
+"obj": "F3I_Staff_o_trim",
+"c": [
+0.0,
+-0.0,
+1.309
+],
+"d": [
+0.323,
+0.081,
+0.323
+],
+"rgb": [
+242,
+194,
+82
+],
+"metal": true
+},
+{
+"set": "F3I",
+"tpl": "AetherStaff",
+"part": "wood",
+"obj": "F3I_Staff_wood",
+"c": [
+0.0,
+-0.0,
+0.12
+],
+"d": [
+0.07399,
+0.07399,
+1.8
+],
+"rgb": [
+90,
+110,
+108
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoire",
+"part": "Back_cover",
+"obj": "F3I_GrimoireBack_cover",
+"c": [
+0.005,
+-0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+149,
+152,
+131
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoire",
+"part": "Back_gold",
+"obj": "F3I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+242,
+194,
+82
+],
+"metal": true
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoire",
+"part": "Back_ink",
+"obj": "F3I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+87,
+107,
+106
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_acc",
+"obj": "F3I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.04722,
+0.1684
+],
+"d": [
+0.03113,
+0.02303,
+0.0378
+],
+"rgb": [
+102,
+242,
+229
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_dark",
+"obj": "F3I_GrimoireBack_o_dark",
+"c": [
+-0.0895,
+0.05524,
+0.1684
+],
+"d": [
+0.0798,
+0.01848,
+0.0798
+],
+"rgb": [
+51,
+82,
+92
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_trim",
+"obj": "F3I_GrimoireBack_o_trim",
+"c": [
+-0.0895,
+0.0523,
+0.1684
+],
+"d": [
+0.1428,
+0.0126,
+0.1428
+],
+"rgb": [
+242,
+194,
+82
+],
+"metal": true
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoire",
+"part": "Back_pages",
+"obj": "F3I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+234,
+218,
+177
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoire",
+"part": "Back_ribbon",
+"obj": "F3I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+-0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+61,
+140,
+153
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoire",
+"part": "Front_cover",
+"obj": "F3I_GrimoireFront_cover",
+"c": [
+-0.1715,
+-0.15,
+0.0
+],
+"d": [
+0.016,
+0.3,
+0.4
+],
+"rgb": [
+149,
+152,
+131
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoire",
+"part": "Front_gold",
+"obj": "F3I_GrimoireFront_gold",
+"c": [
+-0.1505,
+-0.158,
+0.0
+],
+"d": [
+0.114,
+0.322,
+0.406
+],
+"rgb": [
+242,
+194,
+82
+],
+"metal": true
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoire",
+"part": "Front_pages",
+"obj": "F3I_GrimoireFront_pages",
+"c": [
+-0.153,
+-0.156,
+0.0
+],
+"d": [
+0.033,
+0.28,
+0.37
+],
+"rgb": [
+234,
+218,
+177
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoire",
+"part": "Front_sigil",
+"obj": "F3I_GrimoireFront_sigil",
+"c": [
+-0.16515,
+-0.1815,
+0.0
+],
+"d": [
+0.0687,
+0.283,
+0.22
+],
+"rgb": [
+102,
+242,
+229
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_cover",
+"obj": "F3I_GrimoireBack_cover",
+"c": [
+0.005,
+-0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+149,
+152,
+131
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_gold",
+"obj": "F3I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+242,
+194,
+82
+],
+"metal": true
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ink",
+"obj": "F3I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+87,
+107,
+106
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_acc",
+"obj": "F3I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.04722,
+0.1684
+],
+"d": [
+0.03113,
+0.02303,
+0.0378
+],
+"rgb": [
+102,
+242,
+229
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_dark",
+"obj": "F3I_GrimoireBack_o_dark",
+"c": [
+-0.0895,
+0.05524,
+0.1684
+],
+"d": [
+0.0798,
+0.01848,
+0.0798
+],
+"rgb": [
+51,
+82,
+92
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_trim",
+"obj": "F3I_GrimoireBack_o_trim",
+"c": [
+-0.0895,
+0.0523,
+0.1684
+],
+"d": [
+0.1428,
+0.0126,
+0.1428
+],
+"rgb": [
+242,
+194,
+82
+],
+"metal": true
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_pages",
+"obj": "F3I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+234,
+218,
+177
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ribbon",
+"obj": "F3I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+-0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+61,
+140,
+153
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_cover",
+"obj": "F3I_ClosedFront_cover",
+"c": [
+0.0105,
+-0.032,
+0.0
+],
+"d": [
+0.3,
+0.016,
+0.4
+],
+"rgb": [
+149,
+152,
+131
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_gold",
+"obj": "F3I_ClosedFront_gold",
+"c": [
+0.0185,
+-0.011,
+0.0
+],
+"d": [
+0.322,
+0.114,
+0.406
+],
+"rgb": [
+242,
+194,
+82
+],
+"metal": true
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_pages",
+"obj": "F3I_ClosedFront_pages",
+"c": [
+0.0165,
+-0.0135,
+0.0
+],
+"d": [
+0.28,
+0.033,
+0.37
+],
+"rgb": [
+234,
+218,
+177
+],
+"metal": false
+},
+{
+"set": "F3I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_sigil",
+"obj": "F3I_ClosedFront_sigil",
+"c": [
+0.042,
+-0.02565,
+0.0
+],
+"d": [
+0.283,
+0.0687,
+0.22
+],
+"rgb": [
+102,
+242,
+229
+],
+"metal": false
+},
+{
+"set": "F4S",
+"tpl": "Greatsword",
+"part": "ember",
+"obj": "F4S_Greatsword_ember",
+"c": [
+0.0,
+-0.0,
+0.66
+],
+"d": [
+0.03168,
+0.033,
+0.7656
+],
+"rgb": [
+89,
+199,
+255
+],
+"metal": false
+},
+{
+"set": "F4S",
+"tpl": "Greatsword",
+"part": "gold",
+"obj": "F4S_Greatsword_gold",
+"c": [
+0.0,
+-0.0,
+0.03696
+],
+"d": [
+0.0561,
+0.066,
+0.35376
+],
+"rgb": [
+51,
+92,
+199
+],
+"metal": true
+},
+{
+"set": "F4S",
+"tpl": "Greatsword",
+"part": "iron",
+"obj": "F4S_Greatsword_iron",
+"c": [
+0.0,
+-0.0,
+0.33553
+],
+"d": [
+0.4473,
+0.08768,
+1.17265
+],
+"rgb": [
+49,
+53,
+63
+],
+"metal": true
+},
+{
+"set": "F4S",
+"tpl": "Greatsword",
+"part": "leather",
+"obj": "F4S_Greatsword_leather",
+"c": [
+0.0,
+-0.0,
+-0.0066
+],
+"d": [
+0.04634,
+0.04634,
+0.3036
+],
+"rgb": [
+85,
+88,
+97
+],
+"metal": false
+},
+{
+"set": "F4S",
+"tpl": "Greatsword",
+"part": "o_acc",
+"obj": "F4S_Greatsword_o_acc",
+"c": [
+0.0,
+0.00142,
+0.2739
+],
+"d": [
+0.45708,
+0.02688,
+0.2442
+],
+"rgb": [
+89,
+199,
+255
+],
+"metal": false
+},
+{
+"set": "F4S",
+"tpl": "Greatsword",
+"part": "o_metal",
+"obj": "F4S_Greatsword_o_metal",
+"c": [
+0.0,
+-0.0,
+0.18645
+],
+"d": [
+0.35904,
+0.0924,
+0.0297
+],
+"rgb": [
+158,
+168,
+189
+],
+"metal": true
+},
+{
+"set": "F4S",
+"tpl": "Greatsword",
+"part": "ruby",
+"obj": "F4S_Greatsword_ruby",
+"c": [
+0.0,
+-0.0,
+-0.03795
+],
+"d": [
+0.0396,
+0.07392,
+0.4851
+],
+"rgb": [
+80,
+173,
+222
+],
+"metal": false
+},
+{
+"set": "F4S",
+"tpl": "Greatsword",
+"part": "steel",
+"obj": "F4S_Greatsword_steel",
+"c": [
+0.0,
+-0.0,
+0.7392
+],
+"d": [
+0.1716,
+0.02904,
+1.1088
+],
+"rgb": [
+170,
+179,
+197
+],
+"metal": true
+},
+{
+"set": "F4S",
+"tpl": "DawnSword",
+"part": "gold",
+"obj": "F4S_Sword_gold",
+"c": [
+-0.0,
+-0.0,
+-0.1128
+],
+"d": [
+0.44573,
+0.08944,
+0.4656
+],
+"rgb": [
+51,
+92,
+199
+],
+"metal": true
+},
+{
+"set": "F4S",
+"tpl": "DawnSword",
+"part": "leather",
+"obj": "F4S_Sword_leather",
+"c": [
+-0.0,
+-0.0,
+-0.084
+],
+"d": [
+0.05322,
+0.05322,
+0.312
+],
+"rgb": [
+85,
+88,
+97
+],
+"metal": false
+},
+{
+"set": "F4S",
+"tpl": "DawnSword",
+"part": "o_acc",
+"obj": "F4S_Sword_o_acc",
+"c": [
+-0.0,
+0.00142,
+0.1797
+],
+"d": [
+0.46406,
+0.02688,
+0.2442
+],
+"rgb": [
+89,
+199,
+255
+],
+"metal": false
+},
+{
+"set": "F4S",
+"tpl": "DawnSword",
+"part": "o_metal",
+"obj": "F4S_Sword_o_metal",
+"c": [
+-0.0,
+-0.0,
+0.09225
+],
+"d": [
+0.3648,
+0.1116,
+0.0297
+],
+"rgb": [
+158,
+168,
+189
+],
+"metal": true
+},
+{
+"set": "F4S",
+"tpl": "DawnSword",
+"part": "skyglow",
+"obj": "F4S_Sword_skyglow",
+"c": [
+-0.0,
+-0.0,
+0.2958
+],
+"d": [
+0.0384,
+0.1008,
+1.3284
+],
+"rgb": [
+89,
+199,
+255
+],
+"metal": false
+},
+{
+"set": "F4S",
+"tpl": "DawnSword",
+"part": "steel",
+"obj": "F4S_Sword_steel",
+"c": [
+-0.0,
+-0.0,
+0.63
+],
+"d": [
+0.12,
+0.0336,
+1.02
+],
+"rgb": [
+170,
+179,
+197
+],
+"metal": true
+},
+{
+"set": "F4S",
+"tpl": "DawnShield",
+"part": "gold",
+"obj": "F4S_Shield_gold",
+"c": [
+0.0,
+-0.061,
+0.0012
+],
+"d": [
+0.50428,
+0.066,
+0.5624
+],
+"rgb": [
+51,
+92,
+199
+],
+"metal": true
+},
+{
+"set": "F4S",
+"tpl": "DawnShield",
+"part": "iron",
+"obj": "F4S_Shield_iron",
+"c": [
+0.0,
+0.075,
+0.0
+],
+"d": [
+0.22,
+0.034,
+0.03
+],
+"rgb": [
+49,
+53,
+63
+],
+"metal": true
+},
+{
+"set": "F4S",
+"tpl": "DawnShield",
+"part": "leather",
+"obj": "F4S_Shield_leather",
+"c": [
+0.0,
+0.047,
+-0.0075
+],
+"d": [
+0.32,
+0.026,
+0.295
+],
+"rgb": [
+85,
+88,
+97
+],
+"metal": false
+},
+{
+"set": "F4S",
+"tpl": "DawnShield",
+"part": "navy",
+"obj": "F4S_Shield_navy",
+"c": [
+0.0,
+-0.04,
+-0.02909
+],
+"d": [
+0.4872,
+0.02,
+0.62617
+],
+"rgb": [
+175,
+179,
+189
+],
+"metal": false
+},
+{
+"set": "F4S",
+"tpl": "DawnShield",
+"part": "o_acc",
+"obj": "F4S_Shield_o_acc",
+"c": [
+0.0,
+-0.06039,
+0.40875
+],
+"d": [
+0.52911,
+0.03055,
+0.2775
+],
+"rgb": [
+89,
+199,
+255
+],
+"metal": false
+},
+{
+"set": "F4S",
+"tpl": "DawnShield",
+"part": "o_metal",
+"obj": "F4S_Shield_o_metal",
+"c": [
+0.0,
+-0.07325,
+0.30937
+],
+"d": [
+0.416,
+0.0225,
+0.03375
+],
+"rgb": [
+158,
+168,
+189
+],
+"metal": true
+},
+{
+"set": "F4S",
+"tpl": "DawnShield",
+"part": "skyglow",
+"obj": "F4S_Shield_skyglow",
+"c": [
+0.0,
+-0.088,
+0.065
+],
+"d": [
+0.05889,
+0.032,
+0.068
+],
+"rgb": [
+89,
+199,
+255
+],
+"metal": false
+},
+{
+"set": "F4S",
+"tpl": "DawnShield",
+"part": "steel",
+"obj": "F4S_Shield_steel",
+"c": [
+0.0,
+-0.0,
+-0.02084
+],
+"d": [
+0.58,
+0.068,
+0.74168
+],
+"rgb": [
+170,
+179,
+197
+],
+"metal": true
+},
+{
+"set": "F4D",
+"tpl": "NightfangR",
+"part": "darksteel",
+"obj": "F4D_DaggerR_darksteel",
+"c": [
+0.00383,
+-0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+83,
+93,
+110
+],
+"metal": true
+},
+{
+"set": "F4D",
+"tpl": "NightfangR",
+"part": "iron",
+"obj": "F4D_DaggerR_iron",
+"c": [
+0.0,
+-0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+58,
+68,
+86
+],
+"metal": true
+},
+{
+"set": "F4D",
+"tpl": "NightfangR",
+"part": "leather",
+"obj": "F4D_DaggerR_leather",
+"c": [
+0.0,
+-0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+62,
+80,
+105
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "NightfangR",
+"part": "o_acc",
+"obj": "F4D_DaggerR_o_acc",
+"c": [
+0.0,
+0.00071,
+0.11785
+],
+"d": [
+0.22427,
+0.01344,
+0.1221
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "NightfangR",
+"part": "o_metal",
+"obj": "F4D_DaggerR_o_metal",
+"c": [
+0.0,
+-0.0,
+0.07412
+],
+"d": [
+0.176,
+0.0638,
+0.01485
+],
+"rgb": [
+229,
+237,
+247
+],
+"metal": true
+},
+{
+"set": "F4D",
+"tpl": "NightfangR",
+"part": "violet",
+"obj": "F4D_DaggerR_violet",
+"c": [
+0.00884,
+-0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "NightfangL",
+"part": "darksteel",
+"obj": "F4D_DaggerL_darksteel",
+"c": [
+-0.00383,
+-0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+83,
+93,
+110
+],
+"metal": true
+},
+{
+"set": "F4D",
+"tpl": "NightfangL",
+"part": "iron",
+"obj": "F4D_DaggerL_iron",
+"c": [
+-0.0,
+-0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+58,
+68,
+86
+],
+"metal": true
+},
+{
+"set": "F4D",
+"tpl": "NightfangL",
+"part": "leather",
+"obj": "F4D_DaggerL_leather",
+"c": [
+-0.0,
+-0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+62,
+80,
+105
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "NightfangL",
+"part": "o_acc",
+"obj": "F4D_DaggerL_o_acc",
+"c": [
+-0.0,
+0.00071,
+0.11785
+],
+"d": [
+0.22427,
+0.01344,
+0.1221
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "NightfangL",
+"part": "o_metal",
+"obj": "F4D_DaggerL_o_metal",
+"c": [
+-0.0,
+-0.0,
+0.07412
+],
+"d": [
+0.176,
+0.0638,
+0.01485
+],
+"rgb": [
+229,
+237,
+247
+],
+"metal": true
+},
+{
+"set": "F4D",
+"tpl": "NightfangL",
+"part": "violet",
+"obj": "F4D_DaggerL_violet",
+"c": [
+-0.00884,
+-0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Bow",
+"part": "Blade",
+"obj": "F4D_Bow_Blade",
+"c": [
+0.0,
+0.14365,
+0.0
+],
+"d": [
+0.0969,
+0.33323,
+1.72421
+],
+"rgb": [
+110,
+137,
+167
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Bow",
+"part": "Caps",
+"obj": "F4D_Bow_Caps",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.08952,
+0.10295,
+0.31008
+],
+"rgb": [
+232,
+239,
+248
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Bow",
+"part": "Crystal",
+"obj": "F4D_Bow_Crystal",
+"c": [
+0.0,
+-0.04845,
+0.12112
+],
+"d": [
+0.05035,
+0.06783,
+0.0969
+],
+"rgb": [
+172,
+238,
+255
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Bow",
+"part": "Handle",
+"obj": "F4D_Bow_Handle",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.05909,
+0.06446,
+0.17442
+],
+"rgb": [
+62,
+80,
+105
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Bow",
+"part": "Inlay",
+"obj": "F4D_Bow_Inlay",
+"c": [
+0.0,
+0.129,
+0.0
+],
+"d": [
+0.03049,
+0.2955,
+1.64479
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Bow",
+"part": "Orn_o_acc",
+"obj": "F4D_Bow_Orn_o_acc",
+"c": [
+0.0,
+0.1629,
+0.0
+],
+"d": [
+0.02573,
+0.58558,
+1.90825
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Bow",
+"part": "Orn_o_metal",
+"obj": "F4D_Bow_Orn_o_metal",
+"c": [
+0.0,
+0.12139,
+0.0
+],
+"d": [
+0.01563,
+0.42882,
+1.55422
+],
+"rgb": [
+229,
+237,
+247
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Bow",
+"part": "String",
+"obj": "F4D_Bow_String",
+"c": [
+0.0,
+0.2907,
+0.0
+],
+"d": [
+0.00895,
+0.00895,
+1.47288
+],
+"rgb": [
+247,
+250,
+253
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Bow",
+"part": "TipCrystals",
+"obj": "F4D_Bow_TipCrystals",
+"c": [
+0.0,
+0.14051,
+0.0
+],
+"d": [
+0.04264,
+0.08721,
+1.73839
+],
+"rgb": [
+172,
+238,
+255
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Spear",
+"part": "cloth",
+"obj": "F4D_Spear_cloth",
+"c": [
+0.04315,
+-0.0,
+0.79
+],
+"d": [
+0.15652,
+0.07022,
+0.42
+],
+"rgb": [
+122,
+168,
+219
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Spear",
+"part": "clothDark",
+"obj": "F4D_Spear_clothDark",
+"c": [
+-0.09126,
+-0.00567,
+0.83
+],
+"d": [
+0.15692,
+0.0634,
+0.34
+],
+"rgb": [
+71,
+99,
+135
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Spear",
+"part": "gold",
+"obj": "F4D_Spear_gold",
+"c": [
+0.0,
+-0.0,
+0.265
+],
+"d": [
+0.09239,
+0.09239,
+1.89
+],
+"rgb": [
+219,
+229,
+245
+],
+"metal": true
+},
+{
+"set": "F4D",
+"tpl": "Spear",
+"part": "jade",
+"obj": "F4D_Spear_jade",
+"c": [
+0.0,
+-0.0,
+1.405
+],
+"d": [
+0.04,
+0.12,
+0.61
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Spear",
+"part": "o_acc",
+"obj": "F4D_Spear_o_acc",
+"c": [
+0.0,
+0.00183,
+0.86225
+],
+"d": [
+0.2511,
+0.03462,
+1.1565
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Spear",
+"part": "o_metal",
+"obj": "F4D_Spear_o_metal",
+"c": [
+0.0,
+-0.0,
+0.74287
+],
+"d": [
+0.184,
+0.13,
+0.89375
+],
+"rgb": [
+229,
+237,
+247
+],
+"metal": true
+},
+{
+"set": "F4D",
+"tpl": "Spear",
+"part": "steel",
+"obj": "F4D_Spear_steel",
+"c": [
+0.0,
+-0.0,
+1.461
+],
+"d": [
+0.63,
+0.06,
+0.802
+],
+"rgb": [
+133,
+164,
+197
+],
+"metal": true
+},
+{
+"set": "F4D",
+"tpl": "Spear",
+"part": "wood",
+"obj": "F4D_Spear_wood",
+"c": [
+0.0,
+-0.0,
+0.28
+],
+"d": [
+0.06098,
+0.06098,
+1.6
+],
+"rgb": [
+51,
+67,
+90
+],
+"metal": false
+},
+{
+"set": "F4D",
+"tpl": "Spear",
+"part": "wrap",
+"obj": "F4D_Spear_wrap",
+"c": [
+0.0,
+-0.0,
+0.215
+],
+"d": [
+0.07206,
+0.07206,
+0.65
+],
+"rgb": [
+62,
+80,
+105
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "AetherStaff",
+"part": "arcane",
+"obj": "F4I_Staff_arcane",
+"c": [
+0.0,
+-0.0,
+1.29
+],
+"d": [
+0.12471,
+0.144,
+0.29
+],
+"rgb": [
+102,
+209,
+255
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "AetherStaff",
+"part": "arcane2",
+"obj": "F4I_Staff_arcane2",
+"c": [
+0.0226,
+-0.0313,
+1.3148
+],
+"d": [
+0.34677,
+0.32417,
+0.4664
+],
+"rgb": [
+171,
+230,
+255
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "AetherStaff",
+"part": "gold",
+"obj": "F4I_Staff_gold",
+"c": [
+0.0,
+-0.0,
+0.29075
+],
+"d": [
+0.20278,
+0.20278,
+2.45851
+],
+"rgb": [
+235,
+184,
+76
+],
+"metal": true
+},
+{
+"set": "F4I",
+"tpl": "AetherStaff",
+"part": "leather",
+"obj": "F4I_Staff_leather",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.085,
+0.085,
+0.34
+],
+"rgb": [
+85,
+88,
+99
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "AetherStaff",
+"part": "o_acc",
+"obj": "F4I_Staff_o_acc",
+"c": [
+0.0,
+0.00204,
+1.42775
+],
+"d": [
+0.5163,
+0.0387,
+0.3515
+],
+"rgb": [
+102,
+209,
+255
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "AetherStaff",
+"part": "o_metal",
+"obj": "F4I_Staff_o_metal",
+"c": [
+0.0,
+-0.0,
+1.30188
+],
+"d": [
+0.4,
+0.081,
+0.04275
+],
+"rgb": [
+56,
+102,
+209
+],
+"metal": true
+},
+{
+"set": "F4I",
+"tpl": "AetherStaff",
+"part": "wood",
+"obj": "F4I_Staff_wood",
+"c": [
+0.0,
+-0.0,
+0.12
+],
+"d": [
+0.07399,
+0.07399,
+1.8
+],
+"rgb": [
+68,
+71,
+82
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoire",
+"part": "Back_cover",
+"obj": "F4I_GrimoireBack_cover",
+"c": [
+0.005,
+-0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+140,
+142,
+152
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoire",
+"part": "Back_gold",
+"obj": "F4I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+235,
+184,
+76
+],
+"metal": true
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoire",
+"part": "Back_ink",
+"obj": "F4I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+64,
+66,
+78
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_acc",
+"obj": "F4I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.0469,
+0.2209
+],
+"d": [
+0.24664,
+0.01711,
+0.1554
+],
+"rgb": [
+102,
+209,
+255
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_metal",
+"obj": "F4I_GrimoireBack_o_metal",
+"c": [
+-0.0895,
+0.0523,
+0.16525
+],
+"d": [
+0.192,
+0.0126,
+0.0189
+],
+"rgb": [
+56,
+102,
+209
+],
+"metal": true
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoire",
+"part": "Back_pages",
+"obj": "F4I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+235,
+222,
+187
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoire",
+"part": "Back_ribbon",
+"obj": "F4I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+-0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+56,
+102,
+209
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoire",
+"part": "Front_cover",
+"obj": "F4I_GrimoireFront_cover",
+"c": [
+-0.1715,
+-0.15,
+0.0
+],
+"d": [
+0.016,
+0.3,
+0.4
+],
+"rgb": [
+140,
+142,
+152
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoire",
+"part": "Front_gold",
+"obj": "F4I_GrimoireFront_gold",
+"c": [
+-0.1505,
+-0.158,
+0.0
+],
+"d": [
+0.114,
+0.322,
+0.406
+],
+"rgb": [
+235,
+184,
+76
+],
+"metal": true
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoire",
+"part": "Front_pages",
+"obj": "F4I_GrimoireFront_pages",
+"c": [
+-0.153,
+-0.156,
+0.0
+],
+"d": [
+0.033,
+0.28,
+0.37
+],
+"rgb": [
+235,
+222,
+187
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoire",
+"part": "Front_sigil",
+"obj": "F4I_GrimoireFront_sigil",
+"c": [
+-0.16515,
+-0.1815,
+0.0
+],
+"d": [
+0.0687,
+0.283,
+0.22
+],
+"rgb": [
+102,
+209,
+255
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_cover",
+"obj": "F4I_GrimoireBack_cover",
+"c": [
+0.005,
+-0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+140,
+142,
+152
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_gold",
+"obj": "F4I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+235,
+184,
+76
+],
+"metal": true
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ink",
+"obj": "F4I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+64,
+66,
+78
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_acc",
+"obj": "F4I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.0469,
+0.2209
+],
+"d": [
+0.24664,
+0.01711,
+0.1554
+],
+"rgb": [
+102,
+209,
+255
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_metal",
+"obj": "F4I_GrimoireBack_o_metal",
+"c": [
+-0.0895,
+0.0523,
+0.16525
+],
+"d": [
+0.192,
+0.0126,
+0.0189
+],
+"rgb": [
+56,
+102,
+209
+],
+"metal": true
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_pages",
+"obj": "F4I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+235,
+222,
+187
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ribbon",
+"obj": "F4I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+-0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+56,
+102,
+209
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_cover",
+"obj": "F4I_ClosedFront_cover",
+"c": [
+0.0105,
+-0.032,
+0.0
+],
+"d": [
+0.3,
+0.016,
+0.4
+],
+"rgb": [
+140,
+142,
+152
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_gold",
+"obj": "F4I_ClosedFront_gold",
+"c": [
+0.0185,
+-0.011,
+0.0
+],
+"d": [
+0.322,
+0.114,
+0.406
+],
+"rgb": [
+235,
+184,
+76
+],
+"metal": true
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_pages",
+"obj": "F4I_ClosedFront_pages",
+"c": [
+0.0165,
+-0.0135,
+0.0
+],
+"d": [
+0.28,
+0.033,
+0.37
+],
+"rgb": [
+235,
+222,
+187
+],
+"metal": false
+},
+{
+"set": "F4I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_sigil",
+"obj": "F4I_ClosedFront_sigil",
+"c": [
+0.042,
+-0.02565,
+0.0
+],
+"d": [
+0.283,
+0.0687,
+0.22
+],
+"rgb": [
+102,
+209,
+255
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "Greatsword",
+"part": "ember",
+"obj": "F5S_Greatsword_ember",
+"c": [
+0.0,
+-0.0,
+0.66
+],
+"d": [
+0.03168,
+0.033,
+0.7656
+],
+"rgb": [
+255,
+122,
+20
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "Greatsword",
+"part": "gold",
+"obj": "F5S_Greatsword_gold",
+"c": [
+0.0,
+-0.0,
+0.03696
+],
+"d": [
+0.0561,
+0.066,
+0.35376
+],
+"rgb": [
+76,
+69,
+66
+],
+"metal": true
+},
+{
+"set": "F5S",
+"tpl": "Greatsword",
+"part": "iron",
+"obj": "F5S_Greatsword_iron",
+"c": [
+0.0,
+-0.0,
+0.33553
+],
+"d": [
+0.4473,
+0.08768,
+1.17265
+],
+"rgb": [
+32,
+29,
+31
+],
+"metal": true
+},
+{
+"set": "F5S",
+"tpl": "Greatsword",
+"part": "leather",
+"obj": "F5S_Greatsword_leather",
+"c": [
+0.0,
+-0.0,
+-0.0066
+],
+"d": [
+0.04634,
+0.04634,
+0.3036
+],
+"rgb": [
+21,
+19,
+21
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "Greatsword",
+"part": "o_acc",
+"obj": "F5S_Greatsword_o_acc",
+"c": [
+0.0,
+-0.0,
+0.3696
+],
+"d": [
+0.4847,
+0.10296,
+0.066
+],
+"rgb": [
+255,
+122,
+20
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "Greatsword",
+"part": "o_dark",
+"obj": "F5S_Greatsword_o_dark",
+"c": [
+0.0,
+-0.0,
+0.2937
+],
+"d": [
+0.50266,
+0.09768,
+0.2178
+],
+"rgb": [
+15,
+13,
+15
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "Greatsword",
+"part": "o_main",
+"obj": "F5S_Greatsword_o_main",
+"c": [
+0.0,
+-0.0,
+0.0825
+],
+"d": [
+0.066,
+0.08448,
+0.165
+],
+"rgb": [
+36,
+33,
+36
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "Greatsword",
+"part": "o_metal",
+"obj": "F5S_Greatsword_o_metal",
+"c": [
+0.0,
+-0.0,
+0.2376
+],
+"d": [
+0.13464,
+0.08976,
+0.0924
+],
+"rgb": [
+107,
+102,
+102
+],
+"metal": true
+},
+{
+"set": "F5S",
+"tpl": "Greatsword",
+"part": "ruby",
+"obj": "F5S_Greatsword_ruby",
+"c": [
+0.0,
+-0.0,
+-0.03795
+],
+"d": [
+0.0396,
+0.07392,
+0.4851
+],
+"rgb": [
+219,
+106,
+20
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "Greatsword",
+"part": "steel",
+"obj": "F5S_Greatsword_steel",
+"c": [
+0.0,
+-0.0,
+0.7392
+],
+"d": [
+0.1716,
+0.02904,
+1.1088
+],
+"rgb": [
+125,
+120,
+120
+],
+"metal": true
+},
+{
+"set": "F5S",
+"tpl": "DawnSword",
+"part": "gold",
+"obj": "F5S_Sword_gold",
+"c": [
+-0.0,
+-0.0,
+-0.1128
+],
+"d": [
+0.44573,
+0.08944,
+0.4656
+],
+"rgb": [
+76,
+69,
+66
+],
+"metal": true
+},
+{
+"set": "F5S",
+"tpl": "DawnSword",
+"part": "leather",
+"obj": "F5S_Sword_leather",
+"c": [
+-0.0,
+-0.0,
+-0.084
+],
+"d": [
+0.05322,
+0.05322,
+0.312
+],
+"rgb": [
+21,
+19,
+21
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "DawnSword",
+"part": "o_acc",
+"obj": "F5S_Sword_o_acc",
+"c": [
+-0.0,
+-0.0,
+0.2754
+],
+"d": [
+0.49248,
+0.12216,
+0.066
+],
+"rgb": [
+255,
+122,
+20
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "DawnSword",
+"part": "o_dark",
+"obj": "F5S_Sword_o_dark",
+"c": [
+-0.0,
+-0.0,
+0.1995
+],
+"d": [
+0.51072,
+0.11688,
+0.2178
+],
+"rgb": [
+15,
+13,
+15
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "DawnSword",
+"part": "o_main",
+"obj": "F5S_Sword_o_main",
+"c": [
+-0.0,
+-0.0,
+-0.0117
+],
+"d": [
+0.066,
+0.10368,
+0.165
+],
+"rgb": [
+36,
+33,
+36
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "DawnSword",
+"part": "o_metal",
+"obj": "F5S_Sword_o_metal",
+"c": [
+-0.0,
+-0.0,
+0.1434
+],
+"d": [
+0.1368,
+0.10896,
+0.0924
+],
+"rgb": [
+107,
+102,
+102
+],
+"metal": true
+},
+{
+"set": "F5S",
+"tpl": "DawnSword",
+"part": "skyglow",
+"obj": "F5S_Sword_skyglow",
+"c": [
+-0.0,
+-0.0,
+0.2958
+],
+"d": [
+0.0384,
+0.1008,
+1.3284
+],
+"rgb": [
+255,
+122,
+20
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "DawnSword",
+"part": "steel",
+"obj": "F5S_Sword_steel",
+"c": [
+-0.0,
+-0.0,
+0.63
+],
+"d": [
+0.12,
+0.0336,
+1.02
+],
+"rgb": [
+125,
+120,
+120
+],
+"metal": true
+},
+{
+"set": "F5S",
+"tpl": "DawnShield",
+"part": "gold",
+"obj": "F5S_Shield_gold",
+"c": [
+0.0,
+-0.061,
+0.0012
+],
+"d": [
+0.50428,
+0.066,
+0.5624
+],
+"rgb": [
+76,
+69,
+66
+],
+"metal": true
+},
+{
+"set": "F5S",
+"tpl": "DawnShield",
+"part": "iron",
+"obj": "F5S_Shield_iron",
+"c": [
+0.0,
+0.075,
+0.0
+],
+"d": [
+0.22,
+0.034,
+0.03
+],
+"rgb": [
+32,
+29,
+31
+],
+"metal": true
+},
+{
+"set": "F5S",
+"tpl": "DawnShield",
+"part": "leather",
+"obj": "F5S_Shield_leather",
+"c": [
+0.0,
+0.047,
+-0.0075
+],
+"d": [
+0.32,
+0.026,
+0.295
+],
+"rgb": [
+21,
+19,
+21
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "DawnShield",
+"part": "navy",
+"obj": "F5S_Shield_navy",
+"c": [
+0.0,
+-0.04,
+-0.02909
+],
+"d": [
+0.4872,
+0.02,
+0.62617
+],
+"rgb": [
+31,
+28,
+31
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "DawnShield",
+"part": "o_acc",
+"obj": "F5S_Shield_o_acc",
+"c": [
+0.0,
+-0.07625,
+0.5175
+],
+"d": [
+0.5616,
+0.0285,
+0.075
+],
+"rgb": [
+255,
+122,
+20
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "DawnShield",
+"part": "o_dark",
+"obj": "F5S_Shield_o_dark",
+"c": [
+0.0,
+-0.07475,
+0.43125
+],
+"d": [
+0.5824,
+0.0255,
+0.2475
+],
+"rgb": [
+15,
+13,
+15
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "DawnShield",
+"part": "o_main",
+"obj": "F5S_Shield_o_main",
+"c": [
+0.0,
+-0.071,
+0.19125
+],
+"d": [
+0.075,
+0.018,
+0.1875
+],
+"rgb": [
+36,
+33,
+36
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "DawnShield",
+"part": "o_metal",
+"obj": "F5S_Shield_o_metal",
+"c": [
+0.0,
+-0.0725,
+0.3675
+],
+"d": [
+0.156,
+0.021,
+0.105
+],
+"rgb": [
+107,
+102,
+102
+],
+"metal": true
+},
+{
+"set": "F5S",
+"tpl": "DawnShield",
+"part": "skyglow",
+"obj": "F5S_Shield_skyglow",
+"c": [
+0.0,
+-0.088,
+0.065
+],
+"d": [
+0.05889,
+0.032,
+0.068
+],
+"rgb": [
+255,
+122,
+20
+],
+"metal": false
+},
+{
+"set": "F5S",
+"tpl": "DawnShield",
+"part": "steel",
+"obj": "F5S_Shield_steel",
+"c": [
+0.0,
+-0.0,
+-0.02084
+],
+"d": [
+0.58,
+0.068,
+0.74168
+],
+"rgb": [
+125,
+120,
+120
+],
+"metal": true
+},
+{
+"set": "F5D",
+"tpl": "NightfangR",
+"part": "darksteel",
+"obj": "F5D_DaggerR_darksteel",
+"c": [
+0.00383,
+-0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+43,
+38,
+36
+],
+"metal": true
+},
+{
+"set": "F5D",
+"tpl": "NightfangR",
+"part": "iron",
+"obj": "F5D_DaggerR_iron",
+"c": [
+0.0,
+-0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+31,
+27,
+26
+],
+"metal": true
+},
+{
+"set": "F5D",
+"tpl": "NightfangR",
+"part": "leather",
+"obj": "F5D_DaggerR_leather",
+"c": [
+0.0,
+-0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+18,
+15,
+15
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "NightfangR",
+"part": "o_acc",
+"obj": "F5D_DaggerR_o_acc",
+"c": [
+0.0,
+-0.0,
+0.1657
+],
+"d": [
+0.2376,
+0.06908,
+0.033
+],
+"rgb": [
+255,
+115,
+25
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "NightfangR",
+"part": "o_dark",
+"obj": "F5D_DaggerR_o_dark",
+"c": [
+0.0,
+-0.0,
+0.12775
+],
+"d": [
+0.2464,
+0.06644,
+0.1089
+],
+"rgb": [
+13,
+10,
+10
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "NightfangR",
+"part": "o_main",
+"obj": "F5D_DaggerR_o_main",
+"c": [
+0.0,
+-0.0,
+0.02215
+],
+"d": [
+0.033,
+0.05984,
+0.0825
+],
+"rgb": [
+31,
+25,
+25
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "NightfangR",
+"part": "o_metal",
+"obj": "F5D_DaggerR_o_metal",
+"c": [
+0.0,
+-0.0,
+0.0997
+],
+"d": [
+0.066,
+0.06248,
+0.0462
+],
+"rgb": [
+115,
+102,
+97
+],
+"metal": true
+},
+{
+"set": "F5D",
+"tpl": "NightfangR",
+"part": "violet",
+"obj": "F5D_DaggerR_violet",
+"c": [
+0.00884,
+-0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+255,
+115,
+25
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "NightfangL",
+"part": "darksteel",
+"obj": "F5D_DaggerL_darksteel",
+"c": [
+-0.00383,
+-0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+43,
+38,
+36
+],
+"metal": true
+},
+{
+"set": "F5D",
+"tpl": "NightfangL",
+"part": "iron",
+"obj": "F5D_DaggerL_iron",
+"c": [
+-0.0,
+-0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+31,
+27,
+26
+],
+"metal": true
+},
+{
+"set": "F5D",
+"tpl": "NightfangL",
+"part": "leather",
+"obj": "F5D_DaggerL_leather",
+"c": [
+-0.0,
+-0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+18,
+15,
+15
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "NightfangL",
+"part": "o_acc",
+"obj": "F5D_DaggerL_o_acc",
+"c": [
+-0.0,
+-0.0,
+0.1657
+],
+"d": [
+0.2376,
+0.06908,
+0.033
+],
+"rgb": [
+255,
+115,
+25
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "NightfangL",
+"part": "o_dark",
+"obj": "F5D_DaggerL_o_dark",
+"c": [
+-0.0,
+-0.0,
+0.12775
+],
+"d": [
+0.2464,
+0.06644,
+0.1089
+],
+"rgb": [
+13,
+10,
+10
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "NightfangL",
+"part": "o_main",
+"obj": "F5D_DaggerL_o_main",
+"c": [
+-0.0,
+-0.0,
+0.02215
+],
+"d": [
+0.033,
+0.05984,
+0.0825
+],
+"rgb": [
+31,
+25,
+25
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "NightfangL",
+"part": "o_metal",
+"obj": "F5D_DaggerL_o_metal",
+"c": [
+-0.0,
+-0.0,
+0.0997
+],
+"d": [
+0.066,
+0.06248,
+0.0462
+],
+"rgb": [
+115,
+102,
+97
+],
+"metal": true
+},
+{
+"set": "F5D",
+"tpl": "NightfangL",
+"part": "violet",
+"obj": "F5D_DaggerL_violet",
+"c": [
+-0.00884,
+-0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+255,
+115,
+25
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Bow",
+"part": "Blade",
+"obj": "F5D_Bow_Blade",
+"c": [
+0.0,
+0.14365,
+0.0
+],
+"d": [
+0.0969,
+0.33323,
+1.72421
+],
+"rgb": [
+24,
+20,
+20
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Bow",
+"part": "Caps",
+"obj": "F5D_Bow_Caps",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.08952,
+0.10295,
+0.31008
+],
+"rgb": [
+129,
+117,
+113
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Bow",
+"part": "Crystal",
+"obj": "F5D_Bow_Crystal",
+"c": [
+0.0,
+-0.04845,
+0.12112
+],
+"d": [
+0.05035,
+0.06783,
+0.0969
+],
+"rgb": [
+255,
+164,
+106
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Bow",
+"part": "Handle",
+"obj": "F5D_Bow_Handle",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.05909,
+0.06446,
+0.17442
+],
+"rgb": [
+18,
+15,
+15
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Bow",
+"part": "Inlay",
+"obj": "F5D_Bow_Inlay",
+"c": [
+0.0,
+0.129,
+0.0
+],
+"d": [
+0.03049,
+0.2955,
+1.64479
+],
+"rgb": [
+255,
+115,
+25
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Bow",
+"part": "Orn_o_acc",
+"obj": "F5D_Bow_Orn_o_acc",
+"c": [
+0.0,
+0.19113,
+0.0
+],
+"d": [
+0.02344,
+0.63343,
+2.07605
+],
+"rgb": [
+255,
+115,
+25
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Bow",
+"part": "Orn_o_dark",
+"obj": "F5D_Bow_Orn_o_dark",
+"c": [
+0.0,
+-0.0,
+0.10514
+],
+"d": [
+0.0166,
+0.26047,
+0.19826
+],
+"rgb": [
+13,
+10,
+10
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Bow",
+"part": "Orn_o_main",
+"obj": "F5D_Bow_Orn_o_main",
+"c": [
+0.0,
+-0.0,
+-0.08711
+],
+"d": [
+0.01172,
+0.06008,
+0.1502
+],
+"rgb": [
+31,
+25,
+25
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Bow",
+"part": "Orn_o_metal",
+"obj": "F5D_Bow_Orn_o_metal",
+"c": [
+0.0,
+0.23444,
+0.0
+],
+"d": [
+0.01758,
+0.54681,
+2.07605
+],
+"rgb": [
+115,
+102,
+97
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Bow",
+"part": "String",
+"obj": "F5D_Bow_String",
+"c": [
+0.0,
+0.2907,
+0.0
+],
+"d": [
+0.00895,
+0.00895,
+1.47288
+],
+"rgb": [
+213,
+209,
+208
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Bow",
+"part": "TipCrystals",
+"obj": "F5D_Bow_TipCrystals",
+"c": [
+0.0,
+0.1405,
+0.0
+],
+"d": [
+0.04264,
+0.08721,
+1.73839
+],
+"rgb": [
+255,
+164,
+106
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Spear",
+"part": "cloth",
+"obj": "F5D_Spear_cloth",
+"c": [
+0.04315,
+-0.0,
+0.79
+],
+"d": [
+0.15652,
+0.07022,
+0.42
+],
+"rgb": [
+36,
+25,
+25
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Spear",
+"part": "clothDark",
+"obj": "F5D_Spear_clothDark",
+"c": [
+-0.09126,
+-0.00567,
+0.83
+],
+"d": [
+0.15692,
+0.0634,
+0.34
+],
+"rgb": [
+24,
+18,
+18
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Spear",
+"part": "gold",
+"obj": "F5D_Spear_gold",
+"c": [
+0.0,
+-0.0,
+0.265
+],
+"d": [
+0.09239,
+0.09239,
+1.89
+],
+"rgb": [
+92,
+51,
+36
+],
+"metal": true
+},
+{
+"set": "F5D",
+"tpl": "Spear",
+"part": "jade",
+"obj": "F5D_Spear_jade",
+"c": [
+0.0,
+-0.0,
+1.405
+],
+"d": [
+0.04,
+0.12,
+0.61
+],
+"rgb": [
+255,
+115,
+25
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Spear",
+"part": "o_acc",
+"obj": "F5D_Spear_o_acc",
+"c": [
+0.0,
+-0.0,
+0.9285
+],
+"d": [
+0.2484,
+0.138,
+1.041
+],
+"rgb": [
+255,
+115,
+25
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Spear",
+"part": "o_dark",
+"obj": "F5D_Spear_o_dark",
+"c": [
+0.0,
+-0.0,
+0.87675
+],
+"d": [
+0.2576,
+0.134,
+1.1445
+],
+"rgb": [
+13,
+10,
+10
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Spear",
+"part": "o_main",
+"obj": "F5D_Spear_o_main",
+"c": [
+0.0,
+-0.0,
+0.66075
+],
+"d": [
+0.085,
+0.124,
+0.9645
+],
+"rgb": [
+31,
+25,
+25
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Spear",
+"part": "o_metal",
+"obj": "F5D_Spear_o_metal",
+"c": [
+0.0,
+-0.0,
+0.8025
+],
+"d": [
+0.069,
+0.128,
+0.987
+],
+"rgb": [
+115,
+102,
+97
+],
+"metal": true
+},
+{
+"set": "F5D",
+"tpl": "Spear",
+"part": "steel",
+"obj": "F5D_Spear_steel",
+"c": [
+0.0,
+-0.0,
+1.461
+],
+"d": [
+0.63,
+0.06,
+0.802
+],
+"rgb": [
+132,
+120,
+116
+],
+"metal": true
+},
+{
+"set": "F5D",
+"tpl": "Spear",
+"part": "wood",
+"obj": "F5D_Spear_wood",
+"c": [
+0.0,
+-0.0,
+0.28
+],
+"d": [
+0.06098,
+0.06098,
+1.6
+],
+"rgb": [
+17,
+14,
+14
+],
+"metal": false
+},
+{
+"set": "F5D",
+"tpl": "Spear",
+"part": "wrap",
+"obj": "F5D_Spear_wrap",
+"c": [
+0.0,
+-0.0,
+0.215
+],
+"d": [
+0.07206,
+0.07206,
+0.65
+],
+"rgb": [
+18,
+15,
+15
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "AetherStaff",
+"part": "arcane",
+"obj": "F5I_Staff_arcane",
+"c": [
+0.0,
+-0.0,
+1.29
+],
+"d": [
+0.12471,
+0.144,
+0.29
+],
+"rgb": [
+255,
+107,
+25
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "AetherStaff",
+"part": "arcane2",
+"obj": "F5I_Staff_arcane2",
+"c": [
+0.0226,
+-0.0313,
+1.3148
+],
+"d": [
+0.34677,
+0.32417,
+0.4664
+],
+"rgb": [
+255,
+174,
+129
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "AetherStaff",
+"part": "gold",
+"obj": "F5I_Staff_gold",
+"c": [
+0.0,
+-0.0,
+0.29075
+],
+"d": [
+0.20278,
+0.20278,
+2.45851
+],
+"rgb": [
+219,
+153,
+66
+],
+"metal": true
+},
+{
+"set": "F5I",
+"tpl": "AetherStaff",
+"part": "leather",
+"obj": "F5I_Staff_leather",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.085,
+0.085,
+0.34
+],
+"rgb": [
+51,
+14,
+17
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "AetherStaff",
+"part": "o_acc",
+"obj": "F5I_Staff_o_acc",
+"c": [
+0.0,
+-0.0,
+1.5655
+],
+"d": [
+0.54,
+0.0962,
+0.095
+],
+"rgb": [
+255,
+107,
+25
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "AetherStaff",
+"part": "o_dark",
+"obj": "F5I_Staff_o_dark",
+"c": [
+0.0,
+-0.0,
+1.45625
+],
+"d": [
+0.56,
+0.0886,
+0.3135
+],
+"rgb": [
+18,
+13,
+15
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "AetherStaff",
+"part": "o_main",
+"obj": "F5I_Staff_o_main",
+"c": [
+0.0,
+-0.0,
+1.15225
+],
+"d": [
+0.095,
+0.0696,
+0.2375
+],
+"rgb": [
+128,
+15,
+20
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "AetherStaff",
+"part": "o_metal",
+"obj": "F5I_Staff_o_metal",
+"c": [
+0.0,
+-0.0,
+1.3755
+],
+"d": [
+0.15,
+0.0772,
+0.133
+],
+"rgb": [
+41,
+31,
+31
+],
+"metal": true
+},
+{
+"set": "F5I",
+"tpl": "AetherStaff",
+"part": "wood",
+"obj": "F5I_Staff_wood",
+"c": [
+0.0,
+-0.0,
+0.12
+],
+"d": [
+0.07399,
+0.07399,
+1.8
+],
+"rgb": [
+42,
+13,
+16
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoire",
+"part": "Back_cover",
+"obj": "F5I_GrimoireBack_cover",
+"c": [
+0.005,
+-0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+78,
+14,
+18
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoire",
+"part": "Back_gold",
+"obj": "F5I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+219,
+153,
+66
+],
+"metal": true
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoire",
+"part": "Back_ink",
+"obj": "F5I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+40,
+13,
+16
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_acc",
+"obj": "F5I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.05398,
+0.2818
+],
+"d": [
+0.2592,
+0.01596,
+0.042
+],
+"rgb": [
+255,
+107,
+25
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_dark",
+"obj": "F5I_GrimoireBack_o_dark",
+"c": [
+-0.0895,
+0.05314,
+0.2335
+],
+"d": [
+0.2688,
+0.01428,
+0.1386
+],
+"rgb": [
+18,
+13,
+15
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_main",
+"obj": "F5I_GrimoireBack_o_main",
+"c": [
+-0.0895,
+0.05104,
+0.0991
+],
+"d": [
+0.042,
+0.01008,
+0.105
+],
+"rgb": [
+128,
+15,
+20
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_metal",
+"obj": "F5I_GrimoireBack_o_metal",
+"c": [
+-0.0895,
+0.05188,
+0.1978
+],
+"d": [
+0.072,
+0.01176,
+0.0588
+],
+"rgb": [
+41,
+31,
+31
+],
+"metal": true
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoire",
+"part": "Back_pages",
+"obj": "F5I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+222,
+195,
+160
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoire",
+"part": "Back_ribbon",
+"obj": "F5I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+-0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+158,
+20,
+25
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoire",
+"part": "Front_cover",
+"obj": "F5I_GrimoireFront_cover",
+"c": [
+-0.1715,
+-0.15,
+0.0
+],
+"d": [
+0.016,
+0.3,
+0.4
+],
+"rgb": [
+78,
+14,
+18
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoire",
+"part": "Front_gold",
+"obj": "F5I_GrimoireFront_gold",
+"c": [
+-0.1505,
+-0.158,
+0.0
+],
+"d": [
+0.114,
+0.322,
+0.406
+],
+"rgb": [
+219,
+153,
+66
+],
+"metal": true
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoire",
+"part": "Front_pages",
+"obj": "F5I_GrimoireFront_pages",
+"c": [
+-0.153,
+-0.156,
+0.0
+],
+"d": [
+0.033,
+0.28,
+0.37
+],
+"rgb": [
+222,
+195,
+160
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoire",
+"part": "Front_sigil",
+"obj": "F5I_GrimoireFront_sigil",
+"c": [
+-0.16515,
+-0.1815,
+0.0
+],
+"d": [
+0.0687,
+0.283,
+0.22
+],
+"rgb": [
+255,
+107,
+25
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_cover",
+"obj": "F5I_GrimoireBack_cover",
+"c": [
+0.005,
+-0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+78,
+14,
+18
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_gold",
+"obj": "F5I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+219,
+153,
+66
+],
+"metal": true
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ink",
+"obj": "F5I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+40,
+13,
+16
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_acc",
+"obj": "F5I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.05398,
+0.2818
+],
+"d": [
+0.2592,
+0.01596,
+0.042
+],
+"rgb": [
+255,
+107,
+25
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_dark",
+"obj": "F5I_GrimoireBack_o_dark",
+"c": [
+-0.0895,
+0.05314,
+0.2335
+],
+"d": [
+0.2688,
+0.01428,
+0.1386
+],
+"rgb": [
+18,
+13,
+15
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_main",
+"obj": "F5I_GrimoireBack_o_main",
+"c": [
+-0.0895,
+0.05104,
+0.0991
+],
+"d": [
+0.042,
+0.01008,
+0.105
+],
+"rgb": [
+128,
+15,
+20
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_metal",
+"obj": "F5I_GrimoireBack_o_metal",
+"c": [
+-0.0895,
+0.05188,
+0.1978
+],
+"d": [
+0.072,
+0.01176,
+0.0588
+],
+"rgb": [
+41,
+31,
+31
+],
+"metal": true
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_pages",
+"obj": "F5I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+222,
+195,
+160
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ribbon",
+"obj": "F5I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+-0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+158,
+20,
+25
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_cover",
+"obj": "F5I_ClosedFront_cover",
+"c": [
+0.0105,
+-0.032,
+0.0
+],
+"d": [
+0.3,
+0.016,
+0.4
+],
+"rgb": [
+78,
+14,
+18
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_gold",
+"obj": "F5I_ClosedFront_gold",
+"c": [
+0.0185,
+-0.011,
+0.0
+],
+"d": [
+0.322,
+0.114,
+0.406
+],
+"rgb": [
+219,
+153,
+66
+],
+"metal": true
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_pages",
+"obj": "F5I_ClosedFront_pages",
+"c": [
+0.0165,
+-0.0135,
+0.0
+],
+"d": [
+0.28,
+0.033,
+0.37
+],
+"rgb": [
+222,
+195,
+160
+],
+"metal": false
+},
+{
+"set": "F5I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_sigil",
+"obj": "F5I_ClosedFront_sigil",
+"c": [
+0.042,
+-0.02565,
+0.0
+],
+"d": [
+0.283,
+0.0687,
+0.22
+],
+"rgb": [
+255,
+107,
+25
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "Greatsword",
+"part": "ember",
+"obj": "F6S_Greatsword_ember",
+"c": [
+0.0,
+0.0,
+0.66
+],
+"d": [
+0.03168,
+0.033,
+0.7656
+],
+"rgb": [
+115,
+217,
+255
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "Greatsword",
+"part": "gold",
+"obj": "F6S_Greatsword_gold",
+"c": [
+0.0,
+0.0,
+0.03696
+],
+"d": [
+0.0561,
+0.066,
+0.35376
+],
+"rgb": [
+128,
+89,
+217
+],
+"metal": true
+},
+{
+"set": "F6S",
+"tpl": "Greatsword",
+"part": "iron",
+"obj": "F6S_Greatsword_iron",
+"c": [
+0.0,
+0.0,
+0.33553
+],
+"d": [
+0.4473,
+0.08768,
+1.17265
+],
+"rgb": [
+51,
+53,
+65
+],
+"metal": true
+},
+{
+"set": "F6S",
+"tpl": "Greatsword",
+"part": "leather",
+"obj": "F6S_Greatsword_leather",
+"c": [
+0.0,
+0.0,
+-0.0066
+],
+"d": [
+0.04634,
+0.04634,
+0.3036
+],
+"rgb": [
+37,
+39,
+50
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "Greatsword",
+"part": "o_acc",
+"obj": "F6S_Greatsword_o_acc",
+"c": [
+0.0,
+0.00164,
+0.1914
+],
+"d": [
+0.04349,
+0.03102,
+0.066
+],
+"rgb": [
+115,
+217,
+255
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "Greatsword",
+"part": "o_main",
+"obj": "F6S_Greatsword_o_main",
+"c": [
+0.0,
+0.0,
+0.2407
+],
+"d": [
+0.61213,
+0.09504,
+0.16419
+],
+"rgb": [
+76,
+82,
+97
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "Greatsword",
+"part": "o_metal",
+"obj": "F6S_Greatsword_o_metal",
+"c": [
+0.0,
+0.0,
+0.25673
+],
+"d": [
+0.76799,
+0.10296,
+0.20428
+],
+"rgb": [
+191,
+204,
+224
+],
+"metal": true
+},
+{
+"set": "F6S",
+"tpl": "Greatsword",
+"part": "ruby",
+"obj": "F6S_Greatsword_ruby",
+"c": [
+0.0,
+0.0,
+-0.03795
+],
+"d": [
+0.0396,
+0.07392,
+0.4851
+],
+"rgb": [
+101,
+187,
+221
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "Greatsword",
+"part": "steel",
+"obj": "F6S_Greatsword_steel",
+"c": [
+0.0,
+0.0,
+0.7392
+],
+"d": [
+0.1716,
+0.02904,
+1.1088
+],
+"rgb": [
+199,
+210,
+228
+],
+"metal": true
+},
+{
+"set": "F6S",
+"tpl": "DawnSword",
+"part": "gold",
+"obj": "F6S_Sword_gold",
+"c": [
+-0.0,
+0.0,
+-0.1128
+],
+"d": [
+0.44573,
+0.08943,
+0.4656
+],
+"rgb": [
+128,
+89,
+217
+],
+"metal": true
+},
+{
+"set": "F6S",
+"tpl": "DawnSword",
+"part": "leather",
+"obj": "F6S_Sword_leather",
+"c": [
+-0.0,
+0.0,
+-0.084
+],
+"d": [
+0.05322,
+0.05322,
+0.312
+],
+"rgb": [
+37,
+39,
+50
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "DawnSword",
+"part": "o_acc",
+"obj": "F6S_Sword_o_acc",
+"c": [
+-0.0,
+0.00164,
+0.0972
+],
+"d": [
+0.04349,
+0.03102,
+0.066
+],
+"rgb": [
+115,
+217,
+255
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "DawnSword",
+"part": "o_main",
+"obj": "F6S_Sword_o_main",
+"c": [
+-0.0,
+0.0,
+0.1465
+],
+"d": [
+0.61357,
+0.11424,
+0.16419
+],
+"rgb": [
+76,
+82,
+97
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "DawnSword",
+"part": "o_metal",
+"obj": "F6S_Sword_o_metal",
+"c": [
+-0.0,
+0.0,
+0.16253
+],
+"d": [
+0.76943,
+0.12216,
+0.20428
+],
+"rgb": [
+191,
+204,
+224
+],
+"metal": true
+},
+{
+"set": "F6S",
+"tpl": "DawnSword",
+"part": "skyglow",
+"obj": "F6S_Sword_skyglow",
+"c": [
+-0.0,
+0.0,
+0.2958
+],
+"d": [
+0.0384,
+0.1008,
+1.3284
+],
+"rgb": [
+115,
+217,
+255
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "DawnSword",
+"part": "steel",
+"obj": "F6S_Sword_steel",
+"c": [
+-0.0,
+0.0,
+0.63
+],
+"d": [
+0.12,
+0.0336,
+1.02
+],
+"rgb": [
+199,
+210,
+228
+],
+"metal": true
+},
+{
+"set": "F6S",
+"tpl": "DawnShield",
+"part": "gold",
+"obj": "F6S_Shield_gold",
+"c": [
+0.0,
+-0.061,
+0.0012
+],
+"d": [
+0.50428,
+0.066,
+0.5624
+],
+"rgb": [
+128,
+89,
+217
+],
+"metal": true
+},
+{
+"set": "F6S",
+"tpl": "DawnShield",
+"part": "iron",
+"obj": "F6S_Shield_iron",
+"c": [
+0.0,
+0.075,
+0.0
+],
+"d": [
+0.22,
+0.034,
+0.03
+],
+"rgb": [
+51,
+53,
+65
+],
+"metal": true
+},
+{
+"set": "F6S",
+"tpl": "DawnShield",
+"part": "leather",
+"obj": "F6S_Shield_leather",
+"c": [
+0.0,
+0.047,
+-0.0075
+],
+"d": [
+0.32,
+0.026,
+0.295
+],
+"rgb": [
+37,
+39,
+50
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "DawnShield",
+"part": "navy",
+"obj": "F6S_Shield_navy",
+"c": [
+0.0,
+-0.04,
+-0.02909
+],
+"d": [
+0.4872,
+0.02,
+0.62617
+],
+"rgb": [
+62,
+66,
+80
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "DawnShield",
+"part": "o_acc",
+"obj": "F6S_Shield_o_acc",
+"c": [
+0.0,
+-0.06014,
+0.315
+],
+"d": [
+0.04942,
+0.03525,
+0.075
+],
+"rgb": [
+115,
+217,
+255
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "DawnShield",
+"part": "o_main",
+"obj": "F6S_Shield_o_main",
+"c": [
+0.0,
+-0.074,
+0.37102
+],
+"d": [
+0.69761,
+0.024,
+0.18658
+],
+"rgb": [
+76,
+82,
+97
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "DawnShield",
+"part": "o_metal",
+"obj": "F6S_Shield_o_metal",
+"c": [
+0.0,
+-0.07625,
+0.38923
+],
+"d": [
+0.87471,
+0.0285,
+0.23214
+],
+"rgb": [
+191,
+204,
+224
+],
+"metal": true
+},
+{
+"set": "F6S",
+"tpl": "DawnShield",
+"part": "skyglow",
+"obj": "F6S_Shield_skyglow",
+"c": [
+0.0,
+-0.088,
+0.065
+],
+"d": [
+0.05889,
+0.032,
+0.068
+],
+"rgb": [
+115,
+217,
+255
+],
+"metal": false
+},
+{
+"set": "F6S",
+"tpl": "DawnShield",
+"part": "steel",
+"obj": "F6S_Shield_steel",
+"c": [
+0.0,
+0.0,
+-0.02084
+],
+"d": [
+0.58,
+0.068,
+0.74168
+],
+"rgb": [
+199,
+210,
+228
+],
+"metal": true
+},
+{
+"set": "F6D",
+"tpl": "NightfangR",
+"part": "darksteel",
+"obj": "F6D_DaggerR_darksteel",
+"c": [
+0.00383,
+0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+75,
+64,
+98
+],
+"metal": true
+},
+{
+"set": "F6D",
+"tpl": "NightfangR",
+"part": "iron",
+"obj": "F6D_DaggerR_iron",
+"c": [
+0.0,
+0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+55,
+48,
+73
+],
+"metal": true
+},
+{
+"set": "F6D",
+"tpl": "NightfangR",
+"part": "leather",
+"obj": "F6D_DaggerR_leather",
+"c": [
+0.0,
+0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+81,
+83,
+94
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "NightfangR",
+"part": "o_acc",
+"obj": "F6D_DaggerR_o_acc",
+"c": [
+0.0,
+0.00082,
+0.0766
+],
+"d": [
+0.02174,
+0.01551,
+0.033
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "NightfangR",
+"part": "o_main",
+"obj": "F6D_DaggerR_o_main",
+"c": [
+0.0,
+0.0,
+0.10125
+],
+"d": [
+0.30519,
+0.06512,
+0.08209
+],
+"rgb": [
+209,
+217,
+229
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "NightfangR",
+"part": "o_metal",
+"obj": "F6D_DaggerR_o_metal",
+"c": [
+0.0,
+0.0,
+0.10926
+],
+"d": [
+0.38311,
+0.06908,
+0.10214
+],
+"rgb": [
+191,
+153,
+242
+],
+"metal": true
+},
+{
+"set": "F6D",
+"tpl": "NightfangR",
+"part": "violet",
+"obj": "F6D_DaggerR_violet",
+"c": [
+0.00884,
+0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "NightfangL",
+"part": "darksteel",
+"obj": "F6D_DaggerL_darksteel",
+"c": [
+-0.00383,
+0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+75,
+64,
+98
+],
+"metal": true
+},
+{
+"set": "F6D",
+"tpl": "NightfangL",
+"part": "iron",
+"obj": "F6D_DaggerL_iron",
+"c": [
+-0.0,
+0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+55,
+48,
+73
+],
+"metal": true
+},
+{
+"set": "F6D",
+"tpl": "NightfangL",
+"part": "leather",
+"obj": "F6D_DaggerL_leather",
+"c": [
+-0.0,
+0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+81,
+83,
+94
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "NightfangL",
+"part": "o_acc",
+"obj": "F6D_DaggerL_o_acc",
+"c": [
+-0.0,
+0.00082,
+0.0766
+],
+"d": [
+0.02174,
+0.01551,
+0.033
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "NightfangL",
+"part": "o_main",
+"obj": "F6D_DaggerL_o_main",
+"c": [
+-0.0,
+0.0,
+0.10125
+],
+"d": [
+0.30519,
+0.06512,
+0.08209
+],
+"rgb": [
+209,
+217,
+229
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "NightfangL",
+"part": "o_metal",
+"obj": "F6D_DaggerL_o_metal",
+"c": [
+-0.0,
+0.0,
+0.10926
+],
+"d": [
+0.38311,
+0.06908,
+0.10214
+],
+"rgb": [
+191,
+153,
+242
+],
+"metal": true
+},
+{
+"set": "F6D",
+"tpl": "NightfangL",
+"part": "violet",
+"obj": "F6D_DaggerL_violet",
+"c": [
+-0.00884,
+0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Bow",
+"part": "Blade",
+"obj": "F6D_Bow_Blade",
+"c": [
+0.0,
+0.14365,
+0.0
+],
+"d": [
+0.0969,
+0.33323,
+1.72421
+],
+"rgb": [
+145,
+150,
+162
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Bow",
+"part": "Caps",
+"obj": "F6D_Bow_Caps",
+"c": [
+0.0,
+0.0,
+0.0
+],
+"d": [
+0.08952,
+0.10295,
+0.31008
+],
+"rgb": [
+198,
+163,
+244
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Bow",
+"part": "Crystal",
+"obj": "F6D_Bow_Crystal",
+"c": [
+0.0,
+-0.04845,
+0.12112
+],
+"d": [
+0.05035,
+0.06783,
+0.0969
+],
+"rgb": [
+172,
+238,
+255
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Bow",
+"part": "Handle",
+"obj": "F6D_Bow_Handle",
+"c": [
+0.0,
+0.0,
+0.0
+],
+"d": [
+0.05909,
+0.06446,
+0.17442
+],
+"rgb": [
+81,
+83,
+94
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Bow",
+"part": "Inlay",
+"obj": "F6D_Bow_Inlay",
+"c": [
+0.0,
+0.129,
+0.0
+],
+"d": [
+0.03049,
+0.2955,
+1.64479
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Bow",
+"part": "Orn_o_main",
+"obj": "F6D_Bow_Orn_o_main",
+"c": [
+0.0,
+0.18331,
+0.0
+],
+"d": [
+0.01465,
+0.272,
+1.78694
+],
+"rgb": [
+209,
+217,
+229
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Bow",
+"part": "Orn_o_metal",
+"obj": "F6D_Bow_Orn_o_metal",
+"c": [
+0.0,
+0.19098,
+0.0
+],
+"d": [
+0.01758,
+0.32745,
+1.41162
+],
+"rgb": [
+191,
+153,
+242
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Bow",
+"part": "String",
+"obj": "F6D_Bow_String",
+"c": [
+0.0,
+0.2907,
+0.0
+],
+"d": [
+0.00895,
+0.00895,
+1.47288
+],
+"rgb": [
+236,
+224,
+251
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Bow",
+"part": "TipCrystals",
+"obj": "F6D_Bow_TipCrystals",
+"c": [
+0.0,
+0.14051,
+0.0
+],
+"d": [
+0.04264,
+0.08721,
+1.73839
+],
+"rgb": [
+172,
+238,
+255
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Spear",
+"part": "cloth",
+"obj": "F6D_Spear_cloth",
+"c": [
+0.04315,
+0.0,
+0.79
+],
+"d": [
+0.15652,
+0.07021,
+0.42
+],
+"rgb": [
+128,
+158,
+219
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Spear",
+"part": "clothDark",
+"obj": "F6D_Spear_clothDark",
+"c": [
+-0.09126,
+-0.00567,
+0.83
+],
+"d": [
+0.15692,
+0.06341,
+0.34
+],
+"rgb": [
+76,
+92,
+128
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Spear",
+"part": "gold",
+"obj": "F6D_Spear_gold",
+"c": [
+0.0,
+0.0,
+0.265
+],
+"d": [
+0.09239,
+0.09239,
+1.89
+],
+"rgb": [
+102,
+179,
+242
+],
+"metal": true
+},
+{
+"set": "F6D",
+"tpl": "Spear",
+"part": "jade",
+"obj": "F6D_Spear_jade",
+"c": [
+0.0,
+0.0,
+1.405
+],
+"d": [
+0.04,
+0.12,
+0.61
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Spear",
+"part": "o_acc",
+"obj": "F6D_Spear_o_acc",
+"c": [
+0.0,
+0.00198,
+0.7517
+],
+"d": [
+0.05271,
+0.0376,
+0.9286
+],
+"rgb": [
+128,
+229,
+255
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Spear",
+"part": "o_main",
+"obj": "F6D_Spear_o_main",
+"c": [
+0.0,
+0.0,
+0.8114
+],
+"d": [
+0.67918,
+0.132,
+1.04773
+],
+"rgb": [
+209,
+217,
+229
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Spear",
+"part": "o_metal",
+"obj": "F6D_Spear_o_metal",
+"c": [
+0.0,
+0.0,
+0.83198
+],
+"d": [
+0.86809,
+0.138,
+1.09402
+],
+"rgb": [
+191,
+153,
+242
+],
+"metal": true
+},
+{
+"set": "F6D",
+"tpl": "Spear",
+"part": "steel",
+"obj": "F6D_Spear_steel",
+"c": [
+0.0,
+0.0,
+1.461
+],
+"d": [
+0.63,
+0.06,
+0.802
+],
+"rgb": [
+199,
+165,
+244
+],
+"metal": true
+},
+{
+"set": "F6D",
+"tpl": "Spear",
+"part": "wood",
+"obj": "F6D_Spear_wood",
+"c": [
+0.0,
+0.0,
+0.28
+],
+"d": [
+0.06098,
+0.06098,
+1.6
+],
+"rgb": [
+66,
+68,
+78
+],
+"metal": false
+},
+{
+"set": "F6D",
+"tpl": "Spear",
+"part": "wrap",
+"obj": "F6D_Spear_wrap",
+"c": [
+0.0,
+0.0,
+0.215
+],
+"d": [
+0.07206,
+0.07206,
+0.65
+],
+"rgb": [
+81,
+83,
+94
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "AetherStaff",
+"part": "arcane",
+"obj": "F6I_Staff_arcane",
+"c": [
+0.0,
+0.0,
+1.29
+],
+"d": [
+0.12471,
+0.144,
+0.29
+],
+"rgb": [
+204,
+158,
+255
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "AetherStaff",
+"part": "arcane2",
+"obj": "F6I_Staff_arcane2",
+"c": [
+0.0226,
+-0.0313,
+1.3148
+],
+"d": [
+0.34677,
+0.32417,
+0.4664
+],
+"rgb": [
+227,
+202,
+255
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "AetherStaff",
+"part": "gold",
+"obj": "F6I_Staff_gold",
+"c": [
+0.0,
+0.0,
+0.29075
+],
+"d": [
+0.20278,
+0.20278,
+2.45851
+],
+"rgb": [
+219,
+189,
+102
+],
+"metal": true
+},
+{
+"set": "F6I",
+"tpl": "AetherStaff",
+"part": "leather",
+"obj": "F6I_Staff_leather",
+"c": [
+0.0,
+0.0,
+0.0
+],
+"d": [
+0.085,
+0.085,
+0.34
+],
+"rgb": [
+29,
+19,
+52
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "AetherStaff",
+"part": "o_acc",
+"obj": "F6I_Staff_o_acc",
+"c": [
+0.0,
+0.00236,
+1.309
+],
+"d": [
+0.0626,
+0.04465,
+0.095
+],
+"rgb": [
+204,
+158,
+255
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "AetherStaff",
+"part": "o_main",
+"obj": "F6I_Staff_o_main",
+"c": [
+0.0,
+0.0,
+1.37996
+],
+"d": [
+0.8519,
+0.0848,
+0.23633
+],
+"rgb": [
+61,
+33,
+112
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "AetherStaff",
+"part": "o_metal",
+"obj": "F6I_Staff_o_metal",
+"c": [
+0.0,
+0.0,
+1.40303
+],
+"d": [
+1.07623,
+0.0962,
+0.29404
+],
+"rgb": [
+158,
+128,
+219
+],
+"metal": true
+},
+{
+"set": "F6I",
+"tpl": "AetherStaff",
+"part": "wood",
+"obj": "F6I_Staff_wood",
+"c": [
+0.0,
+0.0,
+0.12
+],
+"d": [
+0.07399,
+0.07399,
+1.8
+],
+"rgb": [
+25,
+17,
+45
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoire",
+"part": "Back_cover",
+"obj": "F6I_GrimoireBack_cover",
+"c": [
+0.005,
+0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+41,
+24,
+73
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoire",
+"part": "Back_gold",
+"obj": "F6I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+219,
+189,
+102
+],
+"metal": true
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoire",
+"part": "Back_ink",
+"obj": "F6I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+24,
+17,
+43
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_acc",
+"obj": "F6I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.04704,
+0.1684
+],
+"d": [
+0.02767,
+0.01974,
+0.042
+],
+"rgb": [
+204,
+158,
+255
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_main",
+"obj": "F6I_GrimoireBack_o_main",
+"c": [
+-0.0895,
+0.05272,
+0.19977
+],
+"d": [
+0.38042,
+0.01344,
+0.10448
+],
+"rgb": [
+61,
+33,
+112
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_metal",
+"obj": "F6I_GrimoireBack_o_metal",
+"c": [
+-0.0895,
+0.05398,
+0.20997
+],
+"d": [
+0.4796,
+0.01596,
+0.13
+],
+"rgb": [
+158,
+128,
+219
+],
+"metal": true
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoire",
+"part": "Back_pages",
+"obj": "F6I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+214,
+197,
+171
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoire",
+"part": "Back_ribbon",
+"obj": "F6I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+107,
+61,
+168
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoire",
+"part": "Front_cover",
+"obj": "F6I_GrimoireFront_cover",
+"c": [
+-0.1715,
+-0.15,
+0.0
+],
+"d": [
+0.016,
+0.3,
+0.4
+],
+"rgb": [
+41,
+24,
+73
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoire",
+"part": "Front_gold",
+"obj": "F6I_GrimoireFront_gold",
+"c": [
+-0.1505,
+-0.158,
+0.0
+],
+"d": [
+0.114,
+0.322,
+0.406
+],
+"rgb": [
+219,
+189,
+102
+],
+"metal": true
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoire",
+"part": "Front_pages",
+"obj": "F6I_GrimoireFront_pages",
+"c": [
+-0.153,
+-0.156,
+0.0
+],
+"d": [
+0.033,
+0.28,
+0.37
+],
+"rgb": [
+214,
+197,
+171
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoire",
+"part": "Front_sigil",
+"obj": "F6I_GrimoireFront_sigil",
+"c": [
+-0.16515,
+-0.1815,
+0.0
+],
+"d": [
+0.0687,
+0.283,
+0.22
+],
+"rgb": [
+204,
+158,
+255
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_cover",
+"obj": "F6I_GrimoireBack_cover",
+"c": [
+0.005,
+0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+41,
+24,
+73
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_gold",
+"obj": "F6I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+219,
+189,
+102
+],
+"metal": true
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ink",
+"obj": "F6I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+24,
+17,
+43
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_acc",
+"obj": "F6I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.04704,
+0.1684
+],
+"d": [
+0.02767,
+0.01974,
+0.042
+],
+"rgb": [
+204,
+158,
+255
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_main",
+"obj": "F6I_GrimoireBack_o_main",
+"c": [
+-0.0895,
+0.05272,
+0.19977
+],
+"d": [
+0.38042,
+0.01344,
+0.10448
+],
+"rgb": [
+61,
+33,
+112
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_metal",
+"obj": "F6I_GrimoireBack_o_metal",
+"c": [
+-0.0895,
+0.05398,
+0.20997
+],
+"d": [
+0.4796,
+0.01596,
+0.13
+],
+"rgb": [
+158,
+128,
+219
+],
+"metal": true
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_pages",
+"obj": "F6I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+214,
+197,
+171
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ribbon",
+"obj": "F6I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+107,
+61,
+168
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_cover",
+"obj": "F6I_ClosedFront_cover",
+"c": [
+0.0105,
+-0.032,
+0.0
+],
+"d": [
+0.3,
+0.016,
+0.4
+],
+"rgb": [
+41,
+24,
+73
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_gold",
+"obj": "F6I_ClosedFront_gold",
+"c": [
+0.0185,
+-0.011,
+0.0
+],
+"d": [
+0.322,
+0.114,
+0.406
+],
+"rgb": [
+219,
+189,
+102
+],
+"metal": true
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_pages",
+"obj": "F6I_ClosedFront_pages",
+"c": [
+0.0165,
+-0.0135,
+0.0
+],
+"d": [
+0.28,
+0.033,
+0.37
+],
+"rgb": [
+214,
+197,
+171
+],
+"metal": false
+},
+{
+"set": "F6I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_sigil",
+"obj": "F6I_ClosedFront_sigil",
+"c": [
+0.042,
+-0.02565,
+0.0
+],
+"d": [
+0.283,
+0.0687,
+0.22
+],
+"rgb": [
+204,
+158,
+255
+],
+"metal": false
+},
+{
+"set": "F7S",
+"tpl": "Greatsword",
+"part": "ember",
+"obj": "F7S_Greatsword_ember",
+"c": [
+0.0,
+-0.0,
+0.66
+],
+"d": [
+0.03168,
+0.033,
+0.7656
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7S",
+"tpl": "Greatsword",
+"part": "gold",
+"obj": "F7S_Greatsword_gold",
+"c": [
+0.0,
+-0.0,
+0.03696
+],
+"d": [
+0.0561,
+0.066,
+0.35376
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7S",
+"tpl": "Greatsword",
+"part": "iron",
+"obj": "F7S_Greatsword_iron",
+"c": [
+0.0,
+-0.0,
+0.33553
+],
+"d": [
+0.4473,
+0.08768,
+1.17265
+],
+"rgb": [
+66,
+61,
+54
+],
+"metal": true
+},
+{
+"set": "F7S",
+"tpl": "Greatsword",
+"part": "leather",
+"obj": "F7S_Greatsword_leather",
+"c": [
+0.0,
+-0.0,
+-0.0066
+],
+"d": [
+0.04634,
+0.04634,
+0.3036
+],
+"rgb": [
+94,
+94,
+104
+],
+"metal": false
+},
+{
+"set": "F7S",
+"tpl": "Greatsword",
+"part": "o_acc",
+"obj": "F7S_Greatsword_o_acc",
+"c": [
+0.0,
+0.00164,
+0.32911
+],
+"d": [
+0.40706,
+0.03102,
+0.45059
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7S",
+"tpl": "Greatsword",
+"part": "o_metal",
+"obj": "F7S_Greatsword_o_metal",
+"c": [
+0.0,
+-0.0,
+0.22526
+],
+"d": [
+0.59652,
+0.08712,
+0.08077
+],
+"rgb": [
+229,
+199,
+115
+],
+"metal": true
+},
+{
+"set": "F7S",
+"tpl": "Greatsword",
+"part": "o_trim",
+"obj": "F7S_Greatsword_o_trim",
+"c": [
+0.0,
+-0.0,
+0.3102
+],
+"d": [
+0.396,
+0.08712,
+0.396
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7S",
+"tpl": "Greatsword",
+"part": "ruby",
+"obj": "F7S_Greatsword_ruby",
+"c": [
+0.0,
+-0.0,
+-0.03795
+],
+"d": [
+0.0396,
+0.07392,
+0.4851
+],
+"rgb": [
+91,
+204,
+223
+],
+"metal": false
+},
+{
+"set": "F7S",
+"tpl": "Greatsword",
+"part": "steel",
+"obj": "F7S_Greatsword_steel",
+"c": [
+0.0,
+-0.0,
+0.7392
+],
+"d": [
+0.1716,
+0.02904,
+1.1088
+],
+"rgb": [
+233,
+206,
+132
+],
+"metal": true
+},
+{
+"set": "F7S",
+"tpl": "DawnSword",
+"part": "gold",
+"obj": "F7S_Sword_gold",
+"c": [
+-0.0,
+-0.0,
+-0.1128
+],
+"d": [
+0.44573,
+0.08943,
+0.4656
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7S",
+"tpl": "DawnSword",
+"part": "leather",
+"obj": "F7S_Sword_leather",
+"c": [
+-0.0,
+-0.0,
+-0.084
+],
+"d": [
+0.05322,
+0.05322,
+0.312
+],
+"rgb": [
+94,
+94,
+104
+],
+"metal": false
+},
+{
+"set": "F7S",
+"tpl": "DawnSword",
+"part": "o_acc",
+"obj": "F7S_Sword_o_acc",
+"c": [
+-0.0,
+0.00164,
+0.23491
+],
+"d": [
+0.40706,
+0.03102,
+0.45059
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7S",
+"tpl": "DawnSword",
+"part": "o_metal",
+"obj": "F7S_Sword_o_metal",
+"c": [
+-0.0,
+-0.0,
+0.13106
+],
+"d": [
+0.60012,
+0.10632,
+0.08077
+],
+"rgb": [
+229,
+199,
+115
+],
+"metal": true
+},
+{
+"set": "F7S",
+"tpl": "DawnSword",
+"part": "o_trim",
+"obj": "F7S_Sword_o_trim",
+"c": [
+-0.0,
+-0.0,
+0.216
+],
+"d": [
+0.396,
+0.10632,
+0.396
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7S",
+"tpl": "DawnSword",
+"part": "skyglow",
+"obj": "F7S_Sword_skyglow",
+"c": [
+-0.0,
+-0.0,
+0.2958
+],
+"d": [
+0.0384,
+0.1008,
+1.3284
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7S",
+"tpl": "DawnSword",
+"part": "steel",
+"obj": "F7S_Sword_steel",
+"c": [
+-0.0,
+-0.0,
+0.63
+],
+"d": [
+0.12,
+0.0336,
+1.02
+],
+"rgb": [
+233,
+206,
+132
+],
+"metal": true
+},
+{
+"set": "F7S",
+"tpl": "DawnShield",
+"part": "gold",
+"obj": "F7S_Shield_gold",
+"c": [
+0.0,
+-0.061,
+0.0012
+],
+"d": [
+0.50428,
+0.066,
+0.5624
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7S",
+"tpl": "DawnShield",
+"part": "iron",
+"obj": "F7S_Shield_iron",
+"c": [
+0.0,
+0.075,
+0.0
+],
+"d": [
+0.22,
+0.034,
+0.03
+],
+"rgb": [
+66,
+61,
+54
+],
+"metal": true
+},
+{
+"set": "F7S",
+"tpl": "DawnShield",
+"part": "leather",
+"obj": "F7S_Shield_leather",
+"c": [
+0.0,
+0.047,
+-0.0075
+],
+"d": [
+0.32,
+0.026,
+0.295
+],
+"rgb": [
+94,
+94,
+104
+],
+"metal": false
+},
+{
+"set": "F7S",
+"tpl": "DawnShield",
+"part": "navy",
+"obj": "F7S_Shield_navy",
+"c": [
+0.0,
+-0.04,
+-0.02909
+],
+"d": [
+0.4872,
+0.02,
+0.62617
+],
+"rgb": [
+189,
+189,
+198
+],
+"metal": false
+},
+{
+"set": "F7S",
+"tpl": "DawnShield",
+"part": "o_acc",
+"obj": "F7S_Shield_o_acc",
+"c": [
+0.0,
+-0.06014,
+0.47149
+],
+"d": [
+0.46257,
+0.03525,
+0.51203
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7S",
+"tpl": "DawnShield",
+"part": "o_metal",
+"obj": "F7S_Shield_o_metal",
+"c": [
+0.0,
+-0.07175,
+0.35348
+],
+"d": [
+0.68286,
+0.0195,
+0.09178
+],
+"rgb": [
+229,
+199,
+115
+],
+"metal": true
+},
+{
+"set": "F7S",
+"tpl": "DawnShield",
+"part": "o_trim",
+"obj": "F7S_Shield_o_trim",
+"c": [
+0.0,
+-0.07175,
+0.45
+],
+"d": [
+0.45,
+0.0195,
+0.45
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7S",
+"tpl": "DawnShield",
+"part": "skyglow",
+"obj": "F7S_Shield_skyglow",
+"c": [
+0.0,
+-0.088,
+0.065
+],
+"d": [
+0.05889,
+0.032,
+0.068
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7S",
+"tpl": "DawnShield",
+"part": "steel",
+"obj": "F7S_Shield_steel",
+"c": [
+0.0,
+-0.0,
+-0.02084
+],
+"d": [
+0.58,
+0.068,
+0.74168
+],
+"rgb": [
+233,
+206,
+132
+],
+"metal": true
+},
+{
+"set": "F7D",
+"tpl": "NightfangR",
+"part": "darksteel",
+"obj": "F7D_DaggerR_darksteel",
+"c": [
+0.00383,
+-0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+76,
+78,
+88
+],
+"metal": true
+},
+{
+"set": "F7D",
+"tpl": "NightfangR",
+"part": "iron",
+"obj": "F7D_DaggerR_iron",
+"c": [
+0.0,
+-0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+52,
+53,
+62
+],
+"metal": true
+},
+{
+"set": "F7D",
+"tpl": "NightfangR",
+"part": "leather",
+"obj": "F7D_DaggerR_leather",
+"c": [
+0.0,
+-0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+83,
+83,
+91
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "NightfangR",
+"part": "o_acc",
+"obj": "F7D_DaggerR_o_acc",
+"c": [
+0.0,
+0.00082,
+0.14545
+],
+"d": [
+0.20353,
+0.01551,
+0.22529
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "NightfangR",
+"part": "o_metal",
+"obj": "F7D_DaggerR_o_metal",
+"c": [
+0.0,
+-0.0,
+0.09353
+],
+"d": [
+0.29606,
+0.06116,
+0.04038
+],
+"rgb": [
+219,
+224,
+240
+],
+"metal": true
+},
+{
+"set": "F7D",
+"tpl": "NightfangR",
+"part": "o_trim",
+"obj": "F7D_DaggerR_o_trim",
+"c": [
+0.0,
+-0.0,
+0.136
+],
+"d": [
+0.198,
+0.06116,
+0.198
+],
+"rgb": [
+229,
+194,
+92
+],
+"metal": true
+},
+{
+"set": "F7D",
+"tpl": "NightfangR",
+"part": "violet",
+"obj": "F7D_DaggerR_violet",
+"c": [
+0.00884,
+-0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "NightfangL",
+"part": "darksteel",
+"obj": "F7D_DaggerL_darksteel",
+"c": [
+-0.00383,
+-0.0,
+0.2725
+],
+"d": [
+0.10573,
+0.024,
+0.375
+],
+"rgb": [
+76,
+78,
+88
+],
+"metal": true
+},
+{
+"set": "F7D",
+"tpl": "NightfangL",
+"part": "iron",
+"obj": "F7D_DaggerL_iron",
+"c": [
+-0.0,
+-0.0,
+-0.03202
+],
+"d": [
+0.27335,
+0.04065,
+0.26004
+],
+"rgb": [
+52,
+53,
+62
+],
+"metal": true
+},
+{
+"set": "F7D",
+"tpl": "NightfangL",
+"part": "leather",
+"obj": "F7D_DaggerL_leather",
+"c": [
+-0.0,
+-0.0,
+-0.025
+],
+"d": [
+0.03511,
+0.03511,
+0.15
+],
+"rgb": [
+83,
+83,
+91
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "NightfangL",
+"part": "o_acc",
+"obj": "F7D_DaggerL_o_acc",
+"c": [
+-0.0,
+0.00082,
+0.14545
+],
+"d": [
+0.20353,
+0.01551,
+0.22529
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "NightfangL",
+"part": "o_metal",
+"obj": "F7D_DaggerL_o_metal",
+"c": [
+-0.0,
+-0.0,
+0.09353
+],
+"d": [
+0.29606,
+0.06116,
+0.04038
+],
+"rgb": [
+219,
+224,
+240
+],
+"metal": true
+},
+{
+"set": "F7D",
+"tpl": "NightfangL",
+"part": "o_trim",
+"obj": "F7D_DaggerL_o_trim",
+"c": [
+-0.0,
+-0.0,
+0.136
+],
+"d": [
+0.198,
+0.06116,
+0.198
+],
+"rgb": [
+229,
+194,
+92
+],
+"metal": true
+},
+{
+"set": "F7D",
+"tpl": "NightfangL",
+"part": "violet",
+"obj": "F7D_DaggerL_violet",
+"c": [
+-0.00884,
+-0.0,
+0.1075
+],
+"d": [
+0.04568,
+0.06,
+0.585
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Bow",
+"part": "Blade",
+"obj": "F7D_Bow_Blade",
+"c": [
+0.0,
+0.14365,
+0.0
+],
+"d": [
+0.0969,
+0.33323,
+1.72421
+],
+"rgb": [
+161,
+163,
+170
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Bow",
+"part": "Caps",
+"obj": "F7D_Bow_Caps",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.08952,
+0.10295,
+0.31008
+],
+"rgb": [
+223,
+227,
+241
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Bow",
+"part": "Crystal",
+"obj": "F7D_Bow_Crystal",
+"c": [
+0.0,
+-0.04845,
+0.12112
+],
+"d": [
+0.05035,
+0.06783,
+0.0969
+],
+"rgb": [
+156,
+242,
+255
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Bow",
+"part": "Handle",
+"obj": "F7D_Bow_Handle",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.05909,
+0.06446,
+0.17442
+],
+"rgb": [
+83,
+83,
+91
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Bow",
+"part": "Inlay",
+"obj": "F7D_Bow_Inlay",
+"c": [
+0.0,
+0.129,
+0.0
+],
+"d": [
+0.03049,
+0.2955,
+1.64479
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Bow",
+"part": "Orn_o_acc",
+"obj": "F7D_Bow_Orn_o_acc",
+"c": [
+0.0,
+0.12383,
+0.0
+],
+"d": [
+0.02969,
+0.61407,
+1.83579
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Bow",
+"part": "Orn_o_metal",
+"obj": "F7D_Bow_Orn_o_metal",
+"c": [
+0.0,
+-0.0,
+0.04284
+],
+"d": [
+0.0127,
+0.45501,
+0.07352
+],
+"rgb": [
+219,
+224,
+240
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Bow",
+"part": "Orn_o_trim",
+"obj": "F7D_Bow_Orn_o_trim",
+"c": [
+0.0,
+0.10137,
+0.0
+],
+"d": [
+0.01367,
+0.5632,
+1.74
+],
+"rgb": [
+229,
+194,
+92
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Bow",
+"part": "String",
+"obj": "F7D_Bow_String",
+"c": [
+0.0,
+0.2907,
+0.0
+],
+"d": [
+0.00895,
+0.00895,
+1.47288
+],
+"rgb": [
+244,
+246,
+250
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Bow",
+"part": "TipCrystals",
+"obj": "F7D_Bow_TipCrystals",
+"c": [
+0.0,
+0.1405,
+0.0
+],
+"d": [
+0.04264,
+0.08721,
+1.73839
+],
+"rgb": [
+156,
+242,
+255
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Spear",
+"part": "cloth",
+"obj": "F7D_Spear_cloth",
+"c": [
+0.04315,
+-0.0,
+0.79
+],
+"d": [
+0.15652,
+0.07021,
+0.42
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Spear",
+"part": "clothDark",
+"obj": "F7D_Spear_clothDark",
+"c": [
+-0.09126,
+-0.00567,
+0.83
+],
+"d": [
+0.15692,
+0.06341,
+0.34
+],
+"rgb": [
+59,
+125,
+139
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Spear",
+"part": "gold",
+"obj": "F7D_Spear_gold",
+"c": [
+0.0,
+-0.0,
+0.265
+],
+"d": [
+0.09239,
+0.09239,
+1.89
+],
+"rgb": [
+229,
+194,
+92
+],
+"metal": true
+},
+{
+"set": "F7D",
+"tpl": "Spear",
+"part": "jade",
+"obj": "F7D_Spear_jade",
+"c": [
+0.0,
+-0.0,
+1.405
+],
+"d": [
+0.04,
+0.12,
+0.61
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Spear",
+"part": "o_acc",
+"obj": "F7D_Spear_o_acc",
+"c": [
+0.0,
+0.00198,
+0.93433
+],
+"d": [
+0.49341,
+0.0376,
+1.36334
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Spear",
+"part": "o_metal",
+"obj": "F7D_Spear_o_metal",
+"c": [
+0.0,
+-0.0,
+0.78512
+],
+"d": [
+0.56605,
+0.126,
+0.96174
+],
+"rgb": [
+219,
+224,
+240
+],
+"metal": true
+},
+{
+"set": "F7D",
+"tpl": "Spear",
+"part": "o_trim",
+"obj": "F7D_Spear_o_trim",
+"c": [
+0.0,
+-0.0,
+0.909
+],
+"d": [
+0.48,
+0.126,
+1.302
+],
+"rgb": [
+229,
+194,
+92
+],
+"metal": true
+},
+{
+"set": "F7D",
+"tpl": "Spear",
+"part": "steel",
+"obj": "F7D_Spear_steel",
+"c": [
+0.0,
+-0.0,
+1.461
+],
+"d": [
+0.63,
+0.06,
+0.802
+],
+"rgb": [
+224,
+228,
+242
+],
+"metal": true
+},
+{
+"set": "F7D",
+"tpl": "Spear",
+"part": "wood",
+"obj": "F7D_Spear_wood",
+"c": [
+0.0,
+-0.0,
+0.28
+],
+"d": [
+0.06098,
+0.06098,
+1.6
+],
+"rgb": [
+65,
+65,
+73
+],
+"metal": false
+},
+{
+"set": "F7D",
+"tpl": "Spear",
+"part": "wrap",
+"obj": "F7D_Spear_wrap",
+"c": [
+0.0,
+-0.0,
+0.215
+],
+"d": [
+0.07206,
+0.07206,
+0.65
+],
+"rgb": [
+83,
+83,
+91
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "AetherStaff",
+"part": "arcane",
+"obj": "F7I_Staff_arcane",
+"c": [
+0.0,
+-0.0,
+1.29
+],
+"d": [
+0.12471,
+0.144,
+0.29
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "AetherStaff",
+"part": "arcane2",
+"obj": "F7I_Staff_arcane2",
+"c": [
+0.0226,
+-0.0313,
+1.3148
+],
+"d": [
+0.34677,
+0.32417,
+0.4664
+],
+"rgb": [
+171,
+244,
+255
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "AetherStaff",
+"part": "gold",
+"obj": "F7I_Staff_gold",
+"c": [
+0.0,
+-0.0,
+0.29075
+],
+"d": [
+0.20278,
+0.20278,
+2.45851
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7I",
+"tpl": "AetherStaff",
+"part": "leather",
+"obj": "F7I_Staff_leather",
+"c": [
+0.0,
+-0.0,
+0.0
+],
+"d": [
+0.085,
+0.085,
+0.34
+],
+"rgb": [
+91,
+91,
+104
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "AetherStaff",
+"part": "o_acc",
+"obj": "F7I_Staff_o_acc",
+"c": [
+0.0,
+0.00236,
+1.50722
+],
+"d": [
+0.58592,
+0.04465,
+0.64857
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "AetherStaff",
+"part": "o_metal",
+"obj": "F7I_Staff_o_metal",
+"c": [
+0.0,
+-0.0,
+1.35774
+],
+"d": [
+0.78562,
+0.0734,
+0.11626
+],
+"rgb": [
+76,
+128,
+242
+],
+"metal": true
+},
+{
+"set": "F7I",
+"tpl": "AetherStaff",
+"part": "o_trim",
+"obj": "F7I_Staff_o_trim",
+"c": [
+0.0,
+-0.0,
+1.48
+],
+"d": [
+0.57,
+0.0734,
+0.57
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7I",
+"tpl": "AetherStaff",
+"part": "wood",
+"obj": "F7I_Staff_wood",
+"c": [
+0.0,
+-0.0,
+0.12
+],
+"d": [
+0.07399,
+0.07399,
+1.8
+],
+"rgb": [
+74,
+74,
+87
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoire",
+"part": "Back_cover",
+"obj": "F7I_GrimoireBack_cover",
+"c": [
+0.005,
+-0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+146,
+146,
+157
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoire",
+"part": "Back_gold",
+"obj": "F7I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoire",
+"part": "Back_ink",
+"obj": "F7I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+69,
+69,
+83
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_acc",
+"obj": "F7I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.04704,
+0.25603
+],
+"d": [
+0.25904,
+0.01974,
+0.28674
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_metal",
+"obj": "F7I_GrimoireBack_o_metal",
+"c": [
+-0.0895,
+0.05146,
+0.18995
+],
+"d": [
+0.3568,
+0.01092,
+0.0514
+],
+"rgb": [
+76,
+128,
+242
+],
+"metal": true
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoire",
+"part": "Back_o_trim",
+"obj": "F7I_GrimoireBack_o_trim",
+"c": [
+-0.0895,
+0.05146,
+0.244
+],
+"d": [
+0.252,
+0.01092,
+0.252
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoire",
+"part": "Back_pages",
+"obj": "F7I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+236,
+222,
+187
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoire",
+"part": "Back_ribbon",
+"obj": "F7I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+-0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+64,
+107,
+229
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoire",
+"part": "Front_cover",
+"obj": "F7I_GrimoireFront_cover",
+"c": [
+-0.1715,
+-0.15,
+0.0
+],
+"d": [
+0.016,
+0.3,
+0.4
+],
+"rgb": [
+146,
+146,
+157
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoire",
+"part": "Front_gold",
+"obj": "F7I_GrimoireFront_gold",
+"c": [
+-0.1505,
+-0.158,
+0.0
+],
+"d": [
+0.114,
+0.322,
+0.406
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoire",
+"part": "Front_pages",
+"obj": "F7I_GrimoireFront_pages",
+"c": [
+-0.153,
+-0.156,
+0.0
+],
+"d": [
+0.033,
+0.28,
+0.37
+],
+"rgb": [
+236,
+222,
+187
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoire",
+"part": "Front_sigil",
+"obj": "F7I_GrimoireFront_sigil",
+"c": [
+-0.16515,
+-0.1815,
+0.0
+],
+"d": [
+0.0687,
+0.283,
+0.22
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_cover",
+"obj": "F7I_GrimoireBack_cover",
+"c": [
+0.005,
+-0.0,
+0.0
+],
+"d": [
+0.311,
+0.08,
+0.4
+],
+"rgb": [
+146,
+146,
+157
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_gold",
+"obj": "F7I_GrimoireBack_gold",
+"c": [
+0.0045,
+0.0005,
+0.0
+],
+"d": [
+0.318,
+0.089,
+0.406
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ink",
+"obj": "F7I_GrimoireBack_ink",
+"c": [
+0.0605,
+-0.0005,
+0.01
+],
+"d": [
+0.17,
+0.002,
+0.252
+],
+"rgb": [
+69,
+69,
+83
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_acc",
+"obj": "F7I_GrimoireBack_o_acc",
+"c": [
+-0.0895,
+0.04704,
+0.25603
+],
+"d": [
+0.25904,
+0.01974,
+0.28674
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_metal",
+"obj": "F7I_GrimoireBack_o_metal",
+"c": [
+-0.0895,
+0.05146,
+0.18995
+],
+"d": [
+0.3568,
+0.01092,
+0.0514
+],
+"rgb": [
+76,
+128,
+242
+],
+"metal": true
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_o_trim",
+"obj": "F7I_GrimoireBack_o_trim",
+"c": [
+-0.0895,
+0.05146,
+0.244
+],
+"d": [
+0.252,
+0.01092,
+0.252
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_pages",
+"obj": "F7I_GrimoireBack_pages",
+"c": [
+0.0165,
+0.019,
+0.0
+],
+"d": [
+0.28,
+0.022,
+0.37
+],
+"rgb": [
+236,
+222,
+187
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoireClosed",
+"part": "Back_ribbon",
+"obj": "F7I_GrimoireBack_ribbon",
+"c": [
+0.0555,
+-0.0,
+-0.29
+],
+"d": [
+0.02,
+0.006,
+0.18
+],
+"rgb": [
+64,
+107,
+229
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_cover",
+"obj": "F7I_ClosedFront_cover",
+"c": [
+0.0105,
+-0.032,
+0.0
+],
+"d": [
+0.3,
+0.016,
+0.4
+],
+"rgb": [
+146,
+146,
+157
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_gold",
+"obj": "F7I_ClosedFront_gold",
+"c": [
+0.0185,
+-0.011,
+0.0
+],
+"d": [
+0.322,
+0.114,
+0.406
+],
+"rgb": [
+242,
+199,
+89
+],
+"metal": true
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_pages",
+"obj": "F7I_ClosedFront_pages",
+"c": [
+0.0165,
+-0.0135,
+0.0
+],
+"d": [
+0.28,
+0.033,
+0.37
+],
+"rgb": [
+236,
+222,
+187
+],
+"metal": false
+},
+{
+"set": "F7I",
+"tpl": "SoulGrimoireClosed",
+"part": "Front_sigil",
+"obj": "F7I_ClosedFront_sigil",
+"c": [
+0.042,
+-0.02565,
+0.0
+],
+"d": [
+0.283,
+0.0687,
+0.22
+],
+"rgb": [
+102,
+235,
+255
+],
+"metal": false
+}
+],
+"scale": 2.85
+}

@@ -1,6 +1,6 @@
 ---
 name: progress
-description: "Aetherspire Online build progress log — what exists in the Studio place, what is in progress, what's next. Read first when resuming work (updated 2026-12-03 evening)."
+description: "Aetherspire Online build progress log — what exists in the Studio place, what is in progress, what's next. Read first when resuming work (updated 2026-12-04)."
 metadata:
   node_type: memory
   type: project
@@ -8,9 +8,50 @@ metadata:
   modified: 2026-12-01T10:35:57.389Z
 ---
 
-# Aetherspire Online — Progress (updated 2026-12-03 evening: gear icons F1-F7, bracelet, cape toggle, wardrobe starter skin, UI pass)
+# Aetherspire Online — Progress (updated 2026-12-04: 7th weapon SPEAR, 49 floor weapons + icons, weapon skins tab)
 
-## NEWEST (2026-12-03 evening) — read this first
+## NEWEST (2026-12-04) — 7 weapons incl. SPEAR, weapon icons (49), WEAPON SKINS in the wardrobe (read this first)
+Studio place edited live via MCP (user must Ctrl+S, never saved by me). Answer in Thai. Board `docs/aetherspire_board.excalidraw` synced (Progress / Weapons / Assets / Before Publish tabs, 0 readability problems).
+- **7 weapon types / 7 classes** (user 2026-12-04, angry that I forgot it): Axe(Greatsword), SwordShield, Daggers, **Spear = Spearmaster**, Bow, Staff, Grimoire. Rule: every per-weapon list/icon/skin/skill set MUST include Spear
+  (memory `project-seven-weapons-classes`). Spear sits on the DEX line (my default, NOT confirmed). Spearmaster passive theme + skills still unwritten.
+- **Floor weapons (49 = 7 floors x 7 types)**: `Assets/Blender/scripts/weapon_floors.py` (`build_spear` added; `SPEAR_SHAPE` blade length x1.10 / width x0.78 same on every floor, head ornament + a second smaller shaft ornament; `WING6 = 0.72`
+  shrinks floor-6 wings on every weapon). Same ornament ladder as the armor: 1 leaf sprouts, 2 layered guard, 3 sun emblem, 4 ice crystals, 5 horns+spikes, 6 wing blades, 7 halo+orbit crystals. No glow. Renders: `weapon_floors_render.py`, `weapon_spear_render.py` -> `docs/asset_art/`.
+- **Icons (49)**: `weapon_icons_3d.py` (KEYS now incl. Spear) -> `tools/icons/weapon_icons_crop.py`; ids in `Assets/Icons/Items/Weapons/asset_ids.json` (spear F1..F7 + 6 re-rendered F6 icons); wired in `Shared.ItemSystem` (WEAPONS has Spear, DEX; WEAPON_ICON; skin letter D) and `Shared.Skins.WeaponIcon`.
+  `Items.Defs.spear_gale` icon fixed (was the Staff icon), comment "6 weapon types" fixed.
+- **Weapon SKINS (wardrobe U, tab WEAPONS)**: id `<Set>_<WeaponKey>`; STR sets = Axe+SwordShield, DEX = Daggers+Bow+Spear, INT = Staff+Grimoire. Pipeline: `weapon_skin_export.py` (Spear template at x 9.0, scale 1.0 measured vs Assets.Weapons.Spear) ->
+  `Assets/Blender/WeaponSkins/weapons_F<n>.glb` (v2 uploaded, ids in board Assets tab) -> `ServerStorage.WeaponSkinImport` (F1..F7 flattened + `Builder`; SETLET has Spear="D"; NOTE `require` caches the Builder: clone the ModuleScript before requiring after editing it) -> `ReplicatedStorage.Assets.WeaponSkins.<Set>.<Template>`.
+  Floor-6 templates and all spear templates rebuilt; daggers keep ScaleX 1.3 (attribute copied from the old template). CombatService needs no change (Spear uses the template-by-weapon-key path, like Bow).
+  `SkinService`: state WS[weaponKey]=set, WearWeapon/RemoveWeapon, only the held weapon type can be worn; `CombatService.RefreshWeapon` rebuilds on WeaponSig change. Test helpers: `CombatService.SetWeapon(player, "Spear")`, `SkinService.Unlock(player, id)`, remote `ReplicatedStorage.Remotes.Skins:InvokeServer("WearWeapon", id)` (a RemoteFunction).
+- **WEAPONS tab UI (user redesigned it step by step)**: one long row per floor with 7 icon-only squares (Axe, SwordShield, Daggers, Spear, Bow, Staff, Grimoire), no STR/DEX/INT split, no set/weapon names. Cell = exactly the bag slot (EQ 54 px, gap 5, image 1,-8,1,-8 offset 4). Wrong weapon type = whole frame painted red
+  (background + border; user explicitly said NO red overlay over the icon). Worn tick = 16 px badge INSIDE the cell top-right, cells ClipsDescendants. Locked = chain cross + gold padlock. Header buttons y=12. Code: `SkinClient` `makeWeaponRow(fl)`, `WLETTER`, `WORDER`.
+- Nightfang daggers (in-hand + skins, 16 models) scaled 1.3x (`ScaleX`).
+- Dev (delete before publishing, also in board Before Publish): `DevSkinsClient` "ALL SKINS UNLOCKED on/off", DevSkins part of `SkinService.Init`, `Config.Skins.UnlockAllForTesting`.
+- Open: user still unhappy at one point that icons "don't line up" with the bag slots (I matched the code; never compared against the real bag window - opening the bag in Play failed); F6 bow icon moderation; in-hand models stay old unless a skin is worn; Spearmaster theme/skills; spear stat line unconfirmed;
+  armor-tab chain visuals not eyeballed. Earlier open items (right-click walk test, Shadow Dance live cast, other weapons' skills, signature sounds, aura VFX queue) still stand.
+- Git: everything committed + pushed to origin/main on 2026-12-04 (user: "push all, no exceptions").
+
+## EARLIER (2026-12-03 night)
+Studio place edited live via MCP (user must Ctrl+S). Answer in Thai. Method for building skills: [[feedback-skill-build-method]].
+- **Nightfang dual-dagger skills complete (11)** = the standard for other weapons (method only). Moves from Blender (`dagger_skills.py`, `dagger_skill_fx_kit.py`,
+  `Assets/Blender/DaggerSkills/`, `DaggerSkillFX/`) -> `Shared.DaggerSkillMoves` + `SwordMoves` (Travel/Lift/Backward). Shadow Stab = THE dash (26 studs, ninja-run pose),
+  Nerve Strike no dash, Hemorrhage jump-stab, Dancing Blades spin with arms out, Fade Step i-frames 1.5 s, Smoke Veil 2.5 s + decoy. Rule: exactly 1 dash-to-target single skill per weapon.
+- **Auto-approach**: locked target + damage skill out of range = walk in, then cast (AoE too). Held WASD no longer fights it: `ControlsClient` reads `SkillApproach`/`ApproachPos`
+  (this was why Nerve Strike "didn't fire"). Right-click MOBA walk + approach NOT tested.
+- **Skill menu (K) v2**: rounded-square icons, hover/click tooltip, drag / double-click / click-then-slot. Drag ghost + tooltip now add the GUI inset (they floated 58 px above the cursor),
+  drop target = whole slot cell + empty tray (goes to the first free slot of that type). Old window backup `ServerStorage.SkillMenuClient_OLD`.
+- **Dev tools (delete before publishing)**: `Workspace.DevArena` + `DevArenaClient` (ARENA button; cobblestone floor, only the Sparring Partner at (0,28)); `DevCooldownClient` + `DevCooldownService`
+  (COOLDOWN ON/OFF). Town now has only the 3 straw dummies (Sparring Partner removed). Test recipe: arena, `SkillApi:Invoke("cast", slot)` / real keys.
+- **Lighting moodier**: Brightness 1.8, ExposureCompensation -0.3, darker Ambient/OutdoorAmbient, `WorldFXClient` MOOD_SATURATION -0.10 / MOOD_CONTRAST +0.10.
+- **Items wiped** except potions; worn gloves = `gloves_test_both` (Atk +200% / Combat +50%); `Items.TestBoots = { "gloves_test_both" }` only. Equipped weapon can't be removed (game rule).
+- Board synced: Skills tab (11 dagger rows), Progress, Before Publish (dev items), dagger text in `skills_data.py`; board readability 0 problems.
+- **Open**: Shadow Dance live-cast untested, Hemorrhage distance reading odd, COOLDOWN toggle vs dagger cooldown (client prints 12) unverified, Blender previews of Stab/Hemorrhage/Whirl never shown to the user,
+  signature sounds missing, player data sometimes not persisting across Plays.
+- **Weapon redesign DRAFT (waiting for the user to look)**: `Assets/Blender/scripts/weapon_floors.py` (re-colours the existing weapon builders with each floor's gear palette + a per-floor ornament:
+  1 leaf sprouts, 2 layered guard, 3 sun emblem, 4 ice crystals, 5 horns, 6 wing blades, 7 halo + orbit crystals; STR = Greatsword + Sword&Shield, DEX = Daggers + Bow, INT = Staff + Grimoire; no glow),
+  `weapon_floors_render.py` -> `docs/asset_art/weapons_F<n>_front.png / _three.png`. Blender scene `WeaponFloors` (one row per floor). NOT uploaded to Roblox yet; first pass, expect a refinement round
+  (F6 staff wings too big, grimoire small, ornaments are a generic ladder on the old shapes).
+
+## EARLIER (2026-12-03 evening)
 Studio place edited live via MCP (user must Ctrl+S). Answer in Thai.
 - **Gear icons COMPLETE (F1-F7)**: `item_icons_3d.py` (Blender, globals FLOOR / ONLY; renders the real skin GLB pieces, armor icon includes
   the cape) -> `tools/icons/item_icons_crop.py <floor>` -> `Assets/Icons/Items/F<n>/game/*.png` (128 px) + compare sheet

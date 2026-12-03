@@ -27,3 +27,18 @@ Pasted by the user 2026-12-03 (not built yet; relates to [[skill-system-plan]] w
 
 **Why:** user's target structure for every weapon/class; note it totals 3+3+3+2 = 11 skills per weapon, matching the existing 11-skill plan, but the slot choice (3 attack / 1 buff / 1 defense) and the AOE/single + DoT/stun split are the new part.
 **How to apply:** when designing skills for Staff/Spear/SwordShield/Grimoire/Berserker (and revisiting greatsword/bow), follow this split; ask before changing the already-built greatsword/bow sets. Class passives belong in the Passive Tree (`tools/design/passive_tree.py`).
+
+**Balance standards added 2026-12-03 (user)**
+- **Gap-closer rule:** every class OTHER than Daggers must have **at least 2 single-target skills that dash/rush to the target** (lunge + hit,
+  built like the dagger Stab: Move `Travel` curve + Config `LungeStop`, stops short of the target's edge). Reason: balance - gap-closing must
+  not be a dagger-only tool. **Daggers are the exception** (they have 3: Shadow Stab, Nerve Strike, Hemorrhage) because it fits the class's
+  assassin tone; no cap on daggers, and the ">= 2" is a minimum for the others, not a copy-the-dagger rule.
+- **Defense duration rule:** evade/dash defense skills give **>= 1.5 s** of invulnerability, cover/smoke defense skills **>= 2.5 s**
+  (dagger Fade Step 1.5 s / Smoke Veil 2.5 s; bow Gale Step raised to 1.5 s). Show the protection for its whole length in the VFX.
+- **Defense flourish (user 2026-12-03):** defense skills should move the character too (smoke then hop back, blink forward), not just stand still.
+- **Buff VFX rule:** buffs/self-powerups never use attack slashes (no crescents); use power-up looks (light into the blades, afterimages, rising shadow).
+
+**REVISED 2026-12-03 (user, supersedes the Gap-closer rule above): every weapon has exactly ONE dash-to-target skill in its ATTACK category.**
+Daggers = Shadow Stab (dash-stab). Nerve Strike stays in place (no dash). Hemorrhage = leap-and-stab (jump, not a ground dash).
+Other weapons: exactly 1 dash skill each; the other single-target attacks use other movement or none. Dash must start at once (short wind-up ~0.1 s,
+fast travel, strike at ~0.28 s) - the user found the first slow version laggy ("ช้าและหน่วง"). Dash animation is authored in Blender, not stretched from a stand-still stab.

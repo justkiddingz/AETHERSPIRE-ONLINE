@@ -11,6 +11,9 @@ Design briefs (readable from the iso camera ~30 studs away, so gestures are big 
   Merchant Lisette : cheerful shopkeeper. Sways and looks around at passers-by (0-1.0 s) -> raises the right hand and
                      WAVES ("come in!") with a head tilt and a little bounce (1.0-3.0 s) -> brings the ledger up in
                      front of the chest and reads it, head down, small nod as she checks a line (3.6-5.7 s) -> back.
+  Vault    Bastian : meticulous vault keeper. Breathes and glances around at the vault (0-1.4 s) -> lifts the big silver key
+                     in his right hand in front of his chest and inspects it, turning it a little (1.4-3.9 s) -> the left
+                     hand pushes the spectacles up the nose with a small head tilt (3.8-5.3 s) -> relaxes, looks around.
 Held items are part of the hand (hammer = RightHand, ledger = LeftHand), so hands are posed as free hands
 (position + axes) and the item follows.
 
@@ -20,7 +23,7 @@ Output: scene "TownNPC" animated (loops), Assets/Blender/NPCIdles/idle_npc_smith
 """
 import os, math
 
-REPO = r"C:\Users\admin\Desktop\AETHERSPIRE-ONLINE"
+REPO = os.environ.get("AETHERSPIRE_REPO", r"C:\Users\taego\Desktop\AETHERSPIRE ONLINE")
 os.environ["AETHERSPIRE_REPO"] = REPO
 SCR = os.path.join(REPO, "Assets", "Blender", "scripts")
 exec(open(os.path.join(SCR, "class_idle_common.py"), encoding="utf-8").read())
@@ -154,10 +157,44 @@ def merchant_pose(ph):
     }
 
 
+# ------------------------------------------------------------------ Vault keeper (Bastian Lockwood)
+GLASS_C = Vector((-0.36, 1.26, -0.86))                     # left hand centre while it pushes the spectacles up
+GLASS_R = axes((0, 0, 1), (0.1, -1, 0.25))                # palm toward the face, fingers UP (y = toward the wrist = down)
+KEY_H = Vector((0.82, -0.05, -0.72))                      # right hand while the key is lifted in front of the hip / chest
+
+
+def vault_pose(ph):
+    t = ph * L
+    b = S(ph * TAU * 2)
+    sway = S(ph * TAU)
+    ins = win(t, 1.3, 1.9, 3.3, 3.9)           # lift + inspect the key
+    adj = win(t, 3.8, 4.2, 4.9, 5.3)           # push the spectacles up
+    around = (1 - ins) * (1 - adj)
+    turn = S((t - 1.9) * TAU * 0.45) * ins     # slow turning of the key
+    nod = max(0.0, S((t - 2.6) * TAU * 1.1)) * ins
+    # right hand: relaxed at the side <-> key lifted in front of the chest (tilted back so the key stays upright)
+    R1 = R3(Ry(25 * turn)) @ R3(Rx(22))
+    H, R = blend(Vector((1.04, -0.74 + 0.01 * b, -0.02)), I3, KEY_H + Vector((0, 0.03 * nod, 0)), R1, ins)
+    # left hand: relaxed <-> fingers at the spectacles (a tiny push each time)
+    push = max(0.0, S((t - 4.4) * TAU * 1.6)) * adj
+    LH, LR = blend(Vector((-1.04, -0.74 + 0.01 * b, -0.02)), I3, GLASS_C + Vector((0, 0.05 * push, 0.03 * push)), GLASS_R, adj)
+    return {
+        "root": ((0.03 * sway, -0.08 + 0.02 * b - 0.01 * ins, 0.0),
+                 (1.5 * b + 1.5 * ins, 3 * sway * around + 4 * ins, 1.5 * sway * around)),
+        "waist": (-1.2 * b - 3 * ins - 1 * adj, 4 * S(ph * TAU * 1.5) * around - 6 * ins, 0),
+        "neck": (2 - 12 * ins - 5 * nod + 6 * adj, 20 * S(ph * TAU * 1.5 + 0.4) * around - 10 * ins + 6 * adj,
+                 3 * S(ph * TAU) * around + 4 * ins - 5 * adj),
+        "rf": (0.38, 0.0, -6, 0), "lf": (-0.4, -0.08, 5, 0.0),
+        "Rfree": frame(H, R), "Lfree": frame(LH, LR),
+        "rpole": (1, -0.7 + 0.2 * ins, 0.1 + 0.3 * ins), "lpole": (-1, -0.8 + 0.3 * adj, 0.1 - 0.1 * adj),
+    }
+
+
 # ------------------------------------------------------------------ build, export, preview
 SPECS = {
     "Smith": IdleSpec("NpcSmith", "town NPC blacksmith idle", L, 60, smith_pose),
     "Merchant": IdleSpec("NpcMerchant", "town NPC merchant idle", L, 60, merchant_pose),
+    "Vault": IdleSpec("NpcVault", "town NPC vault keeper idle", L, 60, vault_pose),
 }
 MOVES = {}
 os.makedirs(OUT, exist_ok=True)

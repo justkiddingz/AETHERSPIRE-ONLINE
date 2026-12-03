@@ -12,14 +12,14 @@ ZONES = [("Meadow", "Sunlit Meadow", 1, 4), ("Mosswood", "Mosswood", 5, 8), ("Ho
          ("Ruins", "Rootbound Ruins", 13, 15)]
 # key: name, base level, HP, PerLevel HP, EXP, PerLevel EXP, look, aggressive (True / False / chance), zone, count
 MONS = [
-    ("Hornhare", 1, 40, 12, 15, 8, "กระต่ายมีเขา\nน้ำตาล / เทา / ขาว", False, "Meadow", 14),
-    ("Puff Slime", 1, 32, 10, 12, 7, "สไลม์กลมพอง มีหน้าตา\nฟ้า / เขียว / ม่วง", 0.3, "Meadow", 6),
-    ("Sproutling", 5, 70, 14, 45, 10, "ต้นอ่อนเดินได้\nSpring / Autumn / Blossom", 0.5, "Mosswood", 10),
-    ("Thornback Bear", 5, 100, 15, 60, 10, "หมีหลังหนาม\nน้ำตาล / ดำ / ขาว", True, "Mosswood", 5),
-    ("Capshroom", 9, 80, 14, 80, 12, "เห็ดหมวก\nแดง / ฟ้า / ม่วง", True, "Hollow", 7),
-    ("Rotboar", 9, 150, 20, 95, 12, "หมูป่าเหลี่ยม มีหนาม\nUmber / Ashen / Dusk", 0.7, "Hollow", 8),
-    ("Mossguard", 13, 260, 30, 150, 15, "ยามหินมีมอส\nGranite / Sandstone / Basalt", True, "Ruins", 5),
-    ("Thornwolf", 13, 170, 20, 130, 14, "หมาป่าเหลี่ยม มีหนาม\nเทา / น้ำตาล / เงา", True, "Ruins", 6),
+    ("Hornhare", 1, 44, 13.1, 15, 8, "กระต่ายมีเขา\nน้ำตาล / เทา / ขาว", False, "Meadow", 14),
+    ("Puff Slime", 1, 35, 10.9, 12, 7, "สไลม์กลมพอง มีหน้าตา\nฟ้า / เขียว / ม่วง", 0.3, "Meadow", 6),
+    ("Sproutling", 5, 76, 15.3, 45, 10, "ต้นอ่อนเดินได้\nSpring / Autumn / Blossom", 0.5, "Mosswood", 10),
+    ("Thornback Bear", 5, 109, 16.4, 60, 10, "หมีหลังหนาม\nน้ำตาล / ดำ / ขาว", True, "Mosswood", 5),
+    ("Capshroom", 9, 87, 15.3, 80, 12, "เห็ดหมวก\nแดง / ฟ้า / ม่วง", True, "Hollow", 7),
+    ("Rotboar", 9, 164, 21.8, 95, 12, "หมูป่าเหลี่ยม มีหนาม\nUmber / Ashen / Dusk", 0.7, "Hollow", 8),
+    ("Mossguard", 13, 283, 32.7, 150, 15, "ยามหินมีมอส\nGranite / Sandstone / Basalt", True, "Ruins", 5),
+    ("Thornwolf", 13, 185, 21.8, 130, 14, "หมาป่าเหลี่ยม มีหนาม\nเทา / น้ำตาล / เงา", True, "Ruins", 6),
 ]
 MATS = {"Capshroom": "สปอร์ 50% (1–3)", "Rotboar": "เขี้ยวหมูป่า 50% (1–2)", "Thornwolf": "หนังหมาป่า 50% (1–2)"}
 GOLD = (6, 3, 0.3)          # Base, PerLevel, Spread
@@ -242,9 +242,9 @@ for zid, zname, lo, hi in ZONES:
     for k, (n, bl, hp, php, ex, pex, look, ag, _, cnt) in enumerate(rows):
         y = Y + k * RH
         cells = [f"{n}\n({cnt} จุดเกิด)", f"{lo}–{hi}", look, behave(ag), ATTACKS[n], "ไม่มี",
-                 f"{hp + php * (lo - bl)}–{hp + php * (hi - bl)}", f"{ex + pex * (lo - bl)}–{ex + pex * (hi - bl)}",
+                 f"{round(hp + php * (lo - bl))}–{round(hp + php * (hi - bl))}", f"{ex + pex * (lo - bl)}–{ex + pex * (hi - bl)}",
                  gold(lo, hi),
-                 f"ทอง 100% · อุปกรณ์ 10% · วัตถุดิบ 40%\n{MATS[n].split()[0] if n in MATS else F1_MAT[n]} (ในเกม: ของ 30% ยา 15%)"]
+                 f"ทอง 100% · อุปกรณ์ 10% · วัตถุดิบ 40%\n{MATS[n].split()[0] if n in MATS else F1_MAT[n]} (ในเกมตรงแผนแล้ว)"]
         xx = X0 + COLS[0][1]
         for c, cell in enumerate(cells):
             w = COLS[c + 1][1]

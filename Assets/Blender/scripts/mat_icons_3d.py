@@ -296,7 +296,103 @@ def make_core():
     return r
 
 
-ICONS = {"mat_hare_horn": make_horn, "mat_slime_gel": make_gel, "mat_sprout_leaf": make_sprout,
+# ---- the 3 older Floor 1 materials, redone in 3D (user 2026-12-03: remove the old flat icons)
+TUSK_TIP = mat("tusk_tip", lin((236, 222, 178)), rough=0.35, coat=0.35)
+TUSK_MID = mat("tusk_mid", lin((196, 166, 104)), rough=0.45, coat=0.25)
+TUSK_ROT = mat("tusk_rot", lin((92, 82, 52)), rough=0.8)
+SPORE_CAP = mat("spore_cap", lin((120, 80, 190)), rough=0.45, sss=0.3, coat=0.3)
+SPORE_GLOW = mat("spore_glow", lin((60, 230, 110)), rough=0.1, trans=0.2, emit=lin((40, 230, 90)), emit_k=1.4, coat=1.0)
+SPORE_SPOT = mat("spore_spot", lin((235, 235, 210)), rough=0.5)
+PELT = mat("pelt", lin((120, 128, 142)), rough=0.95, sss=0.1)
+PELT_DK = mat("pelt_dk", lin((70, 76, 90)), rough=0.95)
+PELT_HIDE = mat("pelt_hide", lin((92, 70, 60)), rough=0.8)
+THORN = mat("thorn", lin((48, 40, 38)), rough=0.3, coat=0.6)
+
+
+def make_tusk():
+    r = empty("ICON_boar_tusk")
+
+    def one(name, scale, loc, rot):
+        R = 1.0 * scale
+        path = lambda t: Vector((R * (1 - math.cos(t * 1.55)), 0, -0.9 * scale + R * math.sin(t * 1.55)))
+        bm = sweep(path, lambda t: scale * (0.3 * (1 - t) ** 0.7 + 0.01), segs=16, n=34, ratio=0.9,
+                   mat_of=lambda t: 0 if t < 0.16 else (1 if t < 0.5 else 2), ridge=0.025, ridge_f=26)
+        ob = mesh_obj(name, bm, [TUSK_ROT, TUSK_MID, TUSK_TIP], r, smooth=True)
+        ob.location = loc
+        ob.rotation_euler = rot
+        return ob
+
+    one("tusk_main", 1.0, (-0.45, 0, -0.05), (0, 0, 0))
+    one("tusk_small", 0.7, (0.5, 0.3, -0.2), (0, 0, math.radians(8)))
+    r.rotation_euler = (0, 0, math.radians(-6))
+    return r
+
+
+def make_spore():
+    r = empty("ICON_spore")
+    bm = bmesh.new()
+    bmesh.ops.create_uvsphere(bm, u_segments=24, v_segments=14, radius=1.0)
+    for v in list(bm.verts):
+        v.co.z = max(v.co.z, 0.0) * 0.6 if v.co.z > 0 else v.co.z * 0.05
+        v.co.x *= 0.72
+        v.co.y *= 0.72
+        v.co.z *= 0.8
+    mesh_obj("cap", bm, SPORE_CAP, r, smooth=True)
+    for i, (x, y, s) in enumerate(((-0.25, -0.2, 0.15), (0.22, -0.3, 0.12), (0.0, -0.45, 0.1), (0.4, 0.05, 0.1))):
+        bm = bmesh.new()
+        blob(bm, (x, y, 0.4 * (1 - (x * x + y * y) / 0.55) + 0.05), s, sq=(1, 1, 0.5), sub=2)
+        mesh_obj(f"spot{i}", bm, SPORE_SPOT, r, smooth=True)
+    for i, (x, y, z, s) in enumerate(((0.0, -0.1, 0.95, 0.26), (-0.5, -0.2, 0.8, 0.16), (0.52, -0.25, 0.9, 0.18),
+                                      (-0.18, -0.3, 1.4, 0.11), (0.32, -0.1, 1.35, 0.08), (-0.72, -0.3, 1.2, 0.07))):
+        bm = bmesh.new()
+        blob(bm, (x, y, z), s, sub=2)
+        mesh_obj(f"orb{i}", bm, SPORE_GLOW, r, smooth=True)
+    r.location.z = -0.7
+    return r
+
+
+def make_pelt():
+    r = empty("ICON_wolf_pelt")
+    rnd = random.Random(11)
+    bm = bmesh.new()
+    n = 22
+    outline = []
+    for k in range(n):
+        a = 2 * math.pi * k / n
+        rr = 1.0 + 0.16 * math.sin(3 * a + 0.5) + rnd.uniform(-0.07, 0.07)
+        outline.append((rr * math.cos(a) * 1.1, rr * math.sin(a) * 0.85))
+    hide_verts = [bm.verts.new((x, y, 0)) for x, y in outline]
+    bm.faces.new(hide_verts)
+    bmesh.ops.triangulate(bm, faces=bm.faces[:])
+    ob = mesh_obj("hide", bm, PELT_HIDE, r)
+    sol = ob.modifiers.new("sol", "SOLIDIFY")
+    sol.thickness = 0.1
+    # fur: many small tapered tufts over the top, longer at the edge, with a few dark thorn spikes
+    bm = bmesh.new()
+    for i in range(900):
+        a = rnd.uniform(0, 2 * math.pi)
+        rad = math.sqrt(rnd.uniform(0, 1)) * 0.98
+        x, y = rad * math.cos(a) * 1.05, rad * math.sin(a) * 0.82
+        h = 0.14 + 0.1 * rad + rnd.uniform(0, 0.06)
+        base = Vector((x, y, 0.06))
+        lean = Vector((rnd.uniform(-0.05, 0.05) + 0.03, rnd.uniform(-0.12, 0.0), 0))
+        c = bmesh.ops.create_cone(bm, cap_ends=False, segments=4, radius1=0.075, radius2=0.004, depth=h)
+        for v in c["verts"]:
+            t = (v.co.z / h) + 0.5
+            v.co = Vector((v.co.x, v.co.y, 0)) + base + lean * t * t + Vector((0, 0, t * h))
+    mesh_obj("fur", bm, PELT, r, smooth=True)
+    bm = bmesh.new()
+    for i, (x, y) in enumerate(((-0.55, -0.1), (-0.15, 0.2), (0.3, -0.15), (0.65, 0.12), (0.05, -0.4))):
+        c = bmesh.ops.create_cone(bm, cap_ends=True, segments=5, radius1=0.07, radius2=0.004, depth=0.36)
+        for v in c["verts"]:
+            v.co = Vector((v.co.x + x, v.co.y + y, v.co.z + 0.3 + 0.1 * (i % 2)))
+    mesh_obj("thorns", bm, THORN, r, smooth=True)
+    r.rotation_euler = (math.radians(72), 0, math.radians(-12))
+    return r
+
+
+ICONS = {"mat_boar_tusk": make_tusk, "mat_spore": make_spore, "mat_wolf_pelt": make_pelt,
+         "mat_hare_horn": make_horn, "mat_slime_gel": make_gel, "mat_sprout_leaf": make_sprout,
          "mat_bear_claw": make_claw, "mat_moss_core": make_core}
 if ONLY:
     ICONS = {k: v for k, v in ICONS.items() if k in ONLY}

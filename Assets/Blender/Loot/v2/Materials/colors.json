@@ -1,0 +1,236 @@
+{
+ "mat_boar_tusk__tusk_rot": {
+  "c": [
+   0.361,
+   0.322,
+   0.204
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_boar_tusk__tusk_mid": {
+  "c": [
+   0.769,
+   0.651,
+   0.408
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_boar_tusk__tusk_tip": {
+  "c": [
+   0.925,
+   0.871,
+   0.698
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_spore__spore_cap": {
+  "c": [
+   0.471,
+   0.314,
+   0.745
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_spore__spore_glow": {
+  "c": [
+   0.235,
+   0.902,
+   0.431
+  ],
+  "emit": 1.4,
+  "metal": 0.0
+ },
+ "mat_spore__spore_spot": {
+  "c": [
+   0.922,
+   0.922,
+   0.824
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_wolf_pelt__pelt": {
+  "c": [
+   0.471,
+   0.502,
+   0.557
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_wolf_pelt__pelt_hide": {
+  "c": [
+   0.361,
+   0.275,
+   0.235
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_wolf_pelt__thorn": {
+  "c": [
+   0.188,
+   0.157,
+   0.149
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_hare_horn__ivory_root": {
+  "c": [
+   0.667,
+   0.502,
+   0.361
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_hare_horn__ivory": {
+  "c": [
+   0.941,
+   0.886,
+   0.745
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_slime_gel__gel": {
+  "c": [
+   0.275,
+   0.667,
+   1.0
+  ],
+  "emit": 0.5,
+  "metal": 0.0
+ },
+ "mat_slime_gel__bubble": {
+  "c": [
+   0.745,
+   0.922,
+   1.0
+  ],
+  "emit": 1.2,
+  "metal": 0.0
+ },
+ "mat_slime_gel__gel_deep": {
+  "c": [
+   0.157,
+   0.431,
+   0.902
+  ],
+  "emit": 0.6,
+  "metal": 0.0
+ },
+ "mat_sprout_leaf__leaf_a": {
+  "c": [
+   0.431,
+   0.804,
+   0.275
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_sprout_leaf__leaf_b": {
+  "c": [
+   0.275,
+   0.647,
+   0.235
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_sprout_leaf__vein": {
+  "c": [
+   0.784,
+   0.941,
+   0.549
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_sprout_leaf__stem": {
+  "c": [
+   0.353,
+   0.667,
+   0.235
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_bear_claw__claw_base": {
+  "c": [
+   0.804,
+   0.667,
+   0.471
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_bear_claw__claw_mid": {
+  "c": [
+   0.412,
+   0.282,
+   0.196
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_bear_claw__claw_dark": {
+  "c": [
+   0.204,
+   0.141,
+   0.125
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_moss_core__core": {
+  "c": [
+   0.471,
+   1.0,
+   0.549
+  ],
+  "emit": 5.0,
+  "metal": 0.0
+ },
+ "mat_moss_core__moss": {
+  "c": [
+   0.373,
+   0.647,
+   0.216
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_moss_core__moss_dk": {
+  "c": [
+   0.216,
+   0.471,
+   0.176
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ },
+ "mat_moss_core__mote": {
+  "c": [
+   0.745,
+   1.0,
+   0.745
+  ],
+  "emit": 8.0,
+  "metal": 0.0
+ },
+ "mat_moss_core__stone": {
+  "c": [
+   0.337,
+   0.392,
+   0.408
+  ],
+  "emit": 0.0,
+  "metal": 0.0
+ }
+}

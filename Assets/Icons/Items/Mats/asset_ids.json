@@ -3,5 +3,9 @@
   "mat_slime_gel": 84254008384752,
   "mat_sprout_leaf": 79706121060805,
   "mat_bear_claw": 78811886686183,
-  "mat_moss_core": 112832682141062
+  "mat_moss_core": 112832682141062,
+  "mat_spore": 100405574920945,
+  "mat_boar_tusk": 104697245097543,
+  "mat_wolf_pelt": 86215071172577,
+  "_old_flat_ids_replaced": {"mat_spore": 98531654424882, "mat_boar_tusk": 104989261179433, "mat_wolf_pelt": 132136037150136}
 }

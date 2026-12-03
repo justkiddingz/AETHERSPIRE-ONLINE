@@ -1,0 +1,9 @@
+Spear|cloth|F1D_Spear_cloth|0.0432|0.0000|0.7900|669e5c|0
+Spear|clothDark|F1D_Spear_clothDark|-0.0913|-0.0057|0.8300|456641|0
+Spear|gold|F1D_Spear_gold|0.0000|0.0000|0.2650|e0dbc7|1
+Spear|jade|F1D_Spear_jade|0.0000|0.0000|1.4050|99ff80|0
+Spear|o_acc|F1D_Spear_o_acc|0.0000|0.0000|0.8340|99ff80|0
+Spear|o_main|F1D_Spear_o_main|0.0000|0.0000|0.8123|4c855c|0
+Spear|steel|F1D_Spear_steel|0.0000|0.0000|1.4610|7ea789|1
+Spear|wood|F1D_Spear_wood|0.0000|0.0000|0.2800|2d4132|0
+Spear|wrap|F1D_Spear_wrap|0.0000|0.0000|0.2150|304836|0

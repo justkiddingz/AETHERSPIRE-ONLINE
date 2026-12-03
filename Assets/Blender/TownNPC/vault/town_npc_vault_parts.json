@@ -1,0 +1,1020 @@
+{
+"VaultProps__Static__1": {
+"npc": "Vault",
+"part": "Static",
+"rgb": [
+0.5,
+0.32,
+0.19
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "VaultProps_VPwood"
+},
+"VaultProps__Static__2": {
+"npc": "Vault",
+"part": "Static",
+"rgb": [
+0.2,
+0.21,
+0.25
+],
+"metal": 0.85,
+"rough": 0.4,
+"glow": 0.0,
+"src": "VaultProps_VPiron"
+},
+"VaultProps__Static__3": {
+"npc": "Vault",
+"part": "Static",
+"rgb": [
+0.9,
+0.66,
+0.25
+],
+"metal": 0.8,
+"rough": 0.3,
+"glow": 0.0,
+"src": "VaultProps_VPbrass"
+},
+"VaultProps__Static__4": {
+"npc": "Vault",
+"part": "Static",
+"rgb": [
+0.78,
+0.8,
+0.88
+],
+"metal": 0.9,
+"rough": 0.25,
+"glow": 0.0,
+"src": "VaultProps_VPsilver"
+},
+"VaultProps__Static__5": {
+"npc": "Vault",
+"part": "Static",
+"rgb": [
+0.36,
+0.4,
+0.5
+],
+"metal": 0.8,
+"rough": 0.35,
+"glow": 0.0,
+"src": "VaultProps_VPsteel"
+},
+"VaultProps__Static__6": {
+"npc": "Vault",
+"part": "Static",
+"rgb": [
+0.2,
+0.23,
+0.3
+],
+"metal": 0.8,
+"rough": 0.4,
+"glow": 0.0,
+"src": "VaultProps_VPsteelDark"
+},
+"VaultProps__Static__7": {
+"npc": "Vault",
+"part": "Static",
+"rgb": [
+1.0,
+0.82,
+0.4
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 3.0,
+"src": "VaultProps_VPlamp"
+},
+"VaultProps__Static__8": {
+"npc": "Vault",
+"part": "Static",
+"rgb": [
+0.3,
+0.19,
+0.11
+],
+"metal": 0.0,
+"rough": 0.85,
+"glow": 0.0,
+"src": "VaultProps_VPwoodDark"
+},
+"VaultProps__Static__9": {
+"npc": "Vault",
+"part": "Static",
+"rgb": [
+0.1,
+0.13,
+0.34
+],
+"metal": 0.0,
+"rough": 0.65,
+"glow": 0.0,
+"src": "VaultProps_VPindigo"
+},
+"Vault__Head__1": {
+"npc": "Vault",
+"part": "Head",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_Head_Vaultskin"
+},
+"Vault__UpperTorso__1": {
+"npc": "Vault",
+"part": "UpperTorso",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_UpperTorso_Vaultskin"
+},
+"Vault__LowerTorso__1": {
+"npc": "Vault",
+"part": "LowerTorso",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_LowerTorso_Vaultskin"
+},
+"Vault__RightUpperArm__1": {
+"npc": "Vault",
+"part": "RightUpperArm",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_RightUpperArm_Vaultskin"
+},
+"Vault__RightLowerArm__1": {
+"npc": "Vault",
+"part": "RightLowerArm",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_RightLowerArm_Vaultskin"
+},
+"Vault__RightHand__1": {
+"npc": "Vault",
+"part": "RightHand",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_RightHand_Vaultskin"
+},
+"Vault__LeftUpperArm__1": {
+"npc": "Vault",
+"part": "LeftUpperArm",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_LeftUpperArm_Vaultskin"
+},
+"Vault__LeftLowerArm__1": {
+"npc": "Vault",
+"part": "LeftLowerArm",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_LeftLowerArm_Vaultskin"
+},
+"Vault__LeftHand__1": {
+"npc": "Vault",
+"part": "LeftHand",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_LeftHand_Vaultskin"
+},
+"Vault__RightUpperLeg__1": {
+"npc": "Vault",
+"part": "RightUpperLeg",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_RightUpperLeg_Vaultskin"
+},
+"Vault__RightLowerLeg__1": {
+"npc": "Vault",
+"part": "RightLowerLeg",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_RightLowerLeg_Vaultskin"
+},
+"Vault__RightFoot__1": {
+"npc": "Vault",
+"part": "RightFoot",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_RightFoot_Vaultskin"
+},
+"Vault__LeftUpperLeg__1": {
+"npc": "Vault",
+"part": "LeftUpperLeg",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_LeftUpperLeg_Vaultskin"
+},
+"Vault__LeftLowerLeg__1": {
+"npc": "Vault",
+"part": "LeftLowerLeg",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_LeftLowerLeg_Vaultskin"
+},
+"Vault__LeftFoot__1": {
+"npc": "Vault",
+"part": "LeftFoot",
+"rgb": [
+0.93,
+0.74,
+0.6
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_LeftFoot_Vaultskin"
+},
+"Vault__UpperTorso__2": {
+"npc": "Vault",
+"part": "UpperTorso",
+"rgb": [
+0.84,
+0.82,
+0.76
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_UpperTorso_Vaultsuit_ShirtLong_Shirt"
+},
+"Vault__UpperTorso__3": {
+"npc": "Vault",
+"part": "UpperTorso",
+"rgb": [
+0.62,
+0.6,
+0.55
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_UpperTorso_Vaultsuit_ShirtLong_ShirtDark"
+},
+"Vault__RightUpperArm__2": {
+"npc": "Vault",
+"part": "RightUpperArm",
+"rgb": [
+0.84,
+0.82,
+0.76
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_RightUpperArm_Vaultsuit_ShirtLong_Shirt"
+},
+"Vault__RightLowerArm__2": {
+"npc": "Vault",
+"part": "RightLowerArm",
+"rgb": [
+0.84,
+0.82,
+0.76
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_RightLowerArm_Vaultsuit_ShirtLong_Shirt"
+},
+"Vault__RightLowerArm__3": {
+"npc": "Vault",
+"part": "RightLowerArm",
+"rgb": [
+0.62,
+0.6,
+0.55
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_RightLowerArm_Vaultsuit_ShirtLong_ShirtDark"
+},
+"Vault__LeftUpperArm__2": {
+"npc": "Vault",
+"part": "LeftUpperArm",
+"rgb": [
+0.84,
+0.82,
+0.76
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_LeftUpperArm_Vaultsuit_ShirtLong_Shirt"
+},
+"Vault__LeftLowerArm__2": {
+"npc": "Vault",
+"part": "LeftLowerArm",
+"rgb": [
+0.84,
+0.82,
+0.76
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_LeftLowerArm_Vaultsuit_ShirtLong_Shirt"
+},
+"Vault__LeftLowerArm__3": {
+"npc": "Vault",
+"part": "LeftLowerArm",
+"rgb": [
+0.62,
+0.6,
+0.55
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_LeftLowerArm_Vaultsuit_ShirtLong_ShirtDark"
+},
+"Vault__LowerTorso__2": {
+"npc": "Vault",
+"part": "LowerTorso",
+"rgb": [
+0.1,
+0.11,
+0.17
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_LowerTorso_Vaultsuit_PantsLong_Pants"
+},
+"Vault__LowerTorso__3": {
+"npc": "Vault",
+"part": "LowerTorso",
+"rgb": [
+0.3059,
+0.2039,
+0.1412
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_LowerTorso_Vaultsuit_PantsLong_Belt"
+},
+"Vault__LowerTorso__4": {
+"npc": "Vault",
+"part": "LowerTorso",
+"rgb": [
+0.8314,
+0.6745,
+0.3137
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_LowerTorso_Vaultsuit_PantsLong_Buckle"
+},
+"Vault__RightUpperLeg__2": {
+"npc": "Vault",
+"part": "RightUpperLeg",
+"rgb": [
+0.1,
+0.11,
+0.17
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_RightUpperLeg_Vaultsuit_PantsLong_Pants"
+},
+"Vault__RightLowerLeg__2": {
+"npc": "Vault",
+"part": "RightLowerLeg",
+"rgb": [
+0.1,
+0.11,
+0.17
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_RightLowerLeg_Vaultsuit_PantsLong_Pants"
+},
+"Vault__RightLowerLeg__3": {
+"npc": "Vault",
+"part": "RightLowerLeg",
+"rgb": [
+0.06,
+0.07,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_RightLowerLeg_Vaultsuit_PantsLong_PantsDark"
+},
+"Vault__RightUpperLeg__3": {
+"npc": "Vault",
+"part": "RightUpperLeg",
+"rgb": [
+0.06,
+0.07,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_RightUpperLeg_Vaultsuit_PantsLong_PantsDark"
+},
+"Vault__LeftUpperLeg__2": {
+"npc": "Vault",
+"part": "LeftUpperLeg",
+"rgb": [
+0.1,
+0.11,
+0.17
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_LeftUpperLeg_Vaultsuit_PantsLong_Pants"
+},
+"Vault__LeftLowerLeg__2": {
+"npc": "Vault",
+"part": "LeftLowerLeg",
+"rgb": [
+0.1,
+0.11,
+0.17
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_LeftLowerLeg_Vaultsuit_PantsLong_Pants"
+},
+"Vault__LeftLowerLeg__3": {
+"npc": "Vault",
+"part": "LeftLowerLeg",
+"rgb": [
+0.06,
+0.07,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_LeftLowerLeg_Vaultsuit_PantsLong_PantsDark"
+},
+"Vault__LeftUpperLeg__3": {
+"npc": "Vault",
+"part": "LeftUpperLeg",
+"rgb": [
+0.06,
+0.07,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_LeftUpperLeg_Vaultsuit_PantsLong_PantsDark"
+},
+"Vault__RightFoot__2": {
+"npc": "Vault",
+"part": "RightFoot",
+"rgb": [
+0.2902,
+0.2118,
+0.1647
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_RightFoot_Vaultsuit_Shoes_RightBoot"
+},
+"Vault__RightFoot__3": {
+"npc": "Vault",
+"part": "RightFoot",
+"rgb": [
+0.1412,
+0.1176,
+0.1098
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_RightFoot_Vaultsuit_Shoes_RightSole"
+},
+"Vault__RightFoot__4": {
+"npc": "Vault",
+"part": "RightFoot",
+"rgb": [
+0.8078,
+0.7608,
+0.6667
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_RightFoot_Vaultsuit_Shoes_RightLaces"
+},
+"Vault__LeftFoot__2": {
+"npc": "Vault",
+"part": "LeftFoot",
+"rgb": [
+0.2902,
+0.2118,
+0.1647
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_LeftFoot_Vaultsuit_Shoes_LeftBoot"
+},
+"Vault__LeftFoot__3": {
+"npc": "Vault",
+"part": "LeftFoot",
+"rgb": [
+0.1412,
+0.1176,
+0.1098
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_LeftFoot_Vaultsuit_Shoes_LeftSole"
+},
+"Vault__LeftFoot__4": {
+"npc": "Vault",
+"part": "LeftFoot",
+"rgb": [
+0.8078,
+0.7608,
+0.6667
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Vault_LeftFoot_Vaultsuit_Shoes_LeftLaces"
+},
+"Vault__Head__2": {
+"npc": "Vault",
+"part": "Head",
+"rgb": [
+0.1882,
+0.1412,
+0.1725
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Vault_Head_face_(48, 36, 44)"
+},
+"Vault__Head__3": {
+"npc": "Vault",
+"part": "Head",
+"rgb": [
+0.502,
+0.3608,
+0.3059
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Vault_Head_face_(128, 92, 78)"
+},
+"Vault__Head__4": {
+"npc": "Vault",
+"part": "Head",
+"rgb": [
+0.9804,
+0.9804,
+0.9882
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Vault_Head_face_(250, 250, 252)"
+},
+"Vault__Head__5": {
+"npc": "Vault",
+"part": "Head",
+"rgb": [
+0.102,
+0.0863,
+0.1176
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Vault_Head_face_(26, 22, 30)"
+},
+"Vault__Head__6": {
+"npc": "Vault",
+"part": "Head",
+"rgb": [
+0.1569,
+0.1333,
+0.1569
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Vault_Head_face_(40, 34, 40)"
+},
+"Vault__Head__7": {
+"npc": "Vault",
+"part": "Head",
+"rgb": [
+0.4392,
+0.1804,
+0.2039
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Vault_Head_face_(112, 46, 52)"
+},
+"Vault__UpperTorso__4": {
+"npc": "Vault",
+"part": "UpperTorso",
+"rgb": [
+0.1,
+0.13,
+0.34
+],
+"metal": 0.0,
+"rough": 0.65,
+"glow": 0.0,
+"src": "Vault_UpperTorso_VKm"
+},
+"Vault__UpperTorso__5": {
+"npc": "Vault",
+"part": "UpperTorso",
+"rgb": [
+0.8,
+0.82,
+0.9
+],
+"metal": 0.85,
+"rough": 0.28,
+"glow": 0.0,
+"src": "Vault_UpperTorso_VKt"
+},
+"Vault__UpperTorso__6": {
+"npc": "Vault",
+"part": "UpperTorso",
+"rgb": [
+0.05,
+0.065,
+0.18
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Vault_UpperTorso_VKk"
+},
+"Vault__UpperTorso__7": {
+"npc": "Vault",
+"part": "UpperTorso",
+"rgb": [
+0.3,
+0.19,
+0.12
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Vault_UpperTorso_VKd"
+},
+"Vault__UpperTorso__8": {
+"npc": "Vault",
+"part": "UpperTorso",
+"rgb": [
+0.9,
+0.66,
+0.25
+],
+"metal": 0.8,
+"rough": 0.3,
+"glow": 0.0,
+"src": "Vault_UpperTorso_VKb"
+},
+"Vault__UpperTorso__9": {
+"npc": "Vault",
+"part": "UpperTorso",
+"rgb": [
+0.86,
+0.83,
+0.76
+],
+"metal": 0.0,
+"rough": 0.85,
+"glow": 0.0,
+"src": "Vault_UpperTorso_VKc"
+},
+"Vault__LowerTorso__5": {
+"npc": "Vault",
+"part": "LowerTorso",
+"rgb": [
+0.1,
+0.13,
+0.34
+],
+"metal": 0.0,
+"rough": 0.65,
+"glow": 0.0,
+"src": "Vault_LowerTorso_VKm"
+},
+"Vault__LowerTorso__6": {
+"npc": "Vault",
+"part": "LowerTorso",
+"rgb": [
+0.8,
+0.82,
+0.9
+],
+"metal": 0.85,
+"rough": 0.28,
+"glow": 0.0,
+"src": "Vault_LowerTorso_VKt"
+},
+"Vault__LowerTorso__7": {
+"npc": "Vault",
+"part": "LowerTorso",
+"rgb": [
+0.3,
+0.19,
+0.12
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Vault_LowerTorso_VKd"
+},
+"Vault__LowerTorso__8": {
+"npc": "Vault",
+"part": "LowerTorso",
+"rgb": [
+0.2,
+0.21,
+0.25
+],
+"metal": 0.8,
+"rough": 0.4,
+"glow": 0.0,
+"src": "Vault_LowerTorso_VKi"
+},
+"Vault__LeftLowerArm__4": {
+"npc": "Vault",
+"part": "LeftLowerArm",
+"rgb": [
+0.1,
+0.13,
+0.34
+],
+"metal": 0.0,
+"rough": 0.65,
+"glow": 0.0,
+"src": "Vault_LeftLowerArm_VKm"
+},
+"Vault__LeftHand__2": {
+"npc": "Vault",
+"part": "LeftHand",
+"rgb": [
+0.8,
+0.82,
+0.9
+],
+"metal": 0.85,
+"rough": 0.28,
+"glow": 0.0,
+"src": "Vault_LeftHand_VKt"
+},
+"Vault__LeftHand__3": {
+"npc": "Vault",
+"part": "LeftHand",
+"rgb": [
+0.3,
+0.19,
+0.12
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Vault_LeftHand_VKd"
+},
+"Vault__RightLowerArm__4": {
+"npc": "Vault",
+"part": "RightLowerArm",
+"rgb": [
+0.1,
+0.13,
+0.34
+],
+"metal": 0.0,
+"rough": 0.65,
+"glow": 0.0,
+"src": "Vault_RightLowerArm_VKm"
+},
+"Vault__RightHand__2": {
+"npc": "Vault",
+"part": "RightHand",
+"rgb": [
+0.8,
+0.82,
+0.9
+],
+"metal": 0.85,
+"rough": 0.28,
+"glow": 0.0,
+"src": "Vault_RightHand_VKt"
+},
+"Vault__RightHand__3": {
+"npc": "Vault",
+"part": "RightHand",
+"rgb": [
+0.3,
+0.19,
+0.12
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Vault_RightHand_VKd"
+},
+"Vault__LeftLowerLeg__4": {
+"npc": "Vault",
+"part": "LeftLowerLeg",
+"rgb": [
+0.3,
+0.19,
+0.12
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Vault_LeftLowerLeg_VKd"
+},
+"Vault__LeftLowerLeg__5": {
+"npc": "Vault",
+"part": "LeftLowerLeg",
+"rgb": [
+0.8,
+0.82,
+0.9
+],
+"metal": 0.85,
+"rough": 0.28,
+"glow": 0.0,
+"src": "Vault_LeftLowerLeg_VKt"
+},
+"Vault__RightLowerLeg__4": {
+"npc": "Vault",
+"part": "RightLowerLeg",
+"rgb": [
+0.3,
+0.19,
+0.12
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Vault_RightLowerLeg_VKd"
+},
+"Vault__RightLowerLeg__5": {
+"npc": "Vault",
+"part": "RightLowerLeg",
+"rgb": [
+0.8,
+0.82,
+0.9
+],
+"metal": 0.85,
+"rough": 0.28,
+"glow": 0.0,
+"src": "Vault_RightLowerLeg_VKt"
+},
+"Vault__Head__8": {
+"npc": "Vault",
+"part": "Head",
+"rgb": [
+0.9,
+0.66,
+0.25
+],
+"metal": 0.8,
+"rough": 0.3,
+"glow": 0.0,
+"src": "Vault_Head_VKb"
+},
+"Vault__Head__9": {
+"npc": "Vault",
+"part": "Head",
+"rgb": [
+0.85,
+0.92,
+1.0
+],
+"metal": 0.0,
+"rough": 0.05,
+"glow": 0.15,
+"src": "Vault_Head_VKg"
+},
+"Vault__Head__10": {
+"npc": "Vault",
+"part": "Head",
+"rgb": [
+0.7739,
+0.7816,
+0.8357
+],
+"metal": 0.0,
+"rough": 0.45,
+"glow": 0.0,
+"src": "Vault_Head_Vault_HairMat"
+},
+"Anchor__Vault": {
+"npc": "Vault",
+"part": "Anchor"
+}
+}

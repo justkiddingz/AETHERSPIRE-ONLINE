@@ -59,7 +59,22 @@ sets in Blender scene `GearT1` (`Assets/Blender/scripts/gear_t1.py`, 2026-12-02)
   **approved upload folder** (Studio → Assistant Settings → MCP Permissions). Import notes: 1 m = 1 stud, colours
   arrive grey, Blender (x, y, z) → Roblox (-x, z, y). Scale with 2.85 studs/m. Full notes in `asset-pipeline-split.md`.
 - Before publishing the game: turn off `Config.Debug.ShowHitboxes` and `Config.Debug.NoSkillCooldowns`, and restore
-  the Config player HP/MP values (test values are 9999).
+  the Config player HP/MP values (test values are 9999). Also delete the dev-only sky test platform `Workspace.DevArena`
+  and the `DevArenaClient` script (ARENA button next to DEV; round platform at Y=800 with immortal dummies, user 2026-12-03).
+  Also delete `DevCooldownClient` + `ServerScriptService.DevCooldownService` (COOLDOWN ON/OFF dev button, Studio only) and
+  `ServerStorage.SkillMenuClient_OLD` (backup of the old skill window).
+
+## Newest (2026-12-04) — see docs/claude-memory/progress.md "NEWEST (2026-12-04)"
+- **7 weapons = 7 classes, the SPEAR (Spearmaster) is one of them - never leave it out** (`project-seven-weapons-classes.md`). Floor weapons 7 floors x 7 types (`weapon_floors.py`, `build_spear`), 49 icons, 70 weapon-skin templates; spear on the DEX line (unconfirmed).
+- **Wardrobe WEAPONS tab**: one long icon-only row per floor (7 squares, bag-slot size 54/5 px), wrong weapon type = whole frame red, locked = chains + padlock, all skins dev toggle. Rules in progress.md + `feedback-weapon-skin-ui.md`.
+- Studio gotchas: `require` caches ModuleScripts (clone before re-requiring); `execute_luau` Edit mode only when Play is stopped; character-select PLAY click is flaky (click once, wait ~9 s).
+- Before publishing also remove `DevSkinsClient` + DevSkins in `SkinService.Init` + `Config.Skins.UnlockAllForTesting`.
+
+## Newest (2026-12-03 night) — see docs/claude-memory/progress.md "NEWEST (2026-12-03 night)"
+- **Nightfang dagger skills (11) = the skill-building standard** (method in `docs/claude-memory/feedback-skill-build-method.md`; copy the method, never the look).
+- **Auto-approach** on locked target + skill key (held WASD no longer fights it), **skill menu K v2** (drag fixed), moodier lighting (`WorldFXClient` MOOD_*).
+- Dev-only, delete before publishing: `DevArena`/`DevArenaClient`, `DevCooldownClient`/`DevCooldownService`, `SkillMenuClient_OLD`, DEV item panel (`DevGive`).
+- **Next: weapon redesign** (base on existing weapons, match the existing gear sets' tone, Floor 1 first, show the user).
 
 ## Newest (2026-12-03 evening) — see docs/claude-memory/progress.md "NEWEST (2026-12-03 evening)"
 - **Gear icons complete F1-F7** (126, 3D renders of the real skin pieces): `item_icons_3d.py` -> `tools/icons/item_icons_crop.py`;

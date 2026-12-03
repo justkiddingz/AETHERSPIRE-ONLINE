@@ -25,6 +25,7 @@ TOPICS = [
     ("items_base_excalidraw.py", "items_base.excalidraw", "8 · ค่าตั้งต้นอาวุธ + ชุด ต่อชั้น"),
     ("damage_formula_excalidraw.py", "damage_formula.excalidraw", "9 · สูตรคำนวณดาเมจ"),
     ("balance_check_excalidraw.py", "balance_check.excalidraw", "10 · เช็คความสมดุล"),
+    ("skills_excalidraw.py", "skills_plan.excalidraw", "11 · สกิลใหม่ (ร่าง)"),
 ]
 
 

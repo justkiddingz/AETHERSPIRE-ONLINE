@@ -52,24 +52,3 @@ Auto hunt / monetization
 - Mobile: ignore for now; get PC Roblox working first.
 
 Related: [[game-brief-summary]], [[design-phase-no-dev]], [[asset-pipeline-split]].
-
-Items / crafting / passive tree (user 2026-12-02, REPLACES the older item rules above where they differ)
-- Weapons planned (8): Greatsword, Bow, Crossbow, Spear, Sword & Shield, Staff, Daggers (twin short blades), Summoner (orbs floating round you are the weapon).
-- Item system = POE2-style: weapon base stats ONLY flat ATK, attack speed, crit chance, req Lv, req STR/DEX/INT. Armor base by stat: STR Defense / DEX Evasion / INT Aether Ward (proposal).
-- Affixes: up to 3 prefix (damage / elements / conversion) + 3 suffix (speed / crit / defence / attributes). Elements roll as PREFIXES on drops.
-- Rarity = number of affixes: Normal 0 / Magic 1-2 / Rare 3-6 (NO Unique, 2026-12-03 - see [[design-items-plan]]). (Old Common/Uncommon/Rare/Epic/Legendary + "affixes mostly flat" rule are replaced.)
-- Affix value range is set by ITEM LEVEL brackets (e.g. attack speed Lv 1-8: 3-5%, Lv 9-15: 5-7%), proposed 2 brackets per floor; rarity does NOT change the ranges.
-- Crafting exactly like POE2 mechanics (transmute/augment/regal/exalt/chaos/annul/divine, later corrupt/essence/omen) but with OUR OWN names (Aether theme, e.g. Spark Shard, Chaos Prism) - never POE names. Server-authoritative.
-- Passive tree like POE2: 1 point / 2 levels (+1 per floor boss first kill proposed), start in the centre, 3 corners STR/DEX/INT each with offence+defence+speed, 5 elements (Physical, Fire, Thunder, Wind, Frost - 'Storm' renamed Thunder 2026-12-02, status Shock) via an element ring round the start + element pockets in every corner, weapon Mastery clusters (equidistant), element-conversion nodes, Keystones outside. Balance must be PROVEN with a computed table (points-to-stat per weapon) before building. Sketch: docs/passive_tree_sketch.png (illustrative only, random layout).
-- STR/DEX/INT sources (user 2026-12-02): ring / gear affixes + level up + small ATTRIBUTE nodes on the tree's connecting paths where the player CHOOSES STR, DEX or INT when allocating (POE2 style).
-- Craft currency names: the draft names are OK for now, but crafting is NOT to be built yet - finish the passive tree design first.
-- Passive decisions (user 2026-12-02): 1 point / 2 levels + 1 per floor boss first kill = 57 points. Level up gives
-  attribute points the player allocates FREELY into STR/DEX/INT = 2 points per level (user OK'd my recommendation 2026-12-02).
-  STR/DEX/INT give NO bonuses (equip requirements only). Refund = one node at a time, paid in Gold (POE2 style).
-- Element damage (user 2026-12-02): the WEAPON is the main source of base damage - flat ATK + flat element damage rolled
-  as weapon prefixes ("+5-9 Fire damage"). % element (passive / other gear) only multiplies the element damage that
-  already exists (or comes from conversion nodes). Other gear = secondary (% or small flat). Skill VFX stay fixed per
-  skill; the damage NUMBERS show the elements (icons). Hit sound: normal = element = same sound, crit = heavier
-  (synthesized, RO-like feel, never copied). DECIDED: Floor 1 monsters have NO element (plain, armour rises a little with level,
-  armour cuts only physical); damage numbers = one number PER damage type with its icon; the TOTAL above a monster counts
-  from the first hit until it dies (built 2026-12-02: Config.Elements, Config.MonsterArmor, Enemies.splitHit, HUDClient).
