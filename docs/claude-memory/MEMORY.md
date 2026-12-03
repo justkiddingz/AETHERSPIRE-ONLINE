@@ -1,18 +1,18 @@
 - [Dev permission status](design-phase-no-dev.md) — Phase 1 prototype approved, build directly in Studio via MCP; Phase 2+ needs approval
-- [Progress log](progress.md) — READ FIRST: 2026-12-03 ranged VFX pass, holy SwordShield, speed stats (Attack 200% / Combat 50% / Cast 100%), menu idle; next = Staff/Spear/SwS/Grimoire skills, signature sounds
+- [Progress log](progress.md) — READ FIRST: 2026-12-03 evening: gear icons F1-F7 done (126), bracelet, cape toggle, wardrobe starter skin, WindowGroup/UI padding; next = Step 3 monster rebalance, NPC menus, weapon redesign
 - [Progress log on command](progress-log-on-command.md) — update progress.md only when user types "จดความคืบหน้า"
 - [Restart Play after edits](restart-play-after-edits.md) — always end a change by starting a fresh Studio Play session for the user
 - [Game brief summary](game-brief-summary.md) — condensed full design brief: world, floors, combat, gear, bosses, auto hunt, scope
 - [Design decisions](design-decisions.md) — all locked choices (world, Floor 0 village, boss 15min, loot, combat, Q dash, stats, monetization)
 - [Asset pipeline split](asset-pipeline-split.md) — Blender for models/weapons/VFX, Studio for maps; Blender 5.3 installed
-- [Monster standard = Thornback Bear](feedback-monster-models.md) — every new monster follows the bear: ref → Blender low-poly script, 3 colours, Idle/Attack/Death(+walk) poses in code
+- [Monster method](feedback-monster-models.md) — NEW (2026-12-02): faceted edge-loop low-poly via facet_lib.py (Thornwolf/Rotboar v3 approved); skills+cooldowns in Config Attacks
 - [Test: pick character + PLAY first](feedback-test-character-select.md) — Studio Play tests must go through the character menu; how to click/test with user_mouse_input
 - [Stats plan (parked)](stats-plan-pending.md) — 13-stat system saved in Sheet tab "Stats (แผน)", build later; magic weapons will come
 - [Skill system plan (5 slots)](skill-system-plan.md) — 3 dmg/1 buff/1 defensive slots, 11 skills per weapon; Sheet tab "Skills (แผน)"; greatsword set proposed
 - [Anim/VFX standard](feedback-anim-vfx-standard.md) — load skill `.claude/skills/anim-vfx-standard` for ANY attack/skill anim, VFX or SOUND; spear = quality bar, not template
 - [Nature prop style](nature-prop-style.md) — Lush Stylized (leaf cards, lush_kit.py) chosen; Layered Foliage kept for fantasy floors
 - [QUEUE: fountain statue](queue-fountain-statue.md) — DONE 2026-12-02 (faceted angel chosen)
-- [Always answer in Thai](feedback-thai-always.md) — every message incl. status lines & summaries; user complained when I drifted to English
+- [Always answer in Thai](feedback-thai-always.md) — every message, status line AND tool-call description in Thai; user complained 4 times
 - [Floor 1 monsters (imported)](floor1-monsters-import-spec.md) — full roster in game via baked-clip pipeline (export_monster.py); ranged = bow range + red circle
 - [UI clicks never hit the world](feedback-ui-click-through.md) — Shared.UiHit blocks clicks on windows; new panels need solid bg, overlays ClickThrough attr
 - [Preview: real character + palm grip](feedback-anim-preview-real-character-grip.md) — Blender previews use the real R15 character; handles sit mid-palm (HAND_BACK 0.05); items follow the chest
@@ -20,3 +20,17 @@
 - [Basic-attack VFX upgrade](project-basic-attack-vfx-colours.md) — bring Bow/SwordShield/Staff/Grimoire to Dagger level; colours decided, one weapon at a time
 - [Speed stats plan](project-speed-stats-plan.md) — Attack Speed cap 200% done; Combat Speed (phys skills, cap 50%) + Cast Speed (magic, cap 100% = instant) planned
 - [Class + skill structure](design-class-skill-structure.md) — melee/range class passive themes; per weapon 3 attack (AOE/single, DoT, stun) + 3 buff + 2 defense
+- [UI: gold-bordered buttons](feedback-ui-gold-buttons.md) — every button gets the gold window frame; equal slot sizes; gains/uses in right-side item feed (+/-)
+- [Gear design standard](feedback-gear-design.md) — equipment on the real character mannequin, anime MMO by stat; skill gear-design-standard; GearT1 = quality bar
+- [Normal gear = no glow](feedback-gear-no-glow.md) — floor/drop gear never glows; glow reserved for future paid skins
+- [UI character preview = idle](feedback-ui-character-preview.md) — previews use Shared.PreviewModel (looping idle, not frozen); buttons get UI_Click sound automatically
+- [Asset art direction](feedback-asset-art-direction.md) — every icon/illustration = Stylized 3D Blender render per docs/ASSET_ART_DIRECTION.md; never flat vector
+- [NPC standard](feedback-npc-standard.md) — NPCs use the player's RoundHead (never sharp cube), name hologram, click/E talk at sword range
+- [UI text standard + rejected frames](feedback-ui-text-and-frames.md) — text 14/16/18/22 via UiTextClient; Status list scrolls, STR/DEX/INT pinned; bronze frames + stat icons rejected
+- [Weapon mastery plan](design-weapon-mastery.md) — mastery 1-50 by kill count, skill unlock schedule, ★ 15/35/50, counting rules; boss counts at 5% dmg (not built)
+- [Party system plan](design-party-system.md) — 4 max, EXP 100/130/160/200% split, over-floor damage rule, loot modes, no leaving in boss area, AUTO must support (not built)
+- [One Excalidraw board](feedback-one-excalidraw-board.md) — ALL data on docs/aetherspire_board.excalidraw; LEFT zone = old Google Sheet data (tables.json), Sheets CANCELLED (never push); always match the game
+- [Items plan](design-items-plan.md) — gear rarity Normal/Magic/Rare by affix (no Unique), 7 weapons, 11 craft stones (Seed/Void/Chaos × any/Dawn/Dusk + Tear + Corrupt), EXP potion x1.5 15min, material per monster (not built)
+- [NEXT: item visuals before Step 3](project-next-item-visuals.md) — gear icons DONE 2026-12-03; weapon icons wait for redesign; next Step 3 Floor 1 monster rebalance
+- [UI: padding + centred controls](feedback-ui-padding-centered.md) — every menu: text never hugs borders; checkboxes centred as a group
+- [Wardrobe rule](feedback-wardrobe-rule.md) — Starter row = creation outfit AS A SKIN; skins off only via Take off all / re-click worn piece

@@ -36,8 +36,8 @@ def body_for(slot, c):
         return "Head"
     if slot == "Necklace":
         return "UpperTorso"
-    if slot == "Ring":
-        return "RightHand"
+    if slot == "Ring":   # the wrist bracelet (gear_t1.ring_worn) follows the forearm
+        return "RightLowerArm"
     if slot == "Boots":
         return side + ("Foot" if c.y < -2.43 else "LowerLeg")
     if slot == "Gloves" or (slot == "Armor" and abs(c.x) > 0.72 and c.y > -0.95):
@@ -57,7 +57,7 @@ def to_bl(v):  # roblox -> blender (-x, z, y)
 #   their real thickness (inflating a thin plate would sink it into the shell).
 LAYERS = "mcdktg"
 BASE, STEP, THIN, THIN_EXTRA = 0.03, 0.01, 0.15, 0.02
-SLOT_BONUS = {"Helmet": 0.0, "Armor": 0.0, "Gloves": 0.05, "Boots": 0.0, "Necklace": 0.03, "Ring": 0.012}
+SLOT_BONUS = {"Helmet": 0.0, "Armor": 0.0, "Cape": 0.0, "Gloves": 0.05, "Boots": 0.0, "Necklace": 0.03, "Ring": 0.012}
 # the inner suit the game shows under armor / boots = plain shirt + pants WITHOUT the decorations (collar, pocket,
 # placket, hem, cuffs, knee patches, belt, buckle): those poke up to the gear surface and flicker (SkinService.SUIT_KEEP)
 SUIT_KEEP = {"Body", "LeftSleeve", "RightSleeve", "LeftForearm", "RightForearm", "Hips", "LeftThigh", "RightThigh",
@@ -79,6 +79,8 @@ def newell(pts, faces):
 def clear_push(local_rbx, faces, key, slot, body, extra=0.0):
     """local_rbx: verts in the body part's local ROBLOX frame -> returns Blender-frame verts with clearance"""
     pts = [to_bl(p) for p in local_rbx]
+    if slot == "Ring":   # the worn bracelet (gear_t1.ring_worn) is built off the hand with its own gap: no inflation
+        return pts
     d = BASE + STEP * LAYERS.index(key) + SLOT_BONUS[slot] + extra
     lo = [min(p[k] for p in local_rbx) for k in range(3)]
     hi = [max(p[k] for p in local_rbx) for k in range(3)]
@@ -114,12 +116,30 @@ for code in ALL_CODES:
 EXTRA = {}   # (set, slot, body, key, j) -> extra clearance added by the auto-fix pass
 
 
+def cape_parts(parts):
+    """(user 2026-12-03) the BACK CAPE of an armor is exported as its own "Cape" pieces so players can hide it (it
+    covers the weapon on the back). Still part of the Armor item. Cape = a cloth ("c") panel hanging from the
+    shoulders (top y > 0.85, down past y -1.2, behind the body) + the hem tubes along its bottom edge.
+    NOT capes: back tabards, coat tails, scarf tails, wings, INT skirt hems."""
+    idx = set()
+    for i, (v, f, key) in enumerate(parts):
+        if key == "c" and len(v) >= 40 and min(p.z for p in v) > 0.45 and max(p.y for p in v) > 0.85                 and min(p.y for p in v) < -1.2:
+            idx.add(i)
+    if idx:
+        for i, (v, f, key) in enumerate(parts):
+            if key in ("t", "g") and min(p.z for p in v) > 0.85 and max(p.y for p in v) < -1.2:
+                idx.add(i)
+    return idx
+
+
 def build_groups():
     groups = {}
     for code in ALL_CODES:
-        for slot in SLOTS:
-            g = geo_any(code, slot)
-            for v, faces, key in g.parts:
+        for slot0 in SLOTS:
+            g = geo_any(code, slot0)
+            capes = cape_parts(g.parts) if slot0 == "Armor" else set()
+            for i, (v, faces, key) in enumerate(g.parts):
+                slot = "Cape" if i in capes else slot0
                 c = sum(v, Vector()) / len(v)
                 body = body_for(slot, c)
                 r = Vector(REST[body])
@@ -161,7 +181,7 @@ def build_check():
                 c = Vector(REST[p.body])
                 put(f"{code}_suit{it}{p.name}", [to_bl(Vector(x) + c) + off for x in p.v], p.f, suit_m)
         for (cd, slot, body, key), pieces in ALL_GROUPS.items():
-            if cd != code:
+            if cd != code or slot == "Ring":   # the bracelet is widened over gloves / sleeves in game (SkinService)
                 continue
             base = to_bl(Vector(REST[body])) + off
             m = NS["mat"](code + key, SETS[code]["cape" if key == "c" else key])
@@ -241,6 +261,28 @@ for f, row in enumerate(GF["ALL"], start=1):
     bpy.context.window.scene = prev
     tris = max(sum(len(p.vertices) - 2 for p in o.data.polygons) for o in scn.objects)
     stats[f] = (len(scn.objects), tris, round(os.path.getsize(path) / 1024))
+# wrist cover per set (user 2026-12-03, the Ring slot = wrist BRACELET): how far each set's Gloves / Armor reach out
+# round the arm at the bracelet's height (real vertices, not bounding boxes). SkinService widens the bracelet to it.
+# The MAIN shell counts (85th percentile of the points): thin fins / guards may poke through the bracelet.
+WRIST_Y, WRIST_H, WRIST_Q = NS["WRIST_Y"], 0.075, 0.85
+wrist_pts = {}
+for (code, slot, body, key), pieces in ALL_GROUPS.items():
+    if slot not in ("Gloves", "Armor") or body not in ("RightLowerArm", "RightHand"):
+        continue
+    ry = REST[body][1]
+    for pts, _f in pieces:
+        for p in pts:          # Blender frame, body-local: x = -x, y = z, z = y
+            if abs(p.z + ry - WRIST_Y) <= WRIST_H:
+                lst = wrist_pts.setdefault((code, slot), ([], []))
+                lst[0].append(abs(p.x))
+                lst[1].append(abs(p.y))
+for (code, slot), (xs, zs) in wrist_pts.items():
+    xs.sort()
+    zs.sort()
+    q = lambda a: round(a[min(len(a) - 1, int(len(a) * WRIST_Q))], 3)
+    meta["sets"][code].setdefault("wrist", {})[slot] = [q(xs), q(zs)]
+for code in ALL_CODES:
+    meta["sets"][code]["cape"] = any(k[0] == code and k[1] == "Cape" for k in ALL_GROUPS)
 with open(os.path.join(OUT, "skins_meta.json"), "w", encoding="utf-8") as fh:
     json.dump(meta, fh, indent=1)
 for ob in list(scn.objects):

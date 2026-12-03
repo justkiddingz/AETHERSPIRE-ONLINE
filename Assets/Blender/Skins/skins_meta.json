@@ -35,7 +35,8 @@
      122,
      76
     ]
-   }
+   },
+   "cape": false
   },
   "F1D": {
    "name": "Glade Runner",
@@ -72,7 +73,14 @@
      158,
      92
     ]
-   }
+   },
+   "wrist": {
+    "Gloves": [
+     0.46,
+     0.52
+    ]
+   },
+   "cape": false
   },
   "F1I": {
    "name": "Leafbound Apprentice",
@@ -109,7 +117,14 @@
      153,
      92
     ]
-   }
+   },
+   "wrist": {
+    "Gloves": [
+     0.443,
+     0.503
+    ]
+   },
+   "cape": false
   },
   "F2S": {
    "name": "Bogplate Warden",
@@ -146,7 +161,14 @@
      92,
      92
     ]
-   }
+   },
+   "wrist": {
+    "Gloves": [
+     0.467,
+     0.67
+    ]
+   },
+   "cape": false
   },
   "F2D": {
    "name": "Shadow Strider",
@@ -183,7 +205,14 @@
      76,
      82
     ]
-   }
+   },
+   "wrist": {
+    "Gloves": [
+     0.527,
+     0.587
+    ]
+   },
+   "cape": false
   },
   "F2I": {
    "name": "Mistweaver",
@@ -220,7 +249,18 @@
      107,
      112
     ]
-   }
+   },
+   "wrist": {
+    "Armor": [
+     0.472,
+     0.522
+    ],
+    "Gloves": [
+     0.477,
+     0.537
+    ]
+   },
+   "cape": false
   },
   "F3S": {
    "name": "Sunforged Sentinel",
@@ -257,7 +297,14 @@
      76,
      46
     ]
-   }
+   },
+   "wrist": {
+    "Gloves": [
+     0.467,
+     0.67
+    ]
+   },
+   "cape": true
   },
   "F3D": {
    "name": "Dune Stalker",
@@ -294,7 +341,14 @@
      92,
      56
     ]
-   }
+   },
+   "wrist": {
+    "Gloves": [
+     0.527,
+     0.587
+    ]
+   },
+   "cape": false
   },
   "F3I": {
    "name": "Mirage Seer",
@@ -331,7 +385,18 @@
      140,
      153
     ]
-   }
+   },
+   "wrist": {
+    "Armor": [
+     0.482,
+     0.522
+    ],
+    "Gloves": [
+     0.477,
+     0.537
+    ]
+   },
+   "cape": false
   },
   "F4S": {
    "name": "Frost Bastion",
@@ -368,7 +433,18 @@
      237,
      245
     ]
-   }
+   },
+   "wrist": {
+    "Armor": [
+     0.222,
+     0.406
+    ],
+    "Gloves": [
+     0.467,
+     0.67
+    ]
+   },
+   "cape": false
   },
   "F4D": {
    "name": "Rime Duelist",
@@ -405,7 +481,14 @@
      168,
      219
     ]
-   }
+   },
+   "wrist": {
+    "Gloves": [
+     0.527,
+     0.587
+    ]
+   },
+   "cape": false
   },
   "F4I": {
    "name": "Glacier Scholar",
@@ -442,7 +525,18 @@
      102,
      209
     ]
-   }
+   },
+   "wrist": {
+    "Armor": [
+     0.492,
+     0.562
+    ],
+    "Gloves": [
+     0.477,
+     0.537
+    ]
+   },
+   "cape": false
   },
   "F5S": {
    "name": "Obsidian Berserker",
@@ -479,7 +573,18 @@
      20,
      23
     ]
-   }
+   },
+   "wrist": {
+    "Armor": [
+     0.222,
+     0.406
+    ],
+    "Gloves": [
+     0.467,
+     0.67
+    ]
+   },
+   "cape": true
   },
   "F5D": {
    "name": "Ashrunner",
@@ -516,7 +621,14 @@
      26,
      26
     ]
-   }
+   },
+   "wrist": {
+    "Gloves": [
+     0.527,
+     0.587
+    ]
+   },
+   "cape": false
   },
   "F5I": {
    "name": "Ember Sage",
@@ -553,7 +665,18 @@
      20,
      26
     ]
-   }
+   },
+   "wrist": {
+    "Armor": [
+     0.492,
+     0.562
+    ],
+    "Gloves": [
+     0.477,
+     0.537
+    ]
+   },
+   "cape": false
   },
   "F6S": {
    "name": "Tempest Vanguard",
@@ -590,7 +713,18 @@
      51,
      107
     ]
-   }
+   },
+   "wrist": {
+    "Armor": [
+     0.222,
+     0.406
+    ],
+    "Gloves": [
+     0.467,
+     0.67
+    ]
+   },
+   "cape": true
   },
   "F6D": {
    "name": "Gale Ranger",
@@ -627,7 +761,14 @@
      158,
      219
     ]
-   }
+   },
+   "wrist": {
+    "Gloves": [
+     0.527,
+     0.587
+    ]
+   },
+   "cape": false
   },
   "F6I": {
    "name": "Starlight Oracle",
@@ -664,7 +805,18 @@
      61,
      168
     ]
-   }
+   },
+   "wrist": {
+    "Armor": [
+     0.492,
+     0.562
+    ],
+    "Gloves": [
+     0.477,
+     0.537
+    ]
+   },
+   "cape": false
   },
   "F7S": {
    "name": "Aether Paladin",
@@ -701,7 +853,14 @@
      245,
      252
     ]
-   }
+   },
+   "wrist": {
+    "Gloves": [
+     0.467,
+     0.67
+    ]
+   },
+   "cape": true
   },
   "F7D": {
    "name": "Spirewalker",
@@ -738,7 +897,14 @@
      235,
      255
     ]
-   }
+   },
+   "wrist": {
+    "Gloves": [
+     0.527,
+     0.587
+    ]
+   },
+   "cape": false
   },
   "F7I": {
    "name": "Sovereign Archon",
@@ -775,7 +941,18 @@
      107,
      230
     ]
-   }
+   },
+   "wrist": {
+    "Armor": [
+     0.522,
+     0.522
+    ],
+    "Gloves": [
+     0.477,
+     0.537
+    ]
+   },
+   "cape": true
   }
  },
  "keepHair": [

@@ -1,0 +1,2142 @@
+{
+"SmithProps__Static__1": {
+"npc": "Smith",
+"part": "Static",
+"rgb": [
+0.52,
+0.34,
+0.2
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "SmithProps_SPwood"
+},
+"SmithProps__Static__2": {
+"npc": "Smith",
+"part": "Static",
+"rgb": [
+0.33,
+0.21,
+0.12
+],
+"metal": 0.0,
+"rough": 0.85,
+"glow": 0.0,
+"src": "SmithProps_SPwoodDark"
+},
+"SmithProps__Static__3": {
+"npc": "Smith",
+"part": "Static",
+"rgb": [
+0.22,
+0.23,
+0.26
+],
+"metal": 0.85,
+"rough": 0.4,
+"glow": 0.0,
+"src": "SmithProps_SPiron"
+},
+"SmithProps__Static__4": {
+"npc": "Smith",
+"part": "Static",
+"rgb": [
+0.7,
+0.72,
+0.78
+],
+"metal": 0.9,
+"rough": 0.25,
+"glow": 0.0,
+"src": "SmithProps_SPsteel"
+},
+"SmithProps__Static__5": {
+"npc": "Smith",
+"part": "Static",
+"rgb": [
+0.86,
+0.6,
+0.25
+],
+"metal": 0.8,
+"rough": 0.3,
+"glow": 0.0,
+"src": "SmithProps_SPbrass"
+},
+"SmithProps__Static__6": {
+"npc": "Smith",
+"part": "Static",
+"rgb": [
+0.56,
+0.54,
+0.6
+],
+"metal": 0.0,
+"rough": 0.9,
+"glow": 0.0,
+"src": "SmithProps_SPstone"
+},
+"SmithProps__Static__7": {
+"npc": "Smith",
+"part": "Static",
+"rgb": [
+0.38,
+0.36,
+0.42
+],
+"metal": 0.0,
+"rough": 0.9,
+"glow": 0.0,
+"src": "SmithProps_SPstoneDark"
+},
+"SmithProps__Static__8": {
+"npc": "Smith",
+"part": "Static",
+"rgb": [
+0.08,
+0.07,
+0.07
+],
+"metal": 0.0,
+"rough": 0.9,
+"glow": 0.0,
+"src": "SmithProps_SPcoal"
+},
+"SmithProps__Static__9": {
+"npc": "Smith",
+"part": "Static",
+"rgb": [
+1.0,
+0.42,
+0.1
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 3.0,
+"src": "SmithProps_SPember"
+},
+"SmithProps__Static__10": {
+"npc": "Smith",
+"part": "Static",
+"rgb": [
+0.36,
+0.2,
+0.12
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "SmithProps_SPleather"
+},
+"SmithProps__Static__11": {
+"npc": "Smith",
+"part": "Static",
+"rgb": [
+0.2,
+0.45,
+0.6
+],
+"metal": 0.0,
+"rough": 0.1,
+"glow": 0.0,
+"src": "SmithProps_SPwater"
+},
+"MerchantProps__Static__1": {
+"npc": "Merchant",
+"part": "Static",
+"rgb": [
+0.6,
+0.41,
+0.25
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "MerchantProps_MPwood"
+},
+"MerchantProps__Static__2": {
+"npc": "Merchant",
+"part": "Static",
+"rgb": [
+0.38,
+0.25,
+0.15
+],
+"metal": 0.0,
+"rough": 0.85,
+"glow": 0.0,
+"src": "MerchantProps_MPwoodDark"
+},
+"MerchantProps__Static__3": {
+"npc": "Merchant",
+"part": "Static",
+"rgb": [
+0.08,
+0.42,
+0.44
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "MerchantProps_MPcloth"
+},
+"MerchantProps__Static__4": {
+"npc": "Merchant",
+"part": "Static",
+"rgb": [
+0.92,
+0.73,
+0.32
+],
+"metal": 0.8,
+"rough": 0.3,
+"glow": 0.0,
+"src": "MerchantProps_MPgold"
+},
+"MerchantProps__Static__5": {
+"npc": "Merchant",
+"part": "Static",
+"rgb": [
+0.85,
+0.12,
+0.18
+],
+"metal": 0.0,
+"rough": 0.15,
+"glow": 0.0,
+"src": "MerchantProps_MPred"
+},
+"MerchantProps__Static__6": {
+"npc": "Merchant",
+"part": "Static",
+"rgb": [
+0.62,
+0.45,
+0.3
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "MerchantProps_MPcork"
+},
+"MerchantProps__Static__7": {
+"npc": "Merchant",
+"part": "Static",
+"rgb": [
+0.18,
+0.42,
+0.95
+],
+"metal": 0.0,
+"rough": 0.15,
+"glow": 0.0,
+"src": "MerchantProps_MPblue"
+},
+"MerchantProps__Static__8": {
+"npc": "Merchant",
+"part": "Static",
+"rgb": [
+0.3,
+0.8,
+0.35
+],
+"metal": 0.0,
+"rough": 0.15,
+"glow": 0.0,
+"src": "MerchantProps_MPgreen"
+},
+"MerchantProps__Static__9": {
+"npc": "Merchant",
+"part": "Static",
+"rgb": [
+0.95,
+0.92,
+0.84
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "MerchantProps_MPpaper"
+},
+"MerchantProps__Static__10": {
+"npc": "Merchant",
+"part": "Static",
+"rgb": [
+0.82,
+0.72,
+0.52
+],
+"metal": 0.0,
+"rough": 0.95,
+"glow": 0.0,
+"src": "MerchantProps_MPsack"
+},
+"MerchantProps__Static__11": {
+"npc": "Merchant",
+"part": "Static",
+"rgb": [
+0.3,
+0.3,
+0.33
+],
+"metal": 0.8,
+"rough": 0.4,
+"glow": 0.0,
+"src": "MerchantProps_MPiron"
+},
+"Smith__Head__1": {
+"npc": "Smith",
+"part": "Head",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_Head_Smithskin"
+},
+"Smith__UpperTorso__1": {
+"npc": "Smith",
+"part": "UpperTorso",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_UpperTorso_Smithskin"
+},
+"Smith__LowerTorso__1": {
+"npc": "Smith",
+"part": "LowerTorso",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_LowerTorso_Smithskin"
+},
+"Smith__RightUpperArm__1": {
+"npc": "Smith",
+"part": "RightUpperArm",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_RightUpperArm_Smithskin"
+},
+"Smith__RightLowerArm__1": {
+"npc": "Smith",
+"part": "RightLowerArm",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_RightLowerArm_Smithskin"
+},
+"Smith__RightHand__1": {
+"npc": "Smith",
+"part": "RightHand",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_RightHand_Smithskin"
+},
+"Smith__LeftUpperArm__1": {
+"npc": "Smith",
+"part": "LeftUpperArm",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_LeftUpperArm_Smithskin"
+},
+"Smith__LeftLowerArm__1": {
+"npc": "Smith",
+"part": "LeftLowerArm",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_LeftLowerArm_Smithskin"
+},
+"Smith__LeftHand__1": {
+"npc": "Smith",
+"part": "LeftHand",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_LeftHand_Smithskin"
+},
+"Smith__RightUpperLeg__1": {
+"npc": "Smith",
+"part": "RightUpperLeg",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_RightUpperLeg_Smithskin"
+},
+"Smith__RightLowerLeg__1": {
+"npc": "Smith",
+"part": "RightLowerLeg",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_RightLowerLeg_Smithskin"
+},
+"Smith__RightFoot__1": {
+"npc": "Smith",
+"part": "RightFoot",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_RightFoot_Smithskin"
+},
+"Smith__LeftUpperLeg__1": {
+"npc": "Smith",
+"part": "LeftUpperLeg",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_LeftUpperLeg_Smithskin"
+},
+"Smith__LeftLowerLeg__1": {
+"npc": "Smith",
+"part": "LeftLowerLeg",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_LeftLowerLeg_Smithskin"
+},
+"Smith__LeftFoot__1": {
+"npc": "Smith",
+"part": "LeftFoot",
+"rgb": [
+0.8,
+0.58,
+0.43
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Smith_LeftFoot_Smithskin"
+},
+"Smith__UpperTorso__2": {
+"npc": "Smith",
+"part": "UpperTorso",
+"rgb": [
+0.2,
+0.2,
+0.23
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_UpperTorso_Smithsuit_ShirtShort_Shirt"
+},
+"Smith__UpperTorso__3": {
+"npc": "Smith",
+"part": "UpperTorso",
+"rgb": [
+0.11,
+0.11,
+0.13
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_UpperTorso_Smithsuit_ShirtShort_ShirtDark"
+},
+"Smith__RightUpperArm__2": {
+"npc": "Smith",
+"part": "RightUpperArm",
+"rgb": [
+0.2,
+0.2,
+0.23
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_RightUpperArm_Smithsuit_ShirtShort_Shirt"
+},
+"Smith__RightUpperArm__3": {
+"npc": "Smith",
+"part": "RightUpperArm",
+"rgb": [
+0.11,
+0.11,
+0.13
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_RightUpperArm_Smithsuit_ShirtShort_ShirtDark"
+},
+"Smith__LeftUpperArm__2": {
+"npc": "Smith",
+"part": "LeftUpperArm",
+"rgb": [
+0.2,
+0.2,
+0.23
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LeftUpperArm_Smithsuit_ShirtShort_Shirt"
+},
+"Smith__LeftUpperArm__3": {
+"npc": "Smith",
+"part": "LeftUpperArm",
+"rgb": [
+0.11,
+0.11,
+0.13
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LeftUpperArm_Smithsuit_ShirtShort_ShirtDark"
+},
+"Smith__LowerTorso__2": {
+"npc": "Smith",
+"part": "LowerTorso",
+"rgb": [
+0.24,
+0.2,
+0.17
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LowerTorso_Smithsuit_PantsLong_Pants"
+},
+"Smith__LowerTorso__3": {
+"npc": "Smith",
+"part": "LowerTorso",
+"rgb": [
+0.3059,
+0.2039,
+0.1412
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LowerTorso_Smithsuit_PantsLong_Belt"
+},
+"Smith__LowerTorso__4": {
+"npc": "Smith",
+"part": "LowerTorso",
+"rgb": [
+0.8314,
+0.6745,
+0.3137
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LowerTorso_Smithsuit_PantsLong_Buckle"
+},
+"Smith__RightUpperLeg__2": {
+"npc": "Smith",
+"part": "RightUpperLeg",
+"rgb": [
+0.24,
+0.2,
+0.17
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_RightUpperLeg_Smithsuit_PantsLong_Pants"
+},
+"Smith__RightLowerLeg__2": {
+"npc": "Smith",
+"part": "RightLowerLeg",
+"rgb": [
+0.24,
+0.2,
+0.17
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_RightLowerLeg_Smithsuit_PantsLong_Pants"
+},
+"Smith__RightLowerLeg__3": {
+"npc": "Smith",
+"part": "RightLowerLeg",
+"rgb": [
+0.13,
+0.11,
+0.09
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_RightLowerLeg_Smithsuit_PantsLong_PantsDark"
+},
+"Smith__RightUpperLeg__3": {
+"npc": "Smith",
+"part": "RightUpperLeg",
+"rgb": [
+0.13,
+0.11,
+0.09
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_RightUpperLeg_Smithsuit_PantsLong_PantsDark"
+},
+"Smith__LeftUpperLeg__2": {
+"npc": "Smith",
+"part": "LeftUpperLeg",
+"rgb": [
+0.24,
+0.2,
+0.17
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LeftUpperLeg_Smithsuit_PantsLong_Pants"
+},
+"Smith__LeftLowerLeg__2": {
+"npc": "Smith",
+"part": "LeftLowerLeg",
+"rgb": [
+0.24,
+0.2,
+0.17
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LeftLowerLeg_Smithsuit_PantsLong_Pants"
+},
+"Smith__LeftLowerLeg__3": {
+"npc": "Smith",
+"part": "LeftLowerLeg",
+"rgb": [
+0.13,
+0.11,
+0.09
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LeftLowerLeg_Smithsuit_PantsLong_PantsDark"
+},
+"Smith__LeftUpperLeg__3": {
+"npc": "Smith",
+"part": "LeftUpperLeg",
+"rgb": [
+0.13,
+0.11,
+0.09
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LeftUpperLeg_Smithsuit_PantsLong_PantsDark"
+},
+"Smith__RightFoot__2": {
+"npc": "Smith",
+"part": "RightFoot",
+"rgb": [
+0.2902,
+0.2118,
+0.1647
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_RightFoot_Smithsuit_Shoes_RightBoot"
+},
+"Smith__RightFoot__3": {
+"npc": "Smith",
+"part": "RightFoot",
+"rgb": [
+0.1412,
+0.1176,
+0.1098
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_RightFoot_Smithsuit_Shoes_RightSole"
+},
+"Smith__RightFoot__4": {
+"npc": "Smith",
+"part": "RightFoot",
+"rgb": [
+0.8078,
+0.7608,
+0.6667
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_RightFoot_Smithsuit_Shoes_RightLaces"
+},
+"Smith__LeftFoot__2": {
+"npc": "Smith",
+"part": "LeftFoot",
+"rgb": [
+0.2902,
+0.2118,
+0.1647
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LeftFoot_Smithsuit_Shoes_LeftBoot"
+},
+"Smith__LeftFoot__3": {
+"npc": "Smith",
+"part": "LeftFoot",
+"rgb": [
+0.1412,
+0.1176,
+0.1098
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LeftFoot_Smithsuit_Shoes_LeftSole"
+},
+"Smith__LeftFoot__4": {
+"npc": "Smith",
+"part": "LeftFoot",
+"rgb": [
+0.8078,
+0.7608,
+0.6667
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LeftFoot_Smithsuit_Shoes_LeftLaces"
+},
+"Smith__Head__2": {
+"npc": "Smith",
+"part": "Head",
+"rgb": [
+0.1882,
+0.1412,
+0.1725
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Smith_Head_face_(48, 36, 44)"
+},
+"Smith__Head__3": {
+"npc": "Smith",
+"part": "Head",
+"rgb": [
+0.502,
+0.3608,
+0.3059
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Smith_Head_face_(128, 92, 78)"
+},
+"Smith__Head__4": {
+"npc": "Smith",
+"part": "Head",
+"rgb": [
+0.9804,
+0.9804,
+0.9882
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Smith_Head_face_(250, 250, 252)"
+},
+"Smith__Head__5": {
+"npc": "Smith",
+"part": "Head",
+"rgb": [
+0.102,
+0.0863,
+0.1176
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Smith_Head_face_(26, 22, 30)"
+},
+"Smith__Head__6": {
+"npc": "Smith",
+"part": "Head",
+"rgb": [
+0.1569,
+0.1333,
+0.1569
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Smith_Head_face_(40, 34, 40)"
+},
+"Smith__Head__7": {
+"npc": "Smith",
+"part": "Head",
+"rgb": [
+0.4392,
+0.1804,
+0.2039
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Smith_Head_face_(112, 46, 52)"
+},
+"Smith__LowerTorso__5": {
+"npc": "Smith",
+"part": "LowerTorso",
+"rgb": [
+0.3,
+0.18,
+0.11
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Smith_LowerTorso_SMm"
+},
+"Smith__LowerTorso__6": {
+"npc": "Smith",
+"part": "LowerTorso",
+"rgb": [
+0.86,
+0.47,
+0.2
+],
+"metal": 0.7,
+"rough": 0.35,
+"glow": 0.0,
+"src": "Smith_LowerTorso_SMt"
+},
+"Smith__LowerTorso__7": {
+"npc": "Smith",
+"part": "LowerTorso",
+"rgb": [
+0.14,
+0.09,
+0.06
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LowerTorso_SMd"
+},
+"Smith__UpperTorso__4": {
+"npc": "Smith",
+"part": "UpperTorso",
+"rgb": [
+0.3,
+0.18,
+0.11
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Smith_UpperTorso_SMm"
+},
+"Smith__UpperTorso__5": {
+"npc": "Smith",
+"part": "UpperTorso",
+"rgb": [
+0.86,
+0.47,
+0.2
+],
+"metal": 0.7,
+"rough": 0.35,
+"glow": 0.0,
+"src": "Smith_UpperTorso_SMt"
+},
+"Smith__LowerTorso__8": {
+"npc": "Smith",
+"part": "LowerTorso",
+"rgb": [
+0.45,
+0.46,
+0.5
+],
+"metal": 0.8,
+"rough": 0.35,
+"glow": 0.0,
+"src": "Smith_LowerTorso_SMk"
+},
+"Smith__LeftLowerArm__2": {
+"npc": "Smith",
+"part": "LeftLowerArm",
+"rgb": [
+0.14,
+0.09,
+0.06
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LeftLowerArm_SMd"
+},
+"Smith__LeftLowerArm__3": {
+"npc": "Smith",
+"part": "LeftLowerArm",
+"rgb": [
+0.45,
+0.46,
+0.5
+],
+"metal": 0.8,
+"rough": 0.35,
+"glow": 0.0,
+"src": "Smith_LeftLowerArm_SMk"
+},
+"Smith__LeftLowerArm__4": {
+"npc": "Smith",
+"part": "LeftLowerArm",
+"rgb": [
+0.86,
+0.47,
+0.2
+],
+"metal": 0.7,
+"rough": 0.35,
+"glow": 0.0,
+"src": "Smith_LeftLowerArm_SMt"
+},
+"Smith__RightLowerArm__2": {
+"npc": "Smith",
+"part": "RightLowerArm",
+"rgb": [
+0.9,
+0.86,
+0.76
+],
+"metal": 0.0,
+"rough": 0.85,
+"glow": 0.0,
+"src": "Smith_RightLowerArm_SMc"
+},
+"Smith__LeftHand__2": {
+"npc": "Smith",
+"part": "LeftHand",
+"rgb": [
+0.14,
+0.09,
+0.06
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LeftHand_SMd"
+},
+"Smith__LeftHand__3": {
+"npc": "Smith",
+"part": "LeftHand",
+"rgb": [
+0.3,
+0.18,
+0.11
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Smith_LeftHand_SMm"
+},
+"Smith__RightHand__2": {
+"npc": "Smith",
+"part": "RightHand",
+"rgb": [
+0.14,
+0.09,
+0.06
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_RightHand_SMd"
+},
+"Smith__RightHand__3": {
+"npc": "Smith",
+"part": "RightHand",
+"rgb": [
+0.3,
+0.18,
+0.11
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Smith_RightHand_SMm"
+},
+"Smith__LeftLowerLeg__4": {
+"npc": "Smith",
+"part": "LeftLowerLeg",
+"rgb": [
+0.14,
+0.09,
+0.06
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_LeftLowerLeg_SMd"
+},
+"Smith__LeftLowerLeg__5": {
+"npc": "Smith",
+"part": "LeftLowerLeg",
+"rgb": [
+0.86,
+0.47,
+0.2
+],
+"metal": 0.7,
+"rough": 0.35,
+"glow": 0.0,
+"src": "Smith_LeftLowerLeg_SMt"
+},
+"Smith__LeftFoot__5": {
+"npc": "Smith",
+"part": "LeftFoot",
+"rgb": [
+0.45,
+0.46,
+0.5
+],
+"metal": 0.8,
+"rough": 0.35,
+"glow": 0.0,
+"src": "Smith_LeftFoot_SMk"
+},
+"Smith__RightLowerLeg__4": {
+"npc": "Smith",
+"part": "RightLowerLeg",
+"rgb": [
+0.14,
+0.09,
+0.06
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_RightLowerLeg_SMd"
+},
+"Smith__RightLowerLeg__5": {
+"npc": "Smith",
+"part": "RightLowerLeg",
+"rgb": [
+0.86,
+0.47,
+0.2
+],
+"metal": 0.7,
+"rough": 0.35,
+"glow": 0.0,
+"src": "Smith_RightLowerLeg_SMt"
+},
+"Smith__RightFoot__5": {
+"npc": "Smith",
+"part": "RightFoot",
+"rgb": [
+0.45,
+0.46,
+0.5
+],
+"metal": 0.8,
+"rough": 0.35,
+"glow": 0.0,
+"src": "Smith_RightFoot_SMk"
+},
+"Smith__UpperTorso__6": {
+"npc": "Smith",
+"part": "UpperTorso",
+"rgb": [
+0.9,
+0.86,
+0.76
+],
+"metal": 0.0,
+"rough": 0.85,
+"glow": 0.0,
+"src": "Smith_UpperTorso_SMc"
+},
+"Smith__Head__8": {
+"npc": "Smith",
+"part": "Head",
+"rgb": [
+0.14,
+0.09,
+0.06
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Smith_Head_SMd"
+},
+"Smith__Head__9": {
+"npc": "Smith",
+"part": "Head",
+"rgb": [
+0.86,
+0.47,
+0.2
+],
+"metal": 0.7,
+"rough": 0.35,
+"glow": 0.0,
+"src": "Smith_Head_SMt"
+},
+"Smith__Head__10": {
+"npc": "Smith",
+"part": "Head",
+"rgb": [
+0.95,
+0.62,
+0.18
+],
+"metal": 0.2,
+"rough": 0.15,
+"glow": 0.0,
+"src": "Smith_Head_SMg"
+},
+"Smith__RightHand__4": {
+"npc": "Smith",
+"part": "RightHand",
+"rgb": [
+0.45,
+0.46,
+0.5
+],
+"metal": 0.8,
+"rough": 0.35,
+"glow": 0.0,
+"src": "Smith_RightHand_SMk"
+},
+"Smith__RightHand__5": {
+"npc": "Smith",
+"part": "RightHand",
+"rgb": [
+0.86,
+0.47,
+0.2
+],
+"metal": 0.7,
+"rough": 0.35,
+"glow": 0.0,
+"src": "Smith_RightHand_SMt"
+},
+"Smith__Head__11": {
+"npc": "Smith",
+"part": "Head",
+"rgb": [
+0.4737,
+0.1906,
+0.1203
+],
+"metal": 0.0,
+"rough": 0.45,
+"glow": 0.0,
+"src": "Smith_Head_Smith_HairMat"
+},
+"Merchant__Head__1": {
+"npc": "Merchant",
+"part": "Head",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_Head_Merchantskin"
+},
+"Merchant__UpperTorso__1": {
+"npc": "Merchant",
+"part": "UpperTorso",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_UpperTorso_Merchantskin"
+},
+"Merchant__LowerTorso__1": {
+"npc": "Merchant",
+"part": "LowerTorso",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_LowerTorso_Merchantskin"
+},
+"Merchant__RightUpperArm__1": {
+"npc": "Merchant",
+"part": "RightUpperArm",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_RightUpperArm_Merchantskin"
+},
+"Merchant__RightLowerArm__1": {
+"npc": "Merchant",
+"part": "RightLowerArm",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_RightLowerArm_Merchantskin"
+},
+"Merchant__RightHand__1": {
+"npc": "Merchant",
+"part": "RightHand",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_RightHand_Merchantskin"
+},
+"Merchant__LeftUpperArm__1": {
+"npc": "Merchant",
+"part": "LeftUpperArm",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_LeftUpperArm_Merchantskin"
+},
+"Merchant__LeftLowerArm__1": {
+"npc": "Merchant",
+"part": "LeftLowerArm",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_LeftLowerArm_Merchantskin"
+},
+"Merchant__LeftHand__1": {
+"npc": "Merchant",
+"part": "LeftHand",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_LeftHand_Merchantskin"
+},
+"Merchant__RightUpperLeg__1": {
+"npc": "Merchant",
+"part": "RightUpperLeg",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_RightUpperLeg_Merchantskin"
+},
+"Merchant__RightLowerLeg__1": {
+"npc": "Merchant",
+"part": "RightLowerLeg",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_RightLowerLeg_Merchantskin"
+},
+"Merchant__RightFoot__1": {
+"npc": "Merchant",
+"part": "RightFoot",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_RightFoot_Merchantskin"
+},
+"Merchant__LeftUpperLeg__1": {
+"npc": "Merchant",
+"part": "LeftUpperLeg",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_LeftUpperLeg_Merchantskin"
+},
+"Merchant__LeftLowerLeg__1": {
+"npc": "Merchant",
+"part": "LeftLowerLeg",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_LeftLowerLeg_Merchantskin"
+},
+"Merchant__LeftFoot__1": {
+"npc": "Merchant",
+"part": "LeftFoot",
+"rgb": [
+0.96,
+0.82,
+0.7
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "Merchant_LeftFoot_Merchantskin"
+},
+"Merchant__UpperTorso__2": {
+"npc": "Merchant",
+"part": "UpperTorso",
+"rgb": [
+0.93,
+0.89,
+0.8
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_UpperTorso_Merchantsuit_ShirtLong_Shirt"
+},
+"Merchant__UpperTorso__3": {
+"npc": "Merchant",
+"part": "UpperTorso",
+"rgb": [
+0.72,
+0.64,
+0.52
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_UpperTorso_Merchantsuit_ShirtLong_ShirtDark"
+},
+"Merchant__RightUpperArm__2": {
+"npc": "Merchant",
+"part": "RightUpperArm",
+"rgb": [
+0.93,
+0.89,
+0.8
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_RightUpperArm_Merchantsuit_ShirtLong_Shirt"
+},
+"Merchant__RightLowerArm__2": {
+"npc": "Merchant",
+"part": "RightLowerArm",
+"rgb": [
+0.93,
+0.89,
+0.8
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_RightLowerArm_Merchantsuit_ShirtLong_Shirt"
+},
+"Merchant__RightLowerArm__3": {
+"npc": "Merchant",
+"part": "RightLowerArm",
+"rgb": [
+0.72,
+0.64,
+0.52
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_RightLowerArm_Merchantsuit_ShirtLong_ShirtDark"
+},
+"Merchant__LeftUpperArm__2": {
+"npc": "Merchant",
+"part": "LeftUpperArm",
+"rgb": [
+0.93,
+0.89,
+0.8
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_LeftUpperArm_Merchantsuit_ShirtLong_Shirt"
+},
+"Merchant__LeftLowerArm__2": {
+"npc": "Merchant",
+"part": "LeftLowerArm",
+"rgb": [
+0.93,
+0.89,
+0.8
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_LeftLowerArm_Merchantsuit_ShirtLong_Shirt"
+},
+"Merchant__LeftLowerArm__3": {
+"npc": "Merchant",
+"part": "LeftLowerArm",
+"rgb": [
+0.72,
+0.64,
+0.52
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_LeftLowerArm_Merchantsuit_ShirtLong_ShirtDark"
+},
+"Merchant__LowerTorso__2": {
+"npc": "Merchant",
+"part": "LowerTorso",
+"rgb": [
+0.12,
+0.16,
+0.22
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_LowerTorso_Merchantsuit_PantsLong_Pants"
+},
+"Merchant__LowerTorso__3": {
+"npc": "Merchant",
+"part": "LowerTorso",
+"rgb": [
+0.3059,
+0.2039,
+0.1412
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_LowerTorso_Merchantsuit_PantsLong_Belt"
+},
+"Merchant__LowerTorso__4": {
+"npc": "Merchant",
+"part": "LowerTorso",
+"rgb": [
+0.8314,
+0.6745,
+0.3137
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_LowerTorso_Merchantsuit_PantsLong_Buckle"
+},
+"Merchant__RightUpperLeg__2": {
+"npc": "Merchant",
+"part": "RightUpperLeg",
+"rgb": [
+0.12,
+0.16,
+0.22
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_RightUpperLeg_Merchantsuit_PantsLong_Pants"
+},
+"Merchant__RightLowerLeg__2": {
+"npc": "Merchant",
+"part": "RightLowerLeg",
+"rgb": [
+0.12,
+0.16,
+0.22
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_RightLowerLeg_Merchantsuit_PantsLong_Pants"
+},
+"Merchant__RightLowerLeg__3": {
+"npc": "Merchant",
+"part": "RightLowerLeg",
+"rgb": [
+0.07,
+0.09,
+0.13
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_RightLowerLeg_Merchantsuit_PantsLong_PantsDark"
+},
+"Merchant__RightUpperLeg__3": {
+"npc": "Merchant",
+"part": "RightUpperLeg",
+"rgb": [
+0.07,
+0.09,
+0.13
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_RightUpperLeg_Merchantsuit_PantsLong_PantsDark"
+},
+"Merchant__LeftUpperLeg__2": {
+"npc": "Merchant",
+"part": "LeftUpperLeg",
+"rgb": [
+0.12,
+0.16,
+0.22
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_LeftUpperLeg_Merchantsuit_PantsLong_Pants"
+},
+"Merchant__LeftLowerLeg__2": {
+"npc": "Merchant",
+"part": "LeftLowerLeg",
+"rgb": [
+0.12,
+0.16,
+0.22
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_LeftLowerLeg_Merchantsuit_PantsLong_Pants"
+},
+"Merchant__LeftLowerLeg__3": {
+"npc": "Merchant",
+"part": "LeftLowerLeg",
+"rgb": [
+0.07,
+0.09,
+0.13
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_LeftLowerLeg_Merchantsuit_PantsLong_PantsDark"
+},
+"Merchant__LeftUpperLeg__3": {
+"npc": "Merchant",
+"part": "LeftUpperLeg",
+"rgb": [
+0.07,
+0.09,
+0.13
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_LeftUpperLeg_Merchantsuit_PantsLong_PantsDark"
+},
+"Merchant__RightFoot__2": {
+"npc": "Merchant",
+"part": "RightFoot",
+"rgb": [
+0.2902,
+0.2118,
+0.1647
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_RightFoot_Merchantsuit_Shoes_RightBoot"
+},
+"Merchant__RightFoot__3": {
+"npc": "Merchant",
+"part": "RightFoot",
+"rgb": [
+0.1412,
+0.1176,
+0.1098
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_RightFoot_Merchantsuit_Shoes_RightSole"
+},
+"Merchant__RightFoot__4": {
+"npc": "Merchant",
+"part": "RightFoot",
+"rgb": [
+0.8078,
+0.7608,
+0.6667
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_RightFoot_Merchantsuit_Shoes_RightLaces"
+},
+"Merchant__LeftFoot__2": {
+"npc": "Merchant",
+"part": "LeftFoot",
+"rgb": [
+0.2902,
+0.2118,
+0.1647
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_LeftFoot_Merchantsuit_Shoes_LeftBoot"
+},
+"Merchant__LeftFoot__3": {
+"npc": "Merchant",
+"part": "LeftFoot",
+"rgb": [
+0.1412,
+0.1176,
+0.1098
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_LeftFoot_Merchantsuit_Shoes_LeftSole"
+},
+"Merchant__LeftFoot__4": {
+"npc": "Merchant",
+"part": "LeftFoot",
+"rgb": [
+0.8078,
+0.7608,
+0.6667
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "Merchant_LeftFoot_Merchantsuit_Shoes_LeftLaces"
+},
+"Merchant__Head__2": {
+"npc": "Merchant",
+"part": "Head",
+"rgb": [
+0.1882,
+0.1412,
+0.1725
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Merchant_Head_face_(48, 36, 44)"
+},
+"Merchant__Head__3": {
+"npc": "Merchant",
+"part": "Head",
+"rgb": [
+0.502,
+0.3608,
+0.3059
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Merchant_Head_face_(128, 92, 78)"
+},
+"Merchant__Head__4": {
+"npc": "Merchant",
+"part": "Head",
+"rgb": [
+0.9804,
+0.9804,
+0.9882
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Merchant_Head_face_(250, 250, 252)"
+},
+"Merchant__Head__5": {
+"npc": "Merchant",
+"part": "Head",
+"rgb": [
+0.102,
+0.0863,
+0.1176
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Merchant_Head_face_(26, 22, 30)"
+},
+"Merchant__Head__6": {
+"npc": "Merchant",
+"part": "Head",
+"rgb": [
+0.1569,
+0.1333,
+0.1569
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Merchant_Head_face_(40, 34, 40)"
+},
+"Merchant__Head__7": {
+"npc": "Merchant",
+"part": "Head",
+"rgb": [
+0.4392,
+0.1804,
+0.2039
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "Merchant_Head_face_(112, 46, 52)"
+},
+"Merchant__UpperTorso__4": {
+"npc": "Merchant",
+"part": "UpperTorso",
+"rgb": [
+0.08,
+0.42,
+0.44
+],
+"metal": 0.0,
+"rough": 0.6,
+"glow": 0.0,
+"src": "Merchant_UpperTorso_MEm"
+},
+"Merchant__UpperTorso__5": {
+"npc": "Merchant",
+"part": "UpperTorso",
+"rgb": [
+0.92,
+0.73,
+0.32
+],
+"metal": 0.75,
+"rough": 0.3,
+"glow": 0.0,
+"src": "Merchant_UpperTorso_MEt"
+},
+"Merchant__UpperTorso__6": {
+"npc": "Merchant",
+"part": "UpperTorso",
+"rgb": [
+0.05,
+0.22,
+0.25
+],
+"metal": 0.0,
+"rough": 0.6,
+"glow": 0.0,
+"src": "Merchant_UpperTorso_MEk"
+},
+"Merchant__LowerTorso__5": {
+"npc": "Merchant",
+"part": "LowerTorso",
+"rgb": [
+0.08,
+0.42,
+0.44
+],
+"metal": 0.0,
+"rough": 0.6,
+"glow": 0.0,
+"src": "Merchant_LowerTorso_MEm"
+},
+"Merchant__LowerTorso__6": {
+"npc": "Merchant",
+"part": "LowerTorso",
+"rgb": [
+0.92,
+0.73,
+0.32
+],
+"metal": 0.75,
+"rough": 0.3,
+"glow": 0.0,
+"src": "Merchant_LowerTorso_MEt"
+},
+"Merchant__LowerTorso__7": {
+"npc": "Merchant",
+"part": "LowerTorso",
+"rgb": [
+0.3,
+0.19,
+0.12
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Merchant_LowerTorso_MEd"
+},
+"Merchant__UpperTorso__7": {
+"npc": "Merchant",
+"part": "UpperTorso",
+"rgb": [
+0.3,
+0.19,
+0.12
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Merchant_UpperTorso_MEd"
+},
+"Merchant__UpperTorso__8": {
+"npc": "Merchant",
+"part": "UpperTorso",
+"rgb": [
+0.55,
+0.34,
+0.22
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Merchant_UpperTorso_MEc"
+},
+"Merchant__UpperTorso__9": {
+"npc": "Merchant",
+"part": "UpperTorso",
+"rgb": [
+0.95,
+0.96,
+0.98
+],
+"metal": 0.0,
+"rough": 0.5,
+"glow": 0.0,
+"src": "Merchant_UpperTorso_MEg"
+},
+"Merchant__LeftLowerArm__4": {
+"npc": "Merchant",
+"part": "LeftLowerArm",
+"rgb": [
+0.08,
+0.42,
+0.44
+],
+"metal": 0.0,
+"rough": 0.6,
+"glow": 0.0,
+"src": "Merchant_LeftLowerArm_MEm"
+},
+"Merchant__LeftHand__2": {
+"npc": "Merchant",
+"part": "LeftHand",
+"rgb": [
+0.92,
+0.73,
+0.32
+],
+"metal": 0.75,
+"rough": 0.3,
+"glow": 0.0,
+"src": "Merchant_LeftHand_MEt"
+},
+"Merchant__RightLowerArm__4": {
+"npc": "Merchant",
+"part": "RightLowerArm",
+"rgb": [
+0.08,
+0.42,
+0.44
+],
+"metal": 0.0,
+"rough": 0.6,
+"glow": 0.0,
+"src": "Merchant_RightLowerArm_MEm"
+},
+"Merchant__RightHand__2": {
+"npc": "Merchant",
+"part": "RightHand",
+"rgb": [
+0.92,
+0.73,
+0.32
+],
+"metal": 0.75,
+"rough": 0.3,
+"glow": 0.0,
+"src": "Merchant_RightHand_MEt"
+},
+"Merchant__LeftFoot__5": {
+"npc": "Merchant",
+"part": "LeftFoot",
+"rgb": [
+0.3,
+0.19,
+0.12
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Merchant_LeftFoot_MEd"
+},
+"Merchant__LeftLowerLeg__4": {
+"npc": "Merchant",
+"part": "LeftLowerLeg",
+"rgb": [
+0.92,
+0.73,
+0.32
+],
+"metal": 0.75,
+"rough": 0.3,
+"glow": 0.0,
+"src": "Merchant_LeftLowerLeg_MEt"
+},
+"Merchant__RightFoot__5": {
+"npc": "Merchant",
+"part": "RightFoot",
+"rgb": [
+0.3,
+0.19,
+0.12
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Merchant_RightFoot_MEd"
+},
+"Merchant__RightLowerLeg__4": {
+"npc": "Merchant",
+"part": "RightLowerLeg",
+"rgb": [
+0.92,
+0.73,
+0.32
+],
+"metal": 0.75,
+"rough": 0.3,
+"glow": 0.0,
+"src": "Merchant_RightLowerLeg_MEt"
+},
+"Merchant__Head__8": {
+"npc": "Merchant",
+"part": "Head",
+"rgb": [
+0.55,
+0.34,
+0.22
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Merchant_Head_MEc"
+},
+"Merchant__Head__9": {
+"npc": "Merchant",
+"part": "Head",
+"rgb": [
+0.05,
+0.22,
+0.25
+],
+"metal": 0.0,
+"rough": 0.6,
+"glow": 0.0,
+"src": "Merchant_Head_MEk"
+},
+"Merchant__Head__10": {
+"npc": "Merchant",
+"part": "Head",
+"rgb": [
+0.92,
+0.73,
+0.32
+],
+"metal": 0.75,
+"rough": 0.3,
+"glow": 0.0,
+"src": "Merchant_Head_MEt"
+},
+"Merchant__Head__11": {
+"npc": "Merchant",
+"part": "Head",
+"rgb": [
+0.95,
+0.96,
+0.98
+],
+"metal": 0.0,
+"rough": 0.5,
+"glow": 0.0,
+"src": "Merchant_Head_MEg"
+},
+"Merchant__Head__12": {
+"npc": "Merchant",
+"part": "Head",
+"rgb": [
+0.08,
+0.42,
+0.44
+],
+"metal": 0.0,
+"rough": 0.6,
+"glow": 0.0,
+"src": "Merchant_Head_MEm"
+},
+"Merchant__LeftHand__3": {
+"npc": "Merchant",
+"part": "LeftHand",
+"rgb": [
+0.3,
+0.19,
+0.12
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "Merchant_LeftHand_MEd"
+},
+"Merchant__LeftHand__4": {
+"npc": "Merchant",
+"part": "LeftHand",
+"rgb": [
+0.95,
+0.96,
+0.98
+],
+"metal": 0.0,
+"rough": 0.5,
+"glow": 0.0,
+"src": "Merchant_LeftHand_MEg"
+},
+"Merchant__Head__13": {
+"npc": "Merchant",
+"part": "Head",
+"rgb": [
+0.5936,
+0.3345,
+0.1906
+],
+"metal": 0.0,
+"rough": 0.45,
+"glow": 0.0,
+"src": "Merchant_Head_Merchant_HairMat"
+},
+"Anchor__Smith": {
+"npc": "Smith",
+"part": "Anchor"
+},
+"Anchor__Merchant": {
+"npc": "Merchant",
+"part": "Anchor"
+}
+}

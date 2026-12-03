@@ -495,7 +495,38 @@ def necklace(S, P):
     return g
 
 
+# WORN "ring" = a BRACELET on the wrist (user 2026-12-03: the round 0.09-stud ring sat inside the hand block and the
+# export inflated it into a nut; then "ขยับเข้ามาให้มันกลายเป็นกำไล ... กำไลข้อมือ"): a square band round the bottom of
+# the forearm + the set's setting on the OUTER side (+x, seen from the MMO camera). Built for the BARE wrist; in game
+# SkinService widens it over whatever gloves / sleeves are worn at the wrist (it measures them), so one export fits all.
+RING_GAP, RING_T = 0.035, 0.06         # gap to the arm block, bar thickness
+WRIST_Y = HAND_Y + 0.2                 # bottom of the lower arm, just above the hand (HRP space)
+
+
+def ring_worn(st, c):
+    g = G()
+    band = "k" if st != "INT" else "t"
+    hx, hz = 0.35 + RING_GAP + RING_T / 2, 0.425 + RING_GAP + RING_T / 2
+    h = 0.13 if st == "STR" else 0.11
+    for sz in (-1, 1):
+        g.add(rbox((2 * hx + RING_T, h, RING_T), (c.x, c.y, c.z + sz * hz), 0.015, 1), band)
+    for sx in (-1, 1):
+        g.add(rbox((RING_T, h, 2 * hz - RING_T), (c.x + sx * hx, c.y, c.z), 0.015, 1), band)
+    o = Vector((c.x + hx + RING_T / 2, c.y, c.z))   # outer face of the band
+    if st == "STR":   # square signet + 4-sided stone
+        g.add(rbox((0.06, 0.2, 0.24), (o.x + 0.025, o.y, o.z), 0.02, 1), "k")
+        g.add(gem(o + Vector((0.055, 0, 0)), 0.085, 0.085, nrm=(1, 0, 0), n=4), "g")
+    elif st == "DEX":  # twin stones
+        for dz in (-0.1, 0.1):
+            g.add(gem(o + Vector((0.005, 0, dz)), 0.062, 0.08, nrm=(1, 0, 0)), "g")
+    else:              # one tall crystal
+        g.add(gem(o + Vector((0.01, 0, 0)), 0.08, 0.19, nrm=(1, 0, 0), n=6), "g")
+    return g
+
+
 def ring(S, P, big=False, at=Vector()):
+    if not big:   # worn: always the wrist bracelet (the old hand position `at` is ignored)
+        return ring_worn(P["stat"], Vector((ARM_X, WRIST_Y, 0.0)))
     g = G()
     st = P["stat"]
     k = 5.0 if big else 1.0

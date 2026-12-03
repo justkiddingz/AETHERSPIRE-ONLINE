@@ -21,14 +21,14 @@ A Roblox MMORPG prototype (Aetherspire Online). Design brief, locked decisions a
 
 To change the game, open the place in Roblox Studio (from Roblox, not from a file) and use the Studio MCP tools.
 
-## Design data spreadsheet (Google Sheets)
-System tables (monsters, bosses, weapons, skills, player, floors, day/night, assets, pre-publish checklist) live in
-https://docs.google.com/spreadsheets/d/11ni7i0P8--9YPzmSBjdlOa_l7tLjYbUpx9eR_hbxq9E/edit
-- Claude reads and writes it through an Apps Script web app: `tools/sheets/SheetBridge.gs` (installed in the sheet) and `tools/sheets/sheet.py`.
-- `python tools/sheets/sheet.py list | read <Tab> | push tools/sheets/tables.json`
-- The URL and token live in `tools/sheets/sheet.local.json`. This file is **not in git**, so ask the user for them (SETUP.md step 6b).
-- Keep the sheet in sync: when you change a value in the game's `Config`, update `tables.json` and push it.
-  If the user edits the sheet, `read` the tab and apply the change to `Config`.
+## Design data: the Excalidraw board, NOT Google Sheets (user 2026-12-03)
+**Google Sheets is cancelled** - never push to it again. All system data lives on ONE board,
+`docs/aetherspire_board.excalidraw`, built by `python tools/design/board_excalidraw.py`:
+- **Left zone** = the old Sheet data (system values in the game, progress log, Before Publish checklist, plans), drawn
+  from `tools/sheets/tables.json` by `tools/design/sheet_zone_excalidraw.py`. `tables.json` is still the data file:
+  when you change a value in the game's `Config`, update `tables.json` and rebuild the board (no `sheet.py push`).
+- **Right side** = design topics 0-8 (mind map, EXP, mastery, party, loot, monsters, items, stats/affix, base stats).
+- The board must always match the game; the readability check must say 0 problems.
 
 ## Animation + VFX standard (read before any attack / skill / effect work)
 Project skill **`.claude/skills/anim-vfx-standard/`** (`SKILL.md` + `reference.md`). The Galewind Spear basic attack
@@ -60,6 +60,15 @@ sets in Blender scene `GearT1` (`Assets/Blender/scripts/gear_t1.py`, 2026-12-02)
   arrive grey, Blender (x, y, z) → Roblox (-x, z, y). Scale with 2.85 studs/m. Full notes in `asset-pipeline-split.md`.
 - Before publishing the game: turn off `Config.Debug.ShowHitboxes` and `Config.Debug.NoSkillCooldowns`, and restore
   the Config player HP/MP values (test values are 9999).
+
+## Newest (2026-12-03 evening) — see docs/claude-memory/progress.md "NEWEST (2026-12-03 evening)"
+- **Gear icons complete F1-F7** (126, 3D renders of the real skin pieces): `item_icons_3d.py` -> `tools/icons/item_icons_crop.py`;
+  ids in `Assets/Icons/Items/F<n>/asset_ids.json` + Studio `Shared.ItemSystem` GEAR_ICON. Weapon icons wait for the weapon redesign.
+- **Ring slot = wrist Bracelet** (fitted to the worn cuff, `SkinService` WRIST). **Back cape** split for F3S/F5S/F6S/F7S/F7I with a
+  Cape toggle in the bag + wardrobe (`Shared.CapeToggle`, `SetCape`).
+- **Wardrobe:** Starter Outfit = creation outfit worn as a skin; skins come off only via Take off all / re-click (`feedback-wardrobe-rule.md`).
+- **UI:** menus never stack (`Shared.WindowGroup`), text padding >= 6 px everywhere, centred tick boxes (`feedback-ui-padding-centered.md`).
+- Before publishing also remove `TestHooks.GiveItems`. Open issue: Studio data sometimes doesn't persist across Plays.
 
 ## Newest (2026-12-03) — see docs/claude-memory/progress.md "NEWEST (2026-12-03)" section
 - **Basic-attack VFX upgraded** for SwordShield (holy gold-white), Staff (frost cyan), Grimoire (purple), Bow (navy-black + white, no cast circle). SkillFXClient is at the 200-local limit: new code goes in its own `;(function() ... end)()`.
@@ -118,7 +127,7 @@ sets in Blender scene `GearT1` (`Assets/Blender/scripts/gear_t1.py`, 2026-12-02)
   into Terrain, lamps replaced by night-only firefly swarms, fountain with warrior statue + real water, QUEST/WARP holograms.
 - **Floor 1** enlarged to 312×440 studs (boss arena / Floor 2 shifted north, Config zones/arena/warp updated);
   normal monster spawns are switched off until the Floor 1 monster roster is decided. Next: sculpt Floor 1's 4 zones
-  (Sheet tab "Floor1 Zones"). Sheet tab "Progress" has the dated log.
+  (board left zone "Floor1 Zones"). Board left zone "Progress" has the dated log.
 - Old models are parked in `ServerStorage.AssetPreview` (not deleted).
 
 ## Earlier state (2026-12-01) — newer than the older parts of progress.md

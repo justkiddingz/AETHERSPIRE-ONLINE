@@ -216,7 +216,7 @@ The same rule as the visuals: reuse the method, never one generic "swing + boom"
    - Record with `video_capture` and pull frames with OpenCV (the score-by-colour trick).
    - Judge every stage. Iterate.
    - Then start a fresh Play for the user and remind them about Ctrl+S.
-6. **Sync**: update Config, then `tools/sheets/tables.json` and push (Weapons / Skills / Assets tabs).
+6. **Sync**: update Config, then `tools/sheets/tables.json` (Weapons / Skills / Assets tabs) and rebuild the board (`python tools/design/board_excalidraw.py`). Google Sheets is no longer used.
 
 ## 6. Done checklist
 
