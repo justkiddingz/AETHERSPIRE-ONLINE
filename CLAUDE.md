@@ -49,7 +49,7 @@ sets in Blender scene `GearT1` (`Assets/Blender/scripts/gear_t1.py`, 2026-12-02)
 ## Working rules (short — full versions in docs/claude-memory/)
 - The user speaks Thai, so answer in Thai.
 - After every change in Studio: stop Play → edit → test in Play → **start a fresh Play** for the user to try.
-- **Do not save the place yourself unless asked.** Remind the user to press Ctrl+S. Saves go to the Roblox cloud as versions.
+- **Save the place yourself after EVERY change in Studio** (user 2026-12-05, after the World Tree arena vanished): stop Play, `save_place`, then start a fresh Play. Saves go to the Roblox cloud as versions. Before editing the map (Workspace.Map), copy what you change into ServerStorage first; if the place looks wrong, stop and report before fixing.
 - Update `progress` memory **only** when the user types "จดความคืบหน้า".
 - Monsters: the **Thornback Bear is the standard**. Pipeline: ref image → Blender low-poly script → 3 colour variants →
   Idle/Walk/Attack/Death poses written in code (`MonsterVisualClient`). See `feedback-monster-models.md`.

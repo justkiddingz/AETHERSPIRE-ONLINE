@@ -87,6 +87,14 @@ py -3 -m venv .venv                      # any Python 3.12+; the original machin
 | SmokeVeil_Skill | `Assets/Audio/Dagger/SmokeVeil_Skill.wav` | 84566756283134 | |
 | Hemorrhage_Skill | `Assets/Audio/Dagger/Hemorrhage_Skill.wav` | 122594728868474 | |
 | UmbralFlash_Skill | `Assets/Audio/Dagger/UmbralFlash_Skill.wav` | 81992430653127 | Approved |
+| SomersaultVolley_Skill | `Assets/Audio/Bow/SomersaultVolley_Skill.wav` | 78419216187183 | Bow, Reviewing at upload |
+| ArrowRain_Skill | `Assets/Audio/Bow/ArrowRain_Skill.wav` | 135936506423531 | |
+| EvasiveRoll_Skill | `Assets/Audio/Bow/EvasiveRoll_Skill.wav` | 92777803931493 | |
+| PinningShot_Skill | `Assets/Audio/Bow/PinningShot_Skill.wav` | 113106483690505 | |
+| BarbedVolley_Skill | `Assets/Audio/Bow/BarbedVolley_Skill.wav` | 102627785856235 | |
+| MirageStep_Skill | `Assets/Audio/Bow/MirageStep_Skill.wav` | 115363637007725 | |
+| SerratedArrow_Skill | `Assets/Audio/Bow/SerratedArrow_Skill.wav` | 127669848415286 | |
+| ShockwaveArrow_Skill | `Assets/Audio/Bow/ShockwaveArrow_Skill.wav` | 96287358027539 | |
 
 Buff-sound history (what the user disliked): v6 shrill (centroid 9.6 kHz) -> v7 "too sharp" -> v8 too long / noisy wash ->
 v9 short like the hits, #4 "glow + bubbles rising" liked -> v10 brighter light variants -> v11 removed the knock at the
@@ -94,6 +102,7 @@ start (cloth fwomp) -> user picked bubbles only (C) + denser bubbles (D).
 
 ## 7. Next
 - Dagger DoT tick sounds (Venom Cyclone, Hemorrhage) - not made.
-- Skill sounds for the other 6 weapons (Axe/Greatsword, SwordShield, Spear, Bow, Staff, Grimoire), one weapon at a time.
+- Bow: 8 non-buff skill sounds DONE 2026-12-04 (`scripts/bow_skill_sounds_v1.py`, draw creak v2 = dry fibre ticks, v1 sounded like a fart). Arrow Rain's patter shortens with Combat Speed but the rain itself lasts 4.5 s.
+- Skill sounds for the other 5 weapons (Axe/Greatsword, SwordShield, Spear, Staff, Grimoire), one weapon at a time.
 - Debuff sound = low / dark (opposite of the buff). Not made.
 - The generic `play()` (hits etc.) still creates fresh Sounds; may lag the same ~0.35 s on first use (the loading screen now preloads the ids, which should help).

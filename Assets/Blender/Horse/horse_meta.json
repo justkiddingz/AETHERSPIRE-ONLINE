@@ -1,0 +1,431 @@
+{
+ "bones": [
+  {
+   "name": "Root",
+   "parent": null,
+   "head": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tail": [
+    0.0,
+    0.0,
+    0.855
+   ]
+  },
+  {
+   "name": "Spine",
+   "parent": "Root",
+   "head": [
+    0.0,
+    0.0,
+    2.85
+   ],
+   "tail": [
+    0.0,
+    -1.425,
+    2.9925
+   ]
+  },
+  {
+   "name": "Neck",
+   "parent": "Spine",
+   "head": [
+    0.0,
+    -1.767,
+    3.42
+   ],
+   "tail": [
+    0.0,
+    -2.7075,
+    4.7025
+   ]
+  },
+  {
+   "name": "Head",
+   "parent": "Neck",
+   "head": [
+    0.0,
+    -2.7075,
+    4.7025
+   ],
+   "tail": [
+    0.0,
+    -4.845,
+    3.99
+   ]
+  },
+  {
+   "name": "Rider",
+   "parent": "Spine",
+   "head": [
+    0.0,
+    0.285,
+    4.2465
+   ],
+   "tail": [
+    0.0,
+    0.285,
+    4.8165
+   ]
+  },
+  {
+   "name": "LegFR_up",
+   "parent": "Spine",
+   "head": [
+    0.684,
+    -1.2825,
+    3.135
+   ],
+   "tail": [
+    0.684,
+    -1.2825,
+    1.71
+   ]
+  },
+  {
+   "name": "LegFR_fore",
+   "parent": "LegFR_up",
+   "head": [
+    0.684,
+    -1.2825,
+    1.71
+   ],
+   "tail": [
+    0.684,
+    -1.2825,
+    0.456
+   ]
+  },
+  {
+   "name": "LegFR_pas",
+   "parent": "LegFR_fore",
+   "head": [
+    0.684,
+    -1.2825,
+    0.456
+   ],
+   "tail": [
+    0.684,
+    -1.368,
+    0.0
+   ]
+  },
+  {
+   "name": "LegBR_thigh",
+   "parent": "Spine",
+   "head": [
+    0.6498,
+    1.938,
+    3.306
+   ],
+   "tail": [
+    0.6498,
+    2.109,
+    2.508
+   ]
+  },
+  {
+   "name": "LegBR_gask",
+   "parent": "LegBR_thigh",
+   "head": [
+    0.6498,
+    2.109,
+    2.508
+   ],
+   "tail": [
+    0.6498,
+    2.394,
+    1.71
+   ]
+  },
+  {
+   "name": "LegBR_cannon",
+   "parent": "LegBR_gask",
+   "head": [
+    0.6498,
+    2.394,
+    1.71
+   ],
+   "tail": [
+    0.6498,
+    2.28,
+    0.456
+   ]
+  },
+  {
+   "name": "LegBR_pas",
+   "parent": "LegBR_cannon",
+   "head": [
+    0.6498,
+    2.28,
+    0.456
+   ],
+   "tail": [
+    0.6498,
+    2.166,
+    0.0
+   ]
+  },
+  {
+   "name": "LegFL_up",
+   "parent": "Spine",
+   "head": [
+    -0.684,
+    -1.2825,
+    3.135
+   ],
+   "tail": [
+    -0.684,
+    -1.2825,
+    1.71
+   ]
+  },
+  {
+   "name": "LegFL_fore",
+   "parent": "LegFL_up",
+   "head": [
+    -0.684,
+    -1.2825,
+    1.71
+   ],
+   "tail": [
+    -0.684,
+    -1.2825,
+    0.456
+   ]
+  },
+  {
+   "name": "LegFL_pas",
+   "parent": "LegFL_fore",
+   "head": [
+    -0.684,
+    -1.2825,
+    0.456
+   ],
+   "tail": [
+    -0.684,
+    -1.368,
+    0.0
+   ]
+  },
+  {
+   "name": "LegBL_thigh",
+   "parent": "Spine",
+   "head": [
+    -0.6498,
+    1.938,
+    3.306
+   ],
+   "tail": [
+    -0.6498,
+    2.109,
+    2.508
+   ]
+  },
+  {
+   "name": "LegBL_gask",
+   "parent": "LegBL_thigh",
+   "head": [
+    -0.6498,
+    2.109,
+    2.508
+   ],
+   "tail": [
+    -0.6498,
+    2.394,
+    1.71
+   ]
+  },
+  {
+   "name": "LegBL_cannon",
+   "parent": "LegBL_gask",
+   "head": [
+    -0.6498,
+    2.394,
+    1.71
+   ],
+   "tail": [
+    -0.6498,
+    2.28,
+    0.456
+   ]
+  },
+  {
+   "name": "LegBL_pas",
+   "parent": "LegBL_cannon",
+   "head": [
+    -0.6498,
+    2.28,
+    0.456
+   ],
+   "tail": [
+    -0.6498,
+    2.166,
+    0.0
+   ]
+  },
+  {
+   "name": "Tail1",
+   "parent": "Spine",
+   "head": [
+    0.0,
+    2.7075,
+    3.6195
+   ],
+   "tail": [
+    0.0,
+    3.2775,
+    2.9925
+   ]
+  },
+  {
+   "name": "Tail2",
+   "parent": "Tail1",
+   "head": [
+    0.0,
+    3.2775,
+    2.9925
+   ],
+   "tail": [
+    0.0,
+    3.363,
+    2.4225
+   ]
+  },
+  {
+   "name": "Tail3",
+   "parent": "Tail2",
+   "head": [
+    0.0,
+    3.363,
+    2.4225
+   ],
+   "tail": [
+    0.0,
+    3.306,
+    1.8525
+   ]
+  },
+  {
+   "name": "Tail4",
+   "parent": "Tail3",
+   "head": [
+    0.0,
+    3.306,
+    1.8525
+   ],
+   "tail": [
+    0.0,
+    3.192,
+    1.368
+   ]
+  }
+ ],
+ "palette": [
+  {
+   "name": "Horse_Brown_coat",
+   "rgb": [
+    0.5,
+    0.29,
+    0.15
+   ]
+  },
+  {
+   "name": "Horse_Brown_cloth",
+   "rgb": [
+    0.62,
+    0.13,
+    0.12
+   ]
+  },
+  {
+   "name": "Horse_Brown_hoof",
+   "rgb": [
+    0.11,
+    0.09,
+    0.08
+   ]
+  },
+  {
+   "name": "Horse_Brown_mane",
+   "rgb": [
+    0.13,
+    0.08,
+    0.05
+   ]
+  },
+  {
+   "name": "Horse_Brown_eye",
+   "rgb": [
+    0.02,
+    0.015,
+    0.015
+   ]
+  },
+  {
+   "name": "Horse_Brown_coatDark",
+   "rgb": [
+    0.3,
+    0.17,
+    0.09
+   ]
+  },
+  {
+   "name": "Horse_Brown_leatherDark",
+   "rgb": [
+    0.24,
+    0.13,
+    0.07
+   ]
+  },
+  {
+   "name": "Horse_Brown_nose",
+   "rgb": [
+    0.2,
+    0.13,
+    0.11
+   ]
+  },
+  {
+   "name": "Horse_Brown_leather",
+   "rgb": [
+    0.42,
+    0.23,
+    0.1
+   ]
+  },
+  {
+   "name": "Horse_Brown_metal",
+   "rgb": [
+    0.74,
+    0.74,
+    0.78
+   ]
+  },
+  {
+   "name": "Horse_Brown_iris",
+   "rgb": [
+    0.32,
+    0.15,
+    0.05
+   ]
+  },
+  {
+   "name": "Horse_Brown_glint",
+   "rgb": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "markers": {
+  "Idle": 1,
+  "Idle_end": 48,
+  "Run": 60,
+  "Run_end": 84
+ },
+ "tris": 1614
+}

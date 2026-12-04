@@ -8,28 +8,33 @@ metadata:
   modified: 2026-12-01T10:35:57.389Z
 ---
 
-# Aetherspire Online — Progress (updated 2026-12-04 late: sound workflow, buff + dagger skill sounds, AUTO test targets, loading screen)
+# Aetherspire Online — Progress (updated 2026-12-04 night: boss Grovewarden wired in; 7th weapon SPEAR, 49 floor weapons + icons, weapon skins tab)
 
-## NEWEST (2026-12-04 late) — SOUND workflow, buff sound, dagger skill sounds, AUTO test targets, LOADING SCREEN (read this first)
-Studio place edited live via MCP (user must Ctrl+S). Answer in Thai. Board synced (Progress tab, 0 problems).
-- **Sound workflow** (full how-to: `docs/audio/SOUND_WORKFLOW.md`): `audio_research/` with a project-only venv (rebuild:
-  `py -3 -m venv .venv` + `pip install -r requirements.txt`), procedural organic sources, `scripts/foley.py` layers, `preview.py`
-  listening page (volume slider default 20 %). User rule: the USER listens and picks, one sound at a time, nothing shrill, no notes.
-- **Buff sound** (every class, every buff skill): v11 C bubbles + D denser bubbles, random (max 2 in a row): `Buff_Activate`
-  97765936129894 / `Buff_Activate_2` 86185843855857 (Approved). See [[feedback-buff-debuff-sound-tone]].
-- **Dagger skill sounds (8)** in game, one timeline file per skill, `Config.Sounds.<Id>_Skill`; auto speed-up with Combat/Cast Speed
-  (PlaybackSpeed + PitchShift, pitch held to x2); preloaded templates. See [[project-skill-sounds]]. Moderation: checked ShadowStab +
-  UmbralFlash Approved.
-- **AUTO (G) locks Training Dummies + Sparring Partner**: `AutoHuntClient` exclusion removed (still switchable in section 6 Targets);
-  in town it runs only if a test target is inside the hunt circle (`testTargetNear`); every target must be within 40 studs height
-  (never locks the DevArena from the ground). STAY mode keeps its old anchor: toggle G after warping.
-- **Loading screen** `ReplicatedFirst.LoadingScreen`: black, "AETHERSPIRE ONLINE" text logo (real logo image later), bar + %,
-  SKIP (hides only, preload continues; attribute `AssetsPreloaded`). Preloads Config.Sounds/Music, `ReplicatedFirst.PreloadIds`
-  (298 ids, regenerate with `require(game.ServerStorage.PreloadListBuilder:Clone()).Build()` in Edit mode after adding ids in code),
-  unique content under ReplicatedStorage + Workspace, 6 parallel workers. See [[project-loading-screen]].
-- **Next**: dagger DoT tick sounds, other 6 weapons' skill sounds, debuff sound (low / dark), logo image; earlier open items still stand.
-- Git: everything committed + pushed 2026-12-04 (user: "push ทั้งหมด").
+## NEWEST (2026-12-05 night) - checked against the game, board + md synced
+- **World Tree boss arena rebuilt** (it vanished once, cause unknown). Rule: Claude saves the place after EVERY change (`save_place`, Play must be stopped), back up Workspace.Map edits to ServerStorage first.
+- **Boss UI:** stagger gauge bar under the boss HP bar (HUDClient) + overhead gauge moved up; boss bar only inside the arena (`InBossArena`); `BossSightClient` hides the boss from outside; arena walls thicker/taller.
+- **Mount system:** horse in game, Ride key R (Settings action `Ride`), Mounts menu key H, Run setting (`Run`, LeftShift), RIDE hint icon on the HUD. Eggs / other mounts / sounds still plan only.
+- **Board:** `docs/aetherspire_board.excalidraw` matches the game. Tabs Weapons + Skills + new tab "สกิลมาตรฐาน (อ้างอิง)" re-read from the live Config (Dagger + Bow, 11 skills each, and all 7 basic attacks). Full readable copy: **`docs/SKILL_REFERENCE.md`**.
+- **Defense = dodge value, NOT invulnerability** (user 2026-12-04/05). Fade Step = EvadeChance 100% for 3 s (`DaggerSkills.evade`, `Dodge` flag), Evasive Roll = 80% for 3 s. Boss signature moves are undodgeable. Never write "immortal" for defenses.
+- **Skill durations standard (Dagger + Bow):** stun single 5 s, AoE stun 5-6 s, AoE DoT 8 s, single DoT 5 s (ranged) / 10 s (melee), buffs 15/20/25 s, defense 3 s dodge / 4-5 s hide-decoy. Not identical on purpose: tune per class theme (tank = longest stun + defense, berserker = longest bleed + short defense, mage = long DoT + thin defense). Draft table for the other 5 weapons is in `docs/SKILL_REFERENCE.md` section 6 (assistant's proposal, NOT approved, none in game).
+- **Basic attack ranges:** melee 6 for every close weapon (Greatsword `Axe`, Sword & Shield, Spear, Daggers), ranged 30 (Bow, Staff, Grimoire). Combo hit 3 = x1.3, crit 10% x1.5.
+- **Sword & Shield and Greatsword have NO skills yet** (only the basic attack). The old "Sword" 11-skill set in `Config.Skills` is bound to no weapon (dead data). User will start Sword & Shield next, after the other weapons' numbers are agreed.
+- **Gotcha:** `require(Config)` in Edit mode is cached and can return STALE values after Config edits; clone the module first (`Config:Clone()`, require the clone) when reading numbers.
+- **Still open:** class-themed buff durations, MP/CD/damage/unlock numbers for the 5 other weapons, Spear dash is 22 (standard 30), Grovewarden balance + sounds, mount sounds/eggs, remove dev tools before publishing (Before Publish tab).
 
+## NEWEST (2026-12-04 night) — Grovewarden boss (Thornlord) fully wired into the game; UI frames; read this first
+Studio place edited live via MCP (user must Ctrl+S, never saved by me, NOTHING committed). Answer in Thai. Studio id 93883209-3f11-4b8f-a044-d1c0161d806f. Many untracked files (see git status): GwSkills, grovewarden_skills/locomotion/all_clips.py, pack_clips_rle.py, Assets/Icons/Ornaments, Assets/Maps, tools/minimap ...
+**UI done this segment:** Blender corner ornament (Corner5c, outer leaves only) on EVERY menu window via `Shared.WindowFrame`; plain gold frame on the bottom-left HP card; Roblox core health bar hidden (HUDClient SetCoreGuiEnabled); top-right icon-menu row moved to the very top (button ScreenGuis `IgnoreGuiInset=true`) with the minimap below (`MinimapClient RIGHT,TOP=64,60`). Death screen sub-line = "Tip: upgrade your gear before trying again."
+**Danger zones (all monsters + boss):** telegraph fills much dimmer (MonsterVisualClient disc/line ~0.84 transparency, edge 0.5; BossService 0.8-0.85). Overgrowth: red everywhere EXCEPT the safe circles (thin strips skip the circle chords, 48-bar white rim) - floor shows through inside.
+**Boss Grovewarden (Config.Bosses.Grovewarden, BossService, BossFXClient, MonsterVisualClient "GwThorn" baked visual):**
+- Zones: `WakeRadius 60` = the green ring on the floor (asleep boss wakes only when a player crosses it or the boss is hit; asleep it heals to full); `ArenaRadius 69` = floor circle; awake boss chases within floor circle + `Doors` (Z 641 / 779) `DoorRadius 18`, then gives up, walks home (WalkSpeed 10), after `ResetAfterIdle 5` s full HP + forgets. Anti-pull: boss snapped home if far from zone; server owns the root (SetNetworkOwner nil). **Monsters too** (MonsterService.think): beyond LeashRange+AggroRange+25 or 150 studs vertical -> snap to Home, full HP.
+- Barrier fix: `Workspace.Map.Gates.Barrier_F2` attribute MaxZ 667 -> 856 (was pulling players back from the new arena).
+- Basic attack (RootSwipe) = NO red zone, NO wind-up, instant when in reach (reach = radius + AttackRange 6 + 2), Damage 80 -> 55, AttackInterval 2.2. Chases at `RunSpeed 17`. Skill warnings SHORTENED (user: too easy): Spore 2.0, Bloom 2.0, ThornLines 2.4, Overgrowth 3.8 s, SkillGap 3.0 (memory feedback-basic-attack-no-telegraph; supersedes the 3 s rule). TODO next: SAME no-telegraph instant basic attack for NORMAL monsters (MonsterService telegraphAttack), lower damage.
+- VFX (BossFXClient, remote `BossFX`): thorns have glowing vein + hot foot ring + big red tip; Thorn Lines hot strips + lights + embers; Bloom shock rings + light column + embers; Overgrowth flash/rings/embers/white glow at safe circles. Poison skill untouched (user: good).
+- Animation: Blender scripts `grovewarden_locomotion.py` (Walk 60-84, Run 210-234) + `grovewarden_all_clips.py` (skills: RootSwipe 301 go 323 end 343, SporeBreath 361/447/511, BloomBurst 523/607/639, ThornLines 652/750/796, Overgrowth 802/948/1002) -> `export_monster.py` (EXPORT_SCENE="GwThorn") -> `pack_clips_rle.py` (quantise + run-length, 418 KB) -> `ReplicatedStorage.MonsterClips.GwThorn`. Import trick: local `py -m http.server 8765` in `Assets/Blender/Monsters/GwThorn` + user adds `127.0.0.1:8765` to Assistant HTTP allowlist, then `HttpService:GetAsync` + `ScriptEditorService:UpdateSourceAsync` (file transfer without tokens; ASK the user first, kill the server after).
+  Runtime: server sets model attrs `BossSkill` (clip name) + `BossSkillAt` (strike time) in Boss:Cast; client (newBaked hook) stretches <Kind>..<Kind>_go over the warning, recovers to <Kind>_end; fast movement (>13 studs/s) plays Run. NOT verified visually in Play (character select blocks automation).
+- NOT done: boss Death + a real Attack clip (100-136 still static), boss sounds, hide boss name/HP until inside arena, Size/AttackRange placeholders cleanup, **balance: MaxHP 4000 is a placeholder (Lv13 Mossguard = 283 HP); proposed 20,000 HP + damage x2 - user said "dw", unanswered**, user felt the boss is too weak with no gear (check player damage/test values first).
+- Dev reminders unchanged (CLAUDE.md "Before publishing"). Console shows old "Asset type does not match requested type" ContentIds (100742778277565, 140293282764670, 124510293638029, 135579027915913): never investigated.
 
 ## NEWEST (2026-12-04) — 7 weapons incl. SPEAR, weapon icons (49), WEAPON SKINS in the wardrobe (read this first)
 Studio place edited live via MCP (user must Ctrl+S, never saved by me). Answer in Thai. Board `docs/aetherspire_board.excalidraw` synced (Progress / Weapons / Assets / Before Publish tabs, 0 readability problems).

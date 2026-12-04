@@ -132,6 +132,44 @@ def auto():
     return glowing(img, s)
 
 
+def alt_mouse():
+    """HOLD ALT = free the mouse cursor (user 2026-12-05): same badge as AUTO, just a big mouse pointer arrow in the middle
+    (no key cap in the picture - the words HOLD ALT are written under the icon in game)."""
+    img = badge()
+    s = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(s)
+    col = CORE + (255,)
+    c = S / 2
+    k = 1.25
+    arrow = [(0, 0), (0, 218), (52, 170), (92, 252), (128, 236), (88, 156), (158, 156)]
+    w = max(x for x, _ in arrow) * k
+    h = max(y for _, y in arrow) * k
+    ox, oy = c - w / 2 + 15, c - h / 2 - 3   # optical centre (bbox centre and centre of mass averaged)
+    d.polygon([(ox + x * k, oy + y * k) for x, y in arrow], fill=col)
+    return glowing(img, s)
+
+
+def lock_target():
+    """LOCK = lock-on (Caps Lock, user 2026-12-05): same badge as AUTO; a target reticle (ring, 4 ticks, centre dot) with the word LOCK
+    written INSIDE the icon under it."""
+    from PIL import ImageFont
+    img = badge()
+    s = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(s)
+    col = CORE + (255,)
+    cx, cy, r = S / 2, S / 2 - 44, 84
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=col, width=15)
+    for ang in (0, 90, 180, 270):          # four ticks poking through the ring
+        a = math.radians(ang)
+        x0, y0 = cx + math.cos(a) * (r - 34), cy + math.sin(a) * (r - 34)
+        x1, y1 = cx + math.cos(a) * (r + 30), cy + math.sin(a) * (r + 30)
+        d.line([(x0, y0), (x1, y1)], fill=col, width=15)
+    d.ellipse([cx - 19, cy - 19, cx + 19, cy + 19], fill=col)
+    font = ImageFont.truetype("arialbd.ttf", 82)
+    d.text((cx, S / 2 + 118), "LOCK", fill=col, font=font, anchor="mm")
+    return glowing(img, s)
+
+
 def bag():
     """Inventory (user 2026-12-02): a leather satchel - body, top handle, front flap with a gold buckle."""
     img = badge()
@@ -200,7 +238,71 @@ def passive():
     return glowing(img, s)
 
 
-ICONS = {"menu_passive": passive, "menu_wardrobe": wardrobe, "menu_bag": bag, "menu_more": more, "menu_close": close, "menu_settings": settings, "menu_logout": logout, "menu_auto": auto}
+def mount():
+    """Mounts (user 2026-12-05): a horseshoe (open end down) with nail holes + a small gold riding star - not a horse picture."""
+    img = badge()
+    s = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(s)
+    col = CORE + (255,)
+    cx, cy, R, w = 256, 250, 112, 52
+    d.arc((cx - R, cy - R, cx + R, cy + R), start=180 - 62, end=360 + 62 - 360 + 360, fill=col, width=w) if False else None
+    d.arc((cx - R, cy - R, cx + R, cy + R), start=-242, end=62, fill=col, width=w)
+    # heel ends (square calks)
+    for sx in (-1, 1):
+        x = cx + sx * (R - w / 2 + 2) * math.cos(math.radians(62))
+        y = cy + (R - w / 2) * math.sin(math.radians(62)) + 6
+        d.rounded_rectangle((x - 30, y - 6, x + 30, y + 44), radius=8, fill=col)
+    # nail holes
+    for a in (-200, -165, -130, -95, -60, -25, 20):
+        x = cx + (R - w / 2 + 1) * math.cos(math.radians(a))
+        y = cy + (R - w / 2 + 1) * math.sin(math.radians(a))
+        d.ellipse((x - 9, y - 9, x + 9, y + 9), fill=(120, 100, 80, 255))
+    # gold star in the opening
+    pts = []
+    for k in range(10):
+        r = 40 if k % 2 == 0 else 17
+        a = math.radians(-90 + k * 36)
+        pts.append((cx + r * math.cos(a), cy + 28 + r * math.sin(a)))
+    d.polygon(pts, fill=GOLD + (255,))
+    return glowing(img, s)
+
+
+def ride():
+    """RIDE = mount key hint (user 2026-12-05): same badge as LOCK; a rider seated on a horse (side silhouette, gold saddle) with the word
+    RIDE written INSIDE the icon under it."""
+    from PIL import ImageFont
+    img = badge()
+    s = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    sym = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(sym)
+    col = CORE + (255,)
+    dy = -52
+    P = lambda pts: [(x, y + dy) for x, y in pts]
+    # tail, legs, body, neck, head, ear
+    d.polygon(P([(172, 214), (150, 232), (126, 280), (140, 284), (168, 246), (186, 232)]), fill=col)
+    for x in (178, 204, 296, 322):
+        d.rounded_rectangle((x - 9, 250 + dy, x + 9, 322 + dy), radius=7, fill=col)
+    d.rounded_rectangle((160, 196 + dy, 346, 266 + dy), radius=34, fill=col)
+    d.polygon(P([(306, 214), (336, 142), (372, 134), (360, 246), (318, 262)]), fill=col)
+    d.polygon(P([(336, 144), (412, 178), (406, 206), (372, 204), (350, 178)]), fill=col)
+    d.polygon(P([(342, 140), (350, 112), (362, 138)]), fill=col)
+    d.ellipse((384 - 5, 182 + dy - 5, 384 + 5, 182 + dy + 5), fill=(16, 22, 40, 255))   # eye
+    # saddle (gold) + rider (cream, a little darker than the horse so it reads)
+    d.rounded_rectangle((208, 190 + dy, 284, 210 + dy), radius=9, fill=GOLD + (255,))
+    rc = (205, 190, 165, 255)
+    d.polygon(P([(236, 196), (226, 124), (262, 124), (270, 196)]), fill=rc)                 # torso
+    d.ellipse((230, 76 + dy, 272, 118 + dy), fill=rc)                                       # head
+    d.line(P([(262, 140), (296, 168), (318, 160)]), fill=rc, width=14)                      # arm to the reins
+    d.line(P([(250, 196), (276, 236), (262, 282)]), fill=rc, width=18)                      # leg
+    sym = sym.resize((int(S * 0.8), int(S * 0.8)), Image.LANCZOS)
+    s.alpha_composite(sym, (int(S * 0.1) - 4, int(S * 0.1) + 44))
+    d = ImageDraw.Draw(s)
+    font = ImageFont.truetype("arialbd.ttf", 82)
+    d.text((S / 2, S / 2 + 118), "RIDE", fill=col, font=font, anchor="mm")
+    return glowing(img, s)
+
+
+ICONS = {"menu_ride": ride, "menu_mount": mount, "menu_passive": passive, "menu_wardrobe": wardrobe, "menu_bag": bag, "menu_more": more, "menu_close": close, "menu_settings": settings, "menu_logout": logout, "menu_auto": auto, "menu_alt": alt_mouse, "menu_lock": lock_target}
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)

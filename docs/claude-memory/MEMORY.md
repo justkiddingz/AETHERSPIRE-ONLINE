@@ -1,5 +1,5 @@
 - [Dev permission status](design-phase-no-dev.md) — Phase 1 prototype approved, build directly in Studio via MCP; Phase 2+ needs approval
-- [Progress log](progress.md) — READ FIRST: 2026-12-04 late: sound workflow (docs/audio/SOUND_WORKFLOW.md), buff + dagger skill sounds, AUTO test targets, loading screen; next = DoT/other weapons sounds
+- [Progress log](progress.md) — READ FIRST: 2026-12-04 night: boss Grovewarden wired in (zones/skills/VFX/Walk-Run-skill clips), window frames; next = boss balance + death clip, monsters' instant basic attack; earlier: 7th weapon SPEAR, weapon skins
 - [Progress log on command](progress-log-on-command.md) — update progress.md only when user types "จดความคืบหน้า"
 - [Restart Play after edits](restart-play-after-edits.md) — always end a change by starting a fresh Studio Play session for the user
 - [Game brief summary](game-brief-summary.md) — condensed full design brief: world, floors, combat, gear, bosses, auto hunt, scope
@@ -19,29 +19,16 @@
 - [Ask colour family first](feedback-ask-colour-family.md) — ask user the VFX colour before building; Staff = arcane/frost cyan
 - [Basic-attack VFX upgrade](project-basic-attack-vfx-colours.md) — bring Bow/SwordShield/Staff/Grimoire to Dagger level; colours decided, one weapon at a time
 - [Speed stats plan](project-speed-stats-plan.md) — Attack Speed cap 200% done; Combat Speed (phys skills, cap 50%) + Cast Speed (magic, cap 100% = instant) planned
-- [DEV MENU (devs only)](project-dev-item-panel.md) — one DEV button -> Tools + items; DevAuth server check; toggles PER PLAYER; remove before publishing
+- [DEV item panel (temporary)](project-dev-item-panel.md) — red DEV button left: every icon, click = give item, drop test bags; don't hand-spawn items; remove before publishing
 - [Storage NPC + vault system](project-storage-npc.md) — Vault Keeper model awaiting approval, placement = where user stood (30.62,1.8,10.58), no-dupe server rules
 - [Class + skill structure](design-class-skill-structure.md) — melee/range class passive themes; per weapon 3 attack (AOE/single, DoT, stun) + 3 buff + 2 defense; exactly 1 dash-to-target attack skill per weapon (REVISED); defense >=1.5/2.5 s
 - [NPC sign click standard](feedback-npc-click-sign-standard.md) — click NPC name sign -> walk there -> open its window (all NPCs)
-- [QUEUE: status/potion aura VFX](queue-status-aura-vfx.md) — SUPERSEDED: done as regen cross/bubbles (status marks standard)
+- [QUEUE: status/potion aura VFX](queue-status-aura-vfx.md) — pink heart heal, blue + mana, purple skull poison; Blender first; not started
 - [Test skills on the arena](feedback-test-on-arena.md) — user: do skill tests on Workspace.DevArena (Y=800), not the ground (falls in water)
 - [Skill build METHOD (daggers = standard)](feedback-skill-build-method.md) — 11 skills/weapon, Blender-authored moves, preview first, auto-approach, arena test, sync board
-- [7 weapons / 7 classes (spear = Spearmaster)](project-seven-weapons-classes.md) — never forget the SPEAR in weapon lists, icons, skins; Spear = DEX (confirmed 2026-12-04)
+- [7 weapons / 7 classes (spear = Spearmaster)](project-seven-weapons-classes.md) — never forget the SPEAR in weapon lists, icons, skins; stat line (DEX default) unconfirmed
 - [Weapon skin UI rules](feedback-weapon-skin-ui.md) — wardrobe WEAPONS tab: one icon-only row per floor, bag-slot size 54/5, wrong type = whole frame red, nothing sticks out
-- [Sounds one skill at a time](feedback-sounds-one-at-a-time.md) — build one sound, open the .wav for the user to hear BEFORE putting it in game, wait for OK, then next
-- [Weapon = equipped item, no T switch](project-weapon-from-equipment.md) — T weapon cycling removed; in-hand model = real equipped floor weapon
-- [In-combat = damage only](feedback-in-combat-rule.md) — InCombat only after dealing/taking damage (LastCombat), never from lock/swing; skill-in-use = SkillBusyUntil
-- [Bow skills new set](project-bow-skills-new-set.md) — all 11 bow skills in game (B3 Sniper's Focus last, 2026-12-04, awaiting OK); files: bow_skills.py, BowSkillMoves, BowSkills, BowSkillClient
-- [Bow VFX = archery, not magic](feedback-bow-vfx-archery-not-magic.md) — no thorns/rings/white blobs; arrow-shaped light, scope reticles, ripples, needles, broken-arrow debris
-- [No overhead buff icons](feedback-no-overhead-buff-icons.md) — buffs only in HUD buff bar; overhead crests sit above the HP nameplate
-- [Bow arrows = S1 arrow](feedback-bow-arrow-s1-template.md) — every bow projectile copies the Somersault Volley arrow look (energy head + layered lance)
-- [Status/stun >= 5 s](feedback-status-min-5s.md) — stun/status ~5 s or more, tuned per class (bow + dagger done)
-- [Floor 2 monsters (joint chains)](project-floor2-monsters.md) — 8 Mistfen Marsh monsters in Blender, idle only, user liked, PARKED, facet_joints.py, lineup scene; variant names must be unique
-- [Bow light kit (GLOW)](feedback-bow-light-kit.md) — user liked A2's extra light; all bow attack skills use GLOW.bow/release/land; NO ground light lines (streak removed)
-- [Buff emblem standard = Hawk Eye frame](feedback-buff-emblem-height.md) — every buff emblem: 3 turning layers + mist, feet + 10.6 studs; frame shapes THEMED per weapon (dagger = blades); HUD icon = render of that emblem
-- [Damage numbers on top](feedback-damage-numbers-on-top.md) — dmg numbers + TOTAL on ScreenGui layer DamageNumbers, nothing may cover them
-- [Status marks standard](feedback-status-marks-standard.md) — shared head-orbit marks IN GAME (StatusMarksClient) + HUD icons Shared.StatusIcons; board topic 12
-- [Ricochet = passive only](design-passive-ricochet.md) — basic-attack projectile bouncing reserved for a passive; passive tree to be fully redesigned later (don't touch yet)
-- [Buff/debuff sound tone](feedback-buff-debuff-sound-tone.md) — buff sound IN GAME = bubbles rising x2 random (Buff_Activate/_2); workflow in audio_research/ (venv, preview with volume slider); debuff = low dark
-- [Skill sounds system](project-skill-sounds.md) — dagger 8 skill sounds in game; one timeline file per skill, auto speed-up with Combat Speed (pitch held)
-- [Loading screen + preload](project-loading-screen.md) — ReplicatedFirst.LoadingScreen, SKIP keeps loading; rebuild PreloadIds after new asset ids
+- [Boss telegraph (SUPERSEDED 12-04: shortened)](feedback-boss-telegraph-min-3s.md) — was >= 3 s; now ~2-3.8 s, see feedback-basic-attack-no-telegraph
+- [Grovewarden boss = Thornlord](project-grovewarden-boss-design.md) — user picked design C (armoured thorn stag); in game 2026-12-04 night (zones, skills, VFX, clips); left: balance, death clip, sounds
+- [Basic attack = no telegraph, instant](feedback-basic-attack-no-telegraph.md) — boss done; TODO same for normal monsters' basic attack (no red zone, instant, lower dmg)
+- [Defense = dodge, not invulnerable](feedback-defense-is-dodge-not-invuln.md) — user 2026-12-05: defense raises dodge value; durations vary by class theme; clone Config before require in Edit mode

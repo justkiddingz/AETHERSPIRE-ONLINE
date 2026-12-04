@@ -13,4 +13,4 @@ and the **Spear = Spearmaster**. The Galewind Spear stays a real weapon (`Config
 
 **Why:** on 2026-12-03 I built the 42 floor weapons / icons / weapon skins from only 6 weapon types and forgot the spear; the user was upset ("ทำไมไม่จำอะ").
 **How to apply:** every per-weapon list (floor weapon sets, icons, skins, items, skills, class passives) must include Spear. Spearmaster passive theme is still unwritten
-(see [[design-class-skill-structure]]). Spear = DEX line, CONFIRMED by the user 2026-12-04. User asked me to design the Spearmaster skills myself (method of [[feedback-skill-build-method]], own wind look). See [[progress]].
+(see [[design-class-skill-structure]]). I put the spear on the DEX line (wind, light + fast) as a default - the user has not confirmed the stat line. See [[progress]].

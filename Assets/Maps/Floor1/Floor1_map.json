@@ -1,0 +1,11 @@
+{
+ "WX0": -170.0,
+ "WX1": 170.0,
+ "WZ0": 70.0,
+ "WZ1": 540.0,
+ "K": 3.0,
+ "w": 1020,
+ "h": 1410,
+ "split": 705,
+ "note": "col = (WX1 - x) * K, row = (WZ1 - z) * K ; N tile = rows 0..split, S tile = rows split..h"
+}

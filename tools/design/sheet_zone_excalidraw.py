@@ -13,7 +13,7 @@ SRC = os.path.normpath(os.path.join(HERE, "..", "sheets", "tables.json"))
 OUT = os.path.normpath(os.path.join(HERE, "..", "..", "docs", "sheet_zone.excalidraw"))
 
 # reading order: status first, then live game values, then plans
-ORDER = ["📖 อ่านก่อน", "Progress", "Before Publish", "Player", "Weapons", "Skills", "Monsters", "Bosses", "Floors",
+ORDER = ["📖 อ่านก่อน", "Progress", "Before Publish", "Player", "Weapons", "Skills", "สกิลมาตรฐาน (อ้างอิง)", "Monsters", "Bosses", "Floors",
          "Floor1 Zones", "DayNight", "Items", "Assets", "Stats (แผน)", "Skills (แผน)", "Gear (แผน)",
          "Passive Tree (แผน)", "Passive Balance (แผน)", "Mastery (แผน)", "Party (แผน)"]
 SKIP = {"Items (แผน)": "หัวข้อ 6", "Monsters (แผน)": "หัวข้อ 5", "Item Base (แผน)": "หัวข้อ 8"}

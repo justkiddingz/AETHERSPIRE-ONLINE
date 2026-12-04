@@ -25,5 +25,3 @@ Icon models (heart, plus, skull, flame, bolt...) are sculpted in Blender first, 
 **How to apply:** start only when the user says so; follow [[feedback-anim-vfx-standard]] (5 stages, size caps, restraint) and Blender-first.
 First list every planned status from the design board, then one aura+icon set each. Dagger Venom Cyclone poison / Hemorrhage bleed
 (built 2026-12-03) should later reuse the poison / bleed status look.
-
-**SUPERSEDED 2026-12-04:** done differently - red cross / blue bubbles regen in StatusMarksClient, see [[feedback-status-marks-standard]].

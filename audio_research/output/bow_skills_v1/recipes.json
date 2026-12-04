@@ -1,0 +1,163 @@
+[
+ {
+  "id": "B01_S1_SomersaultVolley",
+  "title": "S1 Somersault Volley",
+  "approach": "sprint whoosh -> cloth flip swish -> THREE string 'thup' + thin arrow whistles, third one heavier -> soft boot landing",
+  "sources": [
+   "0.00 sprint whoosh",
+   "0.28 flip swish (cloth/air)",
+   "0.38 / 0.44 / 0.50 string release + arrow whistle (= HitTimes)",
+   "0.74 landing scuff"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "B02_A1_ArrowRain",
+  "title": "A1 Arrow Rain",
+  "approach": "draw -> one heavy string 'thup' skyward + long fading whistle -> soft burst up in the sky -> arrows pattering down with tiny water pops, thinning out",
+  "sources": [
+   "0.05 draw creak",
+   "0.52 release (HitDelay 0.6 = strike)",
+   "1.05 burst above the circle",
+   "1.15-4.15 arrow patter, one wave per 0.5 s, fading"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "B03_D1_EvasiveRoll",
+  "title": "D1 Evasive Roll",
+  "approach": "cloth crouch -> low tumble whoosh with a ground scuff -> soft landing puff (light, nothing sharp)",
+  "sources": [
+   "0.00 crouch cloth",
+   "0.14 push-off + roll whoosh (HitDelay)",
+   "0.30 body turn swish",
+   "0.50 landing puff"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "B04_S2_PinningShot",
+  "title": "S2 Pinning Shot",
+  "approach": "five quick light 'thup' + whistles, each ends in a soft stake 'chuk' -> vines creaking and rustling up the legs -> small stun zip",
+  "sources": [
+   "0.30-0.62 five releases (= HitTimes)",
+   "0.42-0.74 stake thuds",
+   "0.78 vines creak + leaf rustle",
+   "0.85 stun zip"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "B05_A2_BarbedVolley",
+  "title": "A2 Barbed Volley",
+  "approach": "3 sweeps of 7 rapid arrows = a ripple of tiny 'thup-thup-thup' with a swish between, soft hits on each volley, faint drip tail for the bleed",
+  "sources": [
+   "0.30 / 0.64 / 0.98 start of each sweep (ShotTimes), 7 arrows 0.04 s apart",
+   "0.60 / 0.94 / 1.28 volley impacts (HitTimes + flight)",
+   "1.35 bleed drip"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "B06_D2_MirageStep",
+  "title": "D2 Mirage Step",
+  "approach": "a quick air pull and side-dash whoosh, a veil of fine grains left behind where the mirage stands (airy, no hit)",
+  "sources": [
+   "0.00 air pull",
+   "0.12 side-dash whoosh (HitDelay 0.14)",
+   "0.14 mirage grains falling",
+   "0.50 settle"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "B07_S3_SerratedArrow",
+  "title": "S3 Serrated Arrow",
+  "approach": "slow heavy draw creak + breath of air -> ONE big deep 'thup' -> thick arrow whistle -> meaty 'chuk' with saw-tooth rasp, the stuck arrow twitches, low drip",
+  "sources": [
+   "0.00-0.50 deep draw",
+   "0.52 release (HitDelay)",
+   "0.74 impact + rasp",
+   "0.95 stuck-arrow jerk",
+   "1.00 bleed drip"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "B08_A3_ShockwaveArrow",
+  "title": "A3 Shockwave Arrow",
+  "approach": "deep draw upward -> heavy lob 'thup' + long arcing whistle -> arrow spears the ground: dull stab + low whoomp + dust ring spreading + small stun zip",
+  "sources": [
+   "0.00-0.45 draw",
+   "0.50 release (HitDelay)",
+   "0.95 landing (HitDelay + FlightTime 0.45)",
+   "0.98 ring spreads (~1 s)",
+   "1.05 stun zip"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ }
+]

@@ -22,7 +22,3 @@ Update 2026-11-30: user found my Blender sword/VFX ugly; switched to Creator Sto
 
 **Why:** Blender gives better custom models than Roblox parts; maps are blocky modular and Studio suffices.
 **How to apply:** Still design-phase only — no development until user explicitly permits. See [[design-phase-no-dev]].
-
-**Check an upload's moderation:** open_cloud_invoke GET `/assets/v1/assets/<id>?readMask=moderationResult,state` (scope asset:read)
--> moderationState Reviewing / Approved / Rejected. Buff_Activate 97765936129894 + _2 86185843855857 = Approved 2026-12-04 (~10 min).
-Skill sound drafts live in audio_research/ (dagger: scripts/dagger_skill_sounds_v1.py + foley.py), user listens before anything goes in game.

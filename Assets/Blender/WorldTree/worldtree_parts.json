@@ -1,0 +1,357 @@
+{
+ "parts": {
+  "TrunkWall_bark_00": {
+   "group": "Wall",
+   "c": [
+    -0.01,
+    -1.0511,
+    71.2535
+   ],
+   "s": [
+    271.8642,
+    268.1953,
+    143.2898
+   ],
+   "col": "bark",
+   "tris": 15000
+  },
+  "TrunkWall_bark_01": {
+   "group": "Wall",
+   "c": [
+    2.698,
+    -1.7103,
+    184.2019
+   ],
+   "s": [
+    206.9503,
+    206.5045,
+    201.8373
+   ],
+   "col": "bark",
+   "tris": 14970
+  },
+  "TrunkWall_barkLight_00": {
+   "group": "Wall",
+   "c": [
+    -9.2478,
+    -8.9039,
+    142.405
+   ],
+   "s": [
+    253.3886,
+    242.0692,
+    285.4312
+   ],
+   "col": "barkLight",
+   "tris": 4590
+  },
+  "OutsideDetail_bark_00": {
+   "group": "Outside",
+   "c": [
+    5.4644,
+    -8.6565,
+    40.9105
+   ],
+   "s": [
+    349.4962,
+    244.8797,
+    90.6281
+   ],
+   "col": "bark",
+   "tris": 712
+  },
+  "OutsideDetail_root_00": {
+   "group": "Outside",
+   "c": [
+    6.6649,
+    2.5157,
+    46.9465
+   ],
+   "s": [
+    353.8658,
+    245.9234,
+    102.7049
+   ],
+   "col": "root",
+   "tris": 712
+  },
+  "OutsideDetail_barkDark_00": {
+   "group": "Outside",
+   "c": [
+    -0.2545,
+    4.6311,
+    128.3094
+   ],
+   "s": [
+    202.2505,
+    174.9486,
+    125.6514
+   ],
+   "col": "barkDark",
+   "tris": 288
+  },
+  "OutsideDetail_spore_00": {
+   "group": "Outside",
+   "c": [
+    -0.2689,
+    4.9784,
+    128.3094
+   ],
+   "s": [
+    206.3753,
+    177.0673,
+    125.6514
+   ],
+   "col": "spore",
+   "tris": 324
+  },
+  "OutsideDetail_vine_00": {
+   "group": "Outside",
+   "c": [
+    13.4762,
+    -4.6485,
+    123.0841
+   ],
+   "s": [
+    209.8265,
+    227.1693,
+    214.5762
+   ],
+   "col": "vine",
+   "tris": 7920
+  },
+  "OutsideDetail_leaf_00": {
+   "group": "Outside",
+   "c": [
+    8.3955,
+    -0.1613,
+    53.8548
+   ],
+   "s": [
+    224.0406,
+    237.3078,
+    76.3986
+   ],
+   "col": "leaf",
+   "tris": 15000
+  },
+  "OutsideDetail_leaf_01": {
+   "group": "Outside",
+   "c": [
+    6.2783,
+    7.3509,
+    91.2449
+   ],
+   "s": [
+    228.1626,
+    182.4112,
+    91.8701
+   ],
+   "col": "leaf",
+   "tris": 15000
+  },
+  "OutsideDetail_leaf_02": {
+   "group": "Outside",
+   "c": [
+    1.6782,
+    -10.1547,
+    134.8309
+   ],
+   "s": [
+    214.1259,
+    171.4273,
+    92.9924
+   ],
+   "col": "leaf",
+   "tris": 15000
+  },
+  "OutsideDetail_leaf_03": {
+   "group": "Outside",
+   "c": [
+    -1.0319,
+    0.4199,
+    179.6087
+   ],
+   "s": [
+    202.6388,
+    192.9641,
+    93.6074
+   ],
+   "col": "leaf",
+   "tris": 15000
+  },
+  "OutsideDetail_leaf_04": {
+   "group": "Outside",
+   "c": [
+    -35.1879,
+    0.4077,
+    214.6445
+   ],
+   "s": [
+    113.6824,
+    185.6454,
+    72.3314
+   ],
+   "col": "leaf",
+   "tris": 3718
+  },
+  "OutsideDetail_leafLight_00": {
+   "group": "Outside",
+   "c": [
+    6.3064,
+    -0.3678,
+    133.4919
+   ],
+   "s": [
+    228.2188,
+    236.8948,
+    234.6059
+   ],
+   "col": "leafLight",
+   "tris": 12746
+  },
+  "InsideDetail_ore_00": {
+   "group": "Inside",
+   "c": [
+    0.648,
+    0.8549,
+    94.4449
+   ],
+   "s": [
+    144.8174,
+    138.2341,
+    174.5166
+   ],
+   "col": "ore",
+   "tris": 2670
+  },
+  "InsideDetail_oreTip_00": {
+   "group": "Inside",
+   "c": [
+    0.6192,
+    0.6976,
+    95.6551
+   ],
+   "s": [
+    139.9733,
+    134.1097,
+    175.2805
+   ],
+   "col": "oreTip",
+   "tris": 1912
+  },
+  "InsideDetail_oreDark_00": {
+   "group": "Inside",
+   "c": [
+    0.6045,
+    0.8199,
+    94.8321
+   ],
+   "s": [
+    144.7046,
+    137.8516,
+    173.6067
+   ],
+   "col": "oreDark",
+   "tris": 2110
+  }
+ },
+ "colors": {
+  "bark": [
+   0.3,
+   0.22,
+   0.15
+  ],
+  "bark@glow": false,
+  "barkDark": [
+   0.16,
+   0.11,
+   0.08
+  ],
+  "barkDark@glow": false,
+  "barkLight": [
+   0.46,
+   0.36,
+   0.24
+  ],
+  "barkLight@glow": false,
+  "leaf": [
+   0.26,
+   0.5,
+   0.2
+  ],
+  "leaf@glow": false,
+  "leafLight": [
+   0.42,
+   0.66,
+   0.24
+  ],
+  "leafLight@glow": false,
+  "moss": [
+   0.3,
+   0.46,
+   0.18
+  ],
+  "moss@glow": false,
+  "ore": [
+   0.22,
+   0.85,
+   0.45
+  ],
+  "ore@glow": true,
+  "oreDark": [
+   0.1,
+   0.5,
+   0.28
+  ],
+  "oreDark@glow": false,
+  "oreTip": [
+   0.65,
+   1.0,
+   0.75
+  ],
+  "oreTip@glow": true,
+  "root": [
+   0.4,
+   0.3,
+   0.19
+  ],
+  "root@glow": false,
+  "soil": [
+   0.2,
+   0.17,
+   0.12
+  ],
+  "soil@glow": false,
+  "spore": [
+   0.45,
+   1.0,
+   0.6
+  ],
+  "spore@glow": true,
+  "stone": [
+   0.46,
+   0.45,
+   0.42
+  ],
+  "stone@glow": false,
+  "thorn": [
+   0.14,
+   0.1,
+   0.08
+  ],
+  "thorn@glow": false,
+  "thornTip": [
+   0.9,
+   0.28,
+   0.14
+  ],
+  "thornTip@glow": true,
+  "vine": [
+   0.16,
+   0.45,
+   0.16
+  ],
+  "vine@glow": true
+ }
+}
