@@ -1,0 +1,162 @@
+[
+ {
+  "id": "D01_S1_ShadowStab",
+  "title": "S1 Shadow Stab",
+  "approach": "dash whoosh -> two thin stab swishes 'ชึบ-ชึบ' + blade-in 'chuk' + shadow wisp out",
+  "sources": [
+   "0.00 shadow suck-in + dash whoosh (0.3-1.6 kHz)",
+   "0.20 / 0.28 thin swishes (1.5-4.5 kHz) peaking on the stabs",
+   "0.28 / 0.36 stab + slice texture (= HitTimes)",
+   "0.40 wisp out"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D02_A1_DancingBlades",
+  "title": "A1 Dancing Blades",
+  "approach": "spinning: a low body whoosh + 8 alternating blade swishes getting louder (2 spins) -> rapid slices on the hit",
+  "sources": [
+   "0.00 suck-in",
+   "0.05-0.95 body whoosh",
+   "0.08-0.85 8 swishes, one every 0.11 s",
+   "0.60 hit (= HitDelay): 4 rapid slices + soft dark whoomp"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D03_D1_FadeStep",
+  "title": "D1 Fade Step",
+  "approach": "very light 'วูบ': air sucked in as the body fades, a soft slide whoosh, a faint shadow-dust trail",
+  "sources": [
+   "0.00 suck-in (fade)",
+   "0.22 slide whoosh (move at HitDelay 0.25)",
+   "0.25 faint grain trail falling in pitch"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D04_S2_NerveStrike",
+  "title": "S2 Nerve Strike",
+  "approach": "quick 'ฟึ่บ' lunge -> short crisp 'จึก' at the neck + a small rising zip = nerve locked (stun)",
+  "sources": [
+   "0.28 approach swish",
+   "0.43 thin stab swish",
+   "0.50 stab (= HitDelay) + slice",
+   "0.52 stun zip (noise band 0.5 -> 1.5 kHz)"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D05_A2_VenomCyclone",
+  "title": "A2 Venom Cyclone",
+  "approach": "poison: a little vial splash + bubbles while coating the blades -> fling (whoosh + 2 swishes) -> wet splash + hiss + bubbling",
+  "sources": [
+   "0.15 vial splash + bubbles (coat)",
+   "0.35-0.75 fling whoosh + swishes",
+   "0.70 hit (= HitDelay): splash + poison hiss",
+   "0.78 bubbling tail (DoT ticks will get their own tiny pop)"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D06_D2_SmokeVeil",
+  "title": "D2 Smoke Veil",
+  "approach": "soft 'ฟึ่ม' smoke burst (low noise + hiss, no explosion) + jump-back whoosh + smoke settling (grains falling)",
+  "sources": [
+   "0.18 hilt tap (very soft)",
+   "0.22 smoke puff (HitDelay 0.25)",
+   "0.28 jump-back whoosh",
+   "0.30 smoke grains drifting down"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D07_S3_Hemorrhage",
+  "title": "S3 Hemorrhage",
+  "approach": "leap whoosh -> 4 fast cuts (two X's) on the hits -> a low wet drip tail (bleed)",
+  "sources": [
+   "0.00 suck + leap whoosh",
+   "0.53 / 0.60 / 0.71 / 0.78 four blade swishes",
+   "0.60 / 0.78 slices + blade-in (= HitTimes)",
+   "0.85 low slow bubbles = drip (bleed)"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D08_A3_UmbralFlash",
+  "title": "A3 Umbral Flash",
+  "approach": "'วืด' rising spring + shadow gathering (long suck) -> 'แปะ' flash: dark whoomp + burst of grains spreading + stun zip + smoke settling",
+  "sources": [
+   "0.05 spring whoosh",
+   "0.15-0.75 shadow gathering (suck)",
+   "0.80 flash (= HitDelay): dark whoomp + grain burst",
+   "0.84 stun zip",
+   "0.85 shadow smoke falling"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 80",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 10 %",
+   "peak -3 dBFS, limiter"
+  ]
+ }
+]

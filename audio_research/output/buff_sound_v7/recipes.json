@@ -1,0 +1,81 @@
+[
+ {
+  "id": "BUFF_1_balanced",
+  "title": "สมดุล: ทุกชั้นเท่าๆ กัน",
+  "approach": "Layered: transient + inharmonic body + air + shimmer + misty tail",
+  "sources": [
+   "noise puff 25 ms",
+   "5 inharmonic partials 300 Hz base, glide x1.5 in 0.22 s",
+   "noise air 0.7 -> 4.2 kHz",
+   "granular sand + bubbles, 0 -> +10 st"
+  ],
+  "processing": [
+   "per-layer envelopes",
+   "drive 3 dB",
+   "chorus (misty)",
+   "delay 70 ms",
+   "room 16 %",
+   "master HPF120 / LPF8k / comp / RMS -15 / limiter"
+  ]
+ },
+ {
+  "id": "BUFF_2_power",
+  "title": "พลังพุ่ง: หนัก มีน้ำหนัก",
+  "approach": "Layered, body-heavy: sub swell + bigger cluster + cloth snap head",
+  "sources": [
+   "cloth_swish snap +4 st",
+   "70 Hz sine swell rising x1.6 (weight)",
+   "5 inharmonic partials 220 Hz base, glide x1.6",
+   "noise air 0.5 -> 3.2 kHz",
+   "granular sand + bubbles -3 -> +7 st"
+  ],
+  "processing": [
+   "per-layer envelopes",
+   "drive 6 dB",
+   "low-shelf +2 dB",
+   "light chorus",
+   "delay 80 ms",
+   "room 14 %",
+   "master"
+  ]
+ },
+ {
+  "id": "BUFF_3_holy_breath",
+  "title": "ลมหายใจศักดิ์สิทธิ์: นุ่ม ฟุ้ง",
+  "approach": "Layered, breath-led: voice-like formant opening upward + air + shimmer, softest attack",
+  "sources": [
+   "noise puff",
+   "noise through formants opening 'haah' (F1 500->900, F2 1000->1900 Hz)",
+   "inharmonic partials 360 Hz base x1.45",
+   "noise air 1.2 -> 5 kHz",
+   "granular sand + bubbles +3 -> +12 st"
+  ],
+  "processing": [
+   "per-layer envelopes",
+   "chorus 40 % (misty)",
+   "delay 90 ms",
+   "room 20 %",
+   "master"
+  ]
+ },
+ {
+  "id": "BUFF_4_crisp",
+  "title": "กระชับ: สั้น หัวชัด",
+  "approach": "Layered, fast: double head (paper flap + puff), quick rise 0.12 s, short tail",
+  "sources": [
+   "paper_flutter slice",
+   "noise puff",
+   "inharmonic partials 330 Hz base x1.6 in 0.12 s",
+   "noise air 0.9 -> 4.8 kHz",
+   "granular sand + bubbles +2 -> +12 st"
+  ],
+  "processing": [
+   "per-layer envelopes (fast)",
+   "drive 4 dB",
+   "chorus",
+   "slapback 50 ms",
+   "room 12 %",
+   "master"
+  ]
+ }
+]

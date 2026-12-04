@@ -1,0 +1,63 @@
+[
+ {
+  "id": "BUFF10_0_ref_v9_bubble_lift",
+  "title": "ต้นแบบที่ชอบ (v9 เรือง + ฟองลอยขึ้น)",
+  "approach": "reference, unchanged",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "BUFF10_1_radiant",
+  "title": "สว่างขึ้น (Radiant)",
+  "approach": "v9#4 + brighter light: filter opens to 3.8 kHz + upper glow layer",
+  "sources": [
+   "cloth_swish -10 st = fwomp head",
+   "water_bubbles -7 st, speed ramp x1 -> x2.4 (LP 2.5 kHz)",
+   "glow: 6 inharmonic partials 250 Hz x1.5",
+   "upper glow: same cluster at 575 Hz x1.4"
+  ],
+  "processing": [
+   "resonant LP 0.4 -> 3.8 kHz",
+   "upper glow LP 0.8 -> 4.2 kHz",
+   "chorus",
+   "delay 60 ms",
+   "room 12 %",
+   "master LPF 5k, shelf -3 dB @2.5k, RMS -14"
+  ]
+ },
+ {
+  "id": "BUFF10_2_halo",
+  "title": "รัศมีแสง (Halo)",
+  "approach": "v9#4 + wide halo: glow tripled with detune, lush chorus, a bit more room",
+  "sources": [
+   "cloth_swish -10 st = fwomp head",
+   "water_bubbles -7 st, speed ramp x1 -> x2.4 (LP 2.5 kHz)",
+   "glow x3 copies detuned -0.8 / 0 / +0.8 %"
+  ],
+  "processing": [
+   "resonant LP 0.4 -> 3.2 kHz",
+   "chorus 45 % depth 0.45",
+   "delay 70 ms",
+   "room 18 %",
+   "master"
+  ]
+ },
+ {
+  "id": "BUFF10_3_twinkle",
+  "title": "แสงระยิบ (Twinkle)",
+  "approach": "v9#4 + sparkling light: the glow's upper partials twinkle at random 16-24 Hz",
+  "sources": [
+   "cloth_swish -10 st = fwomp head",
+   "water_bubbles -7 st, speed ramp x1 -> x2.4 (LP 2.5 kHz)",
+   "glow: 6 inharmonic partials 250 Hz x1.5, partials 3-6 random flicker"
+  ],
+  "processing": [
+   "random amplitude flicker 16-24 Hz on upper partials",
+   "resonant LP 0.4 -> 3.6 kHz",
+   "chorus",
+   "delay",
+   "room",
+   "master"
+  ]
+ }
+]

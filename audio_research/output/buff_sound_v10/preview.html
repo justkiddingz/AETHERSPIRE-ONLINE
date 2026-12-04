@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: buff_sound_v10</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>buff_sound_v10: เปรียบเทียบ 4 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-4 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>BUFF10_0_ref_v9_bubble_lift</td><td>ต้นแบบที่ชอบ (v9 เรือง + ฟองลอยขึ้น)</td><td>0.42</td><td>-1.01</td><td>-12.14</td><td>887</td></tr><tr><td>2</td><td>BUFF10_1_radiant</td><td>สว่างขึ้น (Radiant)</td><td>0.42</td><td>-1.01</td><td>-11.75</td><td>921</td></tr><tr><td>3</td><td>BUFF10_2_halo</td><td>รัศมีแสง (Halo)</td><td>0.42</td><td>-1.01</td><td>-12.03</td><td>1043</td></tr><tr><td>4</td><td>BUFF10_3_twinkle</td><td>แสงระยิบ (Twinkle)</td><td>0.42</td><td>-1.01</td><td>-11.88</td><td>751</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>BUFF10_0_ref_v9_bubble_lift</b> <span class="t">ต้นแบบที่ชอบ (v9 เรือง + ฟองลอยขึ้น)</span>
+  <a href="BUFF10_0_ref_v9_bubble_lift.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.42 s &middot; Peak -1.01 dBFS &middot; RMS -12.14 dBFS
+  &middot; ศูนย์กลางความถี่ 887 Hz</div>
+ <img src="_preview/BUFF10_0_ref_v9_bubble_lift_wave.png"><img src="_preview/BUFF10_0_ref_v9_bubble_lift_spec.png">
+ <div class="rc"><b>แนวทาง:</b> reference, unchanged<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a1" src="BUFF10_0_ref_v9_bubble_lift.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>BUFF10_1_radiant</b> <span class="t">สว่างขึ้น (Radiant)</span>
+  <a href="BUFF10_1_radiant.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.42 s &middot; Peak -1.01 dBFS &middot; RMS -11.75 dBFS
+  &middot; ศูนย์กลางความถี่ 921 Hz</div>
+ <img src="_preview/BUFF10_1_radiant_wave.png"><img src="_preview/BUFF10_1_radiant_spec.png">
+ <div class="rc"><b>แนวทาง:</b> v9#4 + brighter light: filter opens to 3.8 kHz + upper glow layer<br><b>วัตถุดิบ:</b><ul><li>cloth_swish -10 st = fwomp head</li><li>water_bubbles -7 st, speed ramp x1 -&gt; x2.4 (LP 2.5 kHz)</li><li>glow: 6 inharmonic partials 250 Hz x1.5</li><li>upper glow: same cluster at 575 Hz x1.4</li></ul><b>Processing:</b> resonant LP 0.4 -&gt; 3.8 kHz &rarr; upper glow LP 0.8 -&gt; 4.2 kHz &rarr; chorus &rarr; delay 60 ms &rarr; room 12 % &rarr; master LPF 5k, shelf -3 dB @2.5k, RMS -14</div>
+ <audio id="a2" src="BUFF10_1_radiant.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>BUFF10_2_halo</b> <span class="t">รัศมีแสง (Halo)</span>
+  <a href="BUFF10_2_halo.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.42 s &middot; Peak -1.01 dBFS &middot; RMS -12.03 dBFS
+  &middot; ศูนย์กลางความถี่ 1043 Hz</div>
+ <img src="_preview/BUFF10_2_halo_wave.png"><img src="_preview/BUFF10_2_halo_spec.png">
+ <div class="rc"><b>แนวทาง:</b> v9#4 + wide halo: glow tripled with detune, lush chorus, a bit more room<br><b>วัตถุดิบ:</b><ul><li>cloth_swish -10 st = fwomp head</li><li>water_bubbles -7 st, speed ramp x1 -&gt; x2.4 (LP 2.5 kHz)</li><li>glow x3 copies detuned -0.8 / 0 / +0.8 %</li></ul><b>Processing:</b> resonant LP 0.4 -&gt; 3.2 kHz &rarr; chorus 45 % depth 0.45 &rarr; delay 70 ms &rarr; room 18 % &rarr; master</div>
+ <audio id="a3" src="BUFF10_2_halo.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>BUFF10_3_twinkle</b> <span class="t">แสงระยิบ (Twinkle)</span>
+  <a href="BUFF10_3_twinkle.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.42 s &middot; Peak -1.01 dBFS &middot; RMS -11.88 dBFS
+  &middot; ศูนย์กลางความถี่ 751 Hz</div>
+ <img src="_preview/BUFF10_3_twinkle_wave.png"><img src="_preview/BUFF10_3_twinkle_spec.png">
+ <div class="rc"><b>แนวทาง:</b> v9#4 + sparkling light: the glow&#x27;s upper partials twinkle at random 16-24 Hz<br><b>วัตถุดิบ:</b><ul><li>cloth_swish -10 st = fwomp head</li><li>water_bubbles -7 st, speed ramp x1 -&gt; x2.4 (LP 2.5 kHz)</li><li>glow: 6 inharmonic partials 250 Hz x1.5, partials 3-6 random flicker</li></ul><b>Processing:</b> random amplitude flicker 16-24 Hz on upper partials &rarr; resonant LP 0.4 -&gt; 3.6 kHz &rarr; chorus &rarr; delay &rarr; room &rarr; master</div>
+ <audio id="a4" src="BUFF10_3_twinkle.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=4)play(k)});</script></body></html>

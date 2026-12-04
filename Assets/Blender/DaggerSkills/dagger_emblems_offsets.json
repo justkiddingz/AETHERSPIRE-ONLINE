@@ -1,0 +1,77 @@
+{
+ "ShadowEdge_Core": [
+  -0.085,
+  0.1882,
+  -0.05
+ ],
+ "ShadowEdge_Aura": [
+  -0.085,
+  0.1889,
+  0.0
+ ],
+ "ShadowEdge_RingOuter": [
+  -0.0,
+  0.0,
+  0.0
+ ],
+ "ShadowEdge_RingHalfWhite": [
+  -0.0,
+  0.0,
+  0.0
+ ],
+ "ShadowEdge_RingHalfDeep": [
+  -0.0653,
+  0.0045,
+  0.0
+ ],
+ "PhantomTempo_Core": [
+  -0.2865,
+  0.0,
+  -0.05
+ ],
+ "PhantomTempo_Aura": [
+  -0.2865,
+  0.0,
+  0.0
+ ],
+ "PhantomTempo_RingOuter": [
+  -0.0,
+  0.0,
+  0.0
+ ],
+ "PhantomTempo_RingHalfWhite": [
+  -0.0,
+  0.0,
+  0.0
+ ],
+ "PhantomTempo_RingHalfDeep": [
+  -0.0653,
+  0.0045,
+  0.0
+ ],
+ "ShadowDance_Core": [
+  -0.0,
+  0.0,
+  -0.05
+ ],
+ "ShadowDance_Aura": [
+  -0.0,
+  0.0,
+  0.0
+ ],
+ "ShadowDance_RingOuter": [
+  -0.0,
+  0.0,
+  0.0
+ ],
+ "ShadowDance_RingHalfWhite": [
+  -0.0,
+  0.0,
+  0.0
+ ],
+ "ShadowDance_RingHalfDeep": [
+  -0.0653,
+  0.0045,
+  0.0
+ ]
+}

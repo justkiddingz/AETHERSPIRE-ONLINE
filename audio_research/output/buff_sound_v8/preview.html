@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: buff_sound_v8</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>buff_sound_v8: เปรียบเทียบ 4 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-4 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>BUFF_1_balanced</td><td>สมดุล: ทุกชั้นเท่าๆ กัน</td><td>0.6</td><td>-1.01</td><td>-12.08</td><td>882</td></tr><tr><td>2</td><td>BUFF_2_power</td><td>พลังพุ่ง: หนัก มีน้ำหนัก</td><td>0.6</td><td>-1.01</td><td>-11.21</td><td>468</td></tr><tr><td>3</td><td>BUFF_3_holy_breath</td><td>ลมหายใจศักดิ์สิทธิ์: นุ่ม ฟุ้ง</td><td>0.6</td><td>-1.01</td><td>-12.39</td><td>1085</td></tr><tr><td>4</td><td>BUFF_4_crisp</td><td>กระชับ: สั้น หัวชัด</td><td>0.45</td><td>-1.01</td><td>-12.71</td><td>916</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>BUFF_1_balanced</b> <span class="t">สมดุล: ทุกชั้นเท่าๆ กัน</span>
+  <a href="BUFF_1_balanced.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.6 s &middot; Peak -1.01 dBFS &middot; RMS -12.08 dBFS
+  &middot; ศูนย์กลางความถี่ 882 Hz</div>
+ <img src="_preview/BUFF_1_balanced_wave.png"><img src="_preview/BUFF_1_balanced_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Layered: transient + inharmonic body + air + shimmer + misty tail<br><b>วัตถุดิบ:</b><ul><li>noise puff 25 ms</li><li>5 inharmonic partials 300 Hz base, glide x1.5 in 0.22 s</li><li>noise air 0.5 -&gt; 2.4 kHz</li><li>granular sand + bubbles, -7 -&gt; +2 st</li></ul><b>Processing:</b> per-layer envelopes &rarr; drive 3 dB &rarr; chorus (misty) &rarr; delay 70 ms &rarr; room 16 % &rarr; master HPF120 / LPF 3.6k / high-shelf -5 dB @2.2k / comp / RMS -15 / limiter</div>
+ <audio id="a1" src="BUFF_1_balanced.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>BUFF_2_power</b> <span class="t">พลังพุ่ง: หนัก มีน้ำหนัก</span>
+  <a href="BUFF_2_power.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.6 s &middot; Peak -1.01 dBFS &middot; RMS -11.21 dBFS
+  &middot; ศูนย์กลางความถี่ 468 Hz</div>
+ <img src="_preview/BUFF_2_power_wave.png"><img src="_preview/BUFF_2_power_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Layered, body-heavy: sub swell + bigger cluster + cloth snap head<br><b>วัตถุดิบ:</b><ul><li>cloth_swish snap +4 st</li><li>70 Hz sine swell rising x1.6 (weight)</li><li>5 inharmonic partials 220 Hz base, glide x1.6</li><li>noise air 0.35 -&gt; 2.0 kHz</li><li>granular sand + bubbles -10 -&gt; -2 st</li></ul><b>Processing:</b> per-layer envelopes &rarr; drive 6 dB &rarr; low-shelf +2 dB &rarr; light chorus &rarr; delay 80 ms &rarr; room 14 % &rarr; master</div>
+ <audio id="a2" src="BUFF_2_power.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>BUFF_3_holy_breath</b> <span class="t">ลมหายใจศักดิ์สิทธิ์: นุ่ม ฟุ้ง</span>
+  <a href="BUFF_3_holy_breath.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.6 s &middot; Peak -1.01 dBFS &middot; RMS -12.39 dBFS
+  &middot; ศูนย์กลางความถี่ 1085 Hz</div>
+ <img src="_preview/BUFF_3_holy_breath_wave.png"><img src="_preview/BUFF_3_holy_breath_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Layered, breath-led: voice-like formant opening upward + air + shimmer, softest attack<br><b>วัตถุดิบ:</b><ul><li>noise puff</li><li>noise through formants opening &#x27;haah&#x27; (F1 500-&gt;900, F2 1000-&gt;1900 Hz)</li><li>inharmonic partials 360 Hz base x1.45</li><li>noise air 0.7 -&gt; 2.6 kHz</li><li>granular sand + bubbles -5 -&gt; +4 st</li></ul><b>Processing:</b> per-layer envelopes &rarr; chorus 40 % (misty) &rarr; delay 90 ms &rarr; room 20 % &rarr; master</div>
+ <audio id="a3" src="BUFF_3_holy_breath.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>BUFF_4_crisp</b> <span class="t">กระชับ: สั้น หัวชัด</span>
+  <a href="BUFF_4_crisp.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.45 s &middot; Peak -1.01 dBFS &middot; RMS -12.71 dBFS
+  &middot; ศูนย์กลางความถี่ 916 Hz</div>
+ <img src="_preview/BUFF_4_crisp_wave.png"><img src="_preview/BUFF_4_crisp_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Layered, fast: double head (paper flap + puff), quick rise 0.12 s, short tail<br><b>วัตถุดิบ:</b><ul><li>paper_flutter slice</li><li>noise puff</li><li>inharmonic partials 330 Hz base x1.6 in 0.12 s</li><li>noise air 0.6 -&gt; 2.5 kHz</li><li>granular sand + bubbles -6 -&gt; +3 st</li></ul><b>Processing:</b> per-layer envelopes (fast) &rarr; drive 4 dB &rarr; chorus &rarr; slapback 50 ms &rarr; room 12 % &rarr; master</div>
+ <audio id="a4" src="BUFF_4_crisp.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=4)play(k)});</script></body></html>

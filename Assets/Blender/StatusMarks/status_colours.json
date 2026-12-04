@@ -1,0 +1,226 @@
+{
+ "Stun__yellow": {
+  "rgb": [
+   1.0,
+   0.7,
+   0.03
+  ],
+  "neon": false
+ },
+ "Stun__yellow_hi": {
+  "rgb": [
+   1.0,
+   0.97,
+   0.75
+  ],
+  "neon": true
+ },
+ "Freeze__cyan": {
+  "rgb": [
+   0.45,
+   0.88,
+   1.0
+  ],
+  "neon": false
+ },
+ "Freeze__cyan_hi": {
+  "rgb": [
+   0.92,
+   0.99,
+   1.0
+  ],
+  "neon": true
+ },
+ "Root__steel": {
+  "rgb": [
+   0.55,
+   0.62,
+   0.72
+  ],
+  "neon": false
+ },
+ "Sleep__sleep": {
+  "rgb": [
+   0.45,
+   0.5,
+   1.0
+  ],
+  "neon": false
+ },
+ "Sleep__sleep_hi": {
+  "rgb": [
+   0.95,
+   0.96,
+   1.0
+  ],
+  "neon": true
+ },
+ "Shock__volt": {
+  "rgb": [
+   0.3,
+   0.62,
+   1.0
+  ],
+  "neon": true
+ },
+ "Shock__volt_hi": {
+  "rgb": [
+   0.85,
+   0.95,
+   1.0
+  ],
+  "neon": true
+ },
+ "Curse__bone": {
+  "rgb": [
+   0.2,
+   0.13,
+   0.26
+  ],
+  "neon": false
+ },
+ "Curse__bone_hi": {
+  "rgb": [
+   0.55,
+   0.38,
+   0.7
+  ],
+  "neon": false
+ },
+ "Curse__eye": {
+  "rgb": [
+   1.0,
+   0.1,
+   0.08
+  ],
+  "neon": true
+ },
+ "Curse__socket": {
+  "rgb": [
+   0.02,
+   0.0,
+   0.03
+  ],
+  "neon": false
+ },
+ "Curse__wisp": {
+  "rgb": [
+   0.55,
+   0.12,
+   0.85
+  ],
+  "neon": true
+ },
+ "Weaken__crack": {
+  "rgb": [
+   1.0,
+   0.12,
+   0.0
+  ],
+  "neon": false
+ },
+ "Weaken__plate": {
+  "rgb": [
+   0.3,
+   0.38,
+   0.52
+  ],
+  "neon": false
+ },
+ "Weaken__rim": {
+  "rgb": [
+   0.8,
+   0.84,
+   0.9
+  ],
+  "neon": false
+ },
+ "Burn__fire_out": {
+  "rgb": [
+   0.95,
+   0.1,
+   0.0
+  ],
+  "neon": false
+ },
+ "Burn__fire_core": {
+  "rgb": [
+   1.0,
+   0.88,
+   0.25
+  ],
+  "neon": true
+ },
+ "Burn__fire_mid": {
+  "rgb": [
+   1.0,
+   0.5,
+   0.02
+  ],
+  "neon": true
+ },
+ "Poison__purple": {
+  "rgb": [
+   0.45,
+   0.1,
+   0.75
+  ],
+  "neon": false
+ },
+ "Poison__purple_hi": {
+  "rgb": [
+   0.92,
+   0.75,
+   1.0
+  ],
+  "neon": true
+ },
+ "Bleed__red": {
+  "rgb": [
+   0.62,
+   0.02,
+   0.05
+  ],
+  "neon": false
+ },
+ "Bleed__red_hi": {
+  "rgb": [
+   1.0,
+   0.55,
+   0.55
+  ],
+  "neon": true
+ },
+ "RegenHP__Heal_red": {
+  "rgb": [
+   0.85,
+   0.02,
+   0.04
+  ],
+  "neon": false
+ },
+ "RegenHP__Heal_core": {
+  "rgb": [
+   1.0,
+   0.35,
+   0.35
+  ],
+  "neon": true
+ },
+ "RegenMP__Mana_blue": {
+  "rgb": [
+   0.1,
+   0.45,
+   1.0
+  ],
+  "neon": false
+ },
+ "RegenMP__Mana_hi": {
+  "rgb": [
+   0.85,
+   0.95,
+   1.0
+  ],
+  "neon": true
+ }
+}

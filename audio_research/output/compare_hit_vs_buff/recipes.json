@@ -1,0 +1,92 @@
+[
+ {
+  "id": "H1_normal_hit_07",
+  "title": "เสียง hit ที่ใช้ในเกมจริง: ตีธรรมดา (CombatHit_Normal_1)",
+  "approach": "Assets/Audio/HitRef (Config.Sounds.CombatHit_*)"
+ },
+ {
+  "id": "H2_normal_hit_08",
+  "title": "เสียง hit ที่ใช้ในเกมจริง: ตีธรรมดา (CombatHit_Normal_2)",
+  "approach": "Assets/Audio/HitRef (Config.Sounds.CombatHit_*)"
+ },
+ {
+  "id": "H3_crit_hit_09",
+  "title": "เสียง hit ที่ใช้ในเกมจริง: คริ (CombatHit_Crit_1)",
+  "approach": "Assets/Audio/HitRef (Config.Sounds.CombatHit_*)"
+ },
+ {
+  "id": "H4_crit_hit_10",
+  "title": "เสียง hit ที่ใช้ในเกมจริง: คริ (CombatHit_Crit_2)",
+  "approach": "Assets/Audio/HitRef (Config.Sounds.CombatHit_*)"
+ },
+ {
+  "id": "V9_BUFF9_1_fwomp_bloom",
+  "title": "บัฟ v9: ฟึ่บ + เรืองขึ้น",
+  "approach": "organic head + warm rising glow, almost no noise",
+  "sources": [
+   "cloth_swish -12 st (soft 'fwomp')",
+   "6 inharmonic partials 240 Hz x1.5",
+   "faint band noise"
+  ],
+  "processing": [
+   "resonant LP opening 0.4 -> 2.6 kHz (bloom up)",
+   "chorus 25 %",
+   "delay 60 ms",
+   "room 12 %",
+   "master LPF 4k, shelf -4 dB @2k, RMS -14"
+  ]
+ },
+ {
+  "id": "V9_BUFF9_2_pure_glow",
+  "title": "บัฟ v9: เรืองล้วน (ไม่มี noise)",
+  "approach": "inharmonic glow + low octave-ish shadow (also inharmonic), resonant filter bloom",
+  "sources": [
+   "6 inharmonic partials 280 Hz x1.6",
+   "same cluster 140 Hz (body)"
+  ],
+  "processing": [
+   "resonant LP 0.3 -> 3 kHz q 4.5",
+   "low layer LP 0.2 -> 0.9 kHz",
+   "chorus",
+   "delay",
+   "room",
+   "master"
+  ]
+ },
+ {
+  "id": "V9_BUFF9_3_breath_hup",
+  "title": "บัฟ v9: ลมหายใจ 'ฮึบ' + เรือง",
+  "approach": "short breath formant 'hup' (organic) + fwomp + glow",
+  "sources": [
+   "noise through 2 rising formants (0.2 s)",
+   "cloth_swish -14 st",
+   "6 inharmonic partials 260 Hz x1.45"
+  ],
+  "processing": [
+   "formants open upward",
+   "resonant LP bloom 0.35 -> 2.2 kHz",
+   "chorus",
+   "delay",
+   "room",
+   "master"
+  ]
+ },
+ {
+  "id": "V9_BUFF9_4_bubble_lift",
+  "title": "บัฟ v9: เรือง + ฟองลอยขึ้น",
+  "approach": "fwomp + glow + low bubbles rising (organic texture, kept warm)",
+  "sources": [
+   "cloth_swish -10 st",
+   "6 inharmonic partials 250 Hz x1.5",
+   "water_bubbles -7 st, speed ramp x1 -> x2.4"
+  ],
+  "processing": [
+   "resonant LP bloom",
+   "bubbles LP 2.5 kHz",
+   "chorus",
+   "delay",
+   "room",
+   "master"
+  ]
+ }
+]

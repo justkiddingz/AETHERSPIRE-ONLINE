@@ -59,10 +59,27 @@ sets in Blender scene `GearT1` (`Assets/Blender/scripts/gear_t1.py`, 2026-12-02)
   **approved upload folder** (Studio → Assistant Settings → MCP Permissions). Import notes: 1 m = 1 stud, colours
   arrive grey, Blender (x, y, z) → Roblox (-x, z, y). Scale with 2.85 studs/m. Full notes in `asset-pipeline-split.md`.
 - Before publishing the game: turn off `Config.Debug.ShowHitboxes` and `Config.Debug.NoSkillCooldowns`, and restore
-  the Config player HP/MP values (test values are 9999). Also delete the dev-only sky test platform `Workspace.DevArena`
-  and the `DevArenaClient` script (ARENA button next to DEV; round platform at Y=800 with immortal dummies, user 2026-12-03).
-  Also delete `DevCooldownClient` + `ServerScriptService.DevCooldownService` (COOLDOWN ON/OFF dev button, Studio only) and
-  `ServerStorage.SkillMenuClient_OLD` (backup of the old skill window).
+  the Config player HP/MP values (test values are 9999). Also delete the dev-only sky test platform `Workspace.DevArena`,
+  the **DEV MENU** (`DevMenuClient`, `DevPosClient`, `ServerScriptService.DevCooldownService`, the DevGive / DevSkins blocks in
+  LootService / SkinService; or keep `DevAuth.ALLOW_LIVE = false`) and `ServerStorage.SkillMenuClient_OLD` (old skill window backup). Also the DEV "All skills on bar" toggle
+  (`DevAllSkills`: remote in `DevCooldownService`, check in `Shared.Loadout.IsEquipped`, slots 6-12 in `SkillFXClient` hotbar).
+
+## Newest (2026-12-04, late) — see docs/claude-memory/progress.md "NEWEST (2026-12-04 late)"
+- **Sound workflow: `docs/audio/SOUND_WORKFLOW.md`** (read before ANY sound work). Tools in `audio_research/` (project-only venv:
+  `py -3 -m venv .venv` + `pip install -r requirements.txt`), foley layers `scripts/foley.py`, listening page `scripts/preview.py`.
+  The user listens and picks every sound, one at a time; nothing goes in game before their OK.
+- **Buff sound** (all classes) = 2 bubble variants at random; **dagger skill sounds (8)** in game (`Config.Sounds.<Id>_Skill`),
+  auto speed-up with Combat/Cast Speed (`SoundClient.playSkillSound`).
+- **AUTO (G)** now also locks Training Dummies + Sparring Partner (height check ±40 studs).
+- **Loading screen** `ReplicatedFirst.LoadingScreen` (black, text logo, bar, SKIP keeps loading). After adding asset ids in code run
+  `require(game.ServerStorage.PreloadListBuilder:Clone()).Build()` in Edit mode (rewrites `ReplicatedFirst.PreloadIds`).
+
+## Newest (2026-12-04, later)
+- **Save fix:** BindToClose now waits for every in-flight save (incl. the PlayerRemoving one); saves of one account never overlap;
+  Inventory/Skin/Passive clear their state 5 s after leaving, so the leave-save reads the real state (deleted items no longer come back).
+- **No T weapon swap, no prototype weapons:** the weapon = the equipped bag item; in-hand model = that item's real floor model
+  (`Items` def `Skin` = "F<n><S|D|I>_<Key>", starters = F1). `Assets.Weapons` parked in `ServerStorage.AssetPreview.OldPrototypeWeapons_2026-12-04`.
+- **DEV MENU** (one DEV button) + `ServerScriptService.Modules.DevAuth` (server-checked, devs only, toggles per player). See `project-dev-item-panel.md`.
 
 ## Newest (2026-12-04) — see docs/claude-memory/progress.md "NEWEST (2026-12-04)"
 - **7 weapons = 7 classes, the SPEAR (Spearmaster) is one of them - never leave it out** (`project-seven-weapons-classes.md`). Floor weapons 7 floors x 7 types (`weapon_floors.py`, `build_spear`), 49 icons, 70 weapon-skin templates; spear on the DEX line (unconfirmed).

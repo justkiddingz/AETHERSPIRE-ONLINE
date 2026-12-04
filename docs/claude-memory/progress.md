@@ -8,7 +8,28 @@ metadata:
   modified: 2026-12-01T10:35:57.389Z
 ---
 
-# Aetherspire Online — Progress (updated 2026-12-04: 7th weapon SPEAR, 49 floor weapons + icons, weapon skins tab)
+# Aetherspire Online — Progress (updated 2026-12-04 late: sound workflow, buff + dagger skill sounds, AUTO test targets, loading screen)
+
+## NEWEST (2026-12-04 late) — SOUND workflow, buff sound, dagger skill sounds, AUTO test targets, LOADING SCREEN (read this first)
+Studio place edited live via MCP (user must Ctrl+S). Answer in Thai. Board synced (Progress tab, 0 problems).
+- **Sound workflow** (full how-to: `docs/audio/SOUND_WORKFLOW.md`): `audio_research/` with a project-only venv (rebuild:
+  `py -3 -m venv .venv` + `pip install -r requirements.txt`), procedural organic sources, `scripts/foley.py` layers, `preview.py`
+  listening page (volume slider default 20 %). User rule: the USER listens and picks, one sound at a time, nothing shrill, no notes.
+- **Buff sound** (every class, every buff skill): v11 C bubbles + D denser bubbles, random (max 2 in a row): `Buff_Activate`
+  97765936129894 / `Buff_Activate_2` 86185843855857 (Approved). See [[feedback-buff-debuff-sound-tone]].
+- **Dagger skill sounds (8)** in game, one timeline file per skill, `Config.Sounds.<Id>_Skill`; auto speed-up with Combat/Cast Speed
+  (PlaybackSpeed + PitchShift, pitch held to x2); preloaded templates. See [[project-skill-sounds]]. Moderation: checked ShadowStab +
+  UmbralFlash Approved.
+- **AUTO (G) locks Training Dummies + Sparring Partner**: `AutoHuntClient` exclusion removed (still switchable in section 6 Targets);
+  in town it runs only if a test target is inside the hunt circle (`testTargetNear`); every target must be within 40 studs height
+  (never locks the DevArena from the ground). STAY mode keeps its old anchor: toggle G after warping.
+- **Loading screen** `ReplicatedFirst.LoadingScreen`: black, "AETHERSPIRE ONLINE" text logo (real logo image later), bar + %,
+  SKIP (hides only, preload continues; attribute `AssetsPreloaded`). Preloads Config.Sounds/Music, `ReplicatedFirst.PreloadIds`
+  (298 ids, regenerate with `require(game.ServerStorage.PreloadListBuilder:Clone()).Build()` in Edit mode after adding ids in code),
+  unique content under ReplicatedStorage + Workspace, 6 parallel workers. See [[project-loading-screen]].
+- **Next**: dagger DoT tick sounds, other 6 weapons' skill sounds, debuff sound (low / dark), logo image; earlier open items still stand.
+- Git: everything committed + pushed 2026-12-04 (user: "push ทั้งหมด").
+
 
 ## NEWEST (2026-12-04) — 7 weapons incl. SPEAR, weapon icons (49), WEAPON SKINS in the wardrobe (read this first)
 Studio place edited live via MCP (user must Ctrl+S, never saved by me). Answer in Thai. Board `docs/aetherspire_board.excalidraw` synced (Progress / Weapons / Assets / Before Publish tabs, 0 readability problems).

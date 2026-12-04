@@ -149,4 +149,5 @@ def run():
     return spec, seq, moves
 
 
-BC_SPEC, BC_SEQ, BC_MOVES = run()
+if not globals().get("BOW_SKILLS_MODE"):
+    BC_SPEC, BC_SEQ, BC_MOVES = run()

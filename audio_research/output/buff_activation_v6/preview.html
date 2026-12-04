@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: buff_activation_v6</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>buff_activation_v6: เปรียบเทียบ 8 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-8 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>BA_01_foley_cloth</td><td>Processed Foley: ผ้าสะบัด</td><td>0.5</td><td>-1.01</td><td>-11.75</td><td>5093</td></tr><tr><td>2</td><td>BA_02_noise_sweep</td><td>Noise Texture: noise กวาดขึ้น</td><td>0.45</td><td>-1.01</td><td>-11.46</td><td>2880</td></tr><tr><td>3</td><td>BA_03_inharmonic_swell</td><td>Inharmonic Tonal: กลุ่มเสียงไม่ลงคีย์</td><td>0.5</td><td>-1.54</td><td>-10.39</td><td>572</td></tr><tr><td>4</td><td>BA_04_breath_riser</td><td>Organic + Synth: ลมหายใจ + riser</td><td>0.55</td><td>-1.01</td><td>-11.49</td><td>1716</td></tr><tr><td>5</td><td>BA_05_granular_cloud</td><td>Granular: เมฆเม็ดเสียง</td><td>0.5</td><td>-1.01</td><td>-13.19</td><td>3102</td></tr><tr><td>6</td><td>BA_06_layered_stack</td><td>Layered Magical: ซ้อน 4 ชั้น</td><td>0.55</td><td>-1.01</td><td>-11.08</td><td>2638</td></tr><tr><td>7</td><td>BA_07_liquid_rise</td><td>Pitch-shifted Organic: ฟองน้ำพุ่งขึ้น</td><td>0.5</td><td>-1.01</td><td>-12.16</td><td>2129</td></tr><tr><td>8</td><td>BA_08_breath_formant</td><td>Breath Formant: ลมหายใจ &#x27;ฮ้า&#x27;</td><td>0.45</td><td>-2.08</td><td>-10.29</td><td>1758</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>BA_01_foley_cloth</b> <span class="t">Processed Foley: ผ้าสะบัด</span>
+  <a href="BA_01_foley_cloth.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.5 s &middot; Peak -1.01 dBFS &middot; RMS -11.75 dBFS
+  &middot; ศูนย์กลางความถี่ 5093 Hz</div>
+ <img src="_preview/BA_01_foley_cloth_wave.png"><img src="_preview/BA_01_foley_cloth_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Organic foley เป็นหลัก<br><b>วัตถุดิบ:</b><ul><li>cloth_swish (reversed + pitched +7 st)</li><li>cloth_swish (forward, +5 st) = snap</li><li>hand_rub (+5 st, 1.5-5 kHz)</li></ul><b>Processing:</b> reverse &rarr; tape pitch-up &rarr; band-pass &rarr; drive 8 dB &rarr; LPF 5.5 kHz &rarr; low-shelf +3 dB @400 &rarr; slapback 45 ms &rarr; master: HPF 110, LPF 9k, comp 3:1, RMS -15 dBFS, limiter</div>
+ <audio id="a1" src="BA_01_foley_cloth.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>BA_02_noise_sweep</b> <span class="t">Noise Texture: noise กวาดขึ้น</span>
+  <a href="BA_02_noise_sweep.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.45 s &middot; Peak -1.01 dBFS &middot; RMS -11.46 dBFS
+  &middot; ศูนย์กลางความถี่ 2880 Hz</div>
+ <img src="_preview/BA_02_noise_sweep_wave.png"><img src="_preview/BA_02_noise_sweep_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Noise texture เป็นหลัก (ไม่มี oscillator เลย)<br><b>วัตถุดิบ:</b><ul><li>white noise (generated)</li></ul><b>Processing:</b> resonant band-pass q6 sweeping 0.5 -&gt; 3.2 kHz (rising = buff) &rarr; 12 ms high-passed noise transient at the peak &rarr; air layer &gt; 6 kHz &rarr; phaser 3 Hz &rarr; small room reverb 12 % &rarr; master</div>
+ <audio id="a2" src="BA_02_noise_sweep.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>BA_03_inharmonic_swell</b> <span class="t">Inharmonic Tonal: กลุ่มเสียงไม่ลงคีย์</span>
+  <a href="BA_03_inharmonic_swell.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.5 s &middot; Peak -1.54 dBFS &middot; RMS -10.39 dBFS
+  &middot; ศูนย์กลางความถี่ 572 Hz</div>
+ <img src="_preview/BA_03_inharmonic_swell_wave.png"><img src="_preview/BA_03_inharmonic_swell_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Inharmonic / atonal tonal layer<br><b>วัตถุดิบ:</b><ul><li>6 sine partials at irrational ratios 1 : 1.41 : 2.09 : 2.76 : 3.62 : 4.27 (generated)</li><li>band noise burst</li></ul><b>Processing:</b> cluster lifts x1.55 in 0.2 s &rarr; per-partial AM 11-36 Hz (beating) &rarr; ring modulation 73 Hz &rarr; drive 6 dB &rarr; LPF 5 kHz &rarr; chorus &rarr; room reverb 15 % &rarr; master</div>
+ <audio id="a3" src="BA_03_inharmonic_swell.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>BA_04_breath_riser</b> <span class="t">Organic + Synth: ลมหายใจ + riser</span>
+  <a href="BA_04_breath_riser.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.55 s &middot; Peak -1.01 dBFS &middot; RMS -11.49 dBFS
+  &middot; ศูนย์กลางความถี่ 1716 Hz</div>
+ <img src="_preview/BA_04_breath_riser_wave.png"><img src="_preview/BA_04_breath_riser_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Organic + processed synth<br><b>วัตถุดิบ:</b><ul><li>breath_inhale (+4 st)</li><li>8-partial saw riser gliding up 2.2 octaves (generated, no fixed note)</li><li>paper_flutter slice = head</li></ul><b>Processing:</b> riser through moving band-pass 0.3-2.8 kHz &rarr; phaser 5 Hz &rarr; drive 5 dB &rarr; delay 60 ms &rarr; high-shelf -4 dB &rarr; master</div>
+ <audio id="a4" src="BA_04_breath_riser.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c5">
+ <div class="head"><button onclick="play(5)">&#9654; 5</button>
+  <b>BA_05_granular_cloud</b> <span class="t">Granular: เมฆเม็ดเสียง</span>
+  <a href="BA_05_granular_cloud.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.5 s &middot; Peak -1.01 dBFS &middot; RMS -13.19 dBFS
+  &middot; ศูนย์กลางความถี่ 3102 Hz</div>
+ <img src="_preview/BA_05_granular_cloud_wave.png"><img src="_preview/BA_05_granular_cloud_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Granular texture<br><b>วัตถุดิบ:</b><ul><li>sand_pour + fire_crackle + breath_exhale (grain pool)</li></ul><b>Processing:</b> grains 25 -&gt; 10 ms &rarr; density 80 -&gt; ~1000 grains/s -&gt; thins &rarr; grain pitch -9 -&gt; +3 st (rising) +-2.5 st spray &rarr; HPF 300 &rarr; LPF 5 kHz &rarr; low-shelf +4 dB &rarr; comp 4:1 &rarr; room reverb 18 % &rarr; master</div>
+ <audio id="a5" src="BA_05_granular_cloud.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c6">
+ <div class="head"><button onclick="play(6)">&#9654; 6</button>
+  <b>BA_06_layered_stack</b> <span class="t">Layered Magical: ซ้อน 4 ชั้น</span>
+  <a href="BA_06_layered_stack.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.55 s &middot; Peak -1.01 dBFS &middot; RMS -11.08 dBFS
+  &middot; ศูนย์กลางความถี่ 2638 Hz</div>
+ <img src="_preview/BA_06_layered_stack_wave.png"><img src="_preview/BA_06_layered_stack_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Layered magical activation (transient / body / air / texture / tail)<br><b>วัตถุดิบ:</b><ul><li>wood_creak slice +9 st = transient</li><li>4 inharmonic partials = body</li><li>noise = air</li><li>water_bubbles +12 st = texture</li></ul><b>Processing:</b> each layer its own envelope &rarr; air band-pass sweeping 0.8-4.2 kHz &rarr; drive 4 dB &rarr; delay 90 ms = tail &rarr; room 12 % &rarr; master</div>
+ <audio id="a6" src="BA_06_layered_stack.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c7">
+ <div class="head"><button onclick="play(7)">&#9654; 7</button>
+  <b>BA_07_liquid_rise</b> <span class="t">Pitch-shifted Organic: ฟองน้ำพุ่งขึ้น</span>
+  <a href="BA_07_liquid_rise.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.5 s &middot; Peak -1.01 dBFS &middot; RMS -12.16 dBFS
+  &middot; ศูนย์กลางความถี่ 2129 Hz</div>
+ <img src="_preview/BA_07_liquid_rise_wave.png"><img src="_preview/BA_07_liquid_rise_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Pitch-shifted organic sound<br><b>วัตถุดิบ:</b><ul><li>water_bubbles (variable-speed ramp x1 -&gt; x3.2)</li><li>wind_gust (reversed, +10 st)</li></ul><b>Processing:</b> variable-speed playback = rising &rarr; reverse &rarr; tape pitch-up &rarr; pitch shift +3 st &rarr; chorus &rarr; high-shelf -3 dB &rarr; room 14 % &rarr; master</div>
+ <audio id="a7" src="BA_07_liquid_rise.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c8">
+ <div class="head"><button onclick="play(8)">&#9654; 8</button>
+  <b>BA_08_breath_formant</b> <span class="t">Breath Formant: ลมหายใจ &#x27;ฮ้า&#x27;</span>
+  <a href="BA_08_breath_formant.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.45 s &middot; Peak -2.08 dBFS &middot; RMS -10.29 dBFS
+  &middot; ศูนย์กลางความถี่ 1758 Hz</div>
+ <img src="_preview/BA_08_breath_formant_wave.png"><img src="_preview/BA_08_breath_formant_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Breath / voice formant (no pitch, noise through moving formants)<br><b>วัตถุดิบ:</b><ul><li>noise through 3 moving formants (generated)</li><li>breath_inhale (+3 st) as pre-breath</li></ul><b>Processing:</b> formants F1 450-&gt;850 Hz, F2 900-&gt;1700 Hz (opening = rising feel) &rarr; ring-mod 47 Hz &rarr; drive 7 dB &rarr; slapback 50 ms &rarr; room 10 % &rarr; master</div>
+ <audio id="a8" src="BA_08_breath_formant.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=8)play(k)});</script></body></html>

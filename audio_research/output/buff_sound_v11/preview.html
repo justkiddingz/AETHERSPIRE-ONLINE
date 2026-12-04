@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: buff_sound_v11</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>buff_sound_v11: เปรียบเทียบ 5 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-5 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>BUFF11_0_ref_v9</td><td>ต้นแบบ v9 (มีเสียงเคาะตอนต้น)</td><td>0.42</td><td>-1.01</td><td>-12.14</td><td>887</td></tr><tr><td>2</td><td>BUFF11_A_no_knock</td><td>เอาเสียงเคาะออก</td><td>0.42</td><td>-1.01</td><td>-11.99</td><td>801</td></tr><tr><td>3</td><td>BUFF11_B_soft_in</td><td>เอาเสียงเคาะออก + เข้านุ่ม</td><td>0.42</td><td>-1.01</td><td>-11.91</td><td>765</td></tr><tr><td>4</td><td>BUFF11_C_bubbles_only</td><td>ฟองลอยขึ้นอย่างเดียว</td><td>0.42</td><td>-1.01</td><td>-11.9</td><td>1140</td></tr><tr><td>5</td><td>BUFF11_D_bubbles_dense</td><td>ฟองลอยขึ้นอย่างเดียว (ฟองแน่นขึ้น)</td><td>0.42</td><td>-1.01</td><td>-11.75</td><td>1058</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>BUFF11_0_ref_v9</b> <span class="t">ต้นแบบ v9 (มีเสียงเคาะตอนต้น)</span>
+  <a href="BUFF11_0_ref_v9.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.42 s &middot; Peak -1.01 dBFS &middot; RMS -12.14 dBFS
+  &middot; ศูนย์กลางความถี่ 887 Hz</div>
+ <img src="_preview/BUFF11_0_ref_v9_wave.png"><img src="_preview/BUFF11_0_ref_v9_spec.png">
+ <div class="rc"><b>แนวทาง:</b> reference<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a1" src="BUFF11_0_ref_v9.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>BUFF11_A_no_knock</b> <span class="t">เอาเสียงเคาะออก</span>
+  <a href="BUFF11_A_no_knock.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.42 s &middot; Peak -1.01 dBFS &middot; RMS -11.99 dBFS
+  &middot; ศูนย์กลางความถี่ 801 Hz</div>
+ <img src="_preview/BUFF11_A_no_knock_wave.png"><img src="_preview/BUFF11_A_no_knock_spec.png">
+ <div class="rc"><b>แนวทาง:</b> v9 #4 minus the cloth fwomp head<br><b>วัตถุดิบ:</b><ul><li>6 inharmonic partials 250 Hz x1.5 (glow)</li><li>water_bubbles -7 st, speed ramp x1 -&gt; x2.4</li></ul><b>Processing:</b> glow attack 20 ms &rarr; resonant LP 0.35 -&gt; 2.4 kHz &rarr; chorus &rarr; delay 60 ms &rarr; room 12 % &rarr; master LPF 4k, shelf -4 dB, RMS -14</div>
+ <audio id="a2" src="BUFF11_A_no_knock.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>BUFF11_B_soft_in</b> <span class="t">เอาเสียงเคาะออก + เข้านุ่ม</span>
+  <a href="BUFF11_B_soft_in.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.42 s &middot; Peak -1.01 dBFS &middot; RMS -11.91 dBFS
+  &middot; ศูนย์กลางความถี่ 765 Hz</div>
+ <img src="_preview/BUFF11_B_soft_in_wave.png"><img src="_preview/BUFF11_B_soft_in_spec.png">
+ <div class="rc"><b>แนวทาง:</b> v9 #4 minus fwomp, glow + bubbles fade in over 45 ms<br><b>วัตถุดิบ:</b><ul><li>6 inharmonic partials 250 Hz x1.5 (glow)</li><li>water_bubbles -7 st, speed ramp x1 -&gt; x2.4</li></ul><b>Processing:</b> glow attack 45 ms &rarr; resonant LP 0.35 -&gt; 2.4 kHz &rarr; chorus &rarr; delay 60 ms &rarr; room 12 % &rarr; master LPF 4k, shelf -4 dB, RMS -14</div>
+ <audio id="a3" src="BUFF11_B_soft_in.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>BUFF11_C_bubbles_only</b> <span class="t">ฟองลอยขึ้นอย่างเดียว</span>
+  <a href="BUFF11_C_bubbles_only.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.42 s &middot; Peak -1.01 dBFS &middot; RMS -11.9 dBFS
+  &middot; ศูนย์กลางความถี่ 1140 Hz</div>
+ <img src="_preview/BUFF11_C_bubbles_only_wave.png"><img src="_preview/BUFF11_C_bubbles_only_spec.png">
+ <div class="rc"><b>แนวทาง:</b> bubbles layer alone<br><b>วัตถุดิบ:</b><ul><li>water_bubbles -7 st, speed ramp x1 -&gt; x2.4</li></ul><b>Processing:</b> LP 2.5 kHz &rarr; chorus &rarr; delay 60 ms &rarr; room 12 % &rarr; master LPF 4k, shelf -4 dB, RMS -14</div>
+ <audio id="a4" src="BUFF11_C_bubbles_only.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c5">
+ <div class="head"><button onclick="play(5)">&#9654; 5</button>
+  <b>BUFF11_D_bubbles_dense</b> <span class="t">ฟองลอยขึ้นอย่างเดียว (ฟองแน่นขึ้น)</span>
+  <a href="BUFF11_D_bubbles_dense.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.42 s &middot; Peak -1.01 dBFS &middot; RMS -11.75 dBFS
+  &middot; ศูนย์กลางความถี่ 1058 Hz</div>
+ <img src="_preview/BUFF11_D_bubbles_dense_wave.png"><img src="_preview/BUFF11_D_bubbles_dense_spec.png">
+ <div class="rc"><b>แนวทาง:</b> bubbles layer alone x2 (denser)<br><b>วัตถุดิบ:</b><ul><li>water_bubbles -7 st, speed ramp x1 -&gt; x2.4</li><li>water_bubbles (later slice) -5 st, ramp x1.1 -&gt; x2.7</li></ul><b>Processing:</b> LP 2.5 kHz &rarr; chorus &rarr; delay 60 ms &rarr; room 12 % &rarr; master LPF 4k, shelf -4 dB, RMS -14</div>
+ <audio id="a5" src="BUFF11_D_bubbles_dense.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=5)play(k)});</script></body></html>

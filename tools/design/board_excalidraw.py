@@ -26,6 +26,7 @@ TOPICS = [
     ("damage_formula_excalidraw.py", "damage_formula.excalidraw", "9 · สูตรคำนวณดาเมจ"),
     ("balance_check_excalidraw.py", "balance_check.excalidraw", "10 · เช็คความสมดุล"),
     ("skills_excalidraw.py", "skills_plan.excalidraw", "11 · สกิลใหม่ (ร่าง)"),
+    ("status_marks_excalidraw.py", "status_marks.excalidraw", "12 · สถานะรอบหัว (มาตรฐาน)"),
 ]
 
 

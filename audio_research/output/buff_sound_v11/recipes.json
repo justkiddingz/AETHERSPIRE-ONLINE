@@ -1,0 +1,74 @@
+[
+ {
+  "id": "BUFF11_0_ref_v9",
+  "title": "ต้นแบบ v9 (มีเสียงเคาะตอนต้น)",
+  "approach": "reference",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "BUFF11_A_no_knock",
+  "title": "เอาเสียงเคาะออก",
+  "approach": "v9 #4 minus the cloth fwomp head",
+  "sources": [
+   "6 inharmonic partials 250 Hz x1.5 (glow)",
+   "water_bubbles -7 st, speed ramp x1 -> x2.4"
+  ],
+  "processing": [
+   "glow attack 20 ms",
+   "resonant LP 0.35 -> 2.4 kHz",
+   "chorus",
+   "delay 60 ms",
+   "room 12 %",
+   "master LPF 4k, shelf -4 dB, RMS -14"
+  ]
+ },
+ {
+  "id": "BUFF11_B_soft_in",
+  "title": "เอาเสียงเคาะออก + เข้านุ่ม",
+  "approach": "v9 #4 minus fwomp, glow + bubbles fade in over 45 ms",
+  "sources": [
+   "6 inharmonic partials 250 Hz x1.5 (glow)",
+   "water_bubbles -7 st, speed ramp x1 -> x2.4"
+  ],
+  "processing": [
+   "glow attack 45 ms",
+   "resonant LP 0.35 -> 2.4 kHz",
+   "chorus",
+   "delay 60 ms",
+   "room 12 %",
+   "master LPF 4k, shelf -4 dB, RMS -14"
+  ]
+ },
+ {
+  "id": "BUFF11_C_bubbles_only",
+  "title": "ฟองลอยขึ้นอย่างเดียว",
+  "approach": "bubbles layer alone",
+  "sources": [
+   "water_bubbles -7 st, speed ramp x1 -> x2.4"
+  ],
+  "processing": [
+   "LP 2.5 kHz",
+   "chorus",
+   "delay 60 ms",
+   "room 12 %",
+   "master LPF 4k, shelf -4 dB, RMS -14"
+  ]
+ },
+ {
+  "id": "BUFF11_D_bubbles_dense",
+  "title": "ฟองลอยขึ้นอย่างเดียว (ฟองแน่นขึ้น)",
+  "approach": "bubbles layer alone x2 (denser)",
+  "sources": [
+   "water_bubbles -7 st, speed ramp x1 -> x2.4",
+   "water_bubbles (later slice) -5 st, ramp x1.1 -> x2.7"
+  ],
+  "processing": [
+   "LP 2.5 kHz",
+   "chorus",
+   "delay 60 ms",
+   "room 12 %",
+   "master LPF 4k, shelf -4 dB, RMS -14"
+  ]
+ }
+]

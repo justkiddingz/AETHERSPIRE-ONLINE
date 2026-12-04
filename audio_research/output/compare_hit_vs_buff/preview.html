@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: compare_hit_vs_buff</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>compare_hit_vs_buff: เปรียบเทียบ 8 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-8 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>H1_normal_hit_07</td><td>เสียง hit ที่ใช้ในเกมจริง: ตีธรรมดา (CombatHit_Normal_1)</td><td>0.269</td><td>0.01</td><td>-11.92</td><td>1171</td></tr><tr><td>2</td><td>H2_normal_hit_08</td><td>เสียง hit ที่ใช้ในเกมจริง: ตีธรรมดา (CombatHit_Normal_2)</td><td>0.245</td><td>-0.35</td><td>-10.84</td><td>2083</td></tr><tr><td>3</td><td>H3_crit_hit_09</td><td>เสียง hit ที่ใช้ในเกมจริง: คริ (CombatHit_Crit_1)</td><td>0.285</td><td>-0.34</td><td>-10.8</td><td>1503</td></tr><tr><td>4</td><td>H4_crit_hit_10</td><td>เสียง hit ที่ใช้ในเกมจริง: คริ (CombatHit_Crit_2)</td><td>0.321</td><td>-0.33</td><td>-11.62</td><td>1175</td></tr><tr><td>5</td><td>V9_BUFF9_1_fwomp_bloom</td><td>บัฟ v9: ฟึ่บ + เรืองขึ้น</td><td>0.38</td><td>-1.01</td><td>-12.4</td><td>874</td></tr><tr><td>6</td><td>V9_BUFF9_2_pure_glow</td><td>บัฟ v9: เรืองล้วน (ไม่มี noise)</td><td>0.34</td><td>-1.01</td><td>-12.93</td><td>853</td></tr><tr><td>7</td><td>V9_BUFF9_3_breath_hup</td><td>บัฟ v9: ลมหายใจ &#x27;ฮึบ&#x27; + เรือง</td><td>0.36</td><td>-1.01</td><td>-11.75</td><td>845</td></tr><tr><td>8</td><td>V9_BUFF9_4_bubble_lift</td><td>บัฟ v9: เรือง + ฟองลอยขึ้น</td><td>0.42</td><td>-1.01</td><td>-12.14</td><td>887</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>H1_normal_hit_07</b> <span class="t">เสียง hit ที่ใช้ในเกมจริง: ตีธรรมดา (CombatHit_Normal_1)</span>
+  <a href="H1_normal_hit_07.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.269 s &middot; Peak 0.01 dBFS &middot; RMS -11.92 dBFS
+  &middot; ศูนย์กลางความถี่ 1171 Hz</div>
+ <img src="_preview/H1_normal_hit_07_wave.png"><img src="_preview/H1_normal_hit_07_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Assets/Audio/HitRef (Config.Sounds.CombatHit_*)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a1" src="H1_normal_hit_07.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>H2_normal_hit_08</b> <span class="t">เสียง hit ที่ใช้ในเกมจริง: ตีธรรมดา (CombatHit_Normal_2)</span>
+  <a href="H2_normal_hit_08.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.245 s &middot; Peak -0.35 dBFS &middot; RMS -10.84 dBFS
+  &middot; ศูนย์กลางความถี่ 2083 Hz</div>
+ <img src="_preview/H2_normal_hit_08_wave.png"><img src="_preview/H2_normal_hit_08_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Assets/Audio/HitRef (Config.Sounds.CombatHit_*)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a2" src="H2_normal_hit_08.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>H3_crit_hit_09</b> <span class="t">เสียง hit ที่ใช้ในเกมจริง: คริ (CombatHit_Crit_1)</span>
+  <a href="H3_crit_hit_09.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.285 s &middot; Peak -0.34 dBFS &middot; RMS -10.8 dBFS
+  &middot; ศูนย์กลางความถี่ 1503 Hz</div>
+ <img src="_preview/H3_crit_hit_09_wave.png"><img src="_preview/H3_crit_hit_09_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Assets/Audio/HitRef (Config.Sounds.CombatHit_*)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a3" src="H3_crit_hit_09.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>H4_crit_hit_10</b> <span class="t">เสียง hit ที่ใช้ในเกมจริง: คริ (CombatHit_Crit_2)</span>
+  <a href="H4_crit_hit_10.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.321 s &middot; Peak -0.33 dBFS &middot; RMS -11.62 dBFS
+  &middot; ศูนย์กลางความถี่ 1175 Hz</div>
+ <img src="_preview/H4_crit_hit_10_wave.png"><img src="_preview/H4_crit_hit_10_spec.png">
+ <div class="rc"><b>แนวทาง:</b> Assets/Audio/HitRef (Config.Sounds.CombatHit_*)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a4" src="H4_crit_hit_10.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c5">
+ <div class="head"><button onclick="play(5)">&#9654; 5</button>
+  <b>V9_BUFF9_1_fwomp_bloom</b> <span class="t">บัฟ v9: ฟึ่บ + เรืองขึ้น</span>
+  <a href="V9_BUFF9_1_fwomp_bloom.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.38 s &middot; Peak -1.01 dBFS &middot; RMS -12.4 dBFS
+  &middot; ศูนย์กลางความถี่ 874 Hz</div>
+ <img src="_preview/V9_BUFF9_1_fwomp_bloom_wave.png"><img src="_preview/V9_BUFF9_1_fwomp_bloom_spec.png">
+ <div class="rc"><b>แนวทาง:</b> organic head + warm rising glow, almost no noise<br><b>วัตถุดิบ:</b><ul><li>cloth_swish -12 st (soft &#x27;fwomp&#x27;)</li><li>6 inharmonic partials 240 Hz x1.5</li><li>faint band noise</li></ul><b>Processing:</b> resonant LP opening 0.4 -&gt; 2.6 kHz (bloom up) &rarr; chorus 25 % &rarr; delay 60 ms &rarr; room 12 % &rarr; master LPF 4k, shelf -4 dB @2k, RMS -14</div>
+ <audio id="a5" src="V9_BUFF9_1_fwomp_bloom.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c6">
+ <div class="head"><button onclick="play(6)">&#9654; 6</button>
+  <b>V9_BUFF9_2_pure_glow</b> <span class="t">บัฟ v9: เรืองล้วน (ไม่มี noise)</span>
+  <a href="V9_BUFF9_2_pure_glow.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.34 s &middot; Peak -1.01 dBFS &middot; RMS -12.93 dBFS
+  &middot; ศูนย์กลางความถี่ 853 Hz</div>
+ <img src="_preview/V9_BUFF9_2_pure_glow_wave.png"><img src="_preview/V9_BUFF9_2_pure_glow_spec.png">
+ <div class="rc"><b>แนวทาง:</b> inharmonic glow + low octave-ish shadow (also inharmonic), resonant filter bloom<br><b>วัตถุดิบ:</b><ul><li>6 inharmonic partials 280 Hz x1.6</li><li>same cluster 140 Hz (body)</li></ul><b>Processing:</b> resonant LP 0.3 -&gt; 3 kHz q 4.5 &rarr; low layer LP 0.2 -&gt; 0.9 kHz &rarr; chorus &rarr; delay &rarr; room &rarr; master</div>
+ <audio id="a6" src="V9_BUFF9_2_pure_glow.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c7">
+ <div class="head"><button onclick="play(7)">&#9654; 7</button>
+  <b>V9_BUFF9_3_breath_hup</b> <span class="t">บัฟ v9: ลมหายใจ &#x27;ฮึบ&#x27; + เรือง</span>
+  <a href="V9_BUFF9_3_breath_hup.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.36 s &middot; Peak -1.01 dBFS &middot; RMS -11.75 dBFS
+  &middot; ศูนย์กลางความถี่ 845 Hz</div>
+ <img src="_preview/V9_BUFF9_3_breath_hup_wave.png"><img src="_preview/V9_BUFF9_3_breath_hup_spec.png">
+ <div class="rc"><b>แนวทาง:</b> short breath formant &#x27;hup&#x27; (organic) + fwomp + glow<br><b>วัตถุดิบ:</b><ul><li>noise through 2 rising formants (0.2 s)</li><li>cloth_swish -14 st</li><li>6 inharmonic partials 260 Hz x1.45</li></ul><b>Processing:</b> formants open upward &rarr; resonant LP bloom 0.35 -&gt; 2.2 kHz &rarr; chorus &rarr; delay &rarr; room &rarr; master</div>
+ <audio id="a7" src="V9_BUFF9_3_breath_hup.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c8">
+ <div class="head"><button onclick="play(8)">&#9654; 8</button>
+  <b>V9_BUFF9_4_bubble_lift</b> <span class="t">บัฟ v9: เรือง + ฟองลอยขึ้น</span>
+  <a href="V9_BUFF9_4_bubble_lift.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.42 s &middot; Peak -1.01 dBFS &middot; RMS -12.14 dBFS
+  &middot; ศูนย์กลางความถี่ 887 Hz</div>
+ <img src="_preview/V9_BUFF9_4_bubble_lift_wave.png"><img src="_preview/V9_BUFF9_4_bubble_lift_spec.png">
+ <div class="rc"><b>แนวทาง:</b> fwomp + glow + low bubbles rising (organic texture, kept warm)<br><b>วัตถุดิบ:</b><ul><li>cloth_swish -10 st</li><li>6 inharmonic partials 250 Hz x1.5</li><li>water_bubbles -7 st, speed ramp x1 -&gt; x2.4</li></ul><b>Processing:</b> resonant LP bloom &rarr; bubbles LP 2.5 kHz &rarr; chorus &rarr; delay &rarr; room &rarr; master</div>
+ <audio id="a8" src="V9_BUFF9_4_bubble_lift.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=8)play(k)});</script></body></html>
