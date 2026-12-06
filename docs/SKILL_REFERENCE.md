@@ -7,12 +7,12 @@ Only **Dual Daggers** and **Bow** have real skills in the game (11 each). They a
 ## 1. Basic attacks (all 7 weapons)
 | Key | Name | Damage | Range | Interval s | Windup s | Free-attack arc deg | Damage hit time (hit 1/2/3) s | Notes |
 |---|---|---|---|---|---|---|---|---|
-| Axe | Greatsword | 14 | 6 | 1.15 | 0.46 | 110 | 0.36 / 0.34 / 0.52 | Combo 3 ท่า (Chop, Sweep, Slam) · ท่า 3 = ×1.3 |
-| SwordShield | Sword & Shield | 11 | 6 | 0.8 | 0.5 | 100 | 0.30 / 0.32 / 0.40 | Combo 3 ท่า (ฟัน, ฟันกลับ, Shield Bash) · ท่า 3 = ×1.3 · VFX ทองขาว (holy) · ยังไม่มีสกิล |
-| Spear | Spear | 11 | 6 | 0.75 | 0.22 | 70 | 0.22 / 0.26 / 0.42 | Combo 3 ท่า (แทง, แทงบิด, Gale Thrust) · ท่า 3 = ×1.3 · ยังไม่มีสกิล |
+| Greatsword | Greatsword | 14 | 6 | 1.15 | 0.46 | 110 | 0.36 / 0.34 / 0.52 | Combo 3 ท่า (Chop, Sweep, Slam) · ท่า 3 = ×1.3 |
+| SwordShield | Sword & Shield | 11 | 6 | 0.8 | 0.5 | 100 | 0.30 / 0.32 / 0.40 | Combo 3 ท่า (ฟัน, ฟันกลับ, Shield Bash) · ท่า 3 = ×1.3 · VFX ทองขาว (holy) · สกิลครบ 11 ท่า (2026-12-05) |
+| Spear | Spear | 11 | 6 | 0.75 | 0.22 | 70 | 0.22 / 0.26 / 0.42 | Combo 3 ท่า (แทง, แทงบิด, Gale Thrust) · ท่า 3 = ×1.3 · สกิลครบ 11 ท่า (2026-12-05) |
 | Daggers | Dual Daggers | 8 | 6 | 0.6 | 0.2 | 90 | 0.20 / 0.20 / 0.34 | Combo 3 ท่า (ฟันขวา, ฟันซ้าย, X) · ท่า 3 = ×1.3 · สกิลครบ 11 ท่า (มาตรฐาน) |
 | Bow | Bow | 9 | 30 | 0.9 | 0.3 | 40 | 0.22 / 0.20 / 0.50 | ลูกธนู 130 studs/วิ · Combo 3 ท่า ท่า 3 = ×1.3 · สกิลครบ 11 ท่า (มาตรฐาน) |
-| Staff | Staff | 10 | 30 | 0.9 | 0.26 | 40 | 0.26 / 0.26 / 0.44 | ลูกพลัง 48 studs/วิ · เวท (Cast Speed) · ท่า 3 = ×1.3 · ยังไม่มีสกิล |
+| Staff | Staff | 10 | 30 | 0.9 | 0.26 | 40 | 0.26 / 0.26 / 0.44 | ลูกพลัง 48 studs/วิ · เวท (Cast Speed) · ท่า 3 = ×1.3 · สกิลครบ 11 ท่า (2026-12-05) |
 | Grimoire | Grimoire | 10 | 30 | 0.9 | 0.24 | 40 | 0.24 / 0.24 / 0.46 | วิญญาณ 52 studs/วิ · เวท (Cast Speed) · ท่า 3 = ×1.3 · ยังไม่มีสกิล |
 
 
@@ -81,3 +81,7 @@ Draft detail (poses, VFX, sound ideas): `tools/design/skills_data.py` -> board "
 ## 7. Known mismatches / leftovers
 - `Config.Skills` still holds an old 11-skill "Sword" set (Power Slash ... Bulwark Block) bound to no weapon: dead data, not Sword & Shield.
 - Spear basic attack range is 6, but its draft dash skill is 22 studs (standard dash = 30).
+
+## 8. Update 2026-12-06
+Skills are now live for 6 weapons (Bow, Daggers, SwordShield, Greatsword, Spear, Staff; only Grimoire has none). The full live numbers of all 66 skills are on the board tab "Skills" (tools/sheets/tables.json, read from Config.Skills 2026-12-06). Sections 6-7 above (drafts for the other weapons) are superseded by the built skills; the numbers of the 4 newer weapons are still unapproved drafts.
+Greatsword: Blazing Blade now = +30% damage to a monster under your DoT (was: basic hits burn). The weapon key `Axe` was renamed `Greatsword`.

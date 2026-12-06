@@ -1,0 +1,111 @@
+[
+ {
+  "id": "C1_Chop_HeavyAir",
+  "title": "C1_Chop_HeavyAir",
+  "approach": "C: a slab of air shoved down, then a deep rounded thump that rolls out",
+  "sources": [
+   "0.00-0.20 air mass",
+   "0.20 contact (Strike)"
+  ],
+  "processing": [
+   "foley layers",
+   "HPF 60",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D1_Chop_Tearing",
+  "title": "D1_Chop_Tearing",
+  "approach": "D: a short sharp rip of air and a tight dry crack on contact",
+  "sources": [
+   "0.04-0.20 rip",
+   "0.20 contact (Strike)"
+  ],
+  "processing": [
+   "foley layers",
+   "HPF 60",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "C2_Sweep_HeavyAir",
+  "title": "C2_Sweep_HeavyAir",
+  "approach": "C: the air mass travels sideways and keeps rolling after the thump",
+  "sources": [
+   "0.00-0.40 air mass",
+   "0.20 contact (Strike)"
+  ],
+  "processing": [
+   "foley layers",
+   "HPF 60",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D2_Sweep_Tearing",
+  "title": "D2_Sweep_Tearing",
+  "approach": "D: a longer rip that crosses the contact, then the crack",
+  "sources": [
+   "0.00-0.26 rip",
+   "0.20 contact (Strike)"
+  ],
+  "processing": [
+   "foley layers",
+   "HPF 60",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "C3_Slam_HeavyAir",
+  "title": "C3_Slam_HeavyAir",
+  "approach": "C: air pulled up, a heavy drop, huge low thump with a ground rumble underneath",
+  "sources": [
+   "0.00-0.20 rise",
+   "0.20 slam (Strike)"
+  ],
+  "processing": [
+   "foley layers",
+   "HPF 60",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D3_Slam_Tearing",
+  "title": "D3_Slam_Tearing",
+  "approach": "D: sharp rise, a hard rip, a big dry crack and a burst of grit",
+  "sources": [
+   "0.00-0.20 rise",
+   "0.20 slam (Strike)",
+   "0.215 grit"
+  ],
+  "processing": [
+   "foley layers",
+   "HPF 60",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room",
+   "peak -3 dBFS, limiter"
+  ]
+ }
+]

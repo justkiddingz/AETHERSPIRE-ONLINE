@@ -64,15 +64,14 @@ Y = box(Y, "① ผู้เล่นตีมอน — ดาเมจกา�
         "ขั้น 9  คริ (สุ่มทีเดียวต่อครั้ง ใช้กับทุกส่วนของดาเมจ) — ดู ③\n"
         "ขั้น 10 ปัดเศษ           = ปัดเป็นจำนวนเต็ม · กายภาพขั้นต่ำ 1")
 
-Y = box(Y, "② ผู้เล่นตีมอน — ดาเมจธาตุ (Fire / Thunder / Wind / Frost) ✅", "#e8590c", "#fff4e6",
-        "ธาตุ = ค่าคงที่จากของ × ตัวคูณเดียวกับกายภาพ (ขั้น 2, 5, 6, 7) × (1 + ธาตุ % จากของ Gear_FireDmg + Passive ธาตุ) × (1 − (ต้านมอน − เจาะธาตุ)) ✅\n"
-        "• ไม่ได้ Physical % (ขั้น 3) และไม่ได้ Passive อาวุธ (ขั้น 4)\n"
-        "• ไม่โดนเกราะมอน (ขั้น 8) · ต้านธาตุมอน = attribute Res_fire … (มอนชั้น 1 ยังไม่มี = 0)\n"
-        "• ขึ้นตัวเลขแยกต่อธาตุพร้อมไอคอน · ตัวเลข TOTAL บนหัวมอน = รวมทุกส่วนตั้งแต่ตีครั้งแรกจนตาย")
+Y = box(Y, "② ไม่มีดาเมจธาตุ (ตัดออกจากสเตตัสทั้งเกม 2026-12-07) ✅", "#e8590c", "#fff4e6",
+        "• ไม่มีสเตตัส Fire / Thunder / Wind / Frost (ค่าคงที่, %, เจาะ, ต้าน) บนของ · ไม่มีโหนดธาตุ / ต้านธาตุ / Status chance ใน Passive tree\n"
+        "• ทุกการตีผู้เล่น → มอน = ดาเมจกายภาพ / เวทก้อนเดียว (ขั้น 1–10) · ตัวเลขดาเมจบนหัวเป็นสีขาว (คริ = ทอง / ส้ม)\n"
+        "• DoT / สถานะ (burn, bleed, poison, shock) เป็นสถานะของสกิลเอง — สเตตัสไม่เกี่ยวกับ DoT · ธีมสี / ไอคอนของสกิลเป็นแค่หน้าตา")
 
 Y = box(Y, "③ คริ ✅", "#f08c00", "#fff9db",
         "โอกาสคริ  = 10% (พื้นฐาน) + Gear_CritRate + Psv_Crit (+ บัฟ Battle Focus ระหว่างมีผล) · เพดาน 100%\n"
-        "ถ้าคริ    = ทุกส่วน (กายภาพ + ธาตุ) × (1.5 + Gear_CritDamage + Psv_CritDmg)\n"
+        "ถ้าคริ    = ดาเมจ × (1.5 + Gear_CritDamage + Psv_CritDmg)\n"
         "หน้าสเตตัสโชว์ Crit damage = ตัวคูณ − 1 (×1.5 โชว์ 50%) · เพดาน 200% (×3) ✅ ใส่ในเกมแล้ว (Config.Caps)")
 
 Y = box(Y, "④ มอนตีผู้เล่น ✅", "#1971c2", "#e7f5ff",
@@ -80,11 +79,11 @@ Y = box(Y, "④ มอนตีผู้เล่น ✅", "#1971c2", "#e7f5ff",
         "ลำดับตอนโดน:\n"
         "  1. อยู่ในเมือง (Floor 0)           → ไม่โดนเลย\n"
         "  2. ท่ากัน / Parry ของสกิลกำลังทำงาน → 0 (ครั้งแรกที่กันได้ = สวนกลับ)\n"
-        "  3. Defense (เฉพาะกายภาพ ✅)         → × (1 − DEF ÷ (DEF + 60 + 6 × เลเวลผู้เล่น)) · เพดานลด 75% · DEF = Gear_DEF × Psv_DEFMult\n"
+        "  3. Defense ✅         → × (1 − DEF ÷ (DEF + 60 + 6 × เลเวลผู้เล่น)) · เพดานลด 75% · DEF = Gear_DEF × Psv_DEFMult\n"
         "  4. ปัดเศษ ขั้นต่ำ 1\n"
         "  5. Bulwark block (สกิล)             → 0 (นับยอดไว้ทำโล่)\n"
         "  6. โล่จากสกิล (Shield)               → ซับก่อน เหลือเท่าไรค่อยเข้าเลือด\n"
-        "DamagePlayer(ผู้เล่น, ดาเมจ, มอน, ธาตุ): ธาตุ = nil / phys → Defense ลด · ธาตุอื่น → ไม่ลด (ต้านธาตุผู้เล่นยังไม่ได้ทำ)")
+        "DamagePlayer(ผู้เล่น, ดาเมจ, มอน): Defense ลดดาเมจกายภาพ · พิษ / เลือดไหล (DoT) ไม่โดน Defense · ไม่มีธาตุในสเตตัสแล้ว (2026-12-07)")
 
 # ---- worked examples (computed from the formulas above)
 lv, gs, gatk, phys = 10, 14, 4, 0.10
@@ -93,18 +92,16 @@ lvm = 1 + 0.08 * (lv - 1)
 atk = (gs + gatk) * lvm * (1 + phys)
 armor = min(0.35, 0.012 * mlv)
 hit = atk * (1 - armor)
-fire_flat = 3
-fire = fire_flat * lvm
+hit = atk * (1 - armor)
 crit = 1.5
 bear = 40 + 4.4 * (8 - 5)
 pdef, plv = 20, 8
 red = pdef / (pdef + 60 + 6 * plv)
 Y = box(Y, "⑤ ตัวอย่างคำนวณ (ใช้เทียบกับเกม · ไม่นับสุ่มแกว่ง)", "#2f9e44", "#ebfbee",
-        f"ก) ผู้เล่น Lv {lv} ถือดาบใหญ่ (ดาเมจสาย {gs}) + ของ ATK {gatk}, Physical {int(phys * 100)}%, Fire +{fire_flat} · ตีธรรมดาใส่มอน Lv {mlv}\n"
+        f"ก) ผู้เล่น Lv {lv} ถือดาบใหญ่ (ดาเมจสาย {gs}) + ของ ATK {gatk}, Physical {int(phys * 100)}% · ตีธรรมดาใส่มอน Lv {mlv}\n"
         f"   ATK = ({gs} + {gatk}) × {lvm:.2f} × {1 + phys:.2f} = {atk:.1f}   ← เลขนี้คือ ATK ในหน้าสเตตัส\n"
         f"   เกราะมอน Lv {mlv} = {armor:.1%} → กายภาพ {atk:.1f} × {1 - armor:.3f} = {hit:.1f} → ขึ้น {round(hit)}\n"
-        f"   Fire = {fire_flat} × {lvm:.2f} = {fire:.1f} → ขึ้น {round(fire)} (ไม่โดนเกราะ) · รวม {round(hit) + round(fire)}\n"
-        f"   ถ้าคริ ×{crit}: กายภาพ {round(hit * crit)} + Fire {round(fire * crit)} = {round(hit * crit) + round(fire * crit)}\n"
+        f"   ถ้าคริ ×{crit}: {round(hit * crit)}\n"
         f"ข) Thornback Bear Lv 8 ตี: 40 + 4.4 × (8 − 5) = {bear:.1f} · ผู้เล่น Lv {plv} มี DEF {pdef}\n"
         f"   ลด = {pdef} ÷ ({pdef} + 60 + 6 × {plv}) = {red:.1%} → {bear:.1f} × {1 - red:.3f} = {bear * (1 - red):.1f} → โดน {int(bear * (1 - red))}")
 
@@ -113,21 +110,18 @@ Y = box(Y, "⑥ สูตรเต็มตามแผน — ใช้ทุ�
         "ฝั่งคนตี (ทำทีละขั้น)\n"
         "A1  ATK ฐาน      B = ดาเมจสายอาวุธ + ATK อาวุธ (base) + ATK แหวน (base) + ATK affix\n"
         "A2  ตัวคูณร่วม    M = (1 + 0.08 × (Lv − 1)) × ตัวคูณท่า (ตีธรรมดา 1 / สกิล DamageMult ÷ จำนวนครั้ง) × สุ่มแกว่ง\n"
-        "A3  แปลงธาตุ      ส่วนที่แปลง c% ของ B ไปเป็นธาตุ X · เหลือกายภาพ B × (1 − c)   (เพดาน 100%)\n"
-        "A4  กายภาพ        P = B × (1 − c) × M × (1 + Physical %) × Passive อาวุธ        [สายเวท: Magic % แทน Physical %]\n"
-        "A5  ธาตุ X         E = (ธาตุคงที่ X + B × c) × M × (1 + ธาตุ X % จากของ + Passive ธาตุ X)\n"
-        "A6  คริ             โอกาส = Crit rate − Crit resistance ของเป้า (0–100%) · ถ้าคริ: P, E × (1.5 + Crit damage) (สูงสุด ×3)\n"
+                "A3  ดาเมจ          P = B × M × (1 + Physical %) × Passive อาวุธ        [สายเวท: Magic % แทน Physical %]\n"
+                "A4  คริ             โอกาส = Crit rate − Crit resistance ของเป้า (0–100%) · ถ้าคริ: P × (1.5 + Crit damage) (สูงสุด ×3)\n"
         "ฝั่งคนโดน\n"
         "D1  หลบ            โอกาส = Eva ÷ (Eva + 2 × (60 + 6 × Lv คนโดน)) − Accuracy คนตี (0–50%) · หลบได้ = 0 ทั้งครั้ง · ท่ามีวงเตือนหลบไม่ได้ · มอนไม่หลบ\n"
         "D2  กายภาพ / เวท  P × (1 − max(0, ลด − Armor pen))   ลด = เกราะมอน (1.2% × Lv, ≤35%, บอส ≤50%) หรือ DEF ÷ (DEF + 60 + 6 × Lv) ผู้เล่น (≤75%) · เจาะ ≤30%\n"
-        "D3  ธาตุ            E × (1 − ต้านจริง)   ต้านจริง = ต้าน − เจาะธาตุ (ไม่ต่ำกว่า 0) · ถ้าต้านติดลบ (แพ้ธาตุ) ใช้ค่าติดลบเลย · ต้านผู้เล่น ≤75% · เจาะ ≤30%\n"
-        "D4  PvP             × 0.5 (ผู้เล่นตีผู้เล่นเท่านั้น)\n"
-        "D5  รวม             ดาเมจ = ปัดเศษ (P + ทุก E) · ขั้นต่ำ 1\n"
+                "D4  PvP             × 0.5 (ผู้เล่นตีผู้เล่นเท่านั้น)\n"
+        "D5  รวม             ดาเมจ = ปัดเศษ (P) · ขั้นต่ำ 1\n"
         "D6  Ward (INT)     โล่ซับก่อน: โล่ลด = ดาเมจ × (1 + Ward Break คนตี, ≤ +100%) · โล่ไม่พอ → ส่วนที่เหลือ ÷ (1 + Ward Break) เข้าเลือด · DoT ข้ามโล่\n"
         "D7  เลือด           HP − ที่เหลือ\n"
         "หลังตี\n"
         "L1  ดูดเลือด        คนตีฟื้น = ดาเมจที่เข้า × Lifesteal (≤10%) · ฟื้นรวมทุกแหล่งไม่เกิน 20% Max HP ต่อวิ\n"
-        "L2  สถานะ          สกิลที่มีสถานะ: โอกาส = ของสกิล + Status chance (≤75%) · เวลาติด × (1 − Status resistance คนโดน, ≤50%)\n"
+        "L2  สถานะ          สกิลที่มีสถานะ: โอกาส / ความแรง = ของสกิลเอง (สเตตัสไม่เกี่ยว) · เวลาติด × (1 − Status resistance คนโดน, ≤50%)\n"
         "ความถี่ (DPS)\n"
         "S1  ตีธรรมดา        ครั้ง/วิ = 1 ÷ ตีทุก (วิ) × (1 + Attack speed − โดนทำช้า)   (−50% ถึง +200%)\n"
         "S2  สกิล             ท่ากายภาพเร็วขึ้น ÷ (1 + Combat speed ≤ +50%) · ร่ายเวท ÷ (1 + Cast speed ≤ +100% = ทันที) · คูลดาวน์ × (1 − CDR ≤ 40%)\n"
@@ -138,13 +132,13 @@ def calc(B, lv, skill, c, phys, passive, flat_el, el_pct, crit_dmg, crit, armor_
          ward=0, wbreak=0):
     """returns step lines + final numbers (no random spread)"""
     M = (1 + 0.08 * (lv - 1)) * skill
-    P = B * (1 - c) * M * (1 + phys) * passive
-    E = (flat_el + B * c) * M * (1 + el_pct)
+    P = B * M * (1 + phys) * passive
+    E = 0.0  # no element damage (user 2026-12-07)
     cm = (1.5 + crit_dmg) if crit else 1
-    P, E = P * cm, E * cm
+    P = P * cm
     P2 = P * (1 - max(0, armor_or_red - apen))
-    eres = res if res < 0 else max(0, res - epen)
-    E2 = E * (1 - eres)
+    eres = 0.0
+    E2 = 0.0
     tot = (P2 + E2) * (0.5 if pvp else 1)
     tot = max(1, round(tot))
     hp = tot
@@ -158,22 +152,21 @@ def calc(B, lv, skill, c, phys, passive, flat_el, el_pct, crit_dmg, crit, armor_
     return M, P, E, P2, eres, E2, tot, None, hp
 
 
-# attacker: Lv 50 greatsword (class 14) + weapon base ATK 17 + 2 rings 5 + affix ATK 6, Physical 30%, convert 20% -> Fire,
-# Fire flat 10, Fire % 25%, crit damage +80%, armor pen 15%, fire pen 10%
-A = dict(B=14 + 17 + 5 + 6, lv=50, skill=1.0, c=0.20, phys=0.30, passive=1.0, flat_el=10, el_pct=0.25, crit_dmg=0.80,
-         apen=0.15, epen=0.10)
-lines = [f"คนตี: Lv 50 ดาบใหญ่ · B = 14 + 17 + 5 + 6 = {A['B']} · Physical 30% · แปลง Fire 20% · Fire +10 · Fire 25% · Crit damage +80% · เจาะเกราะ 15% · เจาะไฟ 10%"]
+# attacker: Lv 50 greatsword (class 14) + weapon base ATK 17 + 2 rings 5 + affix ATK 6, Physical 30%, crit damage +80%, armor pen 15%
+A = dict(B=14 + 17 + 5 + 6, lv=50, skill=1.0, c=0.0, phys=0.30, passive=1.0, flat_el=0, el_pct=0.0, crit_dmg=0.80,
+         apen=0.15, epen=0.0)
+lines = [f"คนตี: Lv 50 ดาบใหญ่ · B = 14 + 17 + 5 + 6 = {A['B']} · Physical 30% · Crit damage +80% · เจาะเกราะ 15%"]
 M, P, E, P2, er, E2, tot, _, _ = calc(**A, crit=False, armor_or_red=0.35, res=0.20)
-lines.append(f"ก) ตีมอน Lv 50 (เกราะ 35%, ต้านไฟ 20%) ตีธรรมดา ไม่คริ:  M = {M:.2f} · P = 42 × 0.8 × {M:.2f} × 1.3 = {P:.1f} · Fire E = (10 + 8.4) × {M:.2f} × 1.25 = {E:.1f}")
-lines.append(f"   เกราะ 35% − เจาะ 15% = 20% → P {P2:.1f} · ต้านไฟ 20% − 10% = {er:.0%} → E {E2:.1f} · รวม = {tot}")
+lines.append(f"ก) ตีมอน Lv 50 (เกราะ 35%) ตีธรรมดา ไม่คริ:  M = {M:.2f} · P = 42 × {M:.2f} × 1.3 = {P:.1f}")
+lines.append(f"   เกราะ 35% − เจาะ 15% = 20% → P {P2:.1f} · รวม = {tot}")
 M, P, E, P2, er, E2, tot, _, _ = calc(**A, crit=True, armor_or_red=0.35, res=0.20)
-lines.append(f"   ถ้าคริ (×2.3): P {P2:.1f} + E {E2:.1f} = {tot}")
+lines.append(f"   ถ้าคริ (×2.3): P {P2:.1f} = {tot}")
 red = 0.40
 M, P, E, P2, er, E2, tot, _, _ = calc(**A, crit=False, armor_or_red=red, res=0.45, pvp=True)
-lines.append(f"ข) PvP ตีผู้เล่น STR Lv 50 (Defense ลด 40%, ต้านไฟ 45%): P × (1 − (40% − 15%)) = {P2:.1f} · ต้านไฟ 45% − 10% = 35% → E {E2:.1f}")
+lines.append(f"ข) PvP ตีผู้เล่น STR Lv 50 (Defense ลด 40%): P × (1 − (40% − 15%)) = {P2:.1f}")
 lines.append(f"   × 0.5 (PvP) = {tot}")
 M, P, E, P2, er, E2, tot, wl, hp = calc(**A, crit=False, armor_or_red=0.0, res=0.0, pvp=True, ward=300, wbreak=0.40)
-lines.append(f"ค) PvP ตีผู้เล่น INT (ไม่มี Defense / ต้าน, โล่ Ward 300) + Ward Break 40%: ดาเมจ {tot} → โล่ลด {tot * 1.4:.0f} เหลือ {wl:.0f} · เลือดไม่ลด")
+lines.append(f"ค) PvP ตีผู้เล่น INT (ไม่มี Defense, โล่ Ward 300) + Ward Break 40%: ดาเมจ {tot} → โล่ลด {tot * 1.4:.0f} เหลือ {wl:.0f} · เลือดไม่ลด")
 lines.append(f"ง) DPS ตีธรรมดาดาบใหญ่ (ตีทุก 1.15 วิ) + Attack speed 40%: 1 ÷ 1.15 × 1.4 = {1 / 1.15 * 1.4:.2f} ครั้ง/วิ · ดูดเลือด 5% จากข้อ ก = ฟื้น {0.05 * calc(**A, crit=False, armor_or_red=0.35, res=0.20)[6]:.1f} ต่อครั้ง")
 Y = box(Y, "⑦ ตัวอย่างคำนวณด้วยสูตรเต็ม (ไม่นับสุ่มแกว่ง · คำนวณจากโค้ดในไฟล์นี้)", "#2f9e44", "#ebfbee", "\n".join(lines), 15)
 

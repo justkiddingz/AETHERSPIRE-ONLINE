@@ -1,5 +1,5 @@
 - [Dev permission status](design-phase-no-dev.md) — Phase 1 prototype approved, build directly in Studio via MCP; Phase 2+ needs approval
-- [Progress log](progress.md) — READ FIRST: 2026-12-04 night: boss Grovewarden wired in (zones/skills/VFX/Walk-Run-skill clips), window frames; next = boss balance + death clip, monsters' instant basic attack; earlier: 7th weapon SPEAR, weapon skins
+- [Progress log](progress.md) — READ FIRST: 2026-12-07 Boss 1 arena B, sky walls, gate push-back, ELEMENT STATS REMOVED; 2026-12-06 Greatsword complete (skills/sounds/icons/emblems, Blazing Blade = +30% vs DoT), 6 of 7 weapons have skills (Grimoire none), Axe key purged in game; earlier: 2026-12-04 night: boss Grovewarden wired in (zones/skills/VFX/Walk-Run-skill clips), window frames; next = boss balance + death clip, monsters' instant basic attack; earlier: 7th weapon SPEAR, weapon skins
 - [Progress log on command](progress-log-on-command.md) — update progress.md only when user types "จดความคืบหน้า"
 - [Restart Play after edits](restart-play-after-edits.md) — always end a change by starting a fresh Studio Play session for the user
 - [Game brief summary](game-brief-summary.md) — condensed full design brief: world, floors, combat, gear, bosses, auto hunt, scope
@@ -31,4 +31,27 @@
 - [Boss telegraph (SUPERSEDED 12-04: shortened)](feedback-boss-telegraph-min-3s.md) — was >= 3 s; now ~2-3.8 s, see feedback-basic-attack-no-telegraph
 - [Grovewarden boss = Thornlord](project-grovewarden-boss-design.md) — user picked design C (armoured thorn stag); in game 2026-12-04 night (zones, skills, VFX, clips); left: balance, death clip, sounds
 - [Basic attack = no telegraph, instant](feedback-basic-attack-no-telegraph.md) — boss done; TODO same for normal monsters' basic attack (no red zone, instant, lower dmg)
+- [Range standards by skill type](design-range-standards.md) — melee basic 6, bow 30 = reference, dash skills 30, AoE radius 11, defense dash 15, lock-on 30
+- [Design for PvP too](feedback-design-for-pvp.md) — combat systems (stealth, damage, targeting, status) must support player-vs-player, not only monsters
+- [Mount system plan](project-mount-system-plan.md) — every monster/boss rideable, 1% egg, hatch hours = floor, small speed % per floor; starter horse in Blender (horse in game 2026-12-05; eggs/others plan)
+- [Save place every change](feedback-save-place-every-change.md) — user 2026-12-05: Claude saves via save_place after each change (arena vanished once); back up Map edits first
 - [Defense = dodge, not invulnerable](feedback-defense-is-dodge-not-invuln.md) — user 2026-12-05: defense raises dodge value; durations vary by class theme; clone Config before require in Edit mode
+- [6 skill slots + keys](project-six-skill-slots-keys.md) — 3 Damage/2 Buff/1 Defense; defense on Q, dash on Left Ctrl (2026-12-05)
+- [Bow VFX upgrade](project-bow-vfx-upgrade.md) — DONE + user-tested OK 2026-12-05: kit2 meshes + accents by skill type (BowSkillClient end block, SkillFXClient BF.feathers)
+- [Sword&Shield skill roster](project-swordshield-skill-roster.md) — 11 skills agreed 2026-12-05; defense = shield value (not dodge), buff2 = stun resist -20% (cap 50% excl. gear), start with Shield Charge
+- [Party buff plan](project-party-buff-plan.md) — later: 1 party buff per class (SS Second Wind, Dagger Shadow Edge, Bow Rapid Nock), party only, range 30, same numbers as owner for now
+- [Floor scenery standard](feedback-floor-scenery-standard.md) — every new floor: dense, x1/x2 tree mix, thick foliage, purple trees, mushrooms, grass/flowers/rocks, walk-through props fade (2026-12-05)
+- [Staff skill roster](project-staff-skill-roster.md) — Mage 11 skills 2026-12-05; dash = AoE ground-slam ice wave + stun; cyan; start with Glacial Slam
+- [No element stats](feedback-skill-theme-not-element.md) — element STATS removed from the game 2026-12-07 (affixes, passive nodes, element numbers); skills/DoT/icons untouched; skill look = class theme only
+- [Spear skill roster](project-spear-skill-roster.md) — 11 skills draft 2026-12-05: DEX+ATK two-stat buffs (each weaker), 2 dash skills allowed (agile), AoE r11; nothing built yet
+- [Save system / spear wipe fix](project-save-system-spear-wipe-fix.md) — spears vanished because an old MIGRATION deleted Spear items on every load; fixed + save 4 s after changes; must save on any disconnect
+- [Skill completeness checklist](feedback-skill-completeness-checklist.md) — run before saying skills are done: buff emblem + buff-bar icon, CastLock = last hit, arena real-key test, icons, sounds pending; audit 2026-12-05
+- [Greatsword skill roster](project-greatsword-skill-roster.md) — BUILT 2026-12-06 (key renamed Greatsword), Berserker ember red, Magma Crusher replaces Grab&Throw (no grab: monsters/PvP), Power Slash = L/R sweeps, burn = status not element; balance pass pending
+- [Say "Greatsword"](feedback-say-greatsword.md) — never call it Sword/Axe in replies; Axe = legacy internal key (user angry 2026-12-06)
+- [World scale / streaming / player cap](project-world-scale-streaming-players.md) — one-place vs multi-place, measured parts per floor, TargetRadius 1024, 7-floor / 7x estimate, user wants 20 players per server (talk only, nothing changed)
+- [Question ≠ edit request](feedback-question-is-not-a-request-to-edit.md) — in discussion turns never change Studio; measure only until explicit command (user angry 2026-12-06)
+- [Boss 2 arena (bone cage)](project-boss2-arena-bonecage.md) — 2026-12-06 in game: 210x210 (x1.5), Boss-1 ranges unchanged, bone cage + moss + vines, short bridges; open: boss, sight-hide, sync
+- [Server load + floor chain](project-server-load-and-floor-chain.md) — 2026-12-06 flat F2-F7+Town built; Nearby.Fire, monster wake/sleep, stream radius 500 done; open list
+- [Live vs Studio split](project-live-vs-studio-split.md) — DEV/test settings Studio-only; real Roblox = release Config + starter kit (7 Lv1 weapons + 10/10 potions); must File>Publish for testers to see changes (2026-12-06)
+- [No climbing tall structures](feedback-no-climbing-tall-structures.md) — scenery taller than the character must never be climbable (HeightGuardService); new collision = vertical walls, no steps (2026-12-06)
+- [Affix crafting redesign (PLAN)](project-affix-crafting-redesign-plan.md) — user 2026-12-07: weapon affixes via crafting stones with % success (hard), fewer stats; NOT built, note only

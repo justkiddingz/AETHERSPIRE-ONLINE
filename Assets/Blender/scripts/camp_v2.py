@@ -12,7 +12,7 @@ import bpy, math, random
 from mathutils import Vector, Matrix
 
 DH_KIT_ONLY = True
-exec(open(r"C:\Users\admin\Desktop\AETHERSPIRE-ONLINE\Assets\Blender\scripts\inn_v2.py", encoding="utf-8").read(), globals())
+exec(open(r"C:\Users\taego\Desktop\AETHERSPIRE ONLINE\Assets\Blender\scripts\inn_v2.py", encoding="utf-8").read(), globals())
 
 random.seed(17)
 PAL.update({
@@ -23,7 +23,8 @@ PAL.update({
 })
 GLOW.update({"ember", "flame", "aetherCrystal", "aetherShards", "aetherRunes"})
 COLL, PREVIEW = "CampV2", "CampV2_Preview"
-R_FENCE = 9.0       # palisade radius (m) = 25.6 studs
+R_FENCE = 10.5      # palisade radius (m) = 29.9 studs (was 9.0, user 2026-12-05: a bit bigger)
+WALL_K = 1.5        # palisade height factor (user 2026-12-05: taller wall)
 GATE_HALF = 1.6     # half width of the N / S openings (m)
 
 
@@ -156,6 +157,8 @@ def quest_board(k, x, y, yaw):
     k.box("wood", M @ Vector((0, 0, 1.86)), (1.8, 0.25, 0.12), M.to_3x3().to_4x4(), bevel=0.02)
     for px, pz, c in ((-0.45, 1.45, "paper"), (0.1, 1.5, "paper"), (0.5, 1.25, "flame"), (-0.2, 1.1, "paper")):
         k.box(c, M @ Vector((px, -0.07, pz)), (0.36, 0.03, 0.3), M.to_3x3().to_4x4() @ Matrix.Rotation(math.radians(random.uniform(-7, 7)), 4, "Y"))
+        # back side too (user 2026-12-05: papers on BOTH faces of the board; mirrored x so the back reads differently)
+        k.box(c, M @ Vector((-px * 0.9, 0.07, pz - 0.04)), (0.36, 0.03, 0.3), M.to_3x3().to_4x4() @ Matrix.Rotation(math.radians(random.uniform(-7, 7)), 4, "Y"))
 
 
 def torch(k, x, y):
@@ -185,11 +188,11 @@ def palisade(k):
         x, y = math.cos(a) * R_FENCE, math.sin(a) * R_FENCE
         if abs(x) < GATE_HALF:
             continue
-        h = 1.15 + random.uniform(-0.12, 0.12)
+        h = (1.15 + random.uniform(-0.12, 0.12)) * WALL_K
         k.cyl("woodLight" if i % 4 else "wood", (x, y, 0), 0.19, h, segs=6)
         k.pyramid("wood", (x, y, h), 0.15, 0.3)
     # two horizontal bands
-    for z in (0.35, 0.85):
+    for z in (0.35 * WALL_K, 0.85 * WALL_K):
         for i in range(36):
             a0, a1 = i * 2 * math.pi / 36, (i + 1) * 2 * math.pi / 36
             am = (a0 + a1) / 2
@@ -200,8 +203,8 @@ def palisade(k):
     # gate posts
     for sy in (-1, 1):
         for sx in (-1, 1):
-            k.box("wood", (sx * (GATE_HALF + 0.1), sy * R_FENCE, 1.0), (0.3, 0.3, 2.0), bevel=0.03)
-            k.pyramid("woodLight", (sx * (GATE_HALF + 0.1), sy * R_FENCE, 2.0), 0.2, 0.3)
+            k.box("wood", (sx * (GATE_HALF + 0.1), sy * R_FENCE, 1.3), (0.3, 0.3, 2.6), bevel=0.03)
+            k.pyramid("woodLight", (sx * (GATE_HALF + 0.1), sy * R_FENCE, 2.6), 0.2, 0.3)
 
 
 def build_camp():
@@ -219,23 +222,23 @@ def build_camp():
     banner_pole(k, -2.7, 5.2, -35)
     # waystone (warp) west of the fire, quest board east
     crystal = waystone(k, -5.6, -2.6)
-    quest_board(k, 2.4, -5.3, 20)
+    quest_board(k, -2.6, -6.9, -15)   # moved off the teal tent (user 2026-12-05: things overlapped)
     # supplies
     for (x, y) in ((-2.0, 6.3), (-1.3, 6.6)):
         k.cyl("woodLight", (x, y, 0), 0.3, 0.78)
         for z in (0.12, 0.6):
             k.ring("iron", (x, y, z), 0.32, 0.28, 0.06)
-    for (x, y, r) in ((6.9, 0.3, 15), (6.9, 0.3, -10)):
+    for (x, y, r) in ((7.9, 0.3, 15), (7.9, 0.3, -10)):
         k.box("woodLight", (x, y, 0.3 if r > 0 else 0.86), (0.6, 0.6, 0.6) if r > 0 else (0.45, 0.45, 0.45), rz(r), bevel=0.04)
-    for (x, y) in ((6.3, -0.6), (6.0, 0.9)):
+    for (x, y) in ((8.3, -1.0), (8.1, 1.5)):
         k.gem("clothCream", (x, y, 0.28), (0.3, 0.26, 0.3), segs=7, rings=4)
     # weapon rack near the command tent
     for s in (-1, 1):
-        k.box("wood", (-6.9 + s * 0.6, 0.6, 0.6), (0.1, 0.1, 1.2))
-    k.box("wood", (-6.9, 0.6, 1.1), (1.4, 0.1, 0.1))
+        k.box("wood", (-8.6 + s * 0.6, 0.6, 0.6), (0.1, 0.1, 1.2))
+    k.box("wood", (-8.6, 0.6, 1.1), (1.4, 0.1, 0.1))
     for i in range(3):
-        k.box("iron", (-7.3 + i * 0.4, 0.66, 0.65), (0.06, 0.05, 1.0))
-        k.box("gold", (-7.3 + i * 0.4, 0.66, 1.13), (0.22, 0.06, 0.05))
+        k.box("iron", (-9.0 + i * 0.4, 0.66, 0.65), (0.06, 0.05, 1.0))
+        k.box("gold", (-9.0 + i * 0.4, 0.66, 1.13), (0.22, 0.06, 0.05))
     # palisade, torches at both gates, banners at the south gate
     palisade(k)
     for sy in (-1, 1):
@@ -247,8 +250,9 @@ def build_camp():
     return k
 
 
-coll = reset_collection(COLL)
-k = build_camp()
-objs = k.finish()
-preview_ground(PREVIEW, size=26, center=(0, 0))
-report("CAMP_V2", objs)
+if not globals().get("CAMP_KIT_ONLY"):
+    coll = reset_collection(COLL)
+    k = build_camp()
+    objs = k.finish()
+    preview_ground(PREVIEW, size=26, center=(0, 0))
+    report("CAMP_V2", objs)

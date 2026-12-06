@@ -46,6 +46,19 @@ Project skill **`.claude/skills/gear-design-standard/`**. Gear is built on the R
 SIZES/REST + real R15 body meshes), Modern Anime MMORPG style, sets themed by STR / DEX / INT. Quality bar = Tier 1
 sets in Blender scene `GearT1` (`Assets/Blender/scripts/gear_t1.py`, 2026-12-02).
 
+## Floor scenery standard (read before dressing ANY new floor's environment)
+`docs/claude-memory/feedback-floor-scenery-standard.md` (user 2026-12-05, from Dawnhollow + Floor 1): dense scenery with a random mix of
+original and x2 trees (bushes bigger, structures x1/x1.5/x2, rocks in many sizes, purple trees, mushrooms, own grass + flowers), thick
+foliage (rotated leaf copies on scaled trees / bushes), big props that block the view, spawns / camp / paths / water kept clear.
+Walk-through props (no collider) fade while you stand in them: `StarterPlayerScripts.WalkThroughFadeClient`, scenery folders must be
+named `Nature` / `Env` / `GroundCover` under `Workspace.Map.<Floor>` (separate from the Occluder system in `WorldFXClient`).
+
+## Multi-place plan (read before building ANY floor / town / gate / warp) - user 2026-12-06
+One place for now, but the game will be cut into **Place A = Village + Floors 1-3** and **Place B = Town (unnumbered) + Floors 4-7**,
+**12 players per server**, to keep players concentrated. Seam = bridge `Floor3Boss_to_Town` (Z 2857). Everything under `Workspace.Map`
+needs the attribute `PlaceGroup` = A / B / SEAM (new things too); no cross-seam references; floors by name, never by coordinates;
+saves carry no map positions. Full rules + split procedure: **`docs/MULTIPLACE_PLAN.md`**, `Config.Places`.
+
 ## Working rules (short — full versions in docs/claude-memory/)
 - The user speaks Thai, so answer in Thai.
 - After every change in Studio: stop Play → edit → test in Play → **start a fresh Play** for the user to try.
@@ -63,6 +76,17 @@ sets in Blender scene `GearT1` (`Assets/Blender/scripts/gear_t1.py`, 2026-12-02)
   the **DEV MENU** (`DevMenuClient`, `DevPosClient`, `ServerScriptService.DevCooldownService`, the DevGive / DevSkins blocks in
   LootService / SkinService; or keep `DevAuth.ALLOW_LIVE = false`) and `ServerStorage.SkillMenuClient_OLD` (old skill window backup). Also the DEV "All skills on bar" toggle
   (`DevAllSkills`: remote in `DevCooldownService`, check in `Shared.Loadout.IsEquipped`, slots 6-12 in `SkillFXClient` hotbar).
+
+## Newest (2026-12-07) - see docs/claude-memory/progress.md "NEWEST (2026-12-07)"
+- **Element STATS are removed from the game** (affixes, passive nodes, element numbers; numbers are white). Skills, themes, icons and DoT effects are untouched; never re-add element stats unasked (`feedback-skill-theme-not-element.md`). Old saves are cleaned by `DataService.migrateLegacy`. `tools/design/passive_tree.py` is outdated - the Studio `Shared.PassiveTree` is the truth.
+- **Boss 1 arena B** in game; sky walls to Y=1000; mounts everywhere except towns; gate push-back is server-checked and only when truly past a gate. ServerStorage backups must have their CollectionService tags stripped (they caused duplicate bosses).
+- DEV-only additions to delete before publishing: `DevGateWallsClient`, `DevGatePass` (DevMenuClient row, DevCooldownService remote, DevAuth attr, GateService / CombatClient exceptions).
+
+## Newest (2026-12-06) - see docs/claude-memory/progress.md "NEWEST (2026-12-06)"
+- **Greatsword is complete**: 11 skills (live Config), all-new sounds (`audio_research/scripts/greatsword_*_v3.py`, rule: make ALL of a weapon's sounds at once, look at the real skill first), buff HUD icons + overhead emblems. Skills are live for 6 of 7 weapons (**only Grimoire has none**).
+- **Blazing Blade = +30% damage to monsters under your DoT** (`Config.Skills.BlazingBlade.DotBonus`, `Enemies.HasDotFrom`); not yet tested in game.
+- **The key `Axe`/`Sword` is gone from the game**: always say **Greatsword** (SwordShield = separate class); `DataService.migrateLegacy` converts old saves. Old docs/Blender file names may still say Axe/Sword - purge pending.
+- Open: defense-skill icons (8) + skill-bar icons, CastLock feel, Greatsword balance, many untracked files to commit, DEV pieces to remove before publishing (board "Before Publish" tab).
 
 ## Newest (2026-12-04, late) — see docs/claude-memory/progress.md "NEWEST (2026-12-04 late)"
 - **Sound workflow: `docs/audio/SOUND_WORKFLOW.md`** (read before ANY sound work). Tools in `audio_research/` (project-only venv:

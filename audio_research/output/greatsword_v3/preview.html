@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: greatsword_v3</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>greatsword_v3: เปรียบเทียบ 6 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-6 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>A1_Chop</td><td>A1_Chop</td><td>1.0</td><td>-1.5</td><td>-16.94</td><td>433</td></tr><tr><td>2</td><td>A2_Sweep</td><td>A2_Sweep</td><td>1.0</td><td>-1.5</td><td>-16.7</td><td>585</td></tr><tr><td>3</td><td>A3_Slam</td><td>A3_Slam</td><td>1.6</td><td>-1.5</td><td>-16.56</td><td>397</td></tr><tr><td>4</td><td>B1_Chop</td><td>B1_Chop</td><td>1.25</td><td>-1.5</td><td>-16.74</td><td>355</td></tr><tr><td>5</td><td>B2_Sweep</td><td>B2_Sweep</td><td>1.25</td><td>-1.5</td><td>-16.57</td><td>468</td></tr><tr><td>6</td><td>B3_Slam</td><td>B3_Slam</td><td>2.15</td><td>-1.5</td><td>-16.48</td><td>349</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>A1_Chop</b> <span class="t">A1_Chop</span>
+  <a href="A1_Chop.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.0 s &middot; Peak -1.5 dBFS &middot; RMS -16.94 dBFS
+  &middot; ศูนย์กลางความถี่ 433 Hz</div>
+ <img src="_preview/A1_Chop_wave.png"><img src="_preview/A1_Chop_spec.png">
+ <div class="rc"><b>แนวทาง:</b> A: Warm heavy - one wide low air band across the body, warm heat under it, dull rounded thump on contact<br><b>วัตถุดิบ:</b><ul><li>0.00-0.20 wide low air band</li><li>0.20 contact (Strike)</li></ul><b>Processing:</b> foley layers &rarr; HPF 55 &rarr; LPF 3.2k &rarr; shelf -5 dB @1.8k &rarr; comp 3:1 &rarr; small room &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a1" src="A1_Chop.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>A2_Sweep</b> <span class="t">A2_Sweep</span>
+  <a href="A2_Sweep.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.0 s &middot; Peak -1.5 dBFS &middot; RMS -16.7 dBFS
+  &middot; ศูนย์กลางความถี่ 585 Hz</div>
+ <img src="_preview/A2_Sweep_wave.png"><img src="_preview/A2_Sweep_spec.png">
+ <div class="rc"><b>แนวทาง:</b> A: Warm heavy - the same voice, the band rises as the blade climbs, then the same thump<br><b>วัตถุดิบ:</b><ul><li>0.00-0.22 rising low air band</li><li>0.20 contact (Strike)</li></ul><b>Processing:</b> foley layers &rarr; HPF 55 &rarr; LPF 3.2k &rarr; shelf -5 dB @1.8k &rarr; comp 3:1 &rarr; small room &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a2" src="A2_Sweep.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>A3_Slam</b> <span class="t">A3_Slam</span>
+  <a href="A3_Slam.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.6 s &middot; Peak -1.5 dBFS &middot; RMS -16.56 dBFS
+  &middot; ศูนย์กลางความถี่ 397 Hz</div>
+ <img src="_preview/A3_Slam_wave.png"><img src="_preview/A3_Slam_spec.png">
+ <div class="rc"><b>แนวทาง:</b> A: Warm heavy - air gathers in, a big low crescent, the biggest thump, then the ring runs out over the ground<br><b>วัตถุดิบ:</b><ul><li>0.00-0.20 gather + crescent</li><li>0.20 slam (Strike)</li><li>0.22 ground ring</li></ul><b>Processing:</b> foley layers &rarr; HPF 55 &rarr; LPF 3.2k &rarr; shelf -5 dB @1.8k &rarr; comp 3:1 &rarr; small room &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a3" src="A3_Slam.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>B1_Chop</b> <span class="t">B1_Chop</span>
+  <a href="B1_Chop.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.25 s &middot; Peak -1.5 dBFS &middot; RMS -16.74 dBFS
+  &middot; ศูนย์กลางความถี่ 355 Hz</div>
+ <img src="_preview/B1_Chop_wave.png"><img src="_preview/B1_Chop_spec.png">
+ <div class="rc"><b>แนวทาง:</b> B: Deeper + longer tail - one wide low air band across the body, warm heat under it, dull rounded thump on contact<br><b>วัตถุดิบ:</b><ul><li>0.00-0.20 wide low air band</li><li>0.20 contact (Strike)</li></ul><b>Processing:</b> foley layers &rarr; HPF 55 &rarr; LPF 3.2k &rarr; shelf -5 dB @1.8k &rarr; comp 3:1 &rarr; small room &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a4" src="B1_Chop.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c5">
+ <div class="head"><button onclick="play(5)">&#9654; 5</button>
+  <b>B2_Sweep</b> <span class="t">B2_Sweep</span>
+  <a href="B2_Sweep.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.25 s &middot; Peak -1.5 dBFS &middot; RMS -16.57 dBFS
+  &middot; ศูนย์กลางความถี่ 468 Hz</div>
+ <img src="_preview/B2_Sweep_wave.png"><img src="_preview/B2_Sweep_spec.png">
+ <div class="rc"><b>แนวทาง:</b> B: Deeper + longer tail - the same voice, the band rises as the blade climbs, then the same thump<br><b>วัตถุดิบ:</b><ul><li>0.00-0.22 rising low air band</li><li>0.20 contact (Strike)</li></ul><b>Processing:</b> foley layers &rarr; HPF 55 &rarr; LPF 3.2k &rarr; shelf -5 dB @1.8k &rarr; comp 3:1 &rarr; small room &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a5" src="B2_Sweep.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c6">
+ <div class="head"><button onclick="play(6)">&#9654; 6</button>
+  <b>B3_Slam</b> <span class="t">B3_Slam</span>
+  <a href="B3_Slam.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 2.15 s &middot; Peak -1.5 dBFS &middot; RMS -16.48 dBFS
+  &middot; ศูนย์กลางความถี่ 349 Hz</div>
+ <img src="_preview/B3_Slam_wave.png"><img src="_preview/B3_Slam_spec.png">
+ <div class="rc"><b>แนวทาง:</b> B: Deeper + longer tail - air gathers in, a big low crescent, the biggest thump, then the ring runs out over the ground<br><b>วัตถุดิบ:</b><ul><li>0.00-0.20 gather + crescent</li><li>0.20 slam (Strike)</li><li>0.22 ground ring</li></ul><b>Processing:</b> foley layers &rarr; HPF 55 &rarr; LPF 3.2k &rarr; shelf -5 dB @1.8k &rarr; comp 3:1 &rarr; small room &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a6" src="B3_Slam.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=6)play(k)});</script></body></html>

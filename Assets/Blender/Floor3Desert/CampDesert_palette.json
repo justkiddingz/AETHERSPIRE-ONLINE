@@ -1,0 +1,188 @@
+{
+ "Camp_dSandDark": [
+  199,
+  166,
+  114,
+  0
+ ],
+ "Camp_dSand": [
+  235,
+  211,
+  160,
+  0
+ ],
+ "Camp_dStoneDark": [
+  187,
+  160,
+  117,
+  0
+ ],
+ "Camp_dStone": [
+  228,
+  210,
+  170,
+  0
+ ],
+ "Camp_woodLight": [
+  168,
+  100,
+  58,
+  0
+ ],
+ "Camp_ember": [
+  255,
+  122,
+  46,
+  1
+ ],
+ "Camp_flame": [
+  255,
+  194,
+  74,
+  1
+ ],
+ "Camp_wood": [
+  94,
+  58,
+  36,
+  0
+ ],
+ "Camp_iron": [
+  53,
+  49,
+  59,
+  0
+ ],
+ "Camp_dCopper": [
+  194,
+  105,
+  58,
+  0
+ ],
+ "Camp_dBrass": [
+  221,
+  168,
+  60,
+  0
+ ],
+ "Camp_dRed": [
+  201,
+  74,
+  58,
+  0
+ ],
+ "Camp_dCream": [
+  244,
+  235,
+  210,
+  0
+ ],
+ "Camp_dIndigo": [
+  47,
+  76,
+  147,
+  0
+ ],
+ "Camp_dTeal": [
+  47,
+  163,
+  160,
+  0
+ ],
+ "Camp_dRedDark": [
+  158,
+  51,
+  40,
+  0
+ ],
+ "Camp_dSandLight": [
+  246,
+  231,
+  192,
+  0
+ ],
+ "Camp_gold": [
+  227,
+  174,
+  69,
+  0
+ ],
+ "Camp_rope": [
+  194,
+  173,
+  128,
+  0
+ ],
+ "Camp_lampglow": [
+  255,
+  203,
+  115,
+  1
+ ],
+ "Camp_dClay": [
+  201,
+  123,
+  69,
+  0
+ ],
+ "Camp_dInterior": [
+  58,
+  42,
+  32,
+  0
+ ],
+ "Camp_dClayDark": [
+  158,
+  90,
+  50,
+  0
+ ],
+ "Camp_aetherRunes": [
+  115,
+  229,
+  255,
+  1
+ ],
+ "Camp_aetherCrystal": [
+  115,
+  229,
+  255,
+  1
+ ],
+ "Camp_aetherShards": [
+  155,
+  238,
+  255,
+  1
+ ],
+ "Camp_paper": [
+  245,
+  236,
+  208,
+  0
+ ],
+ "Camp_dWater": [
+  79,
+  195,
+  200,
+  0
+ ],
+ "Camp_dReed": [
+  201,
+  165,
+  95,
+  0
+ ],
+ "Camp_dReedDark": [
+  156,
+  123,
+  62,
+  0
+ ],
+ "Camp_flowerYellow": [
+  255,
+  212,
+  90,
+  0
+ ]
+}

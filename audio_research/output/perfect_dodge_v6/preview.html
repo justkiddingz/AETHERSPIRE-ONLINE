@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: perfect_dodge_v6</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>perfect_dodge_v6: เปรียบเทียบ 3 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-3 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>K1_ClinkPing</td><td>clink ping</td><td>0.55</td><td>-1.5</td><td>-11.25</td><td>2625</td></tr><tr><td>2</td><td>K2_BladeClash</td><td>blade clash</td><td>0.6</td><td>-1.5</td><td>-11.92</td><td>2774</td></tr><tr><td>3</td><td>S0_StarPing_ref</td><td>star ping (v3 S1, reference)</td><td>0.5</td><td>-1.5</td><td>-10.91</td><td>2643</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>K1_ClinkPing</b> <span class="t">clink ping</span>
+  <a href="K1_ClinkPing.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.55 s &middot; Peak -1.5 dBFS &middot; RMS -11.25 dBFS
+  &middot; ศูนย์กลางความถี่ 2625 Hz</div>
+ <img src="_preview/K1_ClinkPing_wave.png"><img src="_preview/K1_ClinkPing_spec.png">
+ <div class="rc"><b>แนวทาง:</b> the star ping with one light steel clink at the very start: two blades touching<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> sine ping &rarr; steel ring (inharmonic partials) + noise tick &rarr; HPF 500 &rarr; LPF 9k &rarr; shelf -1.5 dB @3.5k &rarr; comp 2.5:1 &rarr; room 12 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a1" src="K1_ClinkPing.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>K2_BladeClash</b> <span class="t">blade clash</span>
+  <a href="K2_BladeClash.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.6 s &middot; Peak -1.5 dBFS &middot; RMS -11.92 dBFS
+  &middot; ศูนย์กลางความถี่ 2774 Hz</div>
+ <img src="_preview/K2_BladeClash_wave.png"><img src="_preview/K2_BladeClash_spec.png">
+ <div class="rc"><b>แนวทาง:</b> a harder clash: blade scrape, a double steel ring, then the star ping blooms out of the contact<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> sine ping &rarr; steel ring (inharmonic partials) + noise tick &rarr; HPF 500 &rarr; LPF 9k &rarr; shelf -1.5 dB @3.5k &rarr; comp 2.5:1 &rarr; room 12 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a2" src="K2_BladeClash.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>S0_StarPing_ref</b> <span class="t">star ping (v3 S1, reference)</span>
+  <a href="S0_StarPing_ref.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.5 s &middot; Peak -1.5 dBFS &middot; RMS -10.91 dBFS
+  &middot; ศูนย์กลางความถี่ 2643 Hz</div>
+ <img src="_preview/S0_StarPing_ref_wave.png"><img src="_preview/S0_StarPing_ref_spec.png">
+ <div class="rc"><b>แนวทาง:</b> the approved base, unchanged<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> sine ping &rarr; steel ring (inharmonic partials) + noise tick &rarr; HPF 500 &rarr; LPF 9k &rarr; shelf -1.5 dB @3.5k &rarr; comp 2.5:1 &rarr; room 12 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a3" src="S0_StarPing_ref.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=3)play(k)});</script></body></html>

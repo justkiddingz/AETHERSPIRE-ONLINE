@@ -1,0 +1,2324 @@
+{
+"S1F__Head__1": {
+"npc": "S1F",
+"part": "Head",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_Head_S1Fskin"
+},
+"S1F__UpperTorso__1": {
+"npc": "S1F",
+"part": "UpperTorso",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_UpperTorso_S1Fskin"
+},
+"S1F__LowerTorso__1": {
+"npc": "S1F",
+"part": "LowerTorso",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_LowerTorso_S1Fskin"
+},
+"S1F__RightUpperArm__1": {
+"npc": "S1F",
+"part": "RightUpperArm",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_RightUpperArm_S1Fskin"
+},
+"S1F__RightLowerArm__1": {
+"npc": "S1F",
+"part": "RightLowerArm",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_RightLowerArm_S1Fskin"
+},
+"S1F__RightHand__1": {
+"npc": "S1F",
+"part": "RightHand",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_RightHand_S1Fskin"
+},
+"S1F__LeftUpperArm__1": {
+"npc": "S1F",
+"part": "LeftUpperArm",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_LeftUpperArm_S1Fskin"
+},
+"S1F__LeftLowerArm__1": {
+"npc": "S1F",
+"part": "LeftLowerArm",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_LeftLowerArm_S1Fskin"
+},
+"S1F__LeftHand__1": {
+"npc": "S1F",
+"part": "LeftHand",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_LeftHand_S1Fskin"
+},
+"S1F__RightUpperLeg__1": {
+"npc": "S1F",
+"part": "RightUpperLeg",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_RightUpperLeg_S1Fskin"
+},
+"S1F__RightLowerLeg__1": {
+"npc": "S1F",
+"part": "RightLowerLeg",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_RightLowerLeg_S1Fskin"
+},
+"S1F__RightFoot__1": {
+"npc": "S1F",
+"part": "RightFoot",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_RightFoot_S1Fskin"
+},
+"S1F__LeftUpperLeg__1": {
+"npc": "S1F",
+"part": "LeftUpperLeg",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_LeftUpperLeg_S1Fskin"
+},
+"S1F__LeftLowerLeg__1": {
+"npc": "S1F",
+"part": "LeftLowerLeg",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_LeftLowerLeg_S1Fskin"
+},
+"S1F__LeftFoot__1": {
+"npc": "S1F",
+"part": "LeftFoot",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_LeftFoot_S1Fskin"
+},
+"S1F__UpperTorso__2": {
+"npc": "S1F",
+"part": "UpperTorso",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_UpperTorso_S1Fsuit_ShirtLong_Shirt"
+},
+"S1F__UpperTorso__3": {
+"npc": "S1F",
+"part": "UpperTorso",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_UpperTorso_S1Fsuit_ShirtLong_ShirtDark"
+},
+"S1F__RightUpperArm__2": {
+"npc": "S1F",
+"part": "RightUpperArm",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_RightUpperArm_S1Fsuit_ShirtLong_Shirt"
+},
+"S1F__RightLowerArm__2": {
+"npc": "S1F",
+"part": "RightLowerArm",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_RightLowerArm_S1Fsuit_ShirtLong_Shirt"
+},
+"S1F__RightLowerArm__3": {
+"npc": "S1F",
+"part": "RightLowerArm",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_RightLowerArm_S1Fsuit_ShirtLong_ShirtDark"
+},
+"S1F__LeftUpperArm__2": {
+"npc": "S1F",
+"part": "LeftUpperArm",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LeftUpperArm_S1Fsuit_ShirtLong_Shirt"
+},
+"S1F__LeftLowerArm__2": {
+"npc": "S1F",
+"part": "LeftLowerArm",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LeftLowerArm_S1Fsuit_ShirtLong_Shirt"
+},
+"S1F__LeftLowerArm__3": {
+"npc": "S1F",
+"part": "LeftLowerArm",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LeftLowerArm_S1Fsuit_ShirtLong_ShirtDark"
+},
+"S1F__LowerTorso__2": {
+"npc": "S1F",
+"part": "LowerTorso",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LowerTorso_S1Fsuit_PantsLong_Pants"
+},
+"S1F__LowerTorso__3": {
+"npc": "S1F",
+"part": "LowerTorso",
+"rgb": [
+0.3059,
+0.2039,
+0.1412
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LowerTorso_S1Fsuit_PantsLong_Belt"
+},
+"S1F__LowerTorso__4": {
+"npc": "S1F",
+"part": "LowerTorso",
+"rgb": [
+0.8314,
+0.6745,
+0.3137
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LowerTorso_S1Fsuit_PantsLong_Buckle"
+},
+"S1F__RightUpperLeg__2": {
+"npc": "S1F",
+"part": "RightUpperLeg",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_RightUpperLeg_S1Fsuit_PantsLong_Pants"
+},
+"S1F__RightLowerLeg__2": {
+"npc": "S1F",
+"part": "RightLowerLeg",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_RightLowerLeg_S1Fsuit_PantsLong_Pants"
+},
+"S1F__RightLowerLeg__3": {
+"npc": "S1F",
+"part": "RightLowerLeg",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_RightLowerLeg_S1Fsuit_PantsLong_PantsDark"
+},
+"S1F__RightUpperLeg__3": {
+"npc": "S1F",
+"part": "RightUpperLeg",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_RightUpperLeg_S1Fsuit_PantsLong_PantsDark"
+},
+"S1F__LeftUpperLeg__2": {
+"npc": "S1F",
+"part": "LeftUpperLeg",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LeftUpperLeg_S1Fsuit_PantsLong_Pants"
+},
+"S1F__LeftLowerLeg__2": {
+"npc": "S1F",
+"part": "LeftLowerLeg",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LeftLowerLeg_S1Fsuit_PantsLong_Pants"
+},
+"S1F__LeftLowerLeg__3": {
+"npc": "S1F",
+"part": "LeftLowerLeg",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LeftLowerLeg_S1Fsuit_PantsLong_PantsDark"
+},
+"S1F__LeftUpperLeg__3": {
+"npc": "S1F",
+"part": "LeftUpperLeg",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LeftUpperLeg_S1Fsuit_PantsLong_PantsDark"
+},
+"S1F__RightFoot__2": {
+"npc": "S1F",
+"part": "RightFoot",
+"rgb": [
+0.2902,
+0.2118,
+0.1647
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_RightFoot_S1Fsuit_Shoes_RightBoot"
+},
+"S1F__RightFoot__3": {
+"npc": "S1F",
+"part": "RightFoot",
+"rgb": [
+0.1412,
+0.1176,
+0.1098
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_RightFoot_S1Fsuit_Shoes_RightSole"
+},
+"S1F__RightFoot__4": {
+"npc": "S1F",
+"part": "RightFoot",
+"rgb": [
+0.8078,
+0.7608,
+0.6667
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_RightFoot_S1Fsuit_Shoes_RightLaces"
+},
+"S1F__LeftFoot__2": {
+"npc": "S1F",
+"part": "LeftFoot",
+"rgb": [
+0.2902,
+0.2118,
+0.1647
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LeftFoot_S1Fsuit_Shoes_LeftBoot"
+},
+"S1F__LeftFoot__3": {
+"npc": "S1F",
+"part": "LeftFoot",
+"rgb": [
+0.1412,
+0.1176,
+0.1098
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LeftFoot_S1Fsuit_Shoes_LeftSole"
+},
+"S1F__LeftFoot__4": {
+"npc": "S1F",
+"part": "LeftFoot",
+"rgb": [
+0.8078,
+0.7608,
+0.6667
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LeftFoot_S1Fsuit_Shoes_LeftLaces"
+},
+"S1F__Head__2": {
+"npc": "S1F",
+"part": "Head",
+"rgb": [
+0.1882,
+0.1412,
+0.1725
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "S1F_Head_face_(48, 36, 44)"
+},
+"S1F__Head__3": {
+"npc": "S1F",
+"part": "Head",
+"rgb": [
+0.502,
+0.3608,
+0.3059
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "S1F_Head_face_(128, 92, 78)"
+},
+"S1F__Head__4": {
+"npc": "S1F",
+"part": "Head",
+"rgb": [
+0.9804,
+0.9804,
+0.9882
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "S1F_Head_face_(250, 250, 252)"
+},
+"S1F__Head__5": {
+"npc": "S1F",
+"part": "Head",
+"rgb": [
+0.102,
+0.0863,
+0.1176
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "S1F_Head_face_(26, 22, 30)"
+},
+"S1F__Head__6": {
+"npc": "S1F",
+"part": "Head",
+"rgb": [
+0.1569,
+0.1333,
+0.1569
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "S1F_Head_face_(40, 34, 40)"
+},
+"S1F__Head__7": {
+"npc": "S1F",
+"part": "Head",
+"rgb": [
+0.4392,
+0.1804,
+0.2039
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "S1F_Head_face_(112, 46, 52)"
+},
+"S1F__Head__8": {
+"npc": "S1F",
+"part": "Head",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S1F_Head_S1F_m"
+},
+"S1F__Head__9": {
+"npc": "S1F",
+"part": "Head",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S1F_Head_S1F_d"
+},
+"S1F__Head__10": {
+"npc": "S1F",
+"part": "Head",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S1F_Head_S1F_k"
+},
+"S1F__Head__11": {
+"npc": "S1F",
+"part": "Head",
+"rgb": [
+0.38,
+0.72,
+0.3
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_Head_S1F_g"
+},
+"S1F__Head__12": {
+"npc": "S1F",
+"part": "Head",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S1F_Head_S1F_t"
+},
+"S1F__UpperTorso__4": {
+"npc": "S1F",
+"part": "UpperTorso",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S1F_UpperTorso_S1F_m"
+},
+"S1F__UpperTorso__5": {
+"npc": "S1F",
+"part": "UpperTorso",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S1F_UpperTorso_S1F_d"
+},
+"S1F__UpperTorso__6": {
+"npc": "S1F",
+"part": "UpperTorso",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S1F_UpperTorso_S1F_k"
+},
+"S1F__UpperTorso__7": {
+"npc": "S1F",
+"part": "UpperTorso",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S1F_UpperTorso_S1F_t"
+},
+"S1F__UpperTorso__8": {
+"npc": "S1F",
+"part": "UpperTorso",
+"rgb": [
+0.38,
+0.72,
+0.3
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_UpperTorso_S1F_g"
+},
+"S1F__UpperTorso__9": {
+"npc": "S1F",
+"part": "UpperTorso",
+"rgb": [
+0.58,
+0.42,
+0.84
+],
+"metal": 0.7,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S1F_UpperTorso_S1F_e"
+},
+"S1F__LowerTorso__5": {
+"npc": "S1F",
+"part": "LowerTorso",
+"rgb": [
+0.2,
+0.13,
+0.09
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LowerTorso_S1F_l"
+},
+"S1F__LowerTorso__6": {
+"npc": "S1F",
+"part": "LowerTorso",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S1F_LowerTorso_S1F_t"
+},
+"S1F__LowerTorso__7": {
+"npc": "S1F",
+"part": "LowerTorso",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S1F_LowerTorso_S1F_k"
+},
+"S1F__LowerTorso__8": {
+"npc": "S1F",
+"part": "LowerTorso",
+"rgb": [
+0.17,
+0.4,
+0.19
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "S1F_LowerTorso_S1F_c"
+},
+"S1F__LowerTorso__9": {
+"npc": "S1F",
+"part": "LowerTorso",
+"rgb": [
+0.38,
+0.72,
+0.3
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S1F_LowerTorso_S1F_g"
+},
+"S1F__RightUpperLeg__4": {
+"npc": "S1F",
+"part": "RightUpperLeg",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S1F_RightUpperLeg_S1F_m"
+},
+"S1F__LeftUpperLeg__4": {
+"npc": "S1F",
+"part": "LeftUpperLeg",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S1F_LeftUpperLeg_S1F_m"
+},
+"S1F__RightUpperLeg__5": {
+"npc": "S1F",
+"part": "RightUpperLeg",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S1F_RightUpperLeg_S1F_d"
+},
+"S1F__LeftUpperLeg__5": {
+"npc": "S1F",
+"part": "LeftUpperLeg",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S1F_LeftUpperLeg_S1F_d"
+},
+"S1F__RightLowerLeg__4": {
+"npc": "S1F",
+"part": "RightLowerLeg",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S1F_RightLowerLeg_S1F_k"
+},
+"S1F__LeftLowerLeg__4": {
+"npc": "S1F",
+"part": "LeftLowerLeg",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S1F_LeftLowerLeg_S1F_k"
+},
+"S1F__RightLowerLeg__5": {
+"npc": "S1F",
+"part": "RightLowerLeg",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S1F_RightLowerLeg_S1F_t"
+},
+"S1F__LeftLowerLeg__5": {
+"npc": "S1F",
+"part": "LeftLowerLeg",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S1F_LeftLowerLeg_S1F_t"
+},
+"S1F__RightLowerLeg__6": {
+"npc": "S1F",
+"part": "RightLowerLeg",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S1F_RightLowerLeg_S1F_m"
+},
+"S1F__LeftLowerLeg__6": {
+"npc": "S1F",
+"part": "LeftLowerLeg",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S1F_LeftLowerLeg_S1F_m"
+},
+"S1F__RightFoot__5": {
+"npc": "S1F",
+"part": "RightFoot",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S1F_RightFoot_S1F_k"
+},
+"S1F__LeftFoot__5": {
+"npc": "S1F",
+"part": "LeftFoot",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S1F_LeftFoot_S1F_k"
+},
+"S1F__RightUpperArm__3": {
+"npc": "S1F",
+"part": "RightUpperArm",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S1F_RightUpperArm_S1F_d"
+},
+"S1F__LeftUpperArm__3": {
+"npc": "S1F",
+"part": "LeftUpperArm",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S1F_LeftUpperArm_S1F_d"
+},
+"S1F__RightUpperArm__4": {
+"npc": "S1F",
+"part": "RightUpperArm",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S1F_RightUpperArm_S1F_k"
+},
+"S1F__LeftUpperArm__4": {
+"npc": "S1F",
+"part": "LeftUpperArm",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S1F_LeftUpperArm_S1F_k"
+},
+"S1F__RightLowerArm__4": {
+"npc": "S1F",
+"part": "RightLowerArm",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S1F_RightLowerArm_S1F_t"
+},
+"S1F__LeftLowerArm__4": {
+"npc": "S1F",
+"part": "LeftLowerArm",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S1F_LeftLowerArm_S1F_t"
+},
+"S1F__RightLowerArm__5": {
+"npc": "S1F",
+"part": "RightLowerArm",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S1F_RightLowerArm_S1F_m"
+},
+"S1F__LeftLowerArm__5": {
+"npc": "S1F",
+"part": "LeftLowerArm",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S1F_LeftLowerArm_S1F_m"
+},
+"S1F__RightHand__2": {
+"npc": "S1F",
+"part": "RightHand",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S1F_RightHand_S1F_d"
+},
+"S1F__LeftHand__2": {
+"npc": "S1F",
+"part": "LeftHand",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S1F_LeftHand_S1F_d"
+},
+"S1F__RightHand__3": {
+"npc": "S1F",
+"part": "RightHand",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S1F_RightHand_S1F_t"
+},
+"S1F__LeftHand__3": {
+"npc": "S1F",
+"part": "LeftHand",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S1F_LeftHand_S1F_t"
+},
+"S1F__UpperTorso__10": {
+"npc": "S1F",
+"part": "UpperTorso",
+"rgb": [
+0.36,
+0.24,
+0.15
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_UpperTorso_S1F_w"
+},
+"S1F__UpperTorso__11": {
+"npc": "S1F",
+"part": "UpperTorso",
+"rgb": [
+0.17,
+0.4,
+0.19
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "S1F_UpperTorso_S1F_c"
+},
+"S1F__RightHand__4": {
+"npc": "S1F",
+"part": "RightHand",
+"rgb": [
+0.2,
+0.13,
+0.09
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_RightHand_S1F_l"
+},
+"S1F__LeftHand__4": {
+"npc": "S1F",
+"part": "LeftHand",
+"rgb": [
+0.2,
+0.13,
+0.09
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S1F_LeftHand_S1F_l"
+},
+"S2F__Head__1": {
+"npc": "S2F",
+"part": "Head",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_Head_S2Fskin"
+},
+"S2F__UpperTorso__1": {
+"npc": "S2F",
+"part": "UpperTorso",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_UpperTorso_S2Fskin"
+},
+"S2F__LowerTorso__1": {
+"npc": "S2F",
+"part": "LowerTorso",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_LowerTorso_S2Fskin"
+},
+"S2F__RightUpperArm__1": {
+"npc": "S2F",
+"part": "RightUpperArm",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_RightUpperArm_S2Fskin"
+},
+"S2F__RightLowerArm__1": {
+"npc": "S2F",
+"part": "RightLowerArm",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_RightLowerArm_S2Fskin"
+},
+"S2F__RightHand__1": {
+"npc": "S2F",
+"part": "RightHand",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_RightHand_S2Fskin"
+},
+"S2F__LeftUpperArm__1": {
+"npc": "S2F",
+"part": "LeftUpperArm",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_LeftUpperArm_S2Fskin"
+},
+"S2F__LeftLowerArm__1": {
+"npc": "S2F",
+"part": "LeftLowerArm",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_LeftLowerArm_S2Fskin"
+},
+"S2F__LeftHand__1": {
+"npc": "S2F",
+"part": "LeftHand",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_LeftHand_S2Fskin"
+},
+"S2F__RightUpperLeg__1": {
+"npc": "S2F",
+"part": "RightUpperLeg",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_RightUpperLeg_S2Fskin"
+},
+"S2F__RightLowerLeg__1": {
+"npc": "S2F",
+"part": "RightLowerLeg",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_RightLowerLeg_S2Fskin"
+},
+"S2F__RightFoot__1": {
+"npc": "S2F",
+"part": "RightFoot",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_RightFoot_S2Fskin"
+},
+"S2F__LeftUpperLeg__1": {
+"npc": "S2F",
+"part": "LeftUpperLeg",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_LeftUpperLeg_S2Fskin"
+},
+"S2F__LeftLowerLeg__1": {
+"npc": "S2F",
+"part": "LeftLowerLeg",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_LeftLowerLeg_S2Fskin"
+},
+"S2F__LeftFoot__1": {
+"npc": "S2F",
+"part": "LeftFoot",
+"rgb": [
+0.88,
+0.7,
+0.56
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_LeftFoot_S2Fskin"
+},
+"S2F__UpperTorso__2": {
+"npc": "S2F",
+"part": "UpperTorso",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_UpperTorso_S2Fsuit_ShirtLong_Shirt"
+},
+"S2F__UpperTorso__3": {
+"npc": "S2F",
+"part": "UpperTorso",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_UpperTorso_S2Fsuit_ShirtLong_ShirtDark"
+},
+"S2F__RightUpperArm__2": {
+"npc": "S2F",
+"part": "RightUpperArm",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_RightUpperArm_S2Fsuit_ShirtLong_Shirt"
+},
+"S2F__RightLowerArm__2": {
+"npc": "S2F",
+"part": "RightLowerArm",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_RightLowerArm_S2Fsuit_ShirtLong_Shirt"
+},
+"S2F__RightLowerArm__3": {
+"npc": "S2F",
+"part": "RightLowerArm",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_RightLowerArm_S2Fsuit_ShirtLong_ShirtDark"
+},
+"S2F__LeftUpperArm__2": {
+"npc": "S2F",
+"part": "LeftUpperArm",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LeftUpperArm_S2Fsuit_ShirtLong_Shirt"
+},
+"S2F__LeftLowerArm__2": {
+"npc": "S2F",
+"part": "LeftLowerArm",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LeftLowerArm_S2Fsuit_ShirtLong_Shirt"
+},
+"S2F__LeftLowerArm__3": {
+"npc": "S2F",
+"part": "LeftLowerArm",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LeftLowerArm_S2Fsuit_ShirtLong_ShirtDark"
+},
+"S2F__LowerTorso__2": {
+"npc": "S2F",
+"part": "LowerTorso",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LowerTorso_S2Fsuit_PantsLong_Pants"
+},
+"S2F__LowerTorso__3": {
+"npc": "S2F",
+"part": "LowerTorso",
+"rgb": [
+0.3059,
+0.2039,
+0.1412
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LowerTorso_S2Fsuit_PantsLong_Belt"
+},
+"S2F__LowerTorso__4": {
+"npc": "S2F",
+"part": "LowerTorso",
+"rgb": [
+0.8314,
+0.6745,
+0.3137
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LowerTorso_S2Fsuit_PantsLong_Buckle"
+},
+"S2F__RightUpperLeg__2": {
+"npc": "S2F",
+"part": "RightUpperLeg",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_RightUpperLeg_S2Fsuit_PantsLong_Pants"
+},
+"S2F__RightLowerLeg__2": {
+"npc": "S2F",
+"part": "RightLowerLeg",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_RightLowerLeg_S2Fsuit_PantsLong_Pants"
+},
+"S2F__RightLowerLeg__3": {
+"npc": "S2F",
+"part": "RightLowerLeg",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_RightLowerLeg_S2Fsuit_PantsLong_PantsDark"
+},
+"S2F__RightUpperLeg__3": {
+"npc": "S2F",
+"part": "RightUpperLeg",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_RightUpperLeg_S2Fsuit_PantsLong_PantsDark"
+},
+"S2F__LeftUpperLeg__2": {
+"npc": "S2F",
+"part": "LeftUpperLeg",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LeftUpperLeg_S2Fsuit_PantsLong_Pants"
+},
+"S2F__LeftLowerLeg__2": {
+"npc": "S2F",
+"part": "LeftLowerLeg",
+"rgb": [
+0.09,
+0.09,
+0.11
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LeftLowerLeg_S2Fsuit_PantsLong_Pants"
+},
+"S2F__LeftLowerLeg__3": {
+"npc": "S2F",
+"part": "LeftLowerLeg",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LeftLowerLeg_S2Fsuit_PantsLong_PantsDark"
+},
+"S2F__LeftUpperLeg__3": {
+"npc": "S2F",
+"part": "LeftUpperLeg",
+"rgb": [
+0.06,
+0.06,
+0.08
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LeftUpperLeg_S2Fsuit_PantsLong_PantsDark"
+},
+"S2F__RightFoot__2": {
+"npc": "S2F",
+"part": "RightFoot",
+"rgb": [
+0.2902,
+0.2118,
+0.1647
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_RightFoot_S2Fsuit_Shoes_RightBoot"
+},
+"S2F__RightFoot__3": {
+"npc": "S2F",
+"part": "RightFoot",
+"rgb": [
+0.1412,
+0.1176,
+0.1098
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_RightFoot_S2Fsuit_Shoes_RightSole"
+},
+"S2F__RightFoot__4": {
+"npc": "S2F",
+"part": "RightFoot",
+"rgb": [
+0.8078,
+0.7608,
+0.6667
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_RightFoot_S2Fsuit_Shoes_RightLaces"
+},
+"S2F__LeftFoot__2": {
+"npc": "S2F",
+"part": "LeftFoot",
+"rgb": [
+0.2902,
+0.2118,
+0.1647
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LeftFoot_S2Fsuit_Shoes_LeftBoot"
+},
+"S2F__LeftFoot__3": {
+"npc": "S2F",
+"part": "LeftFoot",
+"rgb": [
+0.1412,
+0.1176,
+0.1098
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LeftFoot_S2Fsuit_Shoes_LeftSole"
+},
+"S2F__LeftFoot__4": {
+"npc": "S2F",
+"part": "LeftFoot",
+"rgb": [
+0.8078,
+0.7608,
+0.6667
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LeftFoot_S2Fsuit_Shoes_LeftLaces"
+},
+"S2F__Head__2": {
+"npc": "S2F",
+"part": "Head",
+"rgb": [
+0.1882,
+0.1412,
+0.1725
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "S2F_Head_face_(48, 36, 44)"
+},
+"S2F__Head__3": {
+"npc": "S2F",
+"part": "Head",
+"rgb": [
+0.502,
+0.3608,
+0.3059
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "S2F_Head_face_(128, 92, 78)"
+},
+"S2F__Head__4": {
+"npc": "S2F",
+"part": "Head",
+"rgb": [
+0.9804,
+0.9804,
+0.9882
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "S2F_Head_face_(250, 250, 252)"
+},
+"S2F__Head__5": {
+"npc": "S2F",
+"part": "Head",
+"rgb": [
+0.102,
+0.0863,
+0.1176
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "S2F_Head_face_(26, 22, 30)"
+},
+"S2F__Head__6": {
+"npc": "S2F",
+"part": "Head",
+"rgb": [
+0.1569,
+0.1333,
+0.1569
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "S2F_Head_face_(40, 34, 40)"
+},
+"S2F__Head__7": {
+"npc": "S2F",
+"part": "Head",
+"rgb": [
+0.4392,
+0.1804,
+0.2039
+],
+"metal": 0.0,
+"rough": 0.55,
+"glow": 0.0,
+"src": "S2F_Head_face_(112, 46, 52)"
+},
+"S2F__Head__8": {
+"npc": "S2F",
+"part": "Head",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S2F_Head_S2F_m"
+},
+"S2F__Head__9": {
+"npc": "S2F",
+"part": "Head",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S2F_Head_S2F_d"
+},
+"S2F__Head__10": {
+"npc": "S2F",
+"part": "Head",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S2F_Head_S2F_k"
+},
+"S2F__Head__11": {
+"npc": "S2F",
+"part": "Head",
+"rgb": [
+0.38,
+0.72,
+0.3
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_Head_S2F_g"
+},
+"S2F__Head__12": {
+"npc": "S2F",
+"part": "Head",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S2F_Head_S2F_t"
+},
+"S2F__UpperTorso__4": {
+"npc": "S2F",
+"part": "UpperTorso",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S2F_UpperTorso_S2F_m"
+},
+"S2F__UpperTorso__5": {
+"npc": "S2F",
+"part": "UpperTorso",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S2F_UpperTorso_S2F_d"
+},
+"S2F__UpperTorso__6": {
+"npc": "S2F",
+"part": "UpperTorso",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S2F_UpperTorso_S2F_k"
+},
+"S2F__UpperTorso__7": {
+"npc": "S2F",
+"part": "UpperTorso",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S2F_UpperTorso_S2F_t"
+},
+"S2F__UpperTorso__8": {
+"npc": "S2F",
+"part": "UpperTorso",
+"rgb": [
+0.38,
+0.72,
+0.3
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_UpperTorso_S2F_g"
+},
+"S2F__UpperTorso__9": {
+"npc": "S2F",
+"part": "UpperTorso",
+"rgb": [
+0.58,
+0.42,
+0.84
+],
+"metal": 0.7,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S2F_UpperTorso_S2F_e"
+},
+"S2F__LowerTorso__5": {
+"npc": "S2F",
+"part": "LowerTorso",
+"rgb": [
+0.2,
+0.13,
+0.09
+],
+"metal": 0.0,
+"rough": 0.8,
+"glow": 0.0,
+"src": "S2F_LowerTorso_S2F_l"
+},
+"S2F__LowerTorso__6": {
+"npc": "S2F",
+"part": "LowerTorso",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S2F_LowerTorso_S2F_t"
+},
+"S2F__LowerTorso__7": {
+"npc": "S2F",
+"part": "LowerTorso",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S2F_LowerTorso_S2F_k"
+},
+"S2F__LowerTorso__8": {
+"npc": "S2F",
+"part": "LowerTorso",
+"rgb": [
+0.17,
+0.4,
+0.19
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "S2F_LowerTorso_S2F_c"
+},
+"S2F__LowerTorso__9": {
+"npc": "S2F",
+"part": "LowerTorso",
+"rgb": [
+0.38,
+0.72,
+0.3
+],
+"metal": 0.0,
+"rough": 0.7,
+"glow": 0.0,
+"src": "S2F_LowerTorso_S2F_g"
+},
+"S2F__RightUpperLeg__4": {
+"npc": "S2F",
+"part": "RightUpperLeg",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S2F_RightUpperLeg_S2F_m"
+},
+"S2F__LeftUpperLeg__4": {
+"npc": "S2F",
+"part": "LeftUpperLeg",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S2F_LeftUpperLeg_S2F_m"
+},
+"S2F__RightUpperLeg__5": {
+"npc": "S2F",
+"part": "RightUpperLeg",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S2F_RightUpperLeg_S2F_d"
+},
+"S2F__LeftUpperLeg__5": {
+"npc": "S2F",
+"part": "LeftUpperLeg",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S2F_LeftUpperLeg_S2F_d"
+},
+"S2F__RightLowerLeg__4": {
+"npc": "S2F",
+"part": "RightLowerLeg",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S2F_RightLowerLeg_S2F_k"
+},
+"S2F__LeftLowerLeg__4": {
+"npc": "S2F",
+"part": "LeftLowerLeg",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S2F_LeftLowerLeg_S2F_k"
+},
+"S2F__RightLowerLeg__5": {
+"npc": "S2F",
+"part": "RightLowerLeg",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S2F_RightLowerLeg_S2F_t"
+},
+"S2F__LeftLowerLeg__5": {
+"npc": "S2F",
+"part": "LeftLowerLeg",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S2F_LeftLowerLeg_S2F_t"
+},
+"S2F__RightLowerLeg__6": {
+"npc": "S2F",
+"part": "RightLowerLeg",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S2F_RightLowerLeg_S2F_m"
+},
+"S2F__LeftLowerLeg__6": {
+"npc": "S2F",
+"part": "LeftLowerLeg",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S2F_LeftLowerLeg_S2F_m"
+},
+"S2F__RightFoot__5": {
+"npc": "S2F",
+"part": "RightFoot",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S2F_RightFoot_S2F_k"
+},
+"S2F__LeftFoot__5": {
+"npc": "S2F",
+"part": "LeftFoot",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S2F_LeftFoot_S2F_k"
+},
+"S2F__RightUpperArm__3": {
+"npc": "S2F",
+"part": "RightUpperArm",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S2F_RightUpperArm_S2F_d"
+},
+"S2F__LeftUpperArm__3": {
+"npc": "S2F",
+"part": "LeftUpperArm",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S2F_LeftUpperArm_S2F_d"
+},
+"S2F__RightUpperArm__4": {
+"npc": "S2F",
+"part": "RightUpperArm",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S2F_RightUpperArm_S2F_k"
+},
+"S2F__LeftUpperArm__4": {
+"npc": "S2F",
+"part": "LeftUpperArm",
+"rgb": [
+0.5,
+0.58,
+0.53
+],
+"metal": 0.85,
+"rough": 0.34,
+"glow": 0.0,
+"src": "S2F_LeftUpperArm_S2F_k"
+},
+"S2F__RightLowerArm__4": {
+"npc": "S2F",
+"part": "RightLowerArm",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S2F_RightLowerArm_S2F_t"
+},
+"S2F__LeftLowerArm__4": {
+"npc": "S2F",
+"part": "LeftLowerArm",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S2F_LeftLowerArm_S2F_t"
+},
+"S2F__RightLowerArm__5": {
+"npc": "S2F",
+"part": "RightLowerArm",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S2F_RightLowerArm_S2F_m"
+},
+"S2F__LeftLowerArm__5": {
+"npc": "S2F",
+"part": "LeftLowerArm",
+"rgb": [
+0.74,
+0.78,
+0.75
+],
+"metal": 0.85,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S2F_LeftLowerArm_S2F_m"
+},
+"S2F__RightHand__2": {
+"npc": "S2F",
+"part": "RightHand",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S2F_RightHand_S2F_d"
+},
+"S2F__LeftHand__2": {
+"npc": "S2F",
+"part": "LeftHand",
+"rgb": [
+0.22,
+0.3,
+0.27
+],
+"metal": 0.8,
+"rough": 0.38,
+"glow": 0.0,
+"src": "S2F_LeftHand_S2F_d"
+},
+"S2F__RightHand__3": {
+"npc": "S2F",
+"part": "RightHand",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S2F_RightHand_S2F_t"
+},
+"S2F__LeftHand__3": {
+"npc": "S2F",
+"part": "LeftHand",
+"rgb": [
+0.82,
+0.68,
+0.3
+],
+"metal": 0.8,
+"rough": 0.28,
+"glow": 0.0,
+"src": "S2F_LeftHand_S2F_t"
+},
+"S2F__UpperTorso__10": {
+"npc": "S2F",
+"part": "UpperTorso",
+"rgb": [
+0.17,
+0.4,
+0.19
+],
+"metal": 0.0,
+"rough": 0.75,
+"glow": 0.0,
+"src": "S2F_UpperTorso_S2F_c"
+},
+"S2F__LowerTorso__10": {
+"npc": "S2F",
+"part": "LowerTorso",
+"rgb": [
+0.58,
+0.42,
+0.84
+],
+"metal": 0.7,
+"rough": 0.3,
+"glow": 0.0,
+"src": "S2F_LowerTorso_S2F_e"
+},
+"Anchor__S1F": {
+"npc": "S1F",
+"part": "Anchor"
+},
+"Anchor__S2F": {
+"npc": "S2F",
+"part": "Anchor"
+}
+}

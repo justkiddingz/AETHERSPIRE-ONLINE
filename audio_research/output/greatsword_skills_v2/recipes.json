@@ -1,0 +1,82 @@
+[
+ {
+  "id": "PS_A_Clean",
+  "title": "PS_A_Clean",
+  "approach": "stab into the ground, then three grinding presses, each lower + heavier, with a lava crackle burst per press",
+  "sources": [
+   "0.00-0.28 raise",
+   "0.42 stab",
+   "0.70 / 1.10 / 1.50 presses",
+   "1.98 pull out"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 70",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "PS_B_Heavy",
+  "title": "PS_B_Heavy",
+  "approach": "stab into the ground, then three grinding presses, each lower + heavier, with a lava crackle burst per press + deep rumble and a long lava breath",
+  "sources": [
+   "0.00-0.28 raise",
+   "0.42 stab",
+   "0.70 / 1.10 / 1.50 presses",
+   "1.98 pull out"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 70",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "UP_A_Clean",
+  "title": "UP_A_Clean",
+  "approach": "diagonal heavy cut ending in a dull stab, four grinding wrist-twist creaks with lava ember, a drag out",
+  "sources": [
+   "0.00-0.14 cock",
+   "0.14-0.30 cut (impact 0.30)",
+   "0.46 / 0.62 / 0.78 / 0.94 twists",
+   "1.06-1.26 pull out"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 70",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "UP_B_Heavy",
+  "title": "UP_B_Heavy",
+  "approach": "diagonal heavy cut ending in a dull stab, four grinding wrist-twist creaks with lava ember, a drag out, heavier body + lava breath",
+  "sources": [
+   "0.00-0.14 cock",
+   "0.14-0.30 cut (impact 0.30)",
+   "0.46 / 0.62 / 0.78 / 0.94 twists",
+   "1.06-1.26 pull out"
+  ],
+  "processing": [
+   "foley layers on the in-game timeline",
+   "HPF 70",
+   "LPF 7k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room",
+   "peak -3 dBFS, limiter"
+  ]
+ }
+]

@@ -1,0 +1,2216 @@
+{
+ "DuneRidgeA_sand": [
+  227,
+  192,
+  120,
+  0
+ ],
+ "DuneRidgeA_sandLight": [
+  240,
+  217,
+  160,
+  0
+ ],
+ "DuneRidgeA_sandDark": [
+  210,
+  168,
+  87,
+  0
+ ],
+ "DuneRidgeA_sandDeep": [
+  185,
+  138,
+  69,
+  0
+ ],
+ "DuneRidgeA_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "DuneRidgeA_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "DuneRidgeA_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "DuneRidgeB_sand": [
+  227,
+  192,
+  120,
+  0
+ ],
+ "DuneRidgeB_sandDark": [
+  210,
+  168,
+  87,
+  0
+ ],
+ "DuneRidgeB_sandDeep": [
+  185,
+  138,
+  69,
+  0
+ ],
+ "DuneRidgeB_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "DuneRidgeB_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "DuneRidgeB_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "DuneSmall_sandDark": [
+  210,
+  168,
+  87,
+  0
+ ],
+ "DuneSmall_sand": [
+  227,
+  192,
+  120,
+  0
+ ],
+ "DuneSmall_sandLight": [
+  240,
+  217,
+  160,
+  0
+ ],
+ "DuneSmall_sandDeep": [
+  185,
+  138,
+  69,
+  0
+ ],
+ "DuneSmall_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "DuneSmall_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "DuneSmall_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "DryGrass_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "DryGrass_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "DryGrass_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "DryGrass_dry": [
+  154,
+  165,
+  92,
+  0
+ ],
+ "DesertFlowers_dryDark": [
+  120,
+  134,
+  74,
+  0
+ ],
+ "DesertFlowers_dry": [
+  154,
+  165,
+  92,
+  0
+ ],
+ "DesertFlowers_cacFlower": [
+  242,
+  85,
+  126,
+  0
+ ],
+ "DesertFlowers_cacFlowerY": [
+  255,
+  201,
+  60,
+  0
+ ],
+ "DesertFlowers_flowerWhite": [
+  247,
+  243,
+  234,
+  0
+ ],
+ "DesertFlowers_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "DesertFlowers_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "DesertFlowers_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "Tumbleweed_deadWoodDark": [
+  122,
+  104,
+  80,
+  0
+ ],
+ "Tumbleweed_deadWood": [
+  165,
+  143,
+  112,
+  0
+ ],
+ "Tumbleweed_dry": [
+  154,
+  165,
+  92,
+  0
+ ],
+ "SageBush_deadWoodDark": [
+  122,
+  104,
+  80,
+  0
+ ],
+ "SageBush_sageLight": [
+  185,
+  201,
+  176,
+  0
+ ],
+ "SageBush_sageDark": [
+  123,
+  143,
+  125,
+  0
+ ],
+ "SageBush_sage": [
+  155,
+  174,
+  151,
+  0
+ ],
+ "SageBush_sageDeep": [
+  94,
+  114,
+  102,
+  0
+ ],
+ "SageBush_sageSun": [
+  212,
+  222,
+  195,
+  0
+ ],
+ "SageBush_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "SageBush_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "SageBush_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "Yucca_agaveLight": [
+  143,
+  196,
+  184,
+  0
+ ],
+ "Yucca_agave": [
+  94,
+  152,
+  144,
+  0
+ ],
+ "Yucca_agaveDeep": [
+  63,
+  110,
+  104,
+  0
+ ],
+ "Yucca_cane": [
+  138,
+  111,
+  85,
+  0
+ ],
+ "Yucca_bloom": [
+  244,
+  233,
+  200,
+  0
+ ],
+ "RockBoulderL_rockDark": [
+  169,
+  103,
+  58,
+  0
+ ],
+ "RockBoulderL_rock": [
+  201,
+  139,
+  82,
+  0
+ ],
+ "RockBoulderL_rockLight": [
+  224,
+  166,
+  106,
+  0
+ ],
+ "RockBoulderL_rockPale": [
+  235,
+  195,
+  138,
+  0
+ ],
+ "RockBoulderL_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "RockBoulderL_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "RockBoulderM_rockDark": [
+  169,
+  103,
+  58,
+  0
+ ],
+ "RockBoulderM_rock": [
+  201,
+  139,
+  82,
+  0
+ ],
+ "RockBoulderM_rockLight": [
+  224,
+  166,
+  106,
+  0
+ ],
+ "RockBoulderM_rockPale": [
+  235,
+  195,
+  138,
+  0
+ ],
+ "RockBoulderM_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "RockBoulderM_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "RockBoulderM_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "RockBoulderS_rockDark": [
+  169,
+  103,
+  58,
+  0
+ ],
+ "RockBoulderS_rock": [
+  201,
+  139,
+  82,
+  0
+ ],
+ "RockBoulderS_rockLight": [
+  224,
+  166,
+  106,
+  0
+ ],
+ "RockBoulderS_rockPale": [
+  235,
+  195,
+  138,
+  0
+ ],
+ "RockBoulderS_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "RockBoulderS_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "RockBoulderS_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "Cairn_rock": [
+  201,
+  139,
+  82,
+  0
+ ],
+ "Cairn_rockLight": [
+  224,
+  166,
+  106,
+  0
+ ],
+ "Cairn_rockDark": [
+  169,
+  103,
+  58,
+  0
+ ],
+ "Cairn_rockPale": [
+  235,
+  195,
+  138,
+  0
+ ],
+ "Cairn_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "Cairn_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "ButteSmall_red1": [
+  179,
+  69,
+  43,
+  0
+ ],
+ "ButteSmall_red2": [
+  201,
+  94,
+  55,
+  0
+ ],
+ "ButteSmall_red3": [
+  221,
+  129,
+  72,
+  0
+ ],
+ "ButteSmall_red4": [
+  239,
+  166,
+  106,
+  0
+ ],
+ "ButteSmall_red5": [
+  246,
+  194,
+  142,
+  0
+ ],
+ "Acacia_acBark": [
+  106,
+  75,
+  48,
+  0
+ ],
+ "Acacia_acBarkDark": [
+  70,
+  49,
+  33,
+  0
+ ],
+ "Acacia_dryLight": [
+  187,
+  194,
+  120,
+  0
+ ],
+ "Acacia_drySun": [
+  216,
+  214,
+  144,
+  0
+ ],
+ "Acacia_dry": [
+  154,
+  165,
+  92,
+  0
+ ],
+ "Acacia_dryDark": [
+  120,
+  134,
+  74,
+  0
+ ],
+ "Acacia_dryDeep": [
+  92,
+  106,
+  51,
+  0
+ ],
+ "Acacia_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "Acacia_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "DeadTree_deadWood": [
+  165,
+  143,
+  112,
+  0
+ ],
+ "DeadTree_deadWoodDark": [
+  122,
+  104,
+  80,
+  0
+ ],
+ "DeadTree_deadWoodLight": [
+  205,
+  187,
+  152,
+  0
+ ],
+ "DeadTree_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "DeadTree_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "PalmOasis_palmTrunk": [
+  138,
+  106,
+  71,
+  0
+ ],
+ "PalmOasis_palmTrunkDark": [
+  94,
+  70,
+  48,
+  0
+ ],
+ "PalmOasis_palmDark": [
+  63,
+  128,
+  64,
+  0
+ ],
+ "PalmOasis_palm": [
+  88,
+  160,
+  74,
+  0
+ ],
+ "PalmOasis_palmLight": [
+  132,
+  194,
+  90,
+  0
+ ],
+ "PalmOasis_palmSun": [
+  178,
+  222,
+  120,
+  0
+ ],
+ "PalmOasis_date": [
+  140,
+  74,
+  34,
+  0
+ ],
+ "PalmOasis_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "PalmOasis_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "PalmOasis_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "OasisPond_pondDeep": [
+  46,
+  143,
+  160,
+  0
+ ],
+ "OasisPond_pond": [
+  79,
+  195,
+  200,
+  0
+ ],
+ "OasisPond_rock": [
+  201,
+  139,
+  82,
+  0
+ ],
+ "OasisPond_rockLight": [
+  224,
+  166,
+  106,
+  0
+ ],
+ "OasisPond_rockDark": [
+  169,
+  103,
+  58,
+  0
+ ],
+ "OasisPond_reed": [
+  143,
+  168,
+  90,
+  0
+ ],
+ "OasisPond_deadWoodDark": [
+  122,
+  104,
+  80,
+  0
+ ],
+ "OasisPond_palmLight": [
+  132,
+  194,
+  90,
+  0
+ ],
+ "SaguaroTall_cac": [
+  90,
+  154,
+  78,
+  0
+ ],
+ "SaguaroTall_spine": [
+  242,
+  233,
+  184,
+  0
+ ],
+ "SaguaroTall_cacFlower": [
+  242,
+  85,
+  126,
+  0
+ ],
+ "SaguaroTall_cacDark": [
+  63,
+  122,
+  69,
+  0
+ ],
+ "SaguaroTall_cacFlowerY": [
+  255,
+  201,
+  60,
+  0
+ ],
+ "SaguaroTall_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "SaguaroTall_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "SaguaroTall_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "SaguaroArms_cac": [
+  90,
+  154,
+  78,
+  0
+ ],
+ "SaguaroArms_spine": [
+  242,
+  233,
+  184,
+  0
+ ],
+ "SaguaroArms_cacFlower": [
+  242,
+  85,
+  126,
+  0
+ ],
+ "SaguaroArms_cacDark": [
+  63,
+  122,
+  69,
+  0
+ ],
+ "SaguaroArms_cacFlowerY": [
+  255,
+  201,
+  60,
+  0
+ ],
+ "SaguaroArms_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "SaguaroArms_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "BarrelCactus_cacDark": [
+  63,
+  122,
+  69,
+  0
+ ],
+ "BarrelCactus_spine": [
+  242,
+  233,
+  184,
+  0
+ ],
+ "BarrelCactus_cacFlowerY": [
+  255,
+  201,
+  60,
+  0
+ ],
+ "BarrelCactus_cacFlower": [
+  242,
+  85,
+  126,
+  0
+ ],
+ "BarrelCactus_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "BarrelCactus_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "BarrelCactus_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "PaddleCactus_cac": [
+  90,
+  154,
+  78,
+  0
+ ],
+ "PaddleCactus_spine": [
+  242,
+  233,
+  184,
+  0
+ ],
+ "PaddleCactus_cacLight": [
+  134,
+  188,
+  98,
+  0
+ ],
+ "PaddleCactus_fruit": [
+  214,
+  64,
+  90,
+  0
+ ],
+ "PaddleCactus_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "PaddleCactus_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "PaddleCactus_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "CactusCluster_cac": [
+  90,
+  154,
+  78,
+  0
+ ],
+ "CactusCluster_spine": [
+  242,
+  233,
+  184,
+  0
+ ],
+ "CactusCluster_cacFlower": [
+  242,
+  85,
+  126,
+  0
+ ],
+ "CactusCluster_cacLight": [
+  134,
+  188,
+  98,
+  0
+ ],
+ "CactusCluster_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "CactusCluster_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "Aloe_cacLight": [
+  134,
+  188,
+  98,
+  0
+ ],
+ "Aloe_cac": [
+  90,
+  154,
+  78,
+  0
+ ],
+ "Aloe_cacDark": [
+  63,
+  122,
+  69,
+  0
+ ],
+ "Aloe_fruit": [
+  214,
+  64,
+  90,
+  0
+ ],
+ "Aloe_cacFlowerY": [
+  255,
+  201,
+  60,
+  0
+ ],
+ "Ocotillo_cane": [
+  138,
+  111,
+  85,
+  0
+ ],
+ "Ocotillo_cac": [
+  90,
+  154,
+  78,
+  0
+ ],
+ "Ocotillo_bloomRed": [
+  232,
+  71,
+  46,
+  1
+ ],
+ "Ocotillo_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "Ocotillo_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "Ocotillo_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "CrackedClay_clay1": [
+  201,
+  131,
+  90,
+  0
+ ],
+ "CrackedClay_clay2": [
+  182,
+  111,
+  72,
+  0
+ ],
+ "CrackedClay_clay3": [
+  217,
+  154,
+  108,
+  0
+ ],
+ "CrackedClay_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "CrackedClay_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "MesaM_red1": [
+  179,
+  69,
+  43,
+  0
+ ],
+ "MesaM_red2": [
+  201,
+  94,
+  55,
+  0
+ ],
+ "MesaM_red3": [
+  221,
+  129,
+  72,
+  0
+ ],
+ "MesaM_red4": [
+  239,
+  166,
+  106,
+  0
+ ],
+ "MesaM_red5": [
+  246,
+  194,
+  142,
+  0
+ ],
+ "HoodooCluster_red1": [
+  179,
+  69,
+  43,
+  0
+ ],
+ "HoodooCluster_red2": [
+  201,
+  94,
+  55,
+  0
+ ],
+ "HoodooCluster_red3": [
+  221,
+  129,
+  72,
+  0
+ ],
+ "HoodooCluster_red4": [
+  239,
+  166,
+  106,
+  0
+ ],
+ "HoodooCluster_red5": [
+  246,
+  194,
+  142,
+  0
+ ],
+ "HoodooCluster_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "HoodooCluster_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "HoodooCluster_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "RockSpires_rockRed": [
+  181,
+  87,
+  58,
+  0
+ ],
+ "RockSpires_rockDark": [
+  169,
+  103,
+  58,
+  0
+ ],
+ "RockSpires_rock": [
+  201,
+  139,
+  82,
+  0
+ ],
+ "RockSpires_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "RockSpires_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "WagonWreck_wagonWood": [
+  106,
+  68,
+  41,
+  0
+ ],
+ "WagonWreck_wagonCloth": [
+  232,
+  220,
+  192,
+  0
+ ],
+ "WagonWreck_red2": [
+  201,
+  94,
+  55,
+  0
+ ],
+ "WagonWreck_red3": [
+  221,
+  129,
+  72,
+  0
+ ],
+ "WagonWreck_red4": [
+  239,
+  166,
+  106,
+  0
+ ],
+ "WagonWreck_rockPale": [
+  235,
+  195,
+  138,
+  0
+ ],
+ "WagonWreck_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "WagonWreck_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "WagonWreck_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "SignPost_wagonWood": [
+  106,
+  68,
+  41,
+  0
+ ],
+ "SignPost_dryBed": [
+  163,
+  113,
+  74,
+  0
+ ],
+ "SignPost_bone": [
+  237,
+  227,
+  201,
+  0
+ ],
+ "SignPost_boneDark": [
+  189,
+  174,
+  136,
+  0
+ ],
+ "SignPost_sandDark": [
+  210,
+  168,
+  87,
+  0
+ ],
+ "SignPost_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "SignPost_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "CratesBarrels_wagonWood": [
+  106,
+  68,
+  41,
+  0
+ ],
+ "CratesBarrels_iron2": [
+  60,
+  58,
+  58,
+  0
+ ],
+ "CratesBarrels_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "CratesBarrels_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "NomadTent_pole": [
+  90,
+  68,
+  48,
+  0
+ ],
+ "NomadTent_wagonCloth": [
+  232,
+  220,
+  192,
+  0
+ ],
+ "NomadTent_clothRed": [
+  201,
+  74,
+  58,
+  0
+ ],
+ "NomadTent_clothTeal": [
+  63,
+  167,
+  181,
+  0
+ ],
+ "NomadTent_flame": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "NomadTent_iron2": [
+  60,
+  58,
+  58,
+  0
+ ],
+ "NomadTent_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "NomadTent_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "NomadBanner_pole": [
+  90,
+  68,
+  48,
+  0
+ ],
+ "NomadBanner_clothRed": [
+  201,
+  74,
+  58,
+  0
+ ],
+ "NomadBanner_clothCream": [
+  241,
+  230,
+  200,
+  0
+ ],
+ "NomadBanner_sandDark": [
+  210,
+  168,
+  87,
+  0
+ ],
+ "NomadBanner_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "NomadBanner_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "NomadBanner_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "CanyonWallA_red1": [
+  179,
+  69,
+  43,
+  0
+ ],
+ "CanyonWallA_red2": [
+  201,
+  94,
+  55,
+  0
+ ],
+ "CanyonWallA_red3": [
+  221,
+  129,
+  72,
+  0
+ ],
+ "CanyonWallA_red4": [
+  239,
+  166,
+  106,
+  0
+ ],
+ "CanyonWallA_red5": [
+  246,
+  194,
+  142,
+  0
+ ],
+ "CanyonWallA_redDeep": [
+  126,
+  47,
+  32,
+  0
+ ],
+ "CanyonWallB_red1": [
+  179,
+  69,
+  43,
+  0
+ ],
+ "CanyonWallB_red2": [
+  201,
+  94,
+  55,
+  0
+ ],
+ "CanyonWallB_red3": [
+  221,
+  129,
+  72,
+  0
+ ],
+ "CanyonWallB_red4": [
+  239,
+  166,
+  106,
+  0
+ ],
+ "CanyonWallB_red5": [
+  246,
+  194,
+  142,
+  0
+ ],
+ "CanyonWallB_redDeep": [
+  126,
+  47,
+  32,
+  0
+ ],
+ "CanyonWallC_red1": [
+  179,
+  69,
+  43,
+  0
+ ],
+ "CanyonWallC_red2": [
+  201,
+  94,
+  55,
+  0
+ ],
+ "CanyonWallC_red3": [
+  221,
+  129,
+  72,
+  0
+ ],
+ "CanyonWallC_red4": [
+  239,
+  166,
+  106,
+  0
+ ],
+ "CanyonWallC_red5": [
+  246,
+  194,
+  142,
+  0
+ ],
+ "CanyonWallC_redDeep": [
+  126,
+  47,
+  32,
+  0
+ ],
+ "CanyonWallLow_red1": [
+  179,
+  69,
+  43,
+  0
+ ],
+ "CanyonWallLow_red2": [
+  201,
+  94,
+  55,
+  0
+ ],
+ "CanyonWallLow_red3": [
+  221,
+  129,
+  72,
+  0
+ ],
+ "CanyonWallLow_red4": [
+  239,
+  166,
+  106,
+  0
+ ],
+ "CanyonWallLow_redDeep": [
+  126,
+  47,
+  32,
+  0
+ ],
+ "CanyonWallLow_red5": [
+  246,
+  194,
+  142,
+  0
+ ],
+ "MesaL_red1": [
+  179,
+  69,
+  43,
+  0
+ ],
+ "MesaL_red2": [
+  201,
+  94,
+  55,
+  0
+ ],
+ "MesaL_red3": [
+  221,
+  129,
+  72,
+  0
+ ],
+ "MesaL_red4": [
+  239,
+  166,
+  106,
+  0
+ ],
+ "MesaL_red5": [
+  246,
+  194,
+  142,
+  0
+ ],
+ "NaturalArch_red1": [
+  179,
+  69,
+  43,
+  0
+ ],
+ "NaturalArch_red2": [
+  201,
+  94,
+  55,
+  0
+ ],
+ "NaturalArch_red3": [
+  221,
+  129,
+  72,
+  0
+ ],
+ "NaturalArch_red4": [
+  239,
+  166,
+  106,
+  0
+ ],
+ "NaturalArch_rockPale": [
+  235,
+  195,
+  138,
+  0
+ ],
+ "NaturalArch_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "NaturalArch_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "RibcageGiant_boneDark": [
+  189,
+  174,
+  136,
+  0
+ ],
+ "RibcageGiant_bone": [
+  237,
+  227,
+  201,
+  0
+ ],
+ "RibcageGiant_sand": [
+  227,
+  192,
+  120,
+  0
+ ],
+ "RibcageGiant_sandLight": [
+  240,
+  217,
+  160,
+  0
+ ],
+ "RibcageGiant_rockPale": [
+  235,
+  195,
+  138,
+  0
+ ],
+ "SpineArc_boneDark": [
+  189,
+  174,
+  136,
+  0
+ ],
+ "SpineArc_bone": [
+  237,
+  227,
+  201,
+  0
+ ],
+ "SpineArc_sandLight": [
+  240,
+  217,
+  160,
+  0
+ ],
+ "SkullBig_bone": [
+  237,
+  227,
+  201,
+  0
+ ],
+ "SkullBig_boneDark": [
+  189,
+  174,
+  136,
+  0
+ ],
+ "SkullBig_socket": [
+  58,
+  46,
+  34,
+  0
+ ],
+ "SkullBig_sand": [
+  227,
+  192,
+  120,
+  0
+ ],
+ "BonePile_boneDark": [
+  189,
+  174,
+  136,
+  0
+ ],
+ "BonePile_bone": [
+  237,
+  227,
+  201,
+  0
+ ],
+ "BonePile_socket": [
+  58,
+  46,
+  34,
+  0
+ ],
+ "BonePile_sand": [
+  227,
+  192,
+  120,
+  0
+ ],
+ "BonePile_rockPale": [
+  235,
+  195,
+  138,
+  0
+ ],
+ "BonePile_sandLight": [
+  240,
+  217,
+  160,
+  0
+ ],
+ "Ziggurat_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "Ziggurat_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "Ziggurat_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "Ziggurat_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "Ziggurat_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "Ziggurat_lapis": [
+  43,
+  76,
+  156,
+  0
+ ],
+ "Ziggurat_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "Ziggurat_goldGlow": [
+  255,
+  210,
+  90,
+  1
+ ],
+ "Ziggurat_goldDeep": [
+  184,
+  132,
+  31,
+  0
+ ],
+ "Ziggurat_flame": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "PylonGate_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "PylonGate_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "PylonGate_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "PylonGate_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "PylonGate_glyph": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "PylonGate_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "PylonGate_lapis": [
+  43,
+  76,
+  156,
+  0
+ ],
+ "PylonGate_goldGlow": [
+  255,
+  210,
+  90,
+  1
+ ],
+ "PylonGate_goldDeep": [
+  184,
+  132,
+  31,
+  0
+ ],
+ "PylonGate_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "PylonGate_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "PylonGate_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "ObeliskTall_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "ObeliskTall_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "ObeliskTall_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "ObeliskTall_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "ObeliskTall_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "ObeliskTall_goldGlow": [
+  255,
+  210,
+  90,
+  1
+ ],
+ "ObeliskTall_glyph": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "ObeliskTall_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "ColossusSeated_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "ColossusSeated_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "ColossusSeated_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "ColossusSeated_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "ColossusSeated_lapis": [
+  43,
+  76,
+  156,
+  0
+ ],
+ "ColossusSeated_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "ColossusSeated_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "ColossusHead_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "ColossusHead_lapis": [
+  43,
+  76,
+  156,
+  0
+ ],
+ "ColossusHead_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "ColossusHead_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "ColossusHead_socket": [
+  58,
+  46,
+  34,
+  0
+ ],
+ "ColossusHead_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "ColossusHead_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "ColossusHead_sandLight": [
+  240,
+  217,
+  160,
+  0
+ ],
+ "ColumnRow_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "ColumnRow_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "ColumnRow_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "ColumnRow_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "ColumnRow_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "ColumnRow_lapis": [
+  43,
+  76,
+  156,
+  0
+ ],
+ "ColumnRow_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "ColumnRow_glyph": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "ColumnRow_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "ColumnRow_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "ColumnRow_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "ColumnsBroken_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "ColumnsBroken_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "ColumnsBroken_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "ColumnsBroken_glyph": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "ColumnsBroken_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "ColumnsBroken_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "ColumnsBroken_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "ColumnsBroken_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "FriezeWall_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "FriezeWall_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "FriezeWall_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "FriezeWall_lapis": [
+  43,
+  76,
+  156,
+  0
+ ],
+ "FriezeWall_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "FriezeWall_glyph": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "FriezeWall_sandLight": [
+  240,
+  217,
+  160,
+  0
+ ],
+ "BuriedStairs_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "BuriedStairs_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "BuriedStairs_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "BuriedStairs_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "BuriedStairs_glyph": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "BuriedStairs_sandLight": [
+  240,
+  217,
+  160,
+  0
+ ],
+ "SunStele_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "SunStele_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "SunStele_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "SunStele_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "SunStele_goldGlow": [
+  255,
+  210,
+  90,
+  1
+ ],
+ "SunStele_goldDeep": [
+  184,
+  132,
+  31,
+  0
+ ],
+ "SunStele_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "SunStele_strawLight": [
+  232,
+  208,
+  138,
+  0
+ ],
+ "SunStele_strawDark": [
+  168,
+  138,
+  74,
+  0
+ ],
+ "SunStele_straw": [
+  205,
+  174,
+  98,
+  0
+ ],
+ "Brazier_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "Brazier_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "Brazier_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "Brazier_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "Brazier_flame": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "Brazier_goldGlow": [
+  255,
+  210,
+  90,
+  1
+ ],
+ "AmberCrystals_rockDark": [
+  169,
+  103,
+  58,
+  0
+ ],
+ "AmberCrystals_rock": [
+  201,
+  139,
+  82,
+  0
+ ],
+ "AmberCrystals_rockLight": [
+  224,
+  166,
+  106,
+  0
+ ],
+ "AmberCrystals_rockPale": [
+  235,
+  195,
+  138,
+  0
+ ],
+ "AmberCrystals_amberCrystal": [
+  255,
+  194,
+  71,
+  1
+ ],
+ "AmberCrystals_amberDeep": [
+  224,
+  131,
+  30,
+  0
+ ]
+}

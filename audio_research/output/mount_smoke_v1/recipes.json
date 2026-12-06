@@ -1,0 +1,47 @@
+[
+ {
+  "id": "M1_SoftFwum",
+  "title": "soft fwum",
+  "approach": "one round dry puff: low noise burst + slower hiss, tiny sub drop",
+  "sources": [],
+  "processing": [
+   "foley layers",
+   "HPF 80",
+   "LPF 6k",
+   "shelf -4 dB @3k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "M2_AiryPoof",
+  "title": "airy poof",
+  "approach": "quick puff, then fine dust grains falling in pitch",
+  "sources": [],
+  "processing": [
+   "foley layers",
+   "HPF 80",
+   "LPF 6k",
+   "shelf -4 dB @3k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "M3_CloudBillow",
+  "title": "cloud billow",
+  "approach": "tiny air gather, fuller puff, soft airy wash as the cloud rises",
+  "sources": [],
+  "processing": [
+   "foley layers",
+   "HPF 80",
+   "LPF 6k",
+   "shelf -4 dB @3k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ }
+]

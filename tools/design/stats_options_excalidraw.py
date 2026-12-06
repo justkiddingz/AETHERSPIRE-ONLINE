@@ -41,7 +41,7 @@ ROWS = [
     ("ป้องกัน", "Aether Ward", "ค่าคงที่", NOSYS, "prefix", "HAGB", "0", "—", "ชุด INT = base stat"),
 ] + [("ป้องกัน", f"{e} resistance (ต้าน{e})", "%", NOSYS, "suffix", "HAGBR", "0", "75%", "มอนชั้น 2–7 ตีธาตุ") for e in ELEM] + [
     ("ป้องกัน", "Crit resistance → หัก Crit rate", "%", NOSYS, "suffix", "NR", "0", "—", "หักแค่โอกาสคริ · PvP"),
-    ("ป้องกัน", "Status resistance → ลดเวลาติดสถานะ", "%", PLAN, "suffix", "HAGB", "0", "50%", "ติดไฟ 3 วิ − 50% = 1.5 วิ"),
+    ("ป้องกัน", "Status resistance → ลดเวลาติดสถานะ", "%", OK, "suffix", "HAGB", "0", "50%", "✅ ใช้จริง 2026-12-05 (สตั๊นผู้เล่น) · บัฟสกิลคิดแยกนอกเพดาน"),
     ("ฟื้นฟู", "Max MP", "ค่าคงที่", OK, "prefix", "HANR", "—", "—", ""),
     ("ฟื้นฟู", "HP regen / วิ", "ค่าคงที่", PLAN, "suffix", "HAN", "0", "20% Max/วิ", "รวมทุกแหล่ง"),
     ("ฟื้นฟู", "MP regen / วิ", "ค่าคงที่", PLAN, "suffix", "HANR", "0", "20% Max/วิ", "รวมทุกแหล่ง"),

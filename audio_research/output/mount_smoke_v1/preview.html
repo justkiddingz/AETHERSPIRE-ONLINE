@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: mount_smoke_v1</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>mount_smoke_v1: เปรียบเทียบ 3 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-3 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>M1_SoftFwum</td><td>soft fwum</td><td>0.6</td><td>-1.5</td><td>-15.6</td><td>1457</td></tr><tr><td>2</td><td>M2_AiryPoof</td><td>airy poof</td><td>0.75</td><td>-1.5</td><td>-16.89</td><td>1568</td></tr><tr><td>3</td><td>M3_CloudBillow</td><td>cloud billow</td><td>0.9</td><td>-1.5</td><td>-15.65</td><td>1459</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>M1_SoftFwum</b> <span class="t">soft fwum</span>
+  <a href="M1_SoftFwum.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.6 s &middot; Peak -1.5 dBFS &middot; RMS -15.6 dBFS
+  &middot; ศูนย์กลางความถี่ 1457 Hz</div>
+ <img src="_preview/M1_SoftFwum_wave.png"><img src="_preview/M1_SoftFwum_spec.png">
+ <div class="rc"><b>แนวทาง:</b> one round dry puff: low noise burst + slower hiss, tiny sub drop<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> foley layers &rarr; HPF 80 &rarr; LPF 6k &rarr; shelf -4 dB @3k &rarr; comp 3:1 &rarr; small room 8 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a1" src="M1_SoftFwum.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>M2_AiryPoof</b> <span class="t">airy poof</span>
+  <a href="M2_AiryPoof.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.75 s &middot; Peak -1.5 dBFS &middot; RMS -16.89 dBFS
+  &middot; ศูนย์กลางความถี่ 1568 Hz</div>
+ <img src="_preview/M2_AiryPoof_wave.png"><img src="_preview/M2_AiryPoof_spec.png">
+ <div class="rc"><b>แนวทาง:</b> quick puff, then fine dust grains falling in pitch<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> foley layers &rarr; HPF 80 &rarr; LPF 6k &rarr; shelf -4 dB @3k &rarr; comp 3:1 &rarr; small room 8 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a2" src="M2_AiryPoof.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>M3_CloudBillow</b> <span class="t">cloud billow</span>
+  <a href="M3_CloudBillow.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.9 s &middot; Peak -1.5 dBFS &middot; RMS -15.65 dBFS
+  &middot; ศูนย์กลางความถี่ 1459 Hz</div>
+ <img src="_preview/M3_CloudBillow_wave.png"><img src="_preview/M3_CloudBillow_spec.png">
+ <div class="rc"><b>แนวทาง:</b> tiny air gather, fuller puff, soft airy wash as the cloud rises<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> foley layers &rarr; HPF 80 &rarr; LPF 6k &rarr; shelf -4 dB @3k &rarr; comp 3:1 &rarr; small room 8 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a3" src="M3_CloudBillow.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=3)play(k)});</script></body></html>

@@ -1,0 +1,4130 @@
+{
+ "BoardwalkPlatform_plank": {
+  "center": [
+   0.0,
+   -1.013,
+   1.311
+  ],
+  "size": [
+   9.12,
+   7.012,
+   0.228
+  ]
+ },
+ "BoardwalkPlatform_plankLight": {
+  "center": [
+   0.0,
+   1.013,
+   1.311
+  ],
+  "size": [
+   9.12,
+   7.012,
+   0.228
+  ]
+ },
+ "BoardwalkPlatform_plankDark": {
+  "center": [
+   0.0,
+   0.0,
+   0.998
+  ],
+  "size": [
+   8.949,
+   9.12,
+   4.845
+  ]
+ },
+ "BoardwalkPlatform_rope": {
+  "center": [
+   0.023,
+   -0.013,
+   2.351
+  ],
+  "size": [
+   8.492,
+   8.513,
+   1.371
+  ]
+ },
+ "BoardwalkStraight_plank": {
+  "center": [
+   -0.004,
+   0.0,
+   1.311
+  ],
+  "size": [
+   8.502,
+   4.285,
+   0.228
+  ]
+ },
+ "BoardwalkStraight_plankLight": {
+  "center": [
+   -1.596,
+   0.0,
+   1.311
+  ],
+  "size": [
+   3.145,
+   4.284,
+   0.228
+  ]
+ },
+ "BoardwalkStraight_plankDark": {
+  "center": [
+   0.0,
+   0.0,
+   0.285
+  ],
+  "size": [
+   8.55,
+   4.133,
+   2.707
+  ]
+ },
+ "BogCotton_marshLight": {
+  "center": [
+   -0.017,
+   0.077,
+   0.875
+  ],
+  "size": [
+   1.827,
+   1.044,
+   1.762
+  ]
+ },
+ "BogCotton_willow": {
+  "center": [
+   -0.193,
+   -0.507,
+   0.826
+  ],
+  "size": [
+   1.084,
+   0.932,
+   1.662
+  ]
+ },
+ "BogCotton_willowDark": {
+  "center": [
+   0.016,
+   0.147,
+   1.072
+  ],
+  "size": [
+   1.848,
+   1.603,
+   2.15
+  ]
+ },
+ "BogCotton_cottonWhite": {
+  "center": [
+   0.016,
+   0.127,
+   1.666
+  ],
+  "size": [
+   2.135,
+   1.799,
+   1.343
+  ]
+ },
+ "BogStump_deadBark": {
+  "center": [
+   0.077,
+   0.0,
+   1.354
+  ],
+  "size": [
+   4.975,
+   5.052,
+   3.277
+  ]
+ },
+ "BogStump_deadBarkDark": {
+  "center": [
+   0.0,
+   0.0,
+   1.394
+  ],
+  "size": [
+   7.948,
+   7.689,
+   3.14
+  ]
+ },
+ "BogStump_deadBarkLight": {
+  "center": [
+   0.057,
+   0.0,
+   2.992
+  ],
+  "size": [
+   3.649,
+   3.705,
+   0.114
+  ]
+ },
+ "BogStump_stem": {
+  "center": [
+   1.743,
+   -1.407,
+   1.89
+  ],
+  "size": [
+   1.711,
+   1.555,
+   1.795
+  ]
+ },
+ "BogStump_gill": {
+  "center": [
+   1.981,
+   -1.407,
+   2.318
+  ],
+  "size": [
+   2.062,
+   2.266,
+   1.492
+  ]
+ },
+ "BogStump_capTeal": {
+  "center": [
+   2.0,
+   -1.432,
+   2.403
+  ],
+  "size": [
+   2.129,
+   2.365,
+   1.589
+  ]
+ },
+ "BogStump_capTealDark": {
+  "center": [
+   1.978,
+   -1.433,
+   2.323
+  ],
+  "size": [
+   2.164,
+   2.415,
+   1.519
+  ]
+ },
+ "BogStump_capTealLight": {
+  "center": [
+   2.113,
+   -1.407,
+   2.56
+  ],
+  "size": [
+   1.708,
+   1.903,
+   1.267
+  ]
+ },
+ "BogStump_sporeGlow": {
+  "center": [
+   2.044,
+   -1.289,
+   2.547
+  ],
+  "size": [
+   1.811,
+   1.657,
+   1.295
+  ]
+ },
+ "BogStump_wispGlow": {
+  "center": [
+   0.0,
+   0.0,
+   1.767
+  ],
+  "size": [
+   0.459,
+   0.436,
+   0.513
+  ]
+ },
+ "BogStump_mossDark": {
+  "center": [
+   -0.007,
+   -0.063,
+   1.608
+  ],
+  "size": [
+   4.484,
+   4.39,
+   2.329
+  ]
+ },
+ "BonePile_mudDark": {
+  "center": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "size": [
+   8.157,
+   4.364,
+   0.684
+  ]
+ },
+ "BonePile_bone": {
+  "center": [
+   1.16,
+   0.356,
+   1.161
+  ],
+  "size": [
+   9.205,
+   4.086,
+   2.037
+  ]
+ },
+ "BonePile_boneDark": {
+  "center": [
+   1.695,
+   0.356,
+   1.185
+  ],
+  "size": [
+   9.031,
+   4.065,
+   1.98
+  ]
+ },
+ "BonePile_mudWet": {
+  "center": [
+   5.073,
+   0.427,
+   1.14
+  ],
+  "size": [
+   0.357,
+   0.983,
+   0.399
+  ]
+ },
+ "BonePile_marshLight": {
+  "center": [
+   0.21,
+   0.881,
+   1.075
+  ],
+  "size": [
+   2.182,
+   4.18,
+   2.161
+  ]
+ },
+ "BonePile_willow": {
+  "center": [
+   0.369,
+   -0.134,
+   0.992
+  ],
+  "size": [
+   4.101,
+   5.327,
+   1.993
+  ]
+ },
+ "BonePile_reed": {
+  "center": [
+   -1.344,
+   0.96,
+   0.994
+  ],
+  "size": [
+   4.021,
+   4.486,
+   1.999
+  ]
+ },
+ "BonePile_stem": {
+  "center": [
+   -0.956,
+   0.354,
+   0.418
+  ],
+  "size": [
+   2.622,
+   1.601,
+   0.889
+  ]
+ },
+ "BonePile_gill": {
+  "center": [
+   -0.853,
+   0.354,
+   0.878
+  ],
+  "size": [
+   3.128,
+   2.184,
+   0.237
+  ]
+ },
+ "BonePile_capTeal": {
+  "center": [
+   -0.848,
+   0.333,
+   0.997
+  ],
+  "size": [
+   3.185,
+   2.264,
+   0.388
+  ]
+ },
+ "BonePile_capTealDark": {
+  "center": [
+   -0.854,
+   0.332,
+   0.891
+  ],
+  "size": [
+   3.225,
+   2.305,
+   0.245
+  ]
+ },
+ "BonePile_capTealLight": {
+  "center": [
+   -0.809,
+   0.354,
+   1.121
+  ],
+  "size": [
+   2.818,
+   1.886,
+   0.159
+  ]
+ },
+ "BonePile_sporeGlow": {
+  "center": [
+   -0.652,
+   0.407,
+   1.067
+  ],
+  "size": [
+   2.496,
+   1.874,
+   0.262
+  ]
+ },
+ "Brazier_ruinDark": {
+  "center": [
+   0.237,
+   0.0,
+   1.106
+  ],
+  "size": [
+   2.016,
+   2.328,
+   2.32
+  ]
+ },
+ "Brazier_ruin": {
+  "center": [
+   0.0,
+   0.0,
+   2.565
+  ],
+  "size": [
+   2.622,
+   2.622,
+   1.14
+  ]
+ },
+ "Brazier_flameTeal": {
+  "center": [
+   -0.0,
+   -0.0,
+   3.922
+  ],
+  "size": [
+   1.366,
+   1.184,
+   2.198
+  ]
+ },
+ "Brazier_runeGlow": {
+  "center": [
+   0.0,
+   -1.254,
+   2.707
+  ],
+  "size": [
+   0.513,
+   0.04,
+   0.142
+  ]
+ },
+ "CattailCluster_marshLight": {
+  "center": [
+   0.253,
+   -0.35,
+   2.06
+  ],
+  "size": [
+   1.367,
+   1.322,
+   4.142
+  ]
+ },
+ "CattailCluster_reed": {
+  "center": [
+   -0.026,
+   0.028,
+   2.373
+  ],
+  "size": [
+   1.731,
+   2.202,
+   4.772
+  ]
+ },
+ "CattailCluster_cattail": {
+  "center": [
+   0.158,
+   -0.13,
+   3.531
+  ],
+  "size": [
+   1.591,
+   1.003,
+   2.46
+  ]
+ },
+ "CratesBarrels_plank": {
+  "center": [
+   1.287,
+   0.218,
+   1.639
+  ],
+  "size": [
+   5.07,
+   2.933,
+   3.278
+  ]
+ },
+ "CratesBarrels_plankDark": {
+  "center": [
+   -0.708,
+   0.142,
+   1.636
+  ],
+  "size": [
+   9.115,
+   3.502,
+   3.317
+  ]
+ },
+ "CratesBarrels_brass": {
+  "center": [
+   -3.384,
+   0.142,
+   1.311
+  ],
+  "size": [
+   4.01,
+   3.76,
+   1.596
+  ]
+ },
+ "CratesBarrels_thatchLight": {
+  "center": [
+   1.425,
+   -2.28,
+   0.798
+  ],
+  "size": [
+   1.937,
+   1.455,
+   1.71
+  ]
+ },
+ "CratesBarrels_thatchDark": {
+  "center": [
+   1.425,
+   -2.28,
+   1.568
+  ],
+  "size": [
+   0.714,
+   0.582,
+   0.57
+  ]
+ },
+ "Dock_plank": {
+  "center": [
+   0.006,
+   0.0,
+   1.425
+  ],
+  "size": [
+   17.038,
+   4.569,
+   0.257
+  ]
+ },
+ "Dock_plankLight": {
+  "center": [
+   -0.001,
+   0.0,
+   1.425
+  ],
+  "size": [
+   14.918,
+   4.569,
+   0.257
+  ]
+ },
+ "Dock_plankDark": {
+  "center": [
+   0.0,
+   0.314,
+   1.069
+  ],
+  "size": [
+   17.1,
+   5.187,
+   5.843
+  ]
+ },
+ "Dock_rope": {
+  "center": [
+   -3.889,
+   0.021,
+   3.369
+  ],
+  "size": [
+   8.918,
+   4.163,
+   0.443
+  ]
+ },
+ "Dock_reed": {
+  "center": [
+   0.148,
+   -0.279,
+   0.875
+  ],
+  "size": [
+   6.282,
+   4.468,
+   1.762
+  ]
+ },
+ "Dock_marshLight": {
+  "center": [
+   -2.6,
+   -1.25,
+   0.828
+  ],
+  "size": [
+   0.833,
+   1.856,
+   1.667
+  ]
+ },
+ "Dock_willow": {
+  "center": [
+   -0.336,
+   0.157,
+   0.873
+  ],
+  "size": [
+   4.013,
+   3.621,
+   1.756
+  ]
+ },
+ "Driftwood_driftwood": {
+  "center": [
+   -0.15,
+   1.258,
+   1.432
+  ],
+  "size": [
+   9.252,
+   3.472,
+   2.8
+  ]
+ },
+ "Driftwood_driftwoodDark": {
+  "center": [
+   -0.213,
+   1.281,
+   2.016
+  ],
+  "size": [
+   2.682,
+   3.213,
+   1.53
+  ]
+ },
+ "Driftwood_marshLight": {
+  "center": [
+   -0.349,
+   0.241,
+   0.882
+  ],
+  "size": [
+   1.833,
+   1.648,
+   1.776
+  ]
+ },
+ "Driftwood_reed": {
+  "center": [
+   0.427,
+   0.263,
+   0.854
+  ],
+  "size": [
+   0.283,
+   0.914,
+   1.72
+  ]
+ },
+ "Driftwood_willow": {
+  "center": [
+   -0.275,
+   -0.633,
+   0.706
+  ],
+  "size": [
+   0.163,
+   0.335,
+   1.417
+  ]
+ },
+ "FrogStatue_ruin": {
+  "center": [
+   0.0,
+   -0.2,
+   1.311
+  ],
+  "size": [
+   5.156,
+   4.104,
+   2.793
+  ]
+ },
+ "FrogStatue_ruinMud": {
+  "center": [
+   0.0,
+   0.0,
+   0.285
+  ],
+  "size": [
+   4.845,
+   4.275,
+   0.855
+  ]
+ },
+ "FrogStatue_ruinLight": {
+  "center": [
+   0.0,
+   -0.297,
+   2.551
+  ],
+  "size": [
+   3.161,
+   3.546,
+   2.992
+  ]
+ },
+ "FrogStatue_runeGlow": {
+  "center": [
+   0.028,
+   0.011,
+   3.377
+  ],
+  "size": [
+   2.2,
+   3.18,
+   1.169
+  ]
+ },
+ "FrogStatue_ruinDark": {
+  "center": [
+   0.0,
+   -2.223,
+   1.674
+  ],
+  "size": [
+   4.56,
+   0.57,
+   1.924
+  ]
+ },
+ "FrogStatue_moss": {
+  "center": [
+   0.053,
+   -0.037,
+   3.632
+  ],
+  "size": [
+   2.523,
+   2.516,
+   0.729
+  ]
+ },
+ "FrogStatue_mossLight": {
+  "center": [
+   -0.038,
+   0.036,
+   3.612
+  ],
+  "size": [
+   2.981,
+   2.314,
+   0.83
+  ]
+ },
+ "FrogStatue_mossDark": {
+  "center": [
+   -0.177,
+   0.085,
+   3.583
+  ],
+  "size": [
+   1.761,
+   1.734,
+   0.353
+  ]
+ },
+ "FrogStatue_marshLight": {
+  "center": [
+   -0.557,
+   -0.14,
+   0.797
+  ],
+  "size": [
+   3.518,
+   1.286,
+   1.604
+  ]
+ },
+ "FrogStatue_reed": {
+  "center": [
+   1.022,
+   0.521,
+   0.826
+  ],
+  "size": [
+   2.549,
+   2.832,
+   1.661
+  ]
+ },
+ "FrogStatue_willow": {
+  "center": [
+   0.174,
+   1.795,
+   0.747
+  ],
+  "size": [
+   0.036,
+   0.301,
+   1.504
+  ]
+ },
+ "GlowShroomsPurple_stem": {
+  "center": [
+   0.426,
+   -0.07,
+   1.414
+  ],
+  "size": [
+   3.595,
+   3.758,
+   2.912
+  ]
+ },
+ "GlowShroomsPurple_gill": {
+  "center": [
+   0.173,
+   0.0,
+   1.715
+  ],
+  "size": [
+   2.945,
+   2.586,
+   2.899
+  ]
+ },
+ "GlowShroomsPurple_capPurple": {
+  "center": [
+   -0.004,
+   -0.215,
+   2.036
+  ],
+  "size": [
+   3.481,
+   3.859,
+   3.477
+  ]
+ },
+ "GlowShroomsPurple_capPurpleDark": {
+  "center": [
+   0.231,
+   -0.061,
+   1.744
+  ],
+  "size": [
+   3.106,
+   2.931,
+   2.933
+  ]
+ },
+ "GlowShroomsPurple_capPurpleLight": {
+  "center": [
+   0.565,
+   -0.097,
+   2.202
+  ],
+  "size": [
+   4.117,
+   4.494,
+   3.193
+  ]
+ },
+ "GlowShroomsPurple_sporeGlow": {
+  "center": [
+   0.008,
+   -0.414,
+   2.254
+  ],
+  "size": [
+   3.544,
+   2.675,
+   3.515
+  ]
+ },
+ "GlowShroomsPurple_leafLight": {
+  "center": [
+   0.298,
+   -0.051,
+   1.147
+  ],
+  "size": [
+   2.047,
+   2.405,
+   2.307
+  ]
+ },
+ "GlowShroomsPurple_leafDark": {
+  "center": [
+   -0.378,
+   0.032,
+   0.746
+  ],
+  "size": [
+   1.816,
+   1.729,
+   1.501
+  ]
+ },
+ "GlowShroomsPurple_leaf": {
+  "center": [
+   -0.402,
+   -0.146,
+   0.88
+  ],
+  "size": [
+   1.532,
+   1.734,
+   1.768
+  ]
+ },
+ "GlowShroomsPurple_moss": {
+  "center": [
+   0.006,
+   -0.149,
+   0.094
+  ],
+  "size": [
+   1.857,
+   2.115,
+   0.034
+  ]
+ },
+ "GlowShroomsPurple_reed": {
+  "center": [
+   -1.231,
+   0.366,
+   0.525
+  ],
+  "size": [
+   0.683,
+   0.886,
+   1.056
+  ]
+ },
+ "GlowShroomsPurple_marshLight": {
+  "center": [
+   -0.474,
+   0.289,
+   0.501
+  ],
+  "size": [
+   0.971,
+   1.197,
+   1.008
+  ]
+ },
+ "GlowShroomsPurple_willow": {
+  "center": [
+   0.709,
+   0.234,
+   0.552
+  ],
+  "size": [
+   0.975,
+   1.123,
+   1.109
+  ]
+ },
+ "GlowShroomsTeal_stem": {
+  "center": [
+   0.084,
+   -0.148,
+   1.396
+  ],
+  "size": [
+   4.112,
+   2.693,
+   2.933
+  ]
+ },
+ "GlowShroomsTeal_gill": {
+  "center": [
+   0.23,
+   0.0,
+   1.795
+  ],
+  "size": [
+   3.267,
+   2.586,
+   2.868
+  ]
+ },
+ "GlowShroomsTeal_capTeal": {
+  "center": [
+   -0.19,
+   -0.183,
+   2.096
+  ],
+  "size": [
+   4.295,
+   3.382,
+   3.356
+  ]
+ },
+ "GlowShroomsTeal_capTealDark": {
+  "center": [
+   0.286,
+   -0.061,
+   1.837
+  ],
+  "size": [
+   3.422,
+   2.931,
+   2.877
+  ]
+ },
+ "GlowShroomsTeal_capTealLight": {
+  "center": [
+   0.526,
+   -0.018,
+   2.147
+  ],
+  "size": [
+   4.025,
+   3.208,
+   3.307
+  ]
+ },
+ "GlowShroomsTeal_sporeGlow": {
+  "center": [
+   -0.002,
+   -0.119,
+   2.153
+  ],
+  "size": [
+   3.311,
+   3.141,
+   3.285
+  ]
+ },
+ "GlowShroomsTeal_leaf": {
+  "center": [
+   -0.076,
+   -0.233,
+   0.889
+  ],
+  "size": [
+   2.135,
+   2.584,
+   1.79
+  ]
+ },
+ "GlowShroomsTeal_leafLight": {
+  "center": [
+   0.071,
+   0.131,
+   1.148
+  ],
+  "size": [
+   2.324,
+   2.72,
+   2.309
+  ]
+ },
+ "GlowShroomsTeal_leafDark": {
+  "center": [
+   0.131,
+   0.188,
+   0.878
+  ],
+  "size": [
+   2.255,
+   1.931,
+   1.766
+  ]
+ },
+ "GlowShroomsTeal_moss": {
+  "center": [
+   0.044,
+   0.029,
+   0.094
+  ],
+  "size": [
+   2.117,
+   2.024,
+   0.033
+  ]
+ },
+ "GlowShroomsTeal_willow": {
+  "center": [
+   0.434,
+   -0.447,
+   0.587
+  ],
+  "size": [
+   1.098,
+   2.845,
+   1.181
+  ]
+ },
+ "GlowShroomsTeal_reed": {
+  "center": [
+   0.033,
+   -1.085,
+   0.574
+  ],
+  "size": [
+   0.76,
+   1.17,
+   1.153
+  ]
+ },
+ "LanternString_rope": {
+  "center": [
+   0.013,
+   -0.01,
+   5.875
+  ],
+  "size": [
+   12.027,
+   0.07,
+   2.003
+  ]
+ },
+ "LanternString_lantern": {
+  "center": [
+   0.0,
+   0.0,
+   4.902
+  ],
+  "size": [
+   10.203,
+   0.543,
+   1.71
+  ]
+ },
+ "LanternString_lampWarm": {
+  "center": [
+   0.0,
+   0.0,
+   4.902
+  ],
+  "size": [
+   9.933,
+   0.339,
+   1.311
+  ]
+ },
+ "LanternString_plankDark": {
+  "center": [
+   0.0,
+   0.0,
+   3.705
+  ],
+  "size": [
+   12.654,
+   0.399,
+   7.695
+  ]
+ },
+ "LilyPads_padDark": {
+  "center": [
+   -0.398,
+   -0.082,
+   0.086
+  ],
+  "size": [
+   6.64,
+   7.519,
+   0.083
+  ]
+ },
+ "LilyPads_padLight": {
+  "center": [
+   -0.567,
+   -1.784,
+   0.086
+  ],
+  "size": [
+   2.559,
+   2.56,
+   0.083
+  ]
+ },
+ "LilyPads_pad": {
+  "center": [
+   0.216,
+   0.413,
+   0.086
+  ],
+  "size": [
+   7.916,
+   4.049,
+   0.083
+  ]
+ },
+ "LilyPads_lotusLight": {
+  "center": [
+   -0.542,
+   2.09,
+   0.168
+  ],
+  "size": [
+   5.432,
+   1.537,
+   0.45
+  ]
+ },
+ "LilyPads_lotus": {
+  "center": [
+   -0.542,
+   2.09,
+   0.168
+  ],
+  "size": [
+   5.245,
+   1.349,
+   0.45
+  ]
+ },
+ "LilyPads_flowerCenter": {
+  "center": [
+   -0.542,
+   2.09,
+   0.456
+  ],
+  "size": [
+   5.021,
+   1.114,
+   0.257
+  ]
+ },
+ "MangroveRoots_mud": {
+  "center": [
+   0.0,
+   0.0,
+   0.158
+  ],
+  "size": [
+   7.647,
+   6.788,
+   0.825
+  ]
+ },
+ "MangroveRoots_mangBarkDark": {
+  "center": [
+   -0.003,
+   -0.813,
+   0.437
+  ],
+  "size": [
+   6.487,
+   6.041,
+   1.318
+  ]
+ },
+ "MangroveRoots_mangBark": {
+  "center": [
+   -0.692,
+   0.93,
+   0.308
+  ],
+  "size": [
+   4.682,
+   5.843,
+   1.012
+  ]
+ },
+ "MangroveRoots_marshLight": {
+  "center": [
+   -0.198,
+   -0.61,
+   0.845
+  ],
+  "size": [
+   2.159,
+   4.854,
+   1.697
+  ]
+ },
+ "MangroveRoots_reed": {
+  "center": [
+   -0.193,
+   0.378,
+   0.785
+  ],
+  "size": [
+   4.876,
+   3.233,
+   1.579
+  ]
+ },
+ "MangroveRoots_willow": {
+  "center": [
+   -2.424,
+   1.636,
+   0.815
+  ],
+  "size": [
+   0.169,
+   0.143,
+   1.639
+  ]
+ },
+ "MarshMarigold_padDark": {
+  "center": [
+   0.006,
+   -0.065,
+   0.964
+  ],
+  "size": [
+   2.253,
+   1.982,
+   1.375
+  ]
+ },
+ "MarshMarigold_marigold": {
+  "center": [
+   -0.223,
+   -0.141,
+   1.334
+  ],
+  "size": [
+   1.426,
+   1.369,
+   0.843
+  ]
+ },
+ "MarshSign_plankDark": {
+  "center": [
+   0.0,
+   0.0,
+   2.707
+  ],
+  "size": [
+   0.399,
+   0.399,
+   5.557
+  ]
+ },
+ "MarshSign_plank": {
+  "center": [
+   0.007,
+   0.0,
+   3.919
+  ],
+  "size": [
+   5.216,
+   0.963,
+   1.738
+  ]
+ },
+ "MarshSign_plankLight": {
+  "center": [
+   -0.019,
+   0.335,
+   3.919
+  ],
+  "size": [
+   5.717,
+   0.58,
+   1.567
+  ]
+ },
+ "MarshSign_wispGlow": {
+  "center": [
+   0.0,
+   -0.342,
+   5.273
+  ],
+  "size": [
+   0.357,
+   0.339,
+   0.399
+  ]
+ },
+ "MarshSign_reed": {
+  "center": [
+   0.403,
+   0.248,
+   0.879
+  ],
+  "size": [
+   0.588,
+   0.266,
+   1.77
+  ]
+ },
+ "MarshSign_marshLight": {
+  "center": [
+   -0.425,
+   -0.283,
+   0.919
+  ],
+  "size": [
+   0.839,
+   1.262,
+   1.849
+  ]
+ },
+ "MarshSign_willow": {
+  "center": [
+   0.439,
+   -0.603,
+   0.654
+  ],
+  "size": [
+   0.146,
+   0.178,
+   1.316
+  ]
+ },
+ "MossHang_deadBark": {
+  "center": [
+   -0.002,
+   0.151,
+   6.355
+  ],
+  "size": [
+   8.239,
+   1.128,
+   1.908
+  ]
+ },
+ "MossHang_deadBarkDark": {
+  "center": [
+   -2.004,
+   -0.147,
+   6.309
+  ],
+  "size": [
+   5.764,
+   1.542,
+   4.165
+  ]
+ },
+ "MossHang_mossGreyDark": {
+  "center": [
+   0.287,
+   0.266,
+   3.938
+  ],
+  "size": [
+   7.686,
+   1.394,
+   7.603
+  ]
+ },
+ "MossHang_mossGreyLight": {
+  "center": [
+   0.429,
+   0.096,
+   5.949
+  ],
+  "size": [
+   7.342,
+   2.066,
+   4.429
+  ]
+ },
+ "MossHang_mossGrey": {
+  "center": [
+   0.452,
+   0.191,
+   4.497
+  ],
+  "size": [
+   7.502,
+   2.205,
+   5.585
+  ]
+ },
+ "MossPatch_mossLight": {
+  "center": [
+   0.046,
+   0.348,
+   0.093
+  ],
+  "size": [
+   4.447,
+   3.763,
+   0.032
+  ]
+ },
+ "MossPatch_mossDark": {
+  "center": [
+   -0.407,
+   -0.096,
+   0.093
+  ],
+  "size": [
+   3.076,
+   4.55,
+   0.032
+  ]
+ },
+ "MossPatch_moss": {
+  "center": [
+   0.381,
+   -0.086,
+   0.093
+  ],
+  "size": [
+   3.882,
+   4.02,
+   0.033
+  ]
+ },
+ "MudMound_mud": {
+  "center": [
+   -0.129,
+   0.102,
+   0.777
+  ],
+  "size": [
+   6.122,
+   5.779,
+   1.554
+  ]
+ },
+ "MudMound_mudWet": {
+  "center": [
+   0.003,
+   1.08,
+   0.483
+  ],
+  "size": [
+   5.858,
+   3.823,
+   0.966
+  ]
+ },
+ "MudMound_mudDark": {
+  "center": [
+   -0.129,
+   0.102,
+   0.443
+  ],
+  "size": [
+   6.122,
+   5.779,
+   0.887
+  ]
+ },
+ "MudMound_willow": {
+  "center": [
+   -0.199,
+   -0.1,
+   1.219
+  ],
+  "size": [
+   2.275,
+   3.202,
+   2.454
+  ]
+ },
+ "MudMound_reed": {
+  "center": [
+   -0.024,
+   -0.279,
+   1.153
+  ],
+  "size": [
+   2.794,
+   1.852,
+   2.316
+  ]
+ },
+ "MudMound_marshLight": {
+  "center": [
+   -1.431,
+   0.472,
+   0.759
+  ],
+  "size": [
+   0.36,
+   0.146,
+   1.524
+  ]
+ },
+ "MudPatch_mudWet": {
+  "center": [
+   -0.05,
+   0.001,
+   0.031
+  ],
+  "size": [
+   5.222,
+   6.065,
+   0.006
+  ]
+ },
+ "MudPatch_mudDark": {
+  "center": [
+   0.071,
+   -0.014,
+   0.063
+  ],
+  "size": [
+   1.224,
+   1.882,
+   0.03
+  ]
+ },
+ "ReedsShort_reed": {
+  "center": [
+   -0.091,
+   -0.006,
+   1.394
+  ],
+  "size": [
+   2.323,
+   1.993,
+   2.805
+  ]
+ },
+ "ReedsShort_willow": {
+  "center": [
+   0.097,
+   -0.291,
+   1.429
+  ],
+  "size": [
+   2.152,
+   1.696,
+   2.876
+  ]
+ },
+ "ReedsShort_marshLight": {
+  "center": [
+   -0.214,
+   0.161,
+   1.363
+  ],
+  "size": [
+   1.978,
+   1.716,
+   2.743
+  ]
+ },
+ "ReedsTall_willow": {
+  "center": [
+   -0.208,
+   -0.368,
+   3.494
+  ],
+  "size": [
+   5.33,
+   4.167,
+   7.016
+  ]
+ },
+ "ReedsTall_marshLight": {
+  "center": [
+   0.0,
+   0.002,
+   3.653
+  ],
+  "size": [
+   5.495,
+   5.876,
+   7.35
+  ]
+ },
+ "ReedsTall_reed": {
+  "center": [
+   0.48,
+   -0.175,
+   3.579
+  ],
+  "size": [
+   4.932,
+   2.853,
+   7.178
+  ]
+ },
+ "ReedsTall_willowLight": {
+  "center": [
+   0.059,
+   -0.467,
+   3.157
+  ],
+  "size": [
+   4.437,
+   5.585,
+   6.268
+  ]
+ },
+ "ReedsTall_cattail": {
+  "center": [
+   -0.042,
+   -0.094,
+   4.923
+  ],
+  "size": [
+   1.643,
+   2.01,
+   2.702
+  ]
+ },
+ "ReedTuftM_willow": {
+  "center": [
+   0.23,
+   0.165,
+   1.475
+  ],
+  "size": [
+   1.046,
+   1.109,
+   2.965
+  ]
+ },
+ "ReedTuftM_marshLight": {
+  "center": [
+   0.021,
+   -0.314,
+   1.357
+  ],
+  "size": [
+   1.58,
+   1.227,
+   2.729
+  ]
+ },
+ "ReedTuftM_reed": {
+  "center": [
+   0.324,
+   -0.573,
+   1.486
+  ],
+  "size": [
+   0.57,
+   0.746,
+   2.992
+  ]
+ },
+ "ReedTuftS_willow": {
+  "center": [
+   0.15,
+   0.104,
+   0.881
+  ],
+  "size": [
+   0.811,
+   0.206,
+   1.771
+  ]
+ },
+ "ReedTuftS_marshLight": {
+  "center": [
+   -0.058,
+   -0.049,
+   0.88
+  ],
+  "size": [
+   0.586,
+   0.786,
+   1.77
+  ]
+ },
+ "RuinBlocks_ruin": {
+  "center": [
+   -0.445,
+   -0.922,
+   0.809
+  ],
+  "size": [
+   2.911,
+   4.176,
+   1.699
+  ]
+ },
+ "RuinBlocks_ruinDark": {
+  "center": [
+   1.006,
+   -1.254,
+   1.14
+  ],
+  "size": [
+   2.435,
+   3.805,
+   1.36
+  ]
+ },
+ "RuinBlocks_ruinLight": {
+  "center": [
+   -1.143,
+   1.629,
+   0.343
+  ],
+  "size": [
+   1.271,
+   1.23,
+   0.802
+  ]
+ },
+ "RuinBlocks_mossDark": {
+  "center": [
+   0.334,
+   -0.531,
+   1.539
+  ],
+  "size": [
+   4.215,
+   4.06,
+   1.189
+  ]
+ },
+ "RuinBlocks_moss": {
+  "center": [
+   0.534,
+   0.585,
+   1.371
+  ],
+  "size": [
+   3.174,
+   3.991,
+   0.933
+  ]
+ },
+ "RuinBlocks_mossLight": {
+  "center": [
+   -0.9,
+   -0.073,
+   1.721
+  ],
+  "size": [
+   3.471,
+   4.73,
+   1.215
+  ]
+ },
+ "RuinBlocks_runeGlow": {
+  "center": [
+   0.57,
+   -1.425,
+   1.283
+  ],
+  "size": [
+   0.593,
+   0.281,
+   0.143
+  ]
+ },
+ "RuinBlocks_willow": {
+  "center": [
+   -0.236,
+   0.96,
+   0.974
+  ],
+  "size": [
+   4.747,
+   3.937,
+   1.957
+  ]
+ },
+ "RuinBlocks_marshLight": {
+  "center": [
+   -0.303,
+   -0.724,
+   1.018
+  ],
+  "size": [
+   3.405,
+   2.843,
+   2.042
+  ]
+ },
+ "RuinBlocks_reed": {
+  "center": [
+   0.255,
+   -0.182,
+   0.986
+  ],
+  "size": [
+   1.224,
+   3.588,
+   1.983
+  ]
+ },
+ "RuneStone_ruin": {
+  "center": [
+   0.0,
+   0.0,
+   2.636
+  ],
+  "size": [
+   2.622,
+   2.271,
+   6.412
+  ]
+ },
+ "RuneStone_ruinMud": {
+  "center": [
+   0.0,
+   0.0,
+   0.199
+  ],
+  "size": [
+   2.964,
+   2.567,
+   1.539
+  ]
+ },
+ "RuneStone_runeGlow": {
+  "center": [
+   0.0,
+   -1.111,
+   3.334
+  ],
+  "size": [
+   0.627,
+   0.211,
+   3.391
+  ]
+ },
+ "RuneStone_mossDark": {
+  "center": [
+   0.003,
+   -0.001,
+   2.827
+  ],
+  "size": [
+   2.24,
+   2.23,
+   3.827
+  ]
+ },
+ "RuneStone_reed": {
+  "center": [
+   -0.021,
+   -1.159,
+   0.67
+  ],
+  "size": [
+   0.168,
+   0.523,
+   1.349
+  ]
+ },
+ "RuneStone_marshLight": {
+  "center": [
+   -0.722,
+   -0.824,
+   0.912
+  ],
+  "size": [
+   2.216,
+   1.517,
+   1.831
+  ]
+ },
+ "RuneStone_willow": {
+  "center": [
+   -0.653,
+   0.577,
+   0.897
+  ],
+  "size": [
+   2.014,
+   2.889,
+   1.804
+  ]
+ },
+ "ShrineGate_ruin": {
+  "center": [
+   0.0,
+   0.0,
+   5.985
+  ],
+  "size": [
+   13.68,
+   2.422,
+   12.255
+  ]
+ },
+ "ShrineGate_ruinMud": {
+  "center": [
+   0.0,
+   0.0,
+   0.57
+  ],
+  "size": [
+   13.823,
+   2.993,
+   1.995
+  ]
+ },
+ "ShrineGate_ruinDark": {
+  "center": [
+   0.145,
+   -1.159,
+   5.857
+  ],
+  "size": [
+   15.591,
+   5.169,
+   11.656
+  ]
+ },
+ "ShrineGate_runeGlow": {
+  "center": [
+   0.0,
+   -1.14,
+   6.909
+  ],
+  "size": [
+   11.029,
+   0.242,
+   9.039
+  ]
+ },
+ "ShrineGate_ruinLight": {
+  "center": [
+   0.0,
+   0.0,
+   11.768
+  ],
+  "size": [
+   20.407,
+   2.28,
+   4.013
+  ]
+ },
+ "ShrineGate_willowDeep": {
+  "center": [
+   -0.032,
+   -0.48,
+   6.729
+  ],
+  "size": [
+   6.799,
+   0.26,
+   4.791
+  ]
+ },
+ "ShrineGate_willowLight": {
+  "center": [
+   -0.069,
+   -0.504,
+   8.022
+  ],
+  "size": [
+   6.831,
+   0.419,
+   1.664
+  ]
+ },
+ "ShrineGate_willow": {
+  "center": [
+   -1.105,
+   1.857,
+   3.871
+  ],
+  "size": [
+   9.825,
+   6.354,
+   7.755
+  ]
+ },
+ "ShrineGate_willowDark": {
+  "center": [
+   -0.017,
+   -0.48,
+   5.345
+  ],
+  "size": [
+   7.316,
+   0.386,
+   2.573
+  ]
+ },
+ "ShrineGate_moss": {
+  "center": [
+   -5.779,
+   0.061,
+   13.033
+  ],
+  "size": [
+   1.535,
+   1.406,
+   0.034
+  ]
+ },
+ "ShrineGate_mossLight": {
+  "center": [
+   0.477,
+   -0.289,
+   13.033
+  ],
+  "size": [
+   4.874,
+   0.777,
+   0.034
+  ]
+ },
+ "ShrineGate_mossDark": {
+  "center": [
+   4.925,
+   -0.036,
+   13.033
+  ],
+  "size": [
+   2.524,
+   1.354,
+   0.034
+  ]
+ },
+ "ShrineGate_marshLight": {
+  "center": [
+   -0.527,
+   -1.161,
+   1.291
+  ],
+  "size": [
+   10.351,
+   3.755,
+   2.598
+  ]
+ },
+ "ShrineGate_reed": {
+  "center": [
+   -0.074,
+   -0.2,
+   1.365
+  ],
+  "size": [
+   9.782,
+   11.843,
+   2.743
+  ]
+ },
+ "SnagBroken_deadBark": {
+  "center": [
+   0.087,
+   0.0,
+   4.275
+  ],
+  "size": [
+   3.359,
+   3.445,
+   9.12
+  ]
+ },
+ "SnagBroken_deadBarkDark": {
+  "center": [
+   0.306,
+   0.0,
+   2.9
+  ],
+  "size": [
+   5.806,
+   6.104,
+   6.17
+  ]
+ },
+ "SnagBroken_deadBarkLight": {
+  "center": [
+   0.0,
+   0.0,
+   10.117
+  ],
+  "size": [
+   1.824,
+   1.824,
+   3.135
+  ]
+ },
+ "SnagBroken_wispGlow": {
+  "center": [
+   0.0,
+   -1.026,
+   4.845
+  ],
+  "size": [
+   0.357,
+   0.339,
+   0.399
+  ]
+ },
+ "SnagBroken_stem": {
+  "center": [
+   -0.221,
+   -0.537,
+   2.838
+  ],
+  "size": [
+   2.247,
+   1.671,
+   1.654
+  ]
+ },
+ "SnagBroken_gill": {
+  "center": [
+   0.038,
+   -0.537,
+   3.213
+  ],
+  "size": [
+   2.453,
+   2.318,
+   1.464
+  ]
+ },
+ "SnagBroken_capTeal": {
+  "center": [
+   0.064,
+   -0.56,
+   3.277
+  ],
+  "size": [
+   2.519,
+   2.407,
+   1.531
+  ]
+ },
+ "SnagBroken_capTealDark": {
+  "center": [
+   0.035,
+   -0.561,
+   3.216
+  ],
+  "size": [
+   2.538,
+   2.453,
+   1.49
+  ]
+ },
+ "SnagBroken_capTealLight": {
+  "center": [
+   0.18,
+   -0.537,
+   3.42
+  ],
+  "size": [
+   2.145,
+   1.988,
+   1.233
+  ]
+ },
+ "SnagBroken_sporeGlow": {
+  "center": [
+   0.166,
+   -0.558,
+   3.34
+  ],
+  "size": [
+   2.237,
+   1.99,
+   1.212
+  ]
+ },
+ "SnagBroken_mossGreyDark": {
+  "center": [
+   0.078,
+   0.507,
+   4.377
+  ],
+  "size": [
+   1.732,
+   0.763,
+   3.792
+  ]
+ },
+ "SnagBroken_mossGreyLight": {
+  "center": [
+   0.102,
+   0.665,
+   5.305
+  ],
+  "size": [
+   2.225,
+   0.555,
+   1.398
+  ]
+ },
+ "SnagBroken_mossGrey": {
+  "center": [
+   0.073,
+   0.625,
+   4.181
+  ],
+  "size": [
+   2.121,
+   0.555,
+   1.232
+  ]
+ },
+ "StepStones_stone": {
+  "center": [
+   0.125,
+   -0.112,
+   0.228
+  ],
+  "size": [
+   14.792,
+   5.09,
+   0.741
+  ]
+ },
+ "StepStones_mossLight": {
+  "center": [
+   -0.264,
+   -0.088,
+   0.63
+  ],
+  "size": [
+   12.392,
+   3.808,
+   0.024
+  ]
+ },
+ "StepStones_moss": {
+  "center": [
+   -0.046,
+   -0.334,
+   0.63
+  ],
+  "size": [
+   13.43,
+   2.608,
+   0.024
+  ]
+ },
+ "StepStones_mossDark": {
+  "center": [
+   0.06,
+   -0.127,
+   0.63
+  ],
+  "size": [
+   13.411,
+   3.134,
+   0.024
+  ]
+ },
+ "StiltHut_plankLight": {
+  "center": [
+   0.0,
+   0.0,
+   6.484
+  ],
+  "size": [
+   9.69,
+   9.69,
+   5.842
+  ]
+ },
+ "StiltHut_plank": {
+  "center": [
+   0.0,
+   0.0,
+   6.484
+  ],
+  "size": [
+   9.69,
+   9.69,
+   5.842
+  ]
+ },
+ "StiltHut_plankDark": {
+  "center": [
+   0.0,
+   -0.071,
+   6.569
+  ],
+  "size": [
+   12.968,
+   9.604,
+   13.423
+  ]
+ },
+ "StiltHut_lampWarm": {
+  "center": [
+   0.0,
+   -1.783,
+   7.431
+  ],
+  "size": [
+   9.491,
+   7.414,
+   1.895
+  ]
+ },
+ "StiltHut_thatchDark": {
+  "center": [
+   0.0,
+   0.0,
+   11.628
+  ],
+  "size": [
+   12.825,
+   10.778,
+   5.089
+  ]
+ },
+ "StiltHut_thatch": {
+  "center": [
+   0.0,
+   0.0,
+   11.628
+  ],
+  "size": [
+   12.825,
+   10.778,
+   5.089
+  ]
+ },
+ "StiltHut_thatchLight": {
+  "center": [
+   -0.528,
+   0.0,
+   10.133
+  ],
+  "size": [
+   10.698,
+   10.778,
+   0.26
+  ]
+ },
+ "StiltLadder_plankDark": {
+  "center": [
+   0.0,
+   -0.784,
+   2.707
+  ],
+  "size": [
+   1.852,
+   1.814,
+   5.486
+  ]
+ },
+ "StiltLadder_plank": {
+  "center": [
+   0.0,
+   -0.784,
+   2.707
+  ],
+  "size": [
+   1.71,
+   1.572,
+   4.841
+  ]
+ },
+ "StiltPlatform_plank": {
+  "center": [
+   0.0,
+   0.0,
+   1.929
+  ],
+  "size": [
+   14.25,
+   14.155,
+   3.267
+  ]
+ },
+ "StiltPlatform_plankLight": {
+  "center": [
+   0.0,
+   -1.187,
+   3.42
+  ],
+  "size": [
+   14.25,
+   9.405,
+   0.285
+  ]
+ },
+ "StiltPlatform_plankDark": {
+  "center": [
+   0.0,
+   0.0,
+   2.85
+  ],
+  "size": [
+   13.965,
+   14.25,
+   7.125
+  ]
+ },
+ "StiltPlatform_rope": {
+  "center": [
+   0.013,
+   0.025,
+   5.472
+  ],
+  "size": [
+   13.757,
+   13.733,
+   1.4
+  ]
+ },
+ "StiltPlatform_marshLight": {
+  "center": [
+   -1.59,
+   -0.461,
+   1.24
+  ],
+  "size": [
+   10.929,
+   13.412,
+   2.496
+  ]
+ },
+ "StiltPlatform_reed": {
+  "center": [
+   -0.267,
+   -1.843,
+   1.17
+  ],
+  "size": [
+   12.457,
+   10.772,
+   2.354
+  ]
+ },
+ "StiltPlatform_willow": {
+  "center": [
+   -1.061,
+   -0.564,
+   1.132
+  ],
+  "size": [
+   7.823,
+   11.072,
+   2.279
+  ]
+ },
+ "SunkenArch_ruin": {
+  "center": [
+   0.0,
+   0.0,
+   4.165
+  ],
+  "size": [
+   8.322,
+   1.767,
+   10.039
+  ]
+ },
+ "SunkenArch_ruinMud": {
+  "center": [
+   0.0,
+   0.0,
+   0.285
+  ],
+  "size": [
+   8.721,
+   2.166,
+   1.425
+  ]
+ },
+ "SunkenArch_ruinDark": {
+  "center": [
+   0.0,
+   -0.925,
+   3.075
+  ],
+  "size": [
+   8.721,
+   4.016,
+   6.275
+  ]
+ },
+ "SunkenArch_runeGlow": {
+  "center": [
+   0.0,
+   -0.918,
+   2.672
+  ],
+  "size": [
+   6.726,
+   0.034,
+   2.427
+  ]
+ },
+ "SunkenArch_ruinLight": {
+  "center": [
+   -0.84,
+   0.0,
+   7.913
+  ],
+  "size": [
+   5.675,
+   1.567,
+   2.626
+  ]
+ },
+ "SunkenArch_willowDeep": {
+  "center": [
+   -0.367,
+   -0.063,
+   6.218
+  ],
+  "size": [
+   4.178,
+   0.355,
+   5.227
+  ]
+ },
+ "SunkenArch_willowLight": {
+  "center": [
+   -0.252,
+   0.046,
+   7.364
+  ],
+  "size": [
+   4.409,
+   0.431,
+   2.427
+  ]
+ },
+ "SunkenArch_willow": {
+  "center": [
+   -0.421,
+   0.031,
+   6.156
+  ],
+  "size": [
+   4.437,
+   0.41,
+   2.332
+  ]
+ },
+ "SunkenArch_willowDark": {
+  "center": [
+   -0.401,
+   -0.125,
+   4.669
+  ],
+  "size": [
+   4.613,
+   0.414,
+   2.83
+  ]
+ },
+ "SunkenArch_mossDark": {
+  "center": [
+   -0.012,
+   -0.147,
+   3.598
+  ],
+  "size": [
+   8.535,
+   1.632,
+   5.586
+  ]
+ },
+ "SunkenArch_leaf": {
+  "center": [
+   -1.346,
+   -0.261,
+   0.858
+  ],
+  "size": [
+   7.123,
+   6.442,
+   1.721
+  ]
+ },
+ "SunkenArch_leafLight": {
+  "center": [
+   0.136,
+   0.373,
+   1.142
+  ],
+  "size": [
+   7.959,
+   7.865,
+   2.296
+  ]
+ },
+ "SunkenArch_leafDark": {
+  "center": [
+   0.031,
+   -0.596,
+   0.838
+  ],
+  "size": [
+   3.142,
+   2.677,
+   1.686
+  ]
+ },
+ "SunkenLog_bark": {
+  "center": [
+   0.371,
+   -0.021,
+   1.282
+  ],
+  "size": [
+   10.589,
+   2.517,
+   2.526
+  ]
+ },
+ "SunkenLog_woodRing": {
+  "center": [
+   0.0,
+   0.038,
+   1.282
+  ],
+  "size": [
+   9.747,
+   2.413,
+   2.45
+  ]
+ },
+ "SunkenLog_barkDark": {
+  "center": [
+   -1.604,
+   0.235,
+   2.303
+  ],
+  "size": [
+   0.656,
+   0.788,
+   2.188
+  ]
+ },
+ "SunkenLog_mossDark": {
+  "center": [
+   -0.101,
+   -0.016,
+   2.052
+  ],
+  "size": [
+   8.733,
+   2.417,
+   1.086
+  ]
+ },
+ "SunkenLog_mossLight": {
+  "center": [
+   -0.168,
+   -0.039,
+   2.188
+  ],
+  "size": [
+   8.35,
+   1.967,
+   0.846
+  ]
+ },
+ "SunkenLog_moss": {
+  "center": [
+   -0.005,
+   -0.01,
+   2.11
+  ],
+  "size": [
+   8.81,
+   2.138,
+   0.787
+  ]
+ },
+ "SunkenLog_stem": {
+  "center": [
+   -0.382,
+   0.969,
+   0.773
+  ],
+  "size": [
+   6.157,
+   0.39,
+   1.037
+  ]
+ },
+ "SunkenLog_gill": {
+  "center": [
+   -0.428,
+   0.969,
+   1.311
+  ],
+  "size": [
+   6.854,
+   1.037,
+   0.259
+  ]
+ },
+ "SunkenLog_capTeal": {
+  "center": [
+   -0.428,
+   0.946,
+   1.436
+  ],
+  "size": [
+   6.918,
+   1.126,
+   0.444
+  ]
+ },
+ "SunkenLog_capTealDark": {
+  "center": [
+   -0.424,
+   0.945,
+   1.321
+  ],
+  "size": [
+   6.957,
+   1.172,
+   0.291
+  ]
+ },
+ "SunkenLog_capTealLight": {
+  "center": [
+   -0.459,
+   0.969,
+   1.577
+  ],
+  "size": [
+   6.551,
+   0.707,
+   0.181
+  ]
+ },
+ "SunkenLog_sporeGlow": {
+  "center": [
+   -0.484,
+   0.853,
+   1.554
+  ],
+  "size": [
+   6.65,
+   0.752,
+   0.288
+  ]
+ },
+ "SunkenLog_willow": {
+  "center": [
+   0.262,
+   0.175,
+   0.918
+  ],
+  "size": [
+   3.099,
+   2.327,
+   1.847
+  ]
+ },
+ "SunkenLog_marshLight": {
+  "center": [
+   -0.428,
+   0.789,
+   0.846
+  ],
+  "size": [
+   0.891,
+   1.442,
+   1.701
+  ]
+ },
+ "SunkenLog_reed": {
+  "center": [
+   0.89,
+   -0.578,
+   0.893
+  ],
+  "size": [
+   2.196,
+   1.808,
+   1.797
+  ]
+ },
+ "SunkenPillar_ruin": {
+  "center": [
+   1.483,
+   0.584,
+   2.565
+  ],
+  "size": [
+   5.473,
+   3.675,
+   6.84
+  ]
+ },
+ "SunkenPillar_ruinMud": {
+  "center": [
+   0.0,
+   0.0,
+   0.142
+  ],
+  "size": [
+   2.622,
+   2.622,
+   1.995
+  ]
+ },
+ "SunkenPillar_ruinDark": {
+  "center": [
+   1.393,
+   0.495,
+   0.285
+  ],
+  "size": [
+   6.129,
+   4.333,
+   1.026
+  ]
+ },
+ "SunkenPillar_ruinLight": {
+  "center": [
+   0.012,
+   -0.037,
+   6.299
+  ],
+  "size": [
+   1.459,
+   1.354,
+   0.969
+  ]
+ },
+ "SunkenPillar_runeGlow": {
+  "center": [
+   0.0,
+   -0.889,
+   2.956
+  ],
+  "size": [
+   0.171,
+   0.034,
+   2.406
+  ]
+ },
+ "SunkenPillar_mossDark": {
+  "center": [
+   0.003,
+   0.006,
+   3.236
+  ],
+  "size": [
+   2.032,
+   2.008,
+   4.266
+  ]
+ },
+ "SunkenPillar_willowDeep": {
+  "center": [
+   0.241,
+   -0.006,
+   3.932
+  ],
+  "size": [
+   1.425,
+   1.559,
+   3.831
+  ]
+ },
+ "SunkenPillar_willowLight": {
+  "center": [
+   0.244,
+   -0.051,
+   4.997
+  ],
+  "size": [
+   1.891,
+   1.511,
+   1.045
+  ]
+ },
+ "SunkenPillar_willow": {
+  "center": [
+   0.265,
+   0.01,
+   3.855
+  ],
+  "size": [
+   1.739,
+   1.367,
+   2.061
+  ]
+ },
+ "SunkenPillar_willowDark": {
+  "center": [
+   0.25,
+   -0.081,
+   3.039
+  ],
+  "size": [
+   1.439,
+   1.307,
+   2.491
+  ]
+ },
+ "SunkenPillar_reed": {
+  "center": [
+   0.003,
+   -0.094,
+   1.255
+  ],
+  "size": [
+   3.974,
+   3.506,
+   2.813
+  ]
+ },
+ "SunkenPillarB_ruin": {
+  "center": [
+   1.483,
+   0.584,
+   1.71
+  ],
+  "size": [
+   5.473,
+   3.675,
+   5.13
+  ]
+ },
+ "SunkenPillarB_ruinMud": {
+  "center": [
+   0.0,
+   0.0,
+   0.142
+  ],
+  "size": [
+   2.622,
+   2.622,
+   1.995
+  ]
+ },
+ "SunkenPillarB_ruinDark": {
+  "center": [
+   1.38,
+   0.482,
+   0.285
+  ],
+  "size": [
+   6.155,
+   4.359,
+   1.026
+  ]
+ },
+ "SunkenPillarB_ruinLight": {
+  "center": [
+   0.012,
+   -0.037,
+   4.589
+  ],
+  "size": [
+   1.459,
+   1.354,
+   0.969
+  ]
+ },
+ "SunkenPillarB_runeGlow": {
+  "center": [
+   0.0,
+   -0.889,
+   2.932
+  ],
+  "size": [
+   0.171,
+   0.034,
+   2.367
+  ]
+ },
+ "SunkenPillarB_mossDark": {
+  "center": [
+   -0.005,
+   -0.008,
+   2.54
+  ],
+  "size": [
+   2.002,
+   2.016,
+   2.894
+  ]
+ },
+ "SunkenPillarB_willowDeep": {
+  "center": [
+   0.241,
+   -0.006,
+   2.253
+  ],
+  "size": [
+   1.425,
+   1.559,
+   3.771
+  ]
+ },
+ "SunkenPillarB_willowLight": {
+  "center": [
+   0.239,
+   0.074,
+   3.335
+  ],
+  "size": [
+   1.937,
+   1.572,
+   1.074
+  ]
+ },
+ "SunkenPillarB_willow": {
+  "center": [
+   0.268,
+   -0.013,
+   2.251
+  ],
+  "size": [
+   1.773,
+   1.373,
+   2.123
+  ]
+ },
+ "SunkenPillarB_willowDark": {
+  "center": [
+   0.25,
+   -0.043,
+   1.411
+  ],
+  "size": [
+   1.411,
+   1.312,
+   2.708
+  ]
+ },
+ "SunkenPillarB_reed": {
+  "center": [
+   -0.305,
+   0.27,
+   1.255
+  ],
+  "size": [
+   3.376,
+   3.43,
+   2.813
+  ]
+ },
+ "SunkenStairs_ruin": {
+  "center": [
+   0.0,
+   -3.534,
+   2.28
+  ],
+  "size": [
+   7.41,
+   8.949,
+   5.13
+  ]
+ },
+ "SunkenStairs_ruinLight": {
+  "center": [
+   0.0,
+   -5.301,
+   1.71
+  ],
+  "size": [
+   7.267,
+   8.949,
+   4.56
+  ]
+ },
+ "SunkenStairs_ruinMud": {
+  "center": [
+   0.0,
+   -9.69,
+   0.0
+  ],
+  "size": [
+   8.55,
+   4.56,
+   0.712
+  ]
+ },
+ "SunkenStairs_ruinDark": {
+  "center": [
+   4.275,
+   -1.14,
+   1.425
+  ],
+  "size": [
+   1.867,
+   1.867,
+   2.565
+  ]
+ },
+ "SunkenStairs_runeGlow": {
+  "center": [
+   0.0,
+   0.969,
+   2.992
+  ],
+  "size": [
+   2.28,
+   0.04,
+   0.114
+  ]
+ },
+ "SunkenStairs_moss": {
+  "center": [
+   -0.232,
+   -4.354,
+   2.115
+  ],
+  "size": [
+   5.696,
+   9.838,
+   2.879
+  ]
+ },
+ "SunkenStairs_mossLight": {
+  "center": [
+   0.042,
+   -4.418,
+   2.115
+  ],
+  "size": [
+   6.458,
+   9.31,
+   2.88
+  ]
+ },
+ "SunkenStairs_mossDark": {
+  "center": [
+   0.01,
+   -4.389,
+   2.115
+  ],
+  "size": [
+   6.194,
+   8.231,
+   2.878
+  ]
+ },
+ "SunkenStairs_willow": {
+  "center": [
+   0.273,
+   -0.519,
+   0.828
+  ],
+  "size": [
+   3.592,
+   4.96,
+   1.667
+  ]
+ },
+ "SunkenStairs_reed": {
+  "center": [
+   0.401,
+   -0.439,
+   0.854
+  ],
+  "size": [
+   5.487,
+   4.699,
+   1.72
+  ]
+ },
+ "SunkenStairs_marshLight": {
+  "center": [
+   -0.736,
+   1.893,
+   0.813
+  ],
+  "size": [
+   1.032,
+   3.233,
+   1.637
+  ]
+ },
+ "SunkenWall_ruinLight": {
+  "center": [
+   -1.615,
+   0.0,
+   2.269
+  ],
+  "size": [
+   6.428,
+   1.425,
+   5.678
+  ]
+ },
+ "SunkenWall_ruinMud": {
+  "center": [
+   0.0,
+   0.0,
+   0.342
+  ],
+  "size": [
+   9.69,
+   1.71,
+   1.14
+  ]
+ },
+ "SunkenWall_ruin": {
+  "center": [
+   0.807,
+   0.0,
+   2.413
+  ],
+  "size": [
+   8.043,
+   1.425,
+   5.965
+  ]
+ },
+ "SunkenWall_runeGlow": {
+  "center": [
+   -0.06,
+   -0.741,
+   1.852
+  ],
+  "size": [
+   6.585,
+   0.04,
+   0.142
+  ]
+ },
+ "SunkenWall_willowDeep": {
+  "center": [
+   -1.082,
+   -0.065,
+   2.321
+  ],
+  "size": [
+   2.872,
+   0.355,
+   2.78
+  ]
+ },
+ "SunkenWall_willowLight": {
+  "center": [
+   -0.992,
+   0.056,
+   3.122
+  ],
+  "size": [
+   2.948,
+   0.287,
+   0.582
+  ]
+ },
+ "SunkenWall_willow": {
+  "center": [
+   0.18,
+   0.921,
+   1.455
+  ],
+  "size": [
+   5.673,
+   1.993,
+   2.918
+  ]
+ },
+ "SunkenWall_willowDark": {
+  "center": [
+   -1.107,
+   -0.1,
+   1.549
+  ],
+  "size": [
+   3.315,
+   0.472,
+   1.698
+  ]
+ },
+ "SunkenWall_moss": {
+  "center": [
+   0.511,
+   -0.167,
+   3.822
+  ],
+  "size": [
+   7.761,
+   0.869,
+   1.778
+  ]
+ },
+ "SunkenWall_mossDark": {
+  "center": [
+   0.128,
+   0.028,
+   3.772
+  ],
+  "size": [
+   8.378,
+   1.255,
+   2.354
+  ]
+ },
+ "SunkenWall_mossLight": {
+  "center": [
+   0.568,
+   -0.085,
+   3.622
+  ],
+  "size": [
+   7.986,
+   1.16,
+   1.811
+  ]
+ },
+ "SunkenWall_reed": {
+  "center": [
+   -0.246,
+   -1.025,
+   0.989
+  ],
+  "size": [
+   8.096,
+   6.456,
+   1.992
+  ]
+ },
+ "SunkenWall_marshLight": {
+  "center": [
+   -1.119,
+   -2.168,
+   1.084
+  ],
+  "size": [
+   3.924,
+   0.569,
+   2.183
+  ]
+ },
+ "SwampIris_padDark": {
+  "center": [
+   -0.047,
+   -0.046,
+   1.783
+  ],
+  "size": [
+   1.971,
+   1.794,
+   3.589
+  ]
+ },
+ "SwampIris_marshLight": {
+  "center": [
+   0.545,
+   -0.136,
+   1.766
+  ],
+  "size": [
+   0.915,
+   1.984,
+   3.549
+  ]
+ },
+ "SwampIris_pad": {
+  "center": [
+   0.518,
+   -0.509,
+   1.619
+  ],
+  "size": [
+   0.425,
+   0.368,
+   3.259
+  ]
+ },
+ "SwampIris_irisBlue": {
+  "center": [
+   0.347,
+   -0.015,
+   2.897
+  ],
+  "size": [
+   0.518,
+   0.62,
+   0.7
+  ]
+ },
+ "SwampIris_lavender": {
+  "center": [
+   0.283,
+   0.098,
+   3.016
+  ],
+  "size": [
+   0.844,
+   0.715,
+   0.828
+  ]
+ },
+ "SwampIris_irisPurple": {
+  "center": [
+   0.291,
+   0.338,
+   3.138
+  ],
+  "size": [
+   0.874,
+   0.362,
+   0.698
+  ]
+ },
+ "TreeDead_deadBark": {
+  "center": [
+   -0.087,
+   -0.513,
+   5.155
+  ],
+  "size": [
+   8.212,
+   8.311,
+   10.84
+  ]
+ },
+ "TreeDead_deadBarkDark": {
+  "center": [
+   0.092,
+   0.161,
+   0.6
+  ],
+  "size": [
+   4.957,
+   4.89,
+   1.596
+  ]
+ },
+ "TreeDead_deadLeaf": {
+  "center": [
+   0.543,
+   -0.08,
+   7.293
+  ],
+  "size": [
+   9.939,
+   9.601,
+   6.957
+  ]
+ },
+ "TreeDead_deadBarkLight": {
+  "center": [
+   0.438,
+   -0.209,
+   7.059
+  ],
+  "size": [
+   9.354,
+   9.346,
+   7.079
+  ]
+ },
+ "TreeDead_mossGreyDark": {
+  "center": [
+   -0.065,
+   1.031,
+   4.402
+  ],
+  "size": [
+   7.232,
+   4.228,
+   10.979
+  ]
+ },
+ "TreeDead_mossGreyLight": {
+  "center": [
+   -0.075,
+   0.771,
+   5.676
+  ],
+  "size": [
+   6.732,
+   3.954,
+   7.948
+  ]
+ },
+ "TreeDead_mossGrey": {
+  "center": [
+   0.025,
+   0.999,
+   4.594
+  ],
+  "size": [
+   6.835,
+   4.169,
+   8.009
+  ]
+ },
+ "TreeMangrove_mangBark": {
+  "center": [
+   0.181,
+   0.109,
+   4.856
+  ],
+  "size": [
+   7.817,
+   7.813,
+   10.156
+  ]
+ },
+ "TreeMangrove_mangBarkDark": {
+  "center": [
+   -0.203,
+   0.237,
+   6.904
+  ],
+  "size": [
+   10.938,
+   12.691,
+   14.252
+  ]
+ },
+ "TreeMangrove_marsh": {
+  "center": [
+   -0.03,
+   0.105,
+   10.688
+  ],
+  "size": [
+   14.733,
+   14.686,
+   4.442
+  ]
+ },
+ "TreeMangrove_marshDark": {
+  "center": [
+   0.062,
+   0.029,
+   9.197
+  ],
+  "size": [
+   14.029,
+   14.685,
+   5.279
+  ]
+ },
+ "TreeMangrove_marshLight": {
+  "center": [
+   0.083,
+   -0.143,
+   12.061
+  ],
+  "size": [
+   13.731,
+   14.561,
+   4.46
+  ]
+ },
+ "TreeMangrove_marshDeep": {
+  "center": [
+   0.251,
+   0.163,
+   10.713
+  ],
+  "size": [
+   12.352,
+   12.538,
+   6.647
+  ]
+ },
+ "TreeMangrove_marshSun": {
+  "center": [
+   0.215,
+   0.09,
+   13.494
+  ],
+  "size": [
+   12.579,
+   9.968,
+   3.433
+  ]
+ },
+ "TreeMangroveB_mangBark": {
+  "center": [
+   0.182,
+   0.143,
+   5.904
+  ],
+  "size": [
+   8.979,
+   8.973,
+   12.253
+  ]
+ },
+ "TreeMangroveB_mangBarkDark": {
+  "center": [
+   0.807,
+   0.873,
+   8.158
+  ],
+  "size": [
+   13.514,
+   11.965,
+   16.76
+  ]
+ },
+ "TreeMangroveB_marshDeep": {
+  "center": [
+   0.2,
+   0.244,
+   13.148
+  ],
+  "size": [
+   14.399,
+   14.24,
+   7.013
+  ]
+ },
+ "TreeMangroveB_marshLight": {
+  "center": [
+   0.117,
+   0.374,
+   14.575
+  ],
+  "size": [
+   16.34,
+   16.336,
+   4.9
+  ]
+ },
+ "TreeMangroveB_marshDark": {
+  "center": [
+   0.172,
+   0.003,
+   11.162
+  ],
+  "size": [
+   15.354,
+   15.918,
+   5.678
+  ]
+ },
+ "TreeMangroveB_marsh": {
+  "center": [
+   0.164,
+   0.211,
+   12.758
+  ],
+  "size": [
+   16.975,
+   16.544,
+   5.595
+  ]
+ },
+ "TreeMangroveB_marshSun": {
+  "center": [
+   -0.603,
+   -0.433,
+   15.922
+  ],
+  "size": [
+   12.041,
+   12.989,
+   3.824
+  ]
+ },
+ "TreeWillow_mangBark": {
+  "center": [
+   0.785,
+   0.277,
+   4.457
+  ],
+  "size": [
+   8.485,
+   9.44,
+   9.715
+  ]
+ },
+ "TreeWillow_mangBarkDark": {
+  "center": [
+   0.16,
+   0.099,
+   0.612
+  ],
+  "size": [
+   5.389,
+   5.16,
+   1.569
+  ]
+ },
+ "TreeWillow_willowDark": {
+  "center": [
+   0.673,
+   0.314,
+   5.306
+  ],
+  "size": [
+   10.434,
+   12.284,
+   8.019
+  ]
+ },
+ "TreeWillow_willow": {
+  "center": [
+   0.983,
+   0.36,
+   6.843
+  ],
+  "size": [
+   11.409,
+   12.316,
+   6.943
+  ]
+ },
+ "TreeWillow_willowDeep": {
+  "center": [
+   0.911,
+   0.333,
+   6.028
+  ],
+  "size": [
+   10.135,
+   11.289,
+   8.68
+  ]
+ },
+ "TreeWillow_willowSun": {
+  "center": [
+   0.728,
+   -0.714,
+   10.2
+  ],
+  "size": [
+   9.223,
+   8.296,
+   1.491
+  ]
+ },
+ "TreeWillow_willowLight": {
+  "center": [
+   0.883,
+   0.185,
+   8.264
+  ],
+  "size": [
+   11.148,
+   11.593,
+   5.271
+  ]
+ },
+ "WaterBlobL_waterDeep": {
+  "center": [
+   2.055,
+   -0.995,
+   0.057
+  ],
+  "size": [
+   32.692,
+   32.711,
+   0.0
+  ]
+ },
+ "WaterBlobL_waterEdge": {
+  "center": [
+   2.635,
+   -1.275,
+   0.046
+  ],
+  "size": [
+   41.912,
+   41.938,
+   0.023
+  ]
+ },
+ "WaterBlobM_waterDeep": {
+  "center": [
+   -0.481,
+   0.458,
+   0.057
+  ],
+  "size": [
+   18.461,
+   19.864,
+   0.0
+  ]
+ },
+ "WaterBlobM_waterEdge": {
+  "center": [
+   -0.617,
+   0.588,
+   0.046
+  ],
+  "size": [
+   23.667,
+   25.466,
+   0.023
+  ]
+ },
+ "WaterBlobS_waterDeep": {
+  "center": [
+   -0.587,
+   -0.309,
+   0.057
+  ],
+  "size": [
+   9.403,
+   9.314,
+   0.0
+  ]
+ },
+ "WaterBlobS_waterEdge": {
+  "center": [
+   -0.752,
+   -0.396,
+   0.046
+  ],
+  "size": [
+   12.054,
+   11.941,
+   0.023
+  ]
+ },
+ "WispLamp_pole": {
+  "center": [
+   0.747,
+   0.0,
+   3.592
+  ],
+  "size": [
+   1.786,
+   0.342,
+   7.803
+  ]
+ },
+ "WispLamp_mangBarkDark": {
+  "center": [
+   0.622,
+   -0.027,
+   0.391
+  ],
+  "size": [
+   1.416,
+   0.516,
+   0.872
+  ]
+ },
+ "WispLamp_brass": {
+  "center": [
+   2.128,
+   0.0,
+   6.051
+  ],
+  "size": [
+   1.158,
+   0.987,
+   3.038
+  ]
+ },
+ "WispLamp_lantern": {
+  "center": [
+   2.137,
+   0.0,
+   5.548
+  ],
+  "size": [
+   1.664,
+   1.441,
+   2.02
+  ]
+ },
+ "WispLamp_wispGlow": {
+  "center": [
+   2.291,
+   -0.457,
+   5.68
+  ],
+  "size": [
+   1.587,
+   1.884,
+   1.664
+  ]
+ },
+ "WispLamp_leafLight": {
+  "center": [
+   0.156,
+   -0.218,
+   1.097
+  ],
+  "size": [
+   1.779,
+   1.609,
+   2.205
+  ]
+ },
+ "WispLamp_leafDark": {
+  "center": [
+   0.799,
+   -0.415,
+   0.872
+  ],
+  "size": [
+   0.506,
+   0.696,
+   1.745
+  ]
+ },
+ "WispLamp_leaf": {
+  "center": [
+   -0.213,
+   0.291,
+   0.777
+  ],
+  "size": [
+   0.969,
+   0.609,
+   1.563
+  ]
+ },
+ "WreckedBoat_plankDark": {
+  "center": [
+   0.0,
+   0.0,
+   0.513
+  ],
+  "size": [
+   9.082,
+   2.992,
+   1.318
+  ]
+ },
+ "WreckedBoat_plank": {
+  "center": [
+   0.932,
+   0.0,
+   1.197
+  ],
+  "size": [
+   10.636,
+   3.049,
+   2.452
+  ]
+ },
+ "WreckedBoat_plankLight": {
+  "center": [
+   -4.617,
+   0.0,
+   1.282
+  ],
+  "size": [
+   0.414,
+   2.708,
+   1.584
+  ]
+ },
+ "WreckedBoat_mossLight": {
+  "center": [
+   2.552,
+   0.517,
+   0.66
+  ],
+  "size": [
+   3.989,
+   0.878,
+   0.027
+  ]
+ },
+ "WreckedBoat_moss": {
+  "center": [
+   1.035,
+   -0.046,
+   0.66
+  ],
+  "size": [
+   4.7,
+   1.249,
+   0.027
+  ]
+ },
+ "WreckedBoat_mossDark": {
+  "center": [
+   -0.481,
+   -0.383,
+   0.66
+  ],
+  "size": [
+   4.657,
+   0.645,
+   0.027
+  ]
+ },
+ "WreckedBoat_marshLight": {
+  "center": [
+   -0.265,
+   -0.933,
+   1.3
+  ],
+  "size": [
+   2.527,
+   3.549,
+   2.617
+  ]
+ },
+ "WreckedBoat_willow": {
+  "center": [
+   -0.89,
+   -0.383,
+   1.265
+  ],
+  "size": [
+   2.243,
+   4.525,
+   2.544
+  ]
+ },
+ "WreckedBoat_reed": {
+  "center": [
+   -0.063,
+   0.796,
+   1.296
+  ],
+  "size": [
+   4.735,
+   3.091,
+   2.609
+  ]
+ }
+}

@@ -103,6 +103,40 @@ start (cloth fwomp) -> user picked bubbles only (C) + denser bubbles (D).
 ## 7. Next
 - Dagger DoT tick sounds (Venom Cyclone, Hemorrhage) - not made.
 - Bow: 8 non-buff skill sounds DONE 2026-12-04 (`scripts/bow_skill_sounds_v1.py`, draw creak v2 = dry fibre ticks, v1 sounded like a fart). Arrow Rain's patter shortens with Combat Speed but the rain itself lasts 4.5 s.
-- Skill sounds for the other 5 weapons (Axe/Greatsword, SwordShield, Spear, Staff, Grimoire), one weapon at a time.
+- Skill sounds: all weapons done except Grimoire (see section 8).
 - Debuff sound = low / dark (opposite of the buff). Not made.
 - The generic `play()` (hits etc.) still creates fresh Sounds; may lag the same ~0.35 s on first use (the loading screen now preloads the ids, which should help).
+| ShieldCharge_Skill | `Assets/Audio/SwordShield/S1B_Stomp_ShieldCharge.wav` | 90084361786726 | SwordShield, heavy B set (user 2026-12-05), Reviewing at upload |
+| RadiantSmite_Skill | `Assets/Audio/SwordShield/S2B_Warm_RadiantSmite.wav` | 138558747384703 | |
+| ShieldBash_Skill | `Assets/Audio/SwordShield/S3B_Double_ShieldBash.wav` | 130060538003460 | |
+| SanctifiedCleave_Skill | `Assets/Audio/SwordShield/S4B_Ring_SanctifiedCleave.wav` | 138520373276870 | |
+| Consecration_Skill | `Assets/Audio/SwordShield/S5B_Dust_Consecration.wav` | 92140569033762 | |
+| BastionSlam_Skill | `Assets/Audio/SwordShield/S6B_Quake_BastionSlam.wav` | 101731783836650 | |
+| HoldTheLine_Skill | `Assets/Audio/SwordShield/D1B_Stone_HoldTheLine.wav` | 84857413840479 | |
+| GuardedRetreat_Skill | `Assets/Audio/SwordShield/D2B_Scuff_GuardedRetreat.wav` | 101958630430557 | |
+| SwordShield_Slash1 / Slash2 / Bash (basic combo) | `Assets/Audio/SwordShield/B1B / B2B / B3B` | 94254088053882 / 126034128141844 / 129249420712392 | impact at 0.20 s in file, started at StrikeAt - 0.18 s |
+| GaleLunge_Skill | `Assets/Audio/Spear/S1B_GaleLunge.wav` | 78521553603186 | Spear, heavy B set (2026-12-05), Reviewing at upload |
+| CycloneSweep_Skill | `Assets/Audio/Spear/S2B_CycloneSweep.wav` | 75869131306101 | |
+| PinningThrust_Skill | `Assets/Audio/Spear/S3B_PinningThrust.wav` | 122681944335849 | |
+| RazorGale_Skill | `Assets/Audio/Spear/S4B_RazorGale.wav` | 128144493408327 | |
+| RendingFlurry_Skill | `Assets/Audio/Spear/S5B_RendingFlurry.wav` | 87678034405989 | |
+| Skyfall_Skill | `Assets/Audio/Spear/S6B_Skyfall.wav` | 93929236758134 | |
+| WindVault_Skill | `Assets/Audio/Spear/D1B_WindVault.wav` | 82009723481476 | |
+| GaleWall_Skill | `Assets/Audio/Spear/D2B_GaleWall.wav` | 100636137924745 | |
+| Spear_Thrust1 / 2 / 3 (basic combo) | `Assets/Audio/Spear/B1B / B2B / B3B` | 134411848781033 / 124522248252773 / 125025749117987 | impact 0.20 s in file, started at StrikeAt - 0.18 s |
+| AetherOrb_Skill | `Assets/Audio/Staff/S1B_AetherOrb.wav` | 128267088896872 | Staff, heavy B set (2026-12-05), Reviewing at upload |
+| RimeNeedle_Skill | `Assets/Audio/Staff/S2B_RimeNeedle.wav` | 120018173607694 | |
+| IceShackle_Skill | `Assets/Audio/Staff/S3B_IceShackle.wav` | 104713728664999 | |
+| ArcaneComet_Skill | `Assets/Audio/Staff/S4B_ArcaneComet.wav` | 76670227304516 | |
+| Blizzard_Skill | `Assets/Audio/Staff/S5B_Blizzard.wav` | 125558388213816 | |
+| GlacialSlam_Skill | `Assets/Audio/Staff/S6B_GlacialSlam.wav` | 126675908310303 | |
+| FrostBarrier_Skill | `Assets/Audio/Staff/D1B_FrostBarrier.wav` | 123909418395366 | |
+| BlinkAway_Skill | `Assets/Audio/Staff/D2B_BlinkAway.wav` | 71277503285348 | |
+| Staff_OrbLight / OrbCurve / OrbBig (basic combo) | `Assets/Audio/Staff/B1B / B2B / B3B` | 90430392395316 / 102232250439583 / 126875104811196 | release 0.20 s in file, started at StrikeAt - 0.18 s |
+
+## 8. Greatsword (2026-12-06) - all new
+- Old Sword_* / Axe-era sounds deleted; archived in `Assets/Audio/_retired_greatsword/`. v1/v2 basic sets rejected (v2 shrill, tones did not match the real swings). **Rule: look at the real skill/swing in a video of the live game BEFORE writing sound; keep one voice for a weapon; LPF ~3.2 k for the Greatsword.**
+- Basic combo = `scripts/greatsword_basic_sounds_v3.py` set A (Chop 85601755745176, Sweep 101450368514042, Slam 129034436827432). Impact at 0.20 s in each file (SoundClient lead 0.18 s before StrikeAt).
+- Skills = `scripts/greatsword_skill_sounds_v3.py`: CinderCleave 137802466232684, SearingUppercut (Molten Twist, 2 twist beats only) 107798505387148, MagmaCrusher 131857698277924, FlameWave 88368691260693, PowerSlash (Volcanic Plunge) 125427361026577, LeapSlam 92307898650561, GreatParry_Skill 94271884260417 + GreatParry_Counter 135219312839632 (dash-in counter, event `GreatParryCounter`), SanguineBulwark 74946279784747. Buffs use the shared buff sound. wavs: `Assets/Audio/Greatsword/`.
+- **User rule: produce ALL of a weapon's skill sounds in one go**, listen once, then put all in game.
+- Done for: Daggers, Bow, SwordShield, Spear, Staff, Greatsword (all in `Config.Sounds`). Grimoire not started. Still missing: DoT tick sounds, debuff sound.

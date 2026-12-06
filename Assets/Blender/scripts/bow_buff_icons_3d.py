@@ -12,7 +12,7 @@ from mathutils import Vector
 
 REPO = os.environ.get("AETHERSPIRE_REPO", r"C:\Users\admin\Desktop\AETHERSPIRE-ONLINE")
 SCRIPTS = os.path.join(REPO, "Assets", "Blender", "scripts")
-OUT = os.path.join(REPO, "Assets", "Icons", "Buffs", "Bow")
+OUT = os.environ.get("AETHERSPIRE_ICON_OUT") or os.path.join(REPO, "Assets", "Icons", "Buffs", "Bow")
 os.makedirs(OUT, exist_ok=True)
 RES = 256
 SKY = (0.43, 0.67, 1.0)
@@ -125,12 +125,13 @@ def haze(parent):
     return ob
 
 
-def frame(parent, spin):
-    """the standard 3 rings (a still frame of the turning rings: half rings offset by `spin`)."""
+def frame(parent, spin=None):
+    """the ONE bow buff frame (user 2026-12-05: every bow buff / defence icon has the SAME frame, only the centre differs):
+    outer full ring SKY r1.75, white half ring r1.52 (25..205 deg), blue half ring r1.32 (-55..125 deg) - same angles as bow_defense_icons_3d."""
     haze(parent)
     ring("Rg_outer", 1.75, 0.09, 0.08, 0, 2 * math.pi, mat("BI_Sky", SKY, 3.0), parent)
-    ring("Rg_white", 1.52, 0.07, 0.08, spin, spin + math.pi, mat("BI_White", WHITE, 4.0), parent)
-    ring("Rg_blue", 1.32, 0.08, 0.08, -spin + math.pi * 0.35, -spin + math.pi * 1.35, mat("BI_Blue", BLUE, 2.5), parent)
+    ring("Rg_white", 1.52, 0.07, 0.08, math.radians(25), math.radians(205), mat("BI_White", WHITE, 4.0), parent)
+    ring("Rg_blue", 1.32, 0.08, 0.08, math.radians(-55), math.radians(125), mat("BI_Blue", BLUE, 2.5), parent)
 
 
 roots = {}
@@ -145,7 +146,7 @@ for key, script, root_name in (("HawkEye", "hawk_emblem.py", "HawkEmblemRoot"), 
     root.scale = (1, 1, 1)
     root.location = (len(roots) * 8, 0, 0)
     roots[key] = root
-    frame(root, 0.6 if key == "HawkEye" else 2.2)
+    frame(root)
 win.scene = prev
 
 # ---------------------------------------------------------------- render setup

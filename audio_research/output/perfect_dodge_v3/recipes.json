@@ -1,0 +1,44 @@
+[
+ {
+  "id": "S1_StarPing",
+  "title": "star ping",
+  "approach": "one pure ping that slides up into G7 and rings out",
+  "sources": [],
+  "processing": [
+   "sine pings",
+   "HPF 500",
+   "LPF 10k",
+   "comp 2.5:1",
+   "room 12 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "S2_TwinkleTwo",
+  "title": "twinkle two",
+  "approach": "two quick ascending pings, E7 then B7: fi-ing",
+  "sources": [],
+  "processing": [
+   "sine pings",
+   "HPF 500",
+   "LPF 10k",
+   "comp 2.5:1",
+   "room 12 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "S3_SparkleThree",
+  "title": "sparkle three",
+  "approach": "three ascending pings (D7 G7 D8) and a faint high glint on top: ฟิ๊ง ปิ๊ง ปิ๊ง",
+  "sources": [],
+  "processing": [
+   "sine pings",
+   "HPF 500",
+   "LPF 10k",
+   "comp 2.5:1",
+   "room 12 %",
+   "peak -3 dBFS, limiter"
+  ]
+ }
+]

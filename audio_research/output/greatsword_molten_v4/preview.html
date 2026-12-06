@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: greatsword_molten_v4</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>greatsword_molten_v4: เปรียบเทียบ 2 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-2 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>MT4_A_Friction</td><td>MT4_A_Friction</td><td>1.55</td><td>-1.5</td><td>-15.28</td><td>1050</td></tr><tr><td>2</td><td>MT4_B_FrictionDeep</td><td>MT4_B_FrictionDeep</td><td>1.55</td><td>-1.5</td><td>-15.47</td><td>1058</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>MT4_A_Friction</b> <span class="t">MT4_A_Friction</span>
+  <a href="MT4_A_Friction.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.55 s &middot; Peak -1.5 dBFS &middot; RMS -15.28 dBFS
+  &middot; ศูนย์กลางความถี่ 1050 Hz</div>
+ <img src="_preview/MT4_A_Friction_wave.png"><img src="_preview/MT4_A_Friction_spec.png">
+ <div class="rc"><b>แนวทาง:</b> cut, dull stab, then four stick-slip friction grinds with a pressure groan as the blade twists<br><b>วัตถุดิบ:</b><ul><li>0.30 impact</li><li>0.44-0.94 twists</li><li>1.07 pull out</li></ul><b>Processing:</b> foley layers on the in-game timeline &rarr; HPF 70 &rarr; LPF 7k &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; small room &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a1" src="MT4_A_Friction.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>MT4_B_FrictionDeep</b> <span class="t">MT4_B_FrictionDeep</span>
+  <a href="MT4_B_FrictionDeep.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.55 s &middot; Peak -1.5 dBFS &middot; RMS -15.47 dBFS
+  &middot; ศูนย์กลางความถี่ 1058 Hz</div>
+ <img src="_preview/MT4_B_FrictionDeep_wave.png"><img src="_preview/MT4_B_FrictionDeep_spec.png">
+ <div class="rc"><b>แนวทาง:</b> cut, dull stab, then four stick-slip friction grinds with a pressure groan as the blade twists (deeper, lower)<br><b>วัตถุดิบ:</b><ul><li>0.30 impact</li><li>0.44-0.94 twists</li><li>1.07 pull out</li></ul><b>Processing:</b> foley layers on the in-game timeline &rarr; HPF 70 &rarr; LPF 7k &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; small room &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a2" src="MT4_B_FrictionDeep.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=2)play(k)});</script></body></html>

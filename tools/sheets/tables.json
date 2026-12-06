@@ -319,16 +319,16 @@
         "โมเดล"
       ],
       [
-        "Axe",
         "Greatsword",
+        "Greatsword (Berserker)",
         14,
         6,
         1.15,
         0.46,
         110,
         "0.36 / 0.34 / 0.52",
-        "Combo 3 ท่า (Chop, Sweep, Slam) · ท่า 3 = ×1.3",
-        "Berserker Greatsword (ไอคอนยืม)"
+        "Combo 3 ท่า (Chop, Sweep, Slam) · ท่า 3 = ×1.3 · สกิลครบ 11 ท่า (ธีมแดงลาวา) · เสียงตีธรรมดา + เสียงสกิลครบ (2026-12-06)",
+        "Ember Greatsword — greatsword_lowpoly.py (asset 117264214995804)"
       ],
       [
         "SwordShield",
@@ -339,7 +339,7 @@
         0.5,
         100,
         "0.30 / 0.32 / 0.40",
-        "Combo 3 ท่า (ฟัน, ฟันกลับ, Shield Bash) · ท่า 3 = ×1.3 · VFX ทองขาว (holy) · ยังไม่มีสกิล",
+        "Combo 3 ท่า (ฟัน, ฟันกลับ, Shield Bash) · ท่า 3 = ×1.3 · VFX ทองขาว (holy) · สกิลครบ 11 ท่า (+เสียง)",
         "Dawnguard Sword & Shield"
       ],
       [
@@ -351,7 +351,7 @@
         0.22,
         70,
         "0.22 / 0.26 / 0.42",
-        "Combo 3 ท่า (แทง, แทงบิด, Gale Thrust) · ท่า 3 = ×1.3 · ยังไม่มีสกิล",
+        "Combo 3 ท่า (แทง, แทงบิด, Gale Thrust) · ท่า 3 = ×1.3 · สกิลครบ 11 ท่า (+เสียง)",
         "Galewind Spear — spear_lowpoly.py (asset 122661932170785), ท่า spear_combo.py, FX spear_fx_kit.py (88904060445328) · อาวุธประจำชั้น 7 ชั้น: weapon_floors.py build_spear (ไอคอน/สกินครบ, DEX)"
       ],
       [
@@ -387,7 +387,7 @@
         0.26,
         40,
         "0.26 / 0.26 / 0.44",
-        "ลูกพลัง 48 studs/วิ · เวท (Cast Speed) · ท่า 3 = ×1.3 · ยังไม่มีสกิล",
+        "ลูกพลัง 48 studs/วิ · เวท (Cast Speed) · ท่า 3 = ×1.3 · สกิลครบ 11 ท่า (+เสียง)",
         "Aether Staff"
       ],
       [
@@ -403,10 +403,10 @@
         "Soul Grimoire"
       ]
     ],
-    "note": "ตรวจกับเกมจริง 2026-12-05: ระยะสายใกล้ 6 ทุกอาวุธ สายไกล 30 · คริติคอล 10% ×1.5 · ท่า 3 ของคอมโบ ×1.3 · คอมโบรีเซ็ต 2 วิ"
+    "note": "ตรวจกับเกมจริง 2026-12-06: ระยะสายใกล้ 6 ทุกอาวุธ สายไกล 30 · คริติคอล 10% ×1.5 · ท่า 3 ของคอมโบ ×1.3 · คอมโบรีเซ็ต 2 วิ · key เดิม 'Axe' ถูกเปลี่ยนเป็น 'Greatsword' ทั้งเกม+เซฟเก่า (migrateLegacy) · Grimoire ยังไม่มีสกิล"
   },
   "Skills": {
-    "note": "ระบบสกิล 5 ช่อง: ช่อง 1-3 ดาเมจ, 4 บัพ, 5 ป้องกัน · กด K ในเมืองเพื่อจัดสกิล · ล็อคเป้าแล้วกดสกิลโจมตีนอกระยะ = เดินเข้าหาก่อนแล้วค่อยปล่อย · ธนู (ชุดใหม่) และมีดคู่ = ชุดมาตรฐานของระบบ ตรวจกับเกมจริงทุกท่าแล้ว 2026-12-05 (ค่าจาก Config.Skills ล้วน) · ตอนนี้มีสกิลจริงเฉพาะธนูและมีดคู่ (อาวุธอื่นยังไม่มีสกิล) · ป้องกัน = ค่าหลบ ไม่ใช่อมตะ · ค่าทั้งหมดเป็นค่าทดลอง",
+    "note": "ระบบสกิล 5-6 ช่อง: 3 ดาเมจ, บัพ, ป้องกัน · กด K ในเมืองเพื่อจัดสกิล · ล็อคเป้าแล้วกดสกิลโจมตีนอกระยะ = เดินเข้าหาก่อนแล้วค่อยปล่อย · ตอนนี้มีสกิลจริง 6 อาวุธ (ธนู, มีดคู่, ดาบโล่, Greatsword, หอก, Staff) ยกเว้น Grimoire · ค่าทั้งหมดอ่านจาก Config.Skills ของเกมจริง 2026-12-06 (ชุดอาวุธใหม่ตัวเลขเป็นร่างทดลอง) · ป้องกัน = ค่าหลบ (ดาบโล่/Staff บางท่า = โล่) ไม่ใช่อมตะ · Blazing Blade เปลี่ยนเป็น 'ตีมอนที่ติด DoT ของเราแรงขึ้น 30%' (2026-12-06) · ช่อง 'ล็อกตัว' ของ Staff = เวลาร่าย",
     "rows": [
       [
         "อาวุธ",
@@ -683,6 +683,534 @@
         0.9,
         "ระเบิดควันที่เท้าแล้วพุ่งหนี หายตัว 5 วิ (โดนตรง/โจมตี/ใช้สกิล = เผย)",
         30
+      ],
+      [
+        "SwordShield",
+        "ดาเมจ · Single",
+        "Shield Charge",
+        12,
+        6,
+        1.5,
+        "ระยะ 30",
+        0.8,
+        "Rush at the target behind your shield and slam it.",
+        1
+      ],
+      [
+        "SwordShield",
+        "ดาเมจ · Single · Holy burn",
+        "Radiant Smite",
+        14,
+        9,
+        1.5,
+        "ระยะ 8 · DoT 6 วิ (×0.25/วิ)",
+        1,
+        "Raise the sword and bring it down in light: the target burns for 6 s.",
+        15
+      ],
+      [
+        "SwordShield",
+        "ดาเมจ · Single · Stun",
+        "Shield Bash",
+        18,
+        14,
+        1.8,
+        "ระยะ 8 · สตั๊น 4 วิ",
+        1.2,
+        "Wind up and smash the shield into the target: stunned for 4 s.",
+        35
+      ],
+      [
+        "SwordShield",
+        "ดาเมจ · AoE",
+        "Sanctified Cleave",
+        14,
+        8,
+        1.3,
+        "รัศมี 11 · เดินเข้าหา 9",
+        1.2,
+        "Spin with the blade out and cut everything around you.",
+        5
+      ],
+      [
+        "SwordShield",
+        "ดาเมจ · AoE · Holy burn",
+        "Consecration",
+        20,
+        14,
+        1,
+        "เดินเข้าหา 11 · DoT 6 วิ (×0.25/วิ)",
+        1.4,
+        "Drive the sword into the ground: a 90° fan of light ahead burns everything in it for 6 s.",
+        20
+      ],
+      [
+        "SwordShield",
+        "ดาเมจ · AoE · Stun",
+        "Bastion Slam",
+        26,
+        22,
+        1.2,
+        "รัศมี 11 · เดินเข้าหา 9 · สตั๊น 2 วิ",
+        1.6,
+        "Leap and crash the shield down: everything around you is stunned for 2 s.",
+        40
+      ],
+      [
+        "SwordShield",
+        "บัพ · Armor",
+        "Bulwark Stance",
+        12,
+        30,
+        "-",
+        "นาน 20 วิ",
+        0.8,
+        "Plant your feet behind the raised shield: you take 25% less damage for 20 s.",
+        10
+      ],
+      [
+        "SwordShield",
+        "บัพ · Stun resist",
+        "Steadfast Oath",
+        12,
+        40,
+        "-",
+        "นาน 20 วิ",
+        1,
+        "Clash the blade on the shield: stuns on you last 20% shorter for 20 s.",
+        25
+      ],
+      [
+        "SwordShield",
+        "บัพ · Heal · Max HP",
+        "Second Wind",
+        28,
+        60,
+        "-",
+        "นาน 30 วิ",
+        1.2,
+        "Breathe in the light: heal 30% of your HP and raise max HP by 15% for 30 s.",
+        45
+      ],
+      [
+        "SwordShield",
+        "ป้องกัน · Shield · Rooted",
+        "Hold the Line",
+        16,
+        25,
+        "-",
+        "-",
+        0.5,
+        "Stand rooted behind a wall of light for 8 s: a shield of 90% of your max HP.",
+        8
+      ],
+      [
+        "SwordShield",
+        "ป้องกัน · Shield · Hop back",
+        "Guarded Retreat",
+        10,
+        12,
+        "-",
+        "-",
+        0.5,
+        "Hop back with the shield up: a shield of 30% of your max HP for 5 s.",
+        30
+      ],
+      [
+        "Greatsword",
+        "ดาเมจ · Single · Dash",
+        "Cinder Cleave",
+        14,
+        7,
+        2.4,
+        "ระยะ 30 · 3 ฮิต",
+        1.1,
+        "Dash at the target and cleave it three times: a rising cut, a back-hand cut and a heavy downward chop.",
+        1
+      ],
+      [
+        "Greatsword",
+        "ดาเมจ · Single · Burn",
+        "Molten Twist",
+        14,
+        8,
+        1.6,
+        "ระยะ 8 · DoT 6 วิ (×0.3/วิ)",
+        1.5,
+        "Cut down from the shoulder, drive the blade into the target and twist it twice: the wound is lit with lava and burns for 6 s.",
+        5
+      ],
+      [
+        "Greatsword",
+        "ดาเมจ · Single · Stun",
+        "Magma Crusher",
+        18,
+        14,
+        2,
+        "ระยะ 8 · สตั๊น 4 วิ",
+        1.25,
+        "Wind up and smash the target flat with the greatsword: stunned for 4 s (lava spikes pin the target for the stun time).",
+        15
+      ],
+      [
+        "Greatsword",
+        "ดาเมจ · AoE",
+        "Volcanic Plunge",
+        20,
+        14,
+        2.4,
+        "รัศมี 11 · เดินเข้าหา 9 · 3 ฮิต",
+        2.6,
+        "Plunge the blade into the ground and press it deeper three times; each press sends a wave of lava spikes further out (r 4, 7.5, 11) and the lava floor grows with them. Enemies near you are hit by every wave.",
+        20
+      ],
+      [
+        "Greatsword",
+        "ดาเมจ · AoE · Line · Burn",
+        "Flame Wave",
+        20,
+        12,
+        1.8,
+        "เดินเข้าหา 12 · DoT 6 วิ (×0.25/วิ)",
+        0.8,
+        "Drive the blade into a wave of flame that bursts out of the ground 16 studs ahead in a cone that widens from narrow to 16 studs and leaves everything it crosses burning for 6 s.",
+        25
+      ],
+      [
+        "Greatsword",
+        "ดาเมจ · AoE · Stun",
+        "Leap Slam",
+        24,
+        18,
+        2.2,
+        "รัศมี 11 · เดินเข้าหา 9 · สตั๊น 2 วิ",
+        1.6,
+        "Jump and bring the greatsword down: everything around the landing is stunned for 2 s.",
+        35
+      ],
+      [
+        "Greatsword",
+        "บัพ · Bonus vs DoT targets",
+        "Blazing Blade",
+        12,
+        25,
+        "-",
+        "นาน 15 วิ",
+        1,
+        "Set the blade alight: for 15 s your hits deal 30% more damage to a monster that is under one of your damage-over-time effects (burn, bleed, poison...). Not an element. (changed 2026-12-06, was: basic attacks burn)",
+        10
+      ],
+      [
+        "Greatsword",
+        "บัพ · Damage · Low-HP bonus",
+        "Bloodfire Rage",
+        16,
+        35,
+        "-",
+        "นาน 15 วิ",
+        1.1,
+        "+15% damage, and up to +25% more the less HP you have (max +40%) for 15 s.",
+        30
+      ],
+      [
+        "Greatsword",
+        "บัพ · Lifesteal (party)",
+        "Ember Heart",
+        18,
+        30,
+        "-",
+        "นาน 12 วิ",
+        0.9,
+        "A heart of embers: heal 10% of the damage you deal for 12 s (the party buff of the greatsword).",
+        45
+      ],
+      [
+        "Greatsword",
+        "ป้องกัน · Counter",
+        "Parry",
+        10,
+        12,
+        1.6,
+        "-",
+        3,
+        "Stand still with your guard up for 3 s (you cannot walk). When you are hit, dash to the attacker and counter-cut twice.",
+        8
+      ],
+      [
+        "Greatsword",
+        "ป้องกัน · Block · Heal",
+        "Sanguine Bulwark",
+        14,
+        16,
+        "-",
+        "-",
+        0.6,
+        "For 2.5 s damage does not go in, and you heal 50% of the damage you took in that time.",
+        30
+      ],
+      [
+        "Staff",
+        "ดาเมจ · Single",
+        "Aether Orb",
+        18,
+        6,
+        1.95,
+        "ระยะ 30",
+        "ร่าย 1.3 วิ",
+        "Charge the spell and fire one big orb of arcane energy at the target.",
+        1
+      ],
+      [
+        "Staff",
+        "ดาเมจ · Single · Frostbite",
+        "Rime Needle",
+        21,
+        9,
+        1.95,
+        "ระยะ 30 · DoT 6 วิ (×0.325/วิ)",
+        "ร่าย 1 วิ",
+        "Hurl a needle of rime: the target suffers frostbite for 6 s.",
+        15
+      ],
+      [
+        "Staff",
+        "ดาเมจ · Single · Stun",
+        "Ice Shackle",
+        27,
+        14,
+        2.34,
+        "ระยะ 30 · สตั๊น 4 วิ",
+        "ร่าย 1.8 วิ",
+        "Bind the target in ice: stunned for 4 s.",
+        35
+      ],
+      [
+        "Staff",
+        "ดาเมจ · AoE · Placed",
+        "Arcane Comet",
+        30,
+        14,
+        1.7,
+        "รัศมี 15 · เดินเข้าหา 30",
+        "ร่าย 3 วิ",
+        "Mark a spot within 30 studs: a comet crashes down and hits everything in a 15-stud circle.",
+        5
+      ],
+      [
+        "Staff",
+        "ดาเมจ · AoE · Placed · Frostbite",
+        "Blizzard",
+        33,
+        16,
+        1.3,
+        "รัศมี 15 · เดินเข้าหา 30 · DoT 6 วิ (×0.325/วิ)",
+        "ร่าย 3.5 วิ",
+        "Call a storm on a spot within 30 studs: a 15-stud circle takes damage and suffers frostbite for 6 s.",
+        20
+      ],
+      [
+        "Staff",
+        "ดาเมจ · AoE · Warp · Stun",
+        "Glacial Slam",
+        39,
+        22,
+        1.56,
+        "รัศมี 15 · ระยะ 30 · สตั๊น 3.5 วิ",
+        "ร่าย 2.5 วิ",
+        "Warp to the target and slam the staff down: an ice wave stuns everything within 15 studs for 3.5 s.",
+        40
+      ],
+      [
+        "Staff",
+        "บัพ · Magic power",
+        "Arcane Intellect",
+        18,
+        30,
+        "-",
+        "นาน 20 วิ",
+        "ร่าย 1 วิ",
+        "Your mind sharpens: +25% magic damage for 20 s.",
+        10
+      ],
+      [
+        "Staff",
+        "บัพ · Cooldown · Party",
+        "Temporal Flow",
+        18,
+        45,
+        "-",
+        "นาน 15 วิ",
+        "ร่าย 1 วิ",
+        "Time runs faster around you: skill cooldowns -20% and +15% cast speed for 15 s.",
+        25
+      ],
+      [
+        "Staff",
+        "บัพ · MP regen",
+        "Mana Surge",
+        18,
+        40,
+        "-",
+        "นาน 15 วิ",
+        "ร่าย 1 วิ",
+        "Mana rushes in: MP regenerates 5 times faster for 15 s.",
+        45
+      ],
+      [
+        "Staff",
+        "ป้องกัน · Shield",
+        "Frost Barrier",
+        24,
+        25,
+        "-",
+        "-",
+        "ร่าย 0.8 วิ",
+        "Raise a barrier of frost: a shield worth 150% of your max MP for 8 s.",
+        8
+      ],
+      [
+        "Staff",
+        "ป้องกัน · Warp back · Dodge",
+        "Blink Away",
+        15,
+        12,
+        "-",
+        "-",
+        "ร่าย 0.4 วิ",
+        "Blink 15 studs backwards: 80% dodge chance for 3 s.",
+        30
+      ],
+      [
+        "Spear",
+        "ดาเมจ · Single · Dash",
+        "Gale Lunge",
+        12,
+        6,
+        2.2,
+        "ระยะ 30",
+        0.4,
+        "Dash at the target on a line of wind and run it through.",
+        1
+      ],
+      [
+        "Spear",
+        "ดาเมจ · AoE",
+        "Cyclone Sweep",
+        16,
+        9,
+        1.6,
+        "รัศมี 11 · เดินเข้าหา 9 · 3 ฮิต",
+        1.12,
+        "Twirl the spear over your head three times: everything around you is cut.",
+        5
+      ],
+      [
+        "Spear",
+        "ดาเมจ · Single · Stun",
+        "Pinning Thrust",
+        16,
+        12,
+        1.6,
+        "ระยะ 8 · สตั๊น 4 วิ · 4 ฮิต",
+        1.1,
+        "Drive the spear down into the target four times: the last one pins it, stunned for 4 s.",
+        15
+      ],
+      [
+        "Spear",
+        "ดาเมจ · AoE · Bleed",
+        "Razor Gale",
+        20,
+        14,
+        1.4,
+        "เดินเข้าหา 9 · DoT 8 วิ (×0.25/วิ) · 6 ฮิต",
+        1.12,
+        "Jab again and again: shadows of the spear tear through the cone ahead and leave a cut for 8 s.",
+        20
+      ],
+      [
+        "Spear",
+        "ดาเมจ · Single · Bleed",
+        "Rending Flurry",
+        22,
+        16,
+        1.3,
+        "ระยะ 8 · DoT 10 วิ (×0.3/วิ) · 6 ฮิต",
+        1.25,
+        "Five quick stabs into one spot and a heavy finisher: the target bleeds for 10 s.",
+        35
+      ],
+      [
+        "Spear",
+        "ดาเมจ · AoE · Leap · Stun",
+        "Skyfall",
+        26,
+        22,
+        1.6,
+        "รัศมี 11 · เดินเข้าหา 30 · สตั๊น 5 วิ",
+        0.92,
+        "Leap at the target and drive the spear into the ground: everything around the landing is stunned for 5 s.",
+        40
+      ],
+      [
+        "Spear",
+        "บัพ · Armor pen · Reach",
+        "Keen Point",
+        12,
+        25,
+        "-",
+        "นาน 15 วิ",
+        0.6,
+        "Hone the point: +15% armor penetration and +2 basic-attack reach for 15 s.",
+        10
+      ],
+      [
+        "Spear",
+        "บัพ · Attack speed · Damage (party)",
+        "Tailwind",
+        16,
+        35,
+        "-",
+        "นาน 20 วิ",
+        0.5,
+        "A wind at your back: +18% attack speed and +12% damage for 20 s (the party buff of the spear).",
+        25
+      ],
+      [
+        "Spear",
+        "บัพ · Attack speed · Damage",
+        "Storm Avatar",
+        28,
+        60,
+        "-",
+        "นาน 25 วิ",
+        0.75,
+        "Call the storm spear: +25% attack speed and +18% damage for 25 s.",
+        45
+      ],
+      [
+        "Spear",
+        "ป้องกัน · Dodge · Vault",
+        "Wind Vault",
+        10,
+        10,
+        "-",
+        "-",
+        0.35,
+        "Vault with the spear in the direction you hold (WASD): +40% dodge for 3 s.",
+        8
+      ],
+      [
+        "Spear",
+        "ป้องกัน · Dodge · Wall of wind",
+        "Gale Wall",
+        14,
+        16,
+        "-",
+        "-",
+        0.3,
+        "Spin the spear into a wall of wind: +80% dodge for 4 s.",
+        30
       ]
     ]
   },
@@ -798,7 +1326,7 @@
       ],
       [
         "เพดานเจาะ / Move speed",
-        "Armor pen 30% · เจาะธาตุ 30% · ความเร็วเดินจากของ +50% ของ 9",
+        "Armor pen 30% · ความเร็วเดินจากของ +50% ของ 9 (ไม่มีเจาะธาตุแล้ว 2026-12-07)",
         "เท่าเดิม",
         "ใส่ในเกม 2026-12-03"
       ],
@@ -816,7 +1344,7 @@
       ],
       [
         "Defense ผู้เล่น",
-        "ลดแค่ดาเมจกายภาพ (ธาตุไม่ลด) · มอนตอนนี้ตีกายภาพทั้งหมด",
+        "ลดดาเมจกายภาพ (พิษ / เลือดไหล DoT ไม่โดน) · ไม่มีสเตตัสธาตุในเกมแล้ว (2026-12-07)",
         "เท่าเดิม",
         "ใส่ในเกม 2026-12-03"
       ],
@@ -1311,6 +1839,38 @@
         "weapon_icons_3d.py + tools/icons/weapon_icons_crop.py",
         "ItemSystem.WEAPON_ICON + Skins.WeaponIcon",
         "7 ชนิด × 7 ชั้น"
+      ],
+      [
+        "เสียงตีธรรมดา Greatsword 3 ท่า",
+        "SFX",
+        "Chop 85601755745176 · Sweep 101450368514042 · Slam 129034436827432",
+        "audio_research/scripts/greatsword_basic_sounds_v3.py (ชุด A Warm heavy)",
+        "Config.Sounds.Greatsword_Chop/Sweep/Slam + SoundClient (AttackFX)",
+        "ผู้ใช้อนุมัติ 2026-12-06; เสียงเก่า (Sword_*) ย้ายไป Assets/Audio/_retired_greatsword"
+      ],
+      [
+        "เสียงสกิล Greatsword (ดาเมจ 6 + Sanguine Bulwark + Parry 2 ไฟล์)",
+        "SFX",
+        "CinderCleave 137802466232684 · SearingUppercut 107798505387148 · MagmaCrusher 131857698277924 · FlameWave 88368691260693 · PowerSlash 125427361026577 · LeapSlam 92307898650561 · GreatParry_Skill 94271884260417 · GreatParry_Counter 135219312839632 · SanguineBulwark 74946279784747",
+        "audio_research/scripts/greatsword_skill_sounds_v3.py",
+        "Config.Sounds.<SkillId>_Skill (SoundClient เล่นตอน '<id>Cast'; Parry Counter ตอน 'GreatParryCounter')",
+        "Molten Twist เหลือเสียงบิด 2 จังหวะ (ผู้ใช้สั่ง); บัฟใช้เสียงบัฟกลาง"
+      ],
+      [
+        "ไอคอนบัฟ Greatsword 3 อัน (HUD)",
+        "ไอคอน",
+        "รูป: BlazingBlade 96683401865487 · BloodfireRage 111881075562058 · EmberHeart 71953174795884 (Decal: 97456730807778 / 85945908567207 / 84265013864798)",
+        "Assets/Blender/scripts/greatsword_buff_icons_3d.py + tools/icons/buff_icons_crop.py Greatsword",
+        "BuffBarClient DEFS (key Blazing / GsRage / Heart)",
+        "เรนเดอร์จากตราบนหัว; ท่าป้องกัน 8 ท่า (Greatsword/หอก/Staff/ดาบโล่) ยังไม่มีไอคอน"
+      ],
+      [
+        "ตราบัฟเหนือหัว Greatsword (Blade / Rage / Heart)",
+        "โมเดล FX",
+        "90381373238029",
+        "Assets/Blender/scripts/greatsword_buff_emblems.py -> Assets/Blender/GreatswordFX/GreatswordBuffEmblems.glb",
+        "ReplicatedStorage.Assets.FX.GreatswordBuffEmblems + GreatswordSkillClient (บล็อกท้ายไฟล์)",
+        "ยืนยันในเกม: Rage + Heart; Blazing Blade ยังไม่เห็นในวิดีโอ"
       ]
     ]
   },
@@ -1324,7 +1884,7 @@
       ],
       [
         "ปิดกรอบ hitbox = วงเตือนสกิลผู้เล่น (สกิลผู้เล่นต้องไม่มีวงเตือน)",
-        "Debug.ShowHitboxes = true",
+        "Debug.ShowHitboxes = false (ตรวจ 2026-12-06: ปิดอยู่แล้ว)",
         "false",
         "Config"
       ],
@@ -1420,9 +1980,33 @@
       ],
       [
         "ปิดโหมดกรอบ hitbox (กำแพงลานบอสต้นไม้ที่เป็นสีแดง)",
-        "Debug.ShowHitboxes = true (เห็นกำแพงล่องหนเป็นสีแดง)",
+        "Debug.ShowHitboxes = false (ตรวจ 2026-12-06: ปิดอยู่แล้ว)",
         "false",
         "Config"
+      ],
+      [
+        "ลบ DataStore ของ DEV MENU (จำสวิตช์ DEV ข้ามรอบเล่น) + ปิด DevAuth.ALLOW_LIVE",
+        "DataStore 'DevMenuPrefs_v1' (ServerScriptService.Modules.DevAuth + DevCooldownService + DevMenuClient), remote DevPref",
+        "ลบทั้งชุดหรือ ALLOW_LIVE = false",
+        "DevAuth / DevCooldownService / DevMenuClient"
+      ],
+      [
+        "ลบปุ่ม 'All skills on bar' (DevAllSkills) + แถว DEV อื่นในแผงเดียว",
+        "DevCooldownService remote, Shared.Loadout.IsEquipped, SkillFXClient ช่อง 6-12",
+        "ลบ",
+        "ดู CLAUDE.md หัวข้อ Before publishing"
+      ],
+      [
+        "เช็คค่าทดสอบผู้เล่น (HP/MP 9999) กลับเป็นค่าจริง",
+        "Config.Player test values",
+        "ค่าจริง",
+        "Config"
+      ],
+      [
+        "ลบเครื่องมือ DEV กำแพงเงื่อนไขชั้น + สวิตช์ DevGatePass",
+        "StarterPlayerScripts.DevGateWallsClient, แถว \"Floor-pass walls\" ใน DevMenuClient, remote DevGatePass (DevCooldownService), attr ใน DevAuth + ข้อยกเว้นใน GateService / CombatClient.refreshGates",
+        "ลบทั้งชุด (หรือ ALLOW_LIVE = false)",
+        "DevMenuClient / DevAuth / GateService"
       ]
     ]
   },
@@ -1632,7 +2216,7 @@
       ],
       [
         "ไม่ทำตอนนี้",
-        "Dodge, Accuracy, Penetration, Block, Parry, Resistance หลายธาตุ และ stat ยิบย่อยอื่นๆ",
+        "Dodge, Accuracy, Penetration, Block, Parry และ stat ยิบย่อยอื่นๆ (สเตตัสธาตุ / ต้านธาตุ / Status chance ถูกตัดออกจากเกมถาวร 2026-12-07)",
         "",
         "",
         ""
@@ -2603,6 +3187,108 @@
         "ตรวจสกิลธนู + มีดคู่ + ตีธรรมดาทุกอาวุธกับเกมจริง",
         "เขียนลงแท็บ Weapons / Skills / อ้างอิง และ docs/SKILL_REFERENCE.md · ป้องกัน = ค่าหลบ (Fade Step 100%, Evasive Roll 80%, 3 วิ) ไม่ใช่อมตะ · ร่างเวลาสตั๊น/DoT/ป้องกันของอีก 5 อาวุธตามธีมคลาส (ยังไม่อนุมัติ) · ตัดแถว Sword เก่าออก",
         "เสร็จ"
+      ],
+      [
+        "2026-12-05",
+        "ดาบโล่ + Staff + หอก + Greatsword สกิลครบ 11 ท่าต่ออาวุธ",
+        "Config.Skills / Animations / SkillsLive / DefaultLoadouts ของ 4 อาวุธ + ท่า Blender (Shared.*SkillMoves) + เซิร์ฟเวอร์ (SwsSkills / StaffSkills / SpearSkills / GreatswordSkills) + VFX ฝั่งไคลเอนต์ + ตราบัฟเหนือหัว (ยกเว้น Greatsword ที่เพิ่งใส่ 2026-12-06)",
+        "เสร็จ (ตัวเลขเป็นร่าง)"
+      ],
+      [
+        "2026-12-05",
+        "ระบบเซฟ: บั๊กหอกหาย",
+        "migration เก่าลบไอเทมหอกทุกครั้งที่โหลด แก้แล้ว + เซฟหลังเปลี่ยน 4 วิ + autosave Studio 15 วิ",
+        "เสร็จ"
+      ],
+      [
+        "2026-12-06",
+        "เปลี่ยนคีย์ Axe/Sword -> Greatsword ทั้งเกม",
+        "Config / Items (axe_ember -> greatsword_ember) / Skins / ClassIdles / SkillFXClient / SoundClient / ModuleScript SwordMoves -> WeaponMoves, AxeMoves -> GreatswordMoves, FX meshes Blade*; DataService.migrateLegacy แปลงเซฟเก่าตอนโหลด; ตั้งชื่อในเกมเป็น Greatsword เท่านั้น (ดาบโล่ = SwordShield แยก)",
+        "เสร็จฝั่งเกม; เอกสาร/ไฟล์ในรีโปยังค้าง"
+      ],
+      [
+        "2026-12-06",
+        "Greatsword: แก้สกิล",
+        "เปลี่ยนชื่อ Power Slash เป็น Volcanic Plunge (หนาม+พื้นลาวาขยายตามวงหนาม) · Magma Crusher หนามล็อกเท้าตามเวลาสตั๊น · Flame Wave มีพื้นลาวา · ตีค้างไม่ตัดแอนิเมชันสกิล (CastLock/DelayAttack) · เส้นฟันที่ 3 (รอยร้าวซิกแซก) ปิดแล้ว",
+        "เสร็จ"
+      ],
+      [
+        "2026-12-06",
+        "Greatsword: เสียงใหม่ทั้งชุด",
+        "ลบเสียงเก่าทั้งหมด -> ทำใหม่ตามภาพจริง (ชุด v3 โทนต่ำนุ่ม): ตีธรรมดา 3 ท่า + สกิล 8 ท่า + Parry counter; ผู้ใช้สั่ง 'ทำครบทีเดียว' -> ใส่เข้าเกมทั้งหมด (version 724)",
+        "เสร็จ"
+      ],
+      [
+        "2026-12-06",
+        "Greatsword: ไอคอนบัฟ + ตราบนหัว",
+        "ไอคอน 3 อันใน BuffBarClient (รวม Bloodfire Rage = GsRageUntil) + ตราเหนือหัวเข้าเกม (Assets.FX.GreatswordBuffEmblems)",
+        "เสร็จ (Blazing Blade ตรายังไม่ยืนยัน)"
+      ],
+      [
+        "2026-12-06",
+        "Blazing Blade เปลี่ยนกติกา",
+        "จาก 'ตีธรรมดาแล้วเผา' เป็น 'ตีมอนที่ติด DoT ของเราแรงขึ้น 30% (ไม่ใช่ธาตุ, ไม่คิด tick ของ DoT)' — Enemies.HasDotFrom + Config.Skills.BlazingBlade.DotBonus; ลบ hook เผาเก่าใน CombatService; ยังไม่ทดสอบดาเมจจริง",
+        "เสร็จ (ยังไม่ทดสอบตัวเลข)"
+      ],
+      [
+        "2026-12-06",
+        "DEV MENU จำสวิตช์ข้ามรอบเล่น",
+        "DataStore DevMenuPrefs_v1 (DevAuth + DevCooldownService + DevMenuClient)",
+        "เสร็จ (ลบก่อนเผยแพร่)"
+      ],
+      [
+        "2026-12-06",
+        "ค้างอยู่",
+        "ไอคอนท่าป้องกัน 8 ท่า (Greatsword Parry/Bulwark, หอก Wind Vault/Gale Wall, Staff Frost Barrier/Blink Away, ดาบโล่ Hold the Line/Guarded Retreat) · ไอคอนสกิลบนแถบสกิล · CastLock ตึงหลายท่า · สมดุล Greatsword (DPS ต่ำสุด) · Grimoire ไม่มีสกิล · ลบ Axe/Sword ในเอกสารและไฟล์รีโป · commit ไฟล์ใหม่",
+        "ยังไม่ทำ"
+      ],
+      [
+        "2026-12-07",
+        "ลานบอส 1 (แบบ B) เข้าเกม",
+        "Asset 98200074251308 (Boss1Arena_B.glb จาก boss1_arena_concepts.py + export_boss1_glb.py), พื้นลานมาตรฐาน, FloorGlow / Fireflies กลับมา · แก้บอสเกิดซ้ำ 2 ตัว: ของสำรองใน ServerStorage ยังมี tag จึงถูกนับ (GetTagged) → ลอก tag ออก (attr OrigTags เก็บบันทึกไว้)",
+        "เสร็จ (v843-844)"
+      ],
+      [
+        "2026-12-07",
+        "กำแพงล่องหนบนฟ้า + กำแพงเงื่อนไขชั้น",
+        "InvisibleWall ใน Map.Bounds (attr GateSky) สูงถึง Y=1000 กันสคริปต์บินข้ามชั้น · ประตูเงื่อนไขชั้น (LevelGate_F1Boss / Barrier_F2) มีกำแพงฟ้าสูงเท่ากัน",
+        "เสร็จ (v845)"
+      ],
+      [
+        "2026-12-07",
+        "ขี่สัตว์ได้ทุกที่ยกเว้นในเมือง",
+        "Config.Mount.CanRideAt: บล็อกเฉพาะ Z <= 45 (Dawnhollow) และช่วง Town (2949.9-3252.6)",
+        "เสร็จ (v846)"
+      ],
+      [
+        "2026-12-07",
+        "DEV: แสดงกำแพงเงื่อนไขชั้น (เฉพาะ Studio)",
+        "DevGateWallsClient วาดกล่องสี (ส้ม = ด่านเลเวล, ม่วง = ด่านบอส) + สวิตช์ DEV \"Floor-pass walls: walk through\" (DevGatePass, จำข้ามรอบเล่น) · ป้ายข้อความบนกำแพงยังไม่ขึ้น (BillboardGui/SurfaceGui ไม่เรนเดอร์)",
+        "เสร็จ (ลบก่อนเผยแพร่)"
+      ],
+      [
+        "2026-12-07",
+        "ประตูชั้น: เดินชนได้แต่ผ่านไม่ได้ ไม่เด้งโดยไม่จำเป็น",
+        "GateService.enforce เช็คฝั่ง server: เด้งกลับเฉพาะตอนผ่านประตูไปจริง (margin 3 studs) ไปจุดชอบธรรมล่าสุด (lastLegit) + ล้างความเร็ว · ของสำรองไม่ถูกนับเป็นประตู (IsDescendantOf workspace) · ผู้เล่น DevGatePass ข้าม",
+        "เสร็จ (v849-851)"
+      ],
+      [
+        "2026-12-07",
+        "ตัดสเตตัสธาตุ",
+        "ตัดสเตตัสธาตุออกจากเกมทั้งหมด (Fire/Thunder/Wind/Frost ค่าคงที่ · % · เจาะ · ต้าน, Status chance, โหนดธาตุใน Passive tree → กลายเป็น Physical / Defense, ตัวเลขดาเมจเหลือสีขาว) · ไม่แตะสกิล / DoT / ไอคอน · เซฟเก่าถูกล้างค่าเหล่านี้ตอนโหลด (DataService)",
+        "เสร็จ"
+      ],
+      [
+        "2026-12-07",
+        "แผน: ระบบ affix อาวุธใหม่",
+        "ผู้ใช้จะเปลี่ยนให้ affix ทำยากขึ้น: ใช้หินคราฟ มี % กดแล้วติด / ไม่ติด + ลดจำนวน stats ให้เหลือน้อยๆ เข้าใจง่ายในอนาคต · จดไว้เฉยๆ ยังไม่ทำ (memory project-affix-crafting-redesign-plan)",
+        "แผน (ยังไม่ทำ)"
+      ],
+      [
+        "2026-12-07",
+        "ค้างอยู่",
+        "Boss 3 ยังไม่สร้าง · ชั้น 2/3 ยังไม่ขยับตามลานบอส 1 (ยาวขึ้น ~84 studs) · ซิงก์บอร์ด/tables.json เรื่องแคมป์ / ลานใหม่ / ลานบอส 1 ยังไม่ครบ · passive_tree.py + docs/passive_tree.json ยังเป็นข้อมูลเก่ามีธาตุ (ของจริงอยู่ใน Studio Shared.PassiveTree อย่ารัน export_passive_lua) · ป้ายข้อความกำแพงเงื่อนไขชั้นไม่ขึ้น · ลองตีมอนดูตัวเลขขาวหลังตัดธาตุ",
+        "ยังไม่ทำ"
       ]
     ]
   },
@@ -2855,7 +3541,7 @@
       ],
       [
         "ยังไม่ทำ",
-        "ตีบวก + หิน Temper · หินคราฟ 11 ชนิด (ขั้น 4) · Evasion / Ward / ต้านธาตุ / สถานะ / ฟื้นฟู / find ยังไม่มีผล (ขั้น 5) · ไอคอนใช้ของเดิมชั่วคราว"
+        "ตีบวก + หิน Temper · หินคราฟ 11 ชนิด (ขั้น 4) · Evasion / Ward / สถานะ / ฟื้นฟู / find ยังไม่มีผล (ขั้น 5) · ไอคอนใช้ของเดิมชั่วคราว"
       ]
     ]
   },
@@ -3095,7 +3781,7 @@
     ]
   },
   "Passive Tree (แผน)": {
-    "note": "Passive tree v1 (2026-12-02) generated by tools/design/passive_tree.py - image docs/passive_tree.png",
+    "note": "Passive tree v1 (2026-12-02) generated by tools/design/passive_tree.py - image docs/passive_tree.png · 2026-12-07: ตัดสเตตัสธาตุ/ต้านธาตุ/Status chance ออก → โหนดธาตุกลายเป็น Physical damage (ต้านล้วนๆ → Defense) · อ้างอิงของจริง = Studio Shared.PassiveTree",
     "rows": [
       [
         "id",
@@ -3112,7 +3798,7 @@
         "โหนดเล็ก",
         1,
         "",
-        "+10% Thunder damage",
+        "+10% Physical damage",
         ""
       ],
       [
@@ -3130,7 +3816,7 @@
         "โหนดเล็ก",
         2,
         "",
-        "+10% Elemental resistance",
+        "+10% Defense",
         ""
       ],
       [
@@ -3148,8 +3834,8 @@
         "โหนดเล็ก",
         3,
         "",
-        "+10% Frost damage, +0.8% Crit chance",
-        "element pocket"
+        "+10% Physical damage, +0.8% Crit chance",
+        ""
       ],
       [
         "BW_r3c",
@@ -3166,7 +3852,7 @@
         "Notable",
         4,
         "Storm Volley",
-        "+15% Thunder damage, +18% Crit damage",
+        "+15% Physical damage, +18% Crit damage",
         ""
       ],
       [
@@ -3229,7 +3915,7 @@
         "Notable",
         6,
         "Fleetfoot",
-        "+8% Max HP, +18% Evasion, +6% Elemental resistance",
+        "+8% Max HP, +18% Evasion",
         ""
       ],
       [
@@ -3265,8 +3951,8 @@
         "Mastery Notable",
         7.8,
         "Thunder Arrow",
-        "+20% BW weapon damage, +15% Thunder damage",
-        "Converts 30% physical damage to thunder"
+        "+15% Physical damage, +20% BW weapon damage",
+        ""
       ],
       [
         "BW_K",
@@ -3310,7 +3996,7 @@
         "โหนดเล็ก",
         3,
         "",
-        "+10% Status chance (Burn/Shock/Chill/Bleed)",
+        "",
         ""
       ],
       [
@@ -3319,8 +4005,8 @@
         "โหนดเล็ก",
         3,
         "",
-        "+10% Fire damage, +5% Status chance (Burn/Shock/Chill/Bleed)",
-        "element pocket"
+        "+10% Physical damage",
+        ""
       ],
       [
         "DG_r3c",
@@ -3400,7 +4086,7 @@
         "Notable",
         6,
         "Shadow Veil",
-        "+8% Max HP, +18% Evasion, +6% Elemental resistance",
+        "+8% Max HP, +18% Evasion",
         ""
       ],
       [
@@ -3418,7 +4104,7 @@
         "Mastery",
         6.6,
         "",
-        "+10% Status chance (Burn/Shock/Chill/Bleed)",
+        "",
         ""
       ],
       [
@@ -3454,7 +4140,7 @@
         "โหนดเล็ก",
         1,
         "",
-        "+10% Fire damage",
+        "+10% Physical damage",
         ""
       ],
       [
@@ -3490,8 +4176,8 @@
         "โหนดเล็ก",
         3,
         "",
-        "+10% Thunder damage, +5% Area damage",
-        "element pocket"
+        "+10% Physical damage, +5% Area damage",
+        ""
       ],
       [
         "GS_r3c",
@@ -3508,7 +4194,7 @@
         "Notable",
         4,
         "Ember Might",
-        "+15% Fire damage, +15% Physical damage",
+        "+30% Physical damage",
         ""
       ],
       [
@@ -3571,7 +4257,7 @@
         "Notable",
         6,
         "Iron Hearth",
-        "+8% Max HP, +18% Defense, +6% Elemental resistance",
+        "+18% Defense, +8% Max HP",
         ""
       ],
       [
@@ -3607,8 +4293,8 @@
         "Mastery Notable",
         7.8,
         "Cinder Edge",
-        "+20% GS weapon damage, +15% Fire damage",
-        "Converts 30% physical damage to fire"
+        "+15% Physical damage, +20% GS weapon damage",
+        ""
       ],
       [
         "GS_K",
@@ -3634,7 +4320,7 @@
         "โหนดเล็ก",
         1,
         "",
-        "+10% Elemental damage",
+        "+10% Physical damage",
         ""
       ],
       [
@@ -3670,8 +4356,8 @@
         "โหนดเล็ก",
         3,
         "",
-        "+10% Wind damage, +5% Orb damage",
-        "element pocket"
+        "+10% Physical damage, +5% Orb damage",
+        ""
       ],
       [
         "OR_r3c",
@@ -3688,7 +4374,7 @@
         "Notable",
         4,
         "Orbital Chorus",
-        "+15% Elemental damage, +2.2% Crit chance",
+        "+15% Physical damage, +2.2% Crit chance",
         ""
       ],
       [
@@ -3751,7 +4437,7 @@
         "Notable",
         6,
         "Warding Orbs",
-        "+8% Max HP, +18% Aether Ward, +6% Elemental resistance",
+        "+8% Max HP, +18% Aether Ward",
         ""
       ],
       [
@@ -3787,8 +4473,8 @@
         "Mastery Notable",
         7.8,
         "Twin Satellites",
-        "+20% OR weapon damage, +15% Elemental damage",
-        "Converts 30% physical damage to elem"
+        "+15% Physical damage, +20% OR weapon damage",
+        ""
       ],
       [
         "OR_K",
@@ -3823,7 +4509,7 @@
         "โหนดเล็ก",
         2,
         "",
-        "+10% Elemental resistance",
+        "+10% Defense",
         ""
       ],
       [
@@ -3841,8 +4527,8 @@
         "โหนดเล็ก",
         3,
         "",
-        "+10% Wind damage, +1.2% Block chance",
-        "element pocket"
+        "+10% Physical damage, +1.2% Block chance",
+        ""
       ],
       [
         "SH_r3c",
@@ -3922,7 +4608,7 @@
         "Notable",
         6,
         "Sanctified Wall",
-        "+8% Max HP, +18% Defense, +6% Elemental resistance",
+        "+18% Defense, +8% Max HP",
         ""
       ],
       [
@@ -3976,7 +4662,7 @@
         "โหนดเล็ก",
         1,
         "",
-        "+10% Wind damage",
+        "+10% Physical damage",
         ""
       ],
       [
@@ -3994,7 +4680,7 @@
         "โหนดเล็ก",
         2,
         "",
-        "+10% Elemental resistance",
+        "+10% Defense",
         ""
       ],
       [
@@ -4012,8 +4698,8 @@
         "โหนดเล็ก",
         3,
         "",
-        "+10% Frost damage, +6% Crit damage",
-        "element pocket"
+        "+10% Physical damage, +6% Crit damage",
+        ""
       ],
       [
         "SP_r3c",
@@ -4030,7 +4716,7 @@
         "Notable",
         4,
         "Gale Thrust",
-        "+15% Wind damage, +15% Physical damage",
+        "+30% Physical damage",
         ""
       ],
       [
@@ -4093,7 +4779,7 @@
         "Notable",
         6,
         "Windguard",
-        "+8% Max HP, +18% Defense, +6% Elemental resistance",
+        "+18% Defense, +8% Max HP",
         ""
       ],
       [
@@ -4129,8 +4815,8 @@
         "Mastery Notable",
         7.8,
         "Piercing Gale",
-        "+20% SP weapon damage, +15% Wind damage",
-        "Converts 30% physical damage to wind"
+        "+15% Physical damage, +20% SP weapon damage",
+        ""
       ],
       [
         "SP_K",
@@ -4147,7 +4833,7 @@
         "โหนดเล็ก",
         1,
         "",
-        "+10% Frost damage",
+        "+10% Physical damage",
         ""
       ],
       [
@@ -4165,7 +4851,7 @@
         "โหนดเล็ก",
         2,
         "",
-        "+10% Elemental resistance",
+        "+10% Defense",
         ""
       ],
       [
@@ -4183,8 +4869,8 @@
         "โหนดเล็ก",
         3,
         "",
-        "+10% Thunder damage, +5% Area damage",
-        "element pocket"
+        "+10% Physical damage, +5% Area damage",
+        ""
       ],
       [
         "ST_r3c",
@@ -4201,7 +4887,7 @@
         "Notable",
         4,
         "Frostbloom",
-        "+15% Frost damage, +15% Spell damage",
+        "+15% Physical damage, +15% Spell damage",
         ""
       ],
       [
@@ -4264,7 +4950,7 @@
         "Notable",
         6,
         "Aether Mantle",
-        "+8% Max HP, +18% Aether Ward, +6% Elemental resistance",
+        "+8% Max HP, +18% Aether Ward",
         ""
       ],
       [
@@ -4300,8 +4986,8 @@
         "Mastery Notable",
         7.8,
         "Glacial Focus",
-        "+20% ST weapon damage, +15% Frost damage",
-        "Converts 30% physical damage to frost"
+        "+15% Physical damage, +20% ST weapon damage",
+        ""
       ],
       [
         "ST_K",
@@ -4345,7 +5031,7 @@
         "โหนดเล็ก",
         3,
         "",
-        "+5% Armour / resist penetration",
+        "+5% Armour penetration",
         ""
       ],
       [
@@ -4354,8 +5040,8 @@
         "โหนดเล็ก",
         3,
         "",
-        "+10% Fire damage, +2.5% Armour / resist penetration",
-        "element pocket"
+        "+10% Physical damage, +2.5% Armour penetration",
+        ""
       ],
       [
         "XB_r3c",
@@ -4435,7 +5121,7 @@
         "Notable",
         6,
         "Steady Stance",
-        "+8% Max HP, +18% Evasion, +6% Elemental resistance",
+        "+8% Max HP, +18% Evasion",
         ""
       ],
       [
@@ -4453,7 +5139,7 @@
         "Mastery",
         6.6,
         "",
-        "+5% Armour / resist penetration",
+        "+5% Armour penetration",
         ""
       ],
       [
@@ -4471,7 +5157,7 @@
         "Mastery Notable",
         7.8,
         "Siege Bolt",
-        "+20% XB weapon damage, +7.5% Armour / resist penetration",
+        "+20% XB weapon damage, +7.5% Armour penetration",
         ""
       ],
       [
@@ -5171,7 +5857,7 @@
       [
         "Staff / Grimoire",
         "ร่ายเร็วขึ้น +3%",
-        "ดาเมจธาตุ +5%",
+        "ดาเมจเวท +5%",
         "คูลดาวน์ −5%",
         ""
       ],

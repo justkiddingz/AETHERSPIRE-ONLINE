@@ -173,12 +173,11 @@ Y = table(40, Y, [("เรื่อง", 300), ("ที่ตกลงแล้�
 Y += 80
 # ================= 5. drops + affix rolls (user 2026-12-03)
 import collections as _col
-_PRE = {"ATK": "core", "Physical %": "core", "Magic %": "core", "Fire": "ele", "Thunder": "ele", "Wind": "ele", "Frost": "ele",
-        "Fire %": "ele", "Thunder %": "ele", "Wind %": "ele", "Frost %": "ele", "Accuracy": "util", "Ward Break": "util"}
-_SUF = {"Status chance": "ele", "Crit rate": "core2", "Crit damage": "core", "Attack speed": "core", "Combat speed": "core2",
+_PRE = {"ATK": "core", "Physical %": "core", "Magic %": "core", "Accuracy": "util", "Ward Break": "util"}  # no element affixes (user 2026-12-07)
+_SUF = {"Crit rate": "core2", "Crit damage": "core", "Attack speed": "core", "Combat speed": "core2",
         "Cast speed": "core2", "CDR": "core2"}
-W_DROP = {"core": 10, "core2": 20, "ele": 35, "util": 100}
-W_CRAFT = {"core": 40, "core2": 60, "ele": 80, "util": 100}
+W_DROP = {"core": 10, "core2": 20, "util": 100}
+W_CRAFT = {"core": 40, "core2": 60, "util": 100}
 _r = random.Random(7)
 
 
@@ -222,11 +221,10 @@ Y = table(40, Y, [("ขั้น", 300), ("กติกา", 1300)], [
 ], "#c92a2a", "#fff5f5")
 Y = table(40, Y, [("กลุ่ม affix", 300), ("ตัวอย่าง", 800), ("น้ำหนัก ดรอป", 180), ("น้ำหนัก คราฟ", 180)], [
     ("ดาเมจหลัก", "ATK · Physical % · Magic % · Crit damage · Attack speed", W_DROP["core"], W_CRAFT["core"]),
-    ("ดาเมจรอง", "Crit rate · Combat / Cast speed · CDR · เจาะเกราะ / ธาตุ", W_DROP["core2"], W_CRAFT["core2"]),
-    ("ธาตุ", "ดาเมจธาตุค่าคงที่ · ธาตุ % · Status chance", W_DROP["ele"], W_CRAFT["ele"]),
+    ("ดาเมจรอง", "Crit rate · Combat / Cast speed · CDR · เจาะเกราะ", W_DROP["core2"], W_CRAFT["core2"]),
     ("ทั่วไป", "Accuracy · Ward Break · ป้องกัน · ฟื้นฟู · ยูทิลิตี้ · STR / DEX / INT", W_DROP["util"], W_CRAFT["util"]),
 ], "#c92a2a", "#fff5f5")
-_show = ["ATK", "Physical %", "Crit damage", "Attack speed", "Fire", "Fire %", "Crit rate", "CDR", "Accuracy"]
+_show = ["ATK", "Physical %", "Crit damage", "Attack speed", "Crit rate", "CDR", "Accuracy", "Ward Break"]
 Y = table(40, Y, [("อาวุธ 1 ชิ้นมี affix นี้ (จำลอง 20,000 ชิ้น)", 420)] + [(k, 125) for k in _show],
           [["Magic ดรอป"] + [f"{_m[k]:.0%}" for k in _show], ["Rare ดรอป"] + [f"{_rd[k]:.0%}" for k in _show],
            ["Rare คราฟ (หิน)"] + [f"{_rc[k]:.0%}" for k in _show]], "#c92a2a", "#fff5f5")
@@ -235,20 +233,18 @@ Y += 80
 # ================= 6. affix values IN GAME (Shared.ItemSystem CAT, 2026-12-03) - DRAFT numbers, user has not set them
 _K = {"pct": "%", "atk": "ATK", "flat": "flat", "hp": "HP", "mp": "MP", "def": "DEF", "regen": "HP", "mregen": "MP", "attr": "attr"}
 _CAT = [("ATK", "P", "core", "atk", {"W": 0.5}), ("Physical %", "P", "core", "pct", {"W": .40, "G": .20, "R": .15}),
-        ("Magic %", "P", "core", "pct", {"W": .40, "G": .20, "R": .15}), ("Element flat ×4", "P", "ele", "flat", {"W": .40, "R": .15}),
-        ("Element % ×4", "P", "ele", "pct", {"W": .40, "R": .15}), ("Armor pen", "P", "core2", "pct", {"N": .15, "R": .08}),
-        ("Element pen ×4", "P", "core2", "pct", {"N": .15, "R": .08}), ("Accuracy", "P", "util", "pct", {"W": .10, "G": .06, "N": .06, "R": .05}),
+        ("Magic %", "P", "core", "pct", {"W": .40, "G": .20, "R": .15}), ("Armor pen", "P", "core2", "pct", {"N": .15, "R": .08}),
+        ("Accuracy", "P", "util", "pct", {"W": .10, "G": .06, "N": .06, "R": .05}),
         ("Ward Break", "P", "util", "pct", {"W": .40, "N": .25, "R": .20}), ("Move speed", "P", "util", "pct", {"B": .20}),
         ("Max HP", "P", "util", "hp", {"H": .06, "A": .12, "N": .05, "R": .04}),
         ("Defense / Evasion", "P", "util", "def", {"H": .125, "A": .25, "G": .125, "B": .125, "N": .10}),
         ("Aether Ward", "P", "util", "def", {"H": .125, "A": .25, "G": .125, "B": .125}),
         ("Max MP", "P", "util", "mp", {"H": .06, "A": .12, "N": .06, "R": .05}), ("STR / DEX / INT", "P", "util", "attr", {"R": 1}),
         ("Gold find", "P", "util", "pct", {"N": .30, "R": .20}),
-        ("Status chance", "S", "ele", "pct", {"W": .25, "R": .10}), ("Crit rate", "S", "core2", "pct", {"W": .10, "G": .05, "N": .06}),
+        ("Crit rate", "S", "core2", "pct", {"W": .10, "G": .05, "N": .06}),
         ("Crit damage", "S", "core", "pct", {"W": .50, "G": .25, "N": .30}), ("Attack speed", "S", "core", "pct", {"W": .20, "G": .10, "R": .08}),
         ("Combat speed", "S", "core2", "pct", {"W": .15, "G": .08, "N": .08, "R": .06}),
         ("Cast speed", "S", "core2", "pct", {"W": .30, "G": .15, "N": .15, "R": .10}), ("CDR", "S", "core2", "pct", {"W": .12, "G": .06, "N": .08}),
-        ("Element res ×4", "S", "util", "pct", {"H": .15, "A": .30, "G": .15, "B": .15, "R": .12}),
         ("Crit res", "S", "util", "pct", {"N": .15, "R": .10}), ("Status res", "S", "util", "pct", {"H": .10, "A": .20, "G": .10, "B": .10}),
         ("HP regen /วิ", "S", "util", "regen", {"H": .003, "A": .006, "N": .003}),
         ("MP regen /วิ", "S", "util", "mregen", {"H": .005, "A": .01, "N": .005, "R": .004}),

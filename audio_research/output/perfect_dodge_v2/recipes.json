@@ -1,0 +1,47 @@
+[
+ {
+  "id": "P1_BrightZip",
+  "title": "bright zip",
+  "approach": "one fast, high, thin rising zip with a bright air flick under it",
+  "sources": [],
+  "processing": [
+   "foley layers",
+   "HPF 300",
+   "LPF 9.5k",
+   "shelf +2 dB @4k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "P2_DoubleFwing",
+  "title": "double fwing",
+  "approach": "a zip, then a second higher flick right after: fwi-ing",
+  "sources": [],
+  "processing": [
+   "foley layers",
+   "HPF 300",
+   "LPF 9.5k",
+   "shelf +2 dB @4k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "P3_SharpGlint",
+  "title": "sharp glint",
+  "approach": "high zip, then thin bright air grains falling away (still no bells)",
+  "sources": [],
+  "processing": [
+   "foley layers",
+   "HPF 300",
+   "LPF 9.5k",
+   "shelf +2 dB @4k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ }
+]

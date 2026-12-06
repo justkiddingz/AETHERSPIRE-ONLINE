@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: perfect_dodge_v1</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>perfect_dodge_v1: เปรียบเทียบ 3 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-3 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>P1_AirZip</td><td>air zip</td><td>0.45</td><td>-1.5</td><td>-15.33</td><td>2374</td></tr><tr><td>2</td><td>P2_GlintSweep</td><td>glint sweep</td><td>0.55</td><td>-1.5</td><td>-17.36</td><td>2787</td></tr><tr><td>3</td><td>P3_BreathRing</td><td>breath ring</td><td>0.6</td><td>-1.5</td><td>-15.17</td><td>2214</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>P1_AirZip</b> <span class="t">air zip</span>
+  <a href="P1_AirZip.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.45 s &middot; Peak -1.5 dBFS &middot; RMS -15.33 dBFS
+  &middot; ศูนย์กลางความถี่ 2374 Hz</div>
+ <img src="_preview/P1_AirZip_wave.png"><img src="_preview/P1_AirZip_spec.png">
+ <div class="rc"><b>แนวทาง:</b> one fast rising airy zip with a soft whoosh under it<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> foley layers &rarr; HPF 150 &rarr; LPF 7k &rarr; shelf -3 dB @3.5k &rarr; comp 3:1 &rarr; small room 7 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a1" src="P1_AirZip.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>P2_GlintSweep</b> <span class="t">glint sweep</span>
+  <a href="P2_GlintSweep.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.55 s &middot; Peak -1.5 dBFS &middot; RMS -17.36 dBFS
+  &middot; ศูนย์กลางความถี่ 2787 Hz</div>
+ <img src="_preview/P2_GlintSweep_wave.png"><img src="_preview/P2_GlintSweep_spec.png">
+ <div class="rc"><b>แนวทาง:</b> zip, then fine bright grains falling away: sparkle made from air, not bells<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> foley layers &rarr; HPF 150 &rarr; LPF 7k &rarr; shelf -3 dB @3.5k &rarr; comp 3:1 &rarr; small room 7 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a2" src="P2_GlintSweep.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>P3_BreathRing</b> <span class="t">breath ring</span>
+  <a href="P3_BreathRing.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.6 s &middot; Peak -1.5 dBFS &middot; RMS -15.17 dBFS
+  &middot; ศูนย์กลางความถี่ 2214 Hz</div>
+ <img src="_preview/P3_BreathRing_wave.png"><img src="_preview/P3_BreathRing_spec.png">
+ <div class="rc"><b>แนวทาง:</b> tiny gather, the zip, then a soft airy bloom as the gold glow opens<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> foley layers &rarr; HPF 150 &rarr; LPF 7k &rarr; shelf -3 dB @3.5k &rarr; comp 3:1 &rarr; small room 7 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a3" src="P3_BreathRing.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=3)play(k)});</script></body></html>

@@ -10,7 +10,7 @@ from mathutils import Matrix, Vector
 
 REPO = os.environ.get("AETHERSPIRE_REPO", r"C:\Users\taego\Desktop\AETHERSPIRE ONLINE")
 SCRIPTS = os.path.join(REPO, "Assets", "Blender", "scripts")
-OUT = os.path.join(REPO, "Assets", "Icons", "Buffs", "Bow")
+OUT = os.environ.get("AETHERSPIRE_ICON_OUT") or os.path.join(REPO, "Assets", "Icons", "Buffs", "Bow")
 os.makedirs(OUT, exist_ok=True)
 RES = 256
 

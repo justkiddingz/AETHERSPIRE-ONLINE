@@ -1,0 +1,518 @@
+{
+ "Ziggurat_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "Ziggurat_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "Ziggurat_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "Ziggurat_glyph": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "Ziggurat_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "Ziggurat_lapis": [
+  43,
+  76,
+  156,
+  0
+ ],
+ "Ziggurat_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "Ziggurat_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "Ziggurat_flame": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "Ziggurat_socket": [
+  58,
+  46,
+  34,
+  0
+ ],
+ "Ziggurat_goldGlow": [
+  255,
+  210,
+  90,
+  1
+ ],
+ "Ziggurat_goldDeep": [
+  184,
+  132,
+  31,
+  0
+ ],
+ "ColossusSeated_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "ColossusSeated_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "ColossusSeated_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "ColossusSeated_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "ColossusSeated_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "ColossusSeated_glyph": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "ColossusSeated_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "ColossusSeated_lapis": [
+  43,
+  76,
+  156,
+  0
+ ],
+ "ColossusSeated_goldGlow": [
+  255,
+  210,
+  90,
+  1
+ ],
+ "ColossusSeated_goldDeep": [
+  184,
+  132,
+  31,
+  0
+ ],
+ "ColossusSeated_socket": [
+  58,
+  46,
+  34,
+  0
+ ],
+ "ColossusSeated_iron2": [
+  60,
+  58,
+  58,
+  0
+ ],
+ "PylonGate_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "PylonGate_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "PylonGate_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "PylonGate_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "PylonGate_glyph": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "PylonGate_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "PylonGate_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "PylonGate_flame": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "PylonGate_lapis": [
+  43,
+  76,
+  156,
+  0
+ ],
+ "PylonGate_goldGlow": [
+  255,
+  210,
+  90,
+  1
+ ],
+ "PylonGate_goldDeep": [
+  184,
+  132,
+  31,
+  0
+ ],
+ "ColumnRow_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "ColumnRow_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "ColumnRow_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "ColumnRow_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "ColumnRow_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "ColumnRow_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "ColumnRow_lapis": [
+  43,
+  76,
+  156,
+  0
+ ],
+ "ColumnRow_glyph": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "ColumnsBroken_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "ColumnsBroken_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "ColumnsBroken_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "ColumnsBroken_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "ObeliskTall_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "ObeliskTall_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "ObeliskTall_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "ObeliskTall_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "ObeliskTall_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "ObeliskTall_goldGlow": [
+  255,
+  210,
+  90,
+  1
+ ],
+ "ObeliskTall_glyph": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "ObeliskTall_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "SunStele_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "SunStele_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "SunStele_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "SunStele_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "SunStele_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "SunStele_goldGlow": [
+  255,
+  210,
+  90,
+  1
+ ],
+ "SunStele_goldDeep": [
+  184,
+  132,
+  31,
+  0
+ ],
+ "SunStele_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "SunStele_glyph": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "FriezeWall_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "FriezeWall_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "FriezeWall_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "FriezeWall_lapis": [
+  43,
+  76,
+  156,
+  0
+ ],
+ "FriezeWall_turq": [
+  47,
+  181,
+  176,
+  0
+ ],
+ "FriezeWall_glyph": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "ColossusHead_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "ColossusHead_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "ColossusHead_socket": [
+  58,
+  46,
+  34,
+  0
+ ],
+ "ColossusHead_lapis": [
+  43,
+  76,
+  156,
+  0
+ ],
+ "ColossusHead_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "ColossusHead_goldDeep": [
+  184,
+  132,
+  31,
+  0
+ ],
+ "ColossusHead_goldGlow": [
+  255,
+  210,
+  90,
+  1
+ ],
+ "ColossusHead_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "ColossusHead_sandLight": [
+  240,
+  217,
+  160,
+  0
+ ],
+ "Brazier_limeDeep": [
+  143,
+  120,
+  80,
+  0
+ ],
+ "Brazier_limeShade": [
+  194,
+  171,
+  126,
+  0
+ ],
+ "Brazier_lime": [
+  227,
+  211,
+  170,
+  0
+ ],
+ "Brazier_limeLight": [
+  244,
+  234,
+  208,
+  0
+ ],
+ "Brazier_gold": [
+  237,
+  185,
+  59,
+  0
+ ],
+ "Brazier_flame": [
+  255,
+  180,
+  58,
+  1
+ ],
+ "Brazier_goldGlow": [
+  255,
+  210,
+  90,
+  1
+ ]
+}

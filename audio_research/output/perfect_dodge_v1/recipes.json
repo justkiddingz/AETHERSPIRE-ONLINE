@@ -1,0 +1,47 @@
+[
+ {
+  "id": "P1_AirZip",
+  "title": "air zip",
+  "approach": "one fast rising airy zip with a soft whoosh under it",
+  "sources": [],
+  "processing": [
+   "foley layers",
+   "HPF 150",
+   "LPF 7k",
+   "shelf -3 dB @3.5k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "P2_GlintSweep",
+  "title": "glint sweep",
+  "approach": "zip, then fine bright grains falling away: sparkle made from air, not bells",
+  "sources": [],
+  "processing": [
+   "foley layers",
+   "HPF 150",
+   "LPF 7k",
+   "shelf -3 dB @3.5k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "P3_BreathRing",
+  "title": "breath ring",
+  "approach": "tiny gather, the zip, then a soft airy bloom as the gold glow opens",
+  "sources": [],
+  "processing": [
+   "foley layers",
+   "HPF 150",
+   "LPF 7k",
+   "shelf -3 dB @3.5k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ }
+]

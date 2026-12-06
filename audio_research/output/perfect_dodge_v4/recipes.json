@@ -1,0 +1,47 @@
+[
+ {
+  "id": "S0_StarPing_ref",
+  "title": "star ping (v3 S1, reference)",
+  "approach": "the approved base, unchanged",
+  "sources": [],
+  "processing": [
+   "sine ping",
+   "steel ring (inharmonic partials) + noise tick",
+   "HPF 500",
+   "LPF 11k",
+   "comp 2.5:1",
+   "room 12 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "K1_ClinkPing",
+  "title": "clink ping",
+  "approach": "the star ping with one light steel clink at the very start: two blades touching",
+  "sources": [],
+  "processing": [
+   "sine ping",
+   "steel ring (inharmonic partials) + noise tick",
+   "HPF 500",
+   "LPF 11k",
+   "comp 2.5:1",
+   "room 12 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "K2_BladeClash",
+  "title": "blade clash",
+  "approach": "a harder clash: blade scrape, a double steel ring, then the star ping blooms out of the contact",
+  "sources": [],
+  "processing": [
+   "sine ping",
+   "steel ring (inharmonic partials) + noise tick",
+   "HPF 500",
+   "LPF 11k",
+   "comp 2.5:1",
+   "room 12 %",
+   "peak -3 dBFS, limiter"
+  ]
+ }
+]

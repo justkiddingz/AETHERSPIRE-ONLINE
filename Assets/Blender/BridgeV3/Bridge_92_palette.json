@@ -1,0 +1,57 @@
+{
+ "Bridge_wood": [
+  29,
+  11,
+  4
+ ],
+ "Bridge_iron": [
+  9,
+  8,
+  11
+ ],
+ "Bridge_woodLight": [
+  100,
+  32,
+  11
+ ],
+ "Bridge_clothCream": [
+  231,
+  214,
+  175
+ ],
+ "Bridge_lampglow": [
+  255,
+  152,
+  44
+ ],
+ "Bridge_stone": [
+  101,
+  93,
+  111
+ ],
+ "Bridge_stoneDark": [
+  51,
+  46,
+  63
+ ],
+ "Bridge_roofRed": [
+  138,
+  23,
+  11
+ ],
+ "Bridge_gold": [
+  196,
+  108,
+  15
+ ],
+ "Bridge_accentBlue": [
+  18,
+  29,
+  100
+ ],
+ "Bridge_aether": [
+  44,
+  200,
+  255
+ ]
+}
