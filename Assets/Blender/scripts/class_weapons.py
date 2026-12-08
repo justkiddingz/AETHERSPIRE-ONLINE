@@ -305,27 +305,18 @@ def shield(ox):
 # =====================================================================================================================
 # SHADOW - Nightfang Dagger (sgn = +1 right hand, -1 mirrored left): short curved blade, violet edge glow, hooked guard, ring pommel
 # =====================================================================================================================
-def dagger(name, ox, sgn):
-    w = Weapon(name, ox)
-    z0, z1 = 0.085, 0.43
-    cur = lambda z: sgn * 0.038 * ((z - z0) / (z1 - z0)) ** 2
-    prof = [(0.085, 0.040, 0.012), (0.14, 0.050, 0.012), (0.25, 0.048, 0.011), (0.35, 0.034, 0.009), (0.41, 0.014, 0.006)]
-    w.loft("darksteel", [(z, hexsec(wd, t, cx=cur(z))) for z, wd, t in prof], tip=(cur(0.46), 0, 0.46))
-    for s in (-1, 1):  # violet edge glow strip
-        w.loft("violet", [(z, [(cur(z) - wd, s * (t - 0.003)), (cur(z) - wd * 0.5, s * (t + 0.0015)), (cur(z) + wd * 0.5, s * (t + 0.0015)), (cur(z) + wd, s * (t - 0.003))])
-                          for z, wd, t in ((0.15, 0.010, 0.012), (0.26, 0.012, 0.011), (0.36, 0.007, 0.009))], tip=(cur(0.40), s * 0.0085, 0.40))
-    # hooked guard: wide on one side, short on the other
-    half = [(0.0, 0.050), (0.04, 0.050), (0.10, 0.060), (0.14, 0.095), (0.09, 0.088), (0.0, 0.098)]
-    w.prism("iron", mirrored(half), -0.020, 0.020, bevel=0.004)
-    w.gem("violet", (0, 0.021, 0.072), (0.014, 0.009, 0.022), segs=6, rings=4)
-    w.gem("violet", (0, -0.021, 0.072), (0.014, 0.009, 0.022), segs=6, rings=4)
-    # grip: dark wrap with gold bands, then a ring pommel
-    w.loft("leather", [(-0.10, octa(0.017)), (-0.02, octa(0.019)), (0.05, octa(0.017))])
-    for z in (-0.085, -0.025, 0.035):
-        w.loft("iron", [(z - 0.007, octa(0.022)), (z + 0.007, octa(0.022))])
-    w.gem("iron", (0, 0, -0.125), (0.034, 0.020, 0.040), segs=6, rings=4)
-    w.gem("violet", (0, 0, -0.165), (0.014, 0.012, 0.020), segs=4, rings=4)
-    return w.finish()
+def dagger(name, ox, sgn, roles=None):
+    """Shinobi Tanto (user 2026-12-09), geometry in ninja_dagger_lib.py. Origin = middle of the grip."""
+    import os
+    lib = {"__name__": "ninja_dagger_lib"}
+    root = os.environ.get("AETHERSPIRE_REPO", r"C:\Users\taego\Desktop\AETHERSPIRE ONLINE")
+    exec(open(os.path.join(root, "Assets", "Blender", "scripts", "ninja_dagger_lib.py"), encoding="utf-8").read(), lib)
+    if roles is None:
+        roles = {r: "nb_" + r for r in lib["FLOOR_ROLES"]}
+        PALETTE.update({"nb_flat": ((0.27, 0.31, 0.34), 0.35, 0), "nb_edge": ((0.86, 0.91, 0.92), 0.2, 0.1), "nb_spine": ((0.07, 0.08, 0.09), 0.4, 0),
+                        "nb_fit": ((0.36, 0.40, 0.33), 0.6, 0), "nb_wrap": ((0.09, 0.10, 0.11), 0.0, 0), "nb_cross": ((0.24, 0.27, 0.22), 0.3, 0),
+                        "nb_venom": ((0.35, 0.95, 0.25), 0.0, 2.0)})
+    return lib["ninja_geometry"](Weapon(name, ox), sgn, roles, octa)
 
 
 # =====================================================================================================================

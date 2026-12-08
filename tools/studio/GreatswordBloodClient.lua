@@ -1,6 +1,8 @@
 -- GREATSWORD "BLOOD RAGE" effects (user 2026-12-08 loved the Blender preview "ฉันชอบมากเอาเข้าเกมเลย"). Port of
 -- Assets/Blender/scripts/gs_all_fx.py: crimson-black rage ENERGY (spikes, cuts that follow the real blade, cracks), no liquid / gore.
 -- Replaces GreatswordReworkClient (fire theme, disabled, backup in ServerStorage). Also plays the skill moves and the parry counter dash.
+-- SECOND REWORK (user 2026-12-08): the "living blade" demon jaw, port of gs_jaw_all.py. Times below = the preview's move times
+-- (Shared.GsJawMoves). The jaw appears only inside skills. Old version: ServerStorage.Backup_BeforeGsJaw_2026-12-08.
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local Debris = game:GetService("Debris")
@@ -539,6 +541,119 @@ local function bladeCut(char: Model, strike: number, spd: number, big: number, l
 	end)
 end
 
+-- ===================================================================== the living jaw: two hinged halves, bone teeth, one eye
+local JAWDARK, BONE, AMBER = Color3.fromRGB(46, 20, 40), Color3.fromRGB(226, 210, 182), Color3.fromRGB(255, 140, 24)
+local RUN = CFrame.new(0, 0, 0, 0, 0, -1, 1, 0, 0, 0, -1, 0) -- jaw lying down: mouth ahead, gaping up and down
+
+local function newJaw(fx)
+	local function piece(name: string, color: Color3, material: Enum.Material?)
+		local rec = fx:mesh(name, color, 0, true)
+		if material then
+			rec.p.Material = material
+		end
+		rec.p:SetAttribute("NoTop", true) -- it bites AROUND things, FxOnTopClient must not pull it apart
+		return rec
+	end
+	local halves = {}
+	for _, side in ipairs({ 1, -1 }) do
+		local tag = side == 1 and "R" or "L"
+		table.insert(halves, { side, {
+			piece("JawBody" .. tag, JAWDARK, Enum.Material.SmoothPlastic),
+			piece("JawRim" .. tag, CRIM),
+			piece("JawTeeth" .. tag, BONE, Enum.Material.SmoothPlastic),
+			piece("JawSpines" .. tag, BLOOD),
+		} })
+	end
+	local eye = { piece("JawEyeRim", BLACK), piece("JawEye", AMBER, Enum.Material.Neon), piece("JawPupil", BLACK) }
+	-- M = hinge frame (+Y along the jaw), nil = hidden; open = degrees per half
+	return function(M: CFrame?, scale: number?, open: number?, show: number?, wide: number?)
+		local sz = M and (scale :: number) * (show or 1) or 0
+		local wd = wide or 1.5
+		for _, h in ipairs(halves) do
+			local side = h[1]
+			local piv = CFrame.new(side * 0.05 * sz * wd, 0, 0)
+			local cf = sz > 0.05 and (M :: CFrame) * piv * CFrame.Angles(0, 0, -side * math.rad(open or 0)) * piv:Inverse() or CFrame.identity
+			for _, o in ipairs(h[2]) do
+				if sz > 0.05 then
+					put(o, cf, sz * wd, sz, sz)
+				else
+					hide(o)
+				end
+			end
+		end
+		for _, o in ipairs(eye) do
+			if sz > 0.05 then
+				put(o, M :: CFrame, sz * wd, sz, sz)
+			else
+				hide(o)
+			end
+		end
+	end
+end
+
+-- the jaw wrapped round the held sword between times a and b; openC = { { time, degrees } }
+local function newHeld(fx, a: number, b: number, openC, scale: number?)
+	local jaw = newJaw(fx)
+	local showC = { { a, 0 }, { a + 0.16, 1.12 }, { a + 0.26, 1 }, { b - 0.18, 1.1 }, { b, 0 } }
+	return function(t: number, char: Model)
+		local grip = gripOf(char)
+		if not grip or t < a or t > b then
+			jaw(nil)
+			return
+		end
+		jaw(grip.CFrame * CFrame.new(0, 0.95, 0), scale or 2.75, curveAt(openC, t), curveAt(showC, t))
+	end
+end
+
+-- two halves out of the ground: they gape, then close over whatever stands there
+local function newGreat(fx, tRise: number, tSnap: number, tEnd: number, scale: number, wideOpen: number, rest: number?, after: number?)
+	local jaw = newJaw(fx)
+	return function(t: number, spot: Vector3, rot: CFrame)
+		if t < tRise or t > tEnd then
+			jaw(nil)
+			return
+		end
+		local show = window(t, tRise, tEnd, 0.12, 0.25)
+		local rise = ramp(t, tRise, tRise + 0.2)
+		local opened = (12 + wideOpen * ramp(t, tRise, tSnap - 0.12)) * (1 - ramp(t, tSnap - 0.07, tSnap)) + (rest or 1.5)
+		if after then
+			opened += 34 * ramp(t, after, after + 0.08)
+		end
+		local M = CFrame.new(spot + V(0, -scale * 1.3 * (1 - rise) - 0.3, 0)) * rot
+		jaw(M, scale * (1 + 0.08 * window(t, tSnap, tSnap + 0.2, 0.02, 0.14)), opened, show)
+	end
+end
+
+-- a jaw torn loose from the blade, running along the ground and biting shut at the end (z = studs along the facing, negative = ahead)
+local function newRunner(fx, t0: number, t1: number, z0: number, z1: number, scale: number)
+	local jaw = newJaw(fx)
+	return function(t: number, origin: Vector3, rot: CFrame)
+		if t < t0 or t > t1 + 0.12 then
+			jaw(nil)
+			return
+		end
+		local u = ramp(t, t0, t1)
+		local opened = 34 * (1 - ramp(t, t1 - 0.07, t1)) + 8 * math.abs(sin(t * 30)) * (1 - u) + 1
+		local M = CFrame.new(origin + rot:VectorToWorldSpace(V(0, 0.55 * scale, z0 + (z1 - z0) * u))) * rot * RUN
+		jaw(M, scale * (0.6 + 0.4 * u), opened, window(t, t0, t1 + 0.12, 0.05, 0.12), 1.4)
+	end
+end
+
+local function newStars(fx)
+	local stars = {}
+	for i = 1, 4 do
+		stars[i] = fx:mesh("Dia", i % 2 == 0 and HOT or CRIM, 0, true)
+	end
+	return function(t: number, p: Vector3, on: number)
+		for i, o in ipairs(stars) do
+			local a = t * 7 + i * TAU / 4
+			dia(o, at(p + V(cos(a) * 1.2, 0, sin(a) * 1.2)), 0.22, 0.42, 0.22, on)
+		end
+	end
+end
+
+local TURN = yaw(pi / 2) -- great jaws open left / right of the way you face
+
 -- ===================================================================== what a cast knows
 local STATE: { [Player]: any } = {}
 
@@ -586,21 +701,23 @@ end
 -- ===================================================================== the skills
 local CAST = {}
 
--- 1 Cinder Cleave: streaks torn off the dash, three cuts, the last one bursts
+-- 1 Cinder Cleave: rush, two cuts, then the jaw wakes on the third and bites through
 CAST.CinderCleave = function(c)
 	local S = Config.Skills.CinderCleave.HitTimes
 	local fx = newFx()
 	local rush = {}
 	for i = 1, 14 do
-		rush[i] = { newSpike(fx, ({ CRIM, BLACK, BLOOD })[i % 3 + 1], 0.1), random() * 1.8 - 0.9, 0.3 + random() * 3.1, 0.12 + 0.16 * (i - 1) / 13 }
+		rush[i] = { newSpike(fx, ({ CRIM, BLACK, BLOOD })[i % 3 + 1], 0.1), random() * 1.8 - 0.9, 0.3 + random() * 3.1, 0.28 + 0.18 * (i - 1) / 13 }
 	end
-	local splash = { newSplash(fx, 0.7), newSplash(fx, 0.7), newSplash(fx, 0.95) }
+	local splash = { newSplash(fx, 0.75), newSplash(fx, 0.75), newSplash(fx, 1.1) }
+	local held = newHeld(fx, 0.86, 1.8, { { 0.86, 4 }, { 1.1, 44 }, { 1.24, 0 }, { 1.8, 6 } })
 	local circles = newCircles(fx, 3, 3.2)
-	local floor = newGround(fx, 4.5)
+	local floor = newGround(fx, 5.5)
+	local crown = newCrown(fx, 9, 2.4, 2.6)
 	for i, s in ipairs(S) do
-		bladeCut(c.char, s, c.spd, i == 3 and 1.15 or 0.9)
+		bladeCut(c.char, s, c.spd, i == 3 and 1.25 or 0.95, 0.12, 0.03)
 	end
-	fx:run(1.8, c.spd, function(t)
+	fx:run(1.9, c.spd, function(t)
 		if not rootOf(c.char) then
 			return true
 		end
@@ -616,229 +733,257 @@ CAST.CinderCleave = function(c)
 				spike(it[1], it[5], -c.dir, 3 * s, 0.32 * s)
 			end
 		end
+		held(t, c.char)
 		local hp = T + V(0, 2.8, 0)
 		for i, s in ipairs(S) do
 			splash[i](t, s, hp - c.dir * 0.6, c.dir, c.rot)
-			c.shake(t, s, i == 3 and 0.6 or 0.3, 0.12)
+			c.shake(t, s, i == 3 and 0.65 or 0.3, 0.12)
 		end
 		circles(t, S[3], hp - c.dir * 0.6, c.dir)
-		floor(t, S[3], 0.7, T, c.rot)
+		floor(t, S[3], 0.6, T, c.rot)
+		crown(t, S[3], 0.5, T)
 		return nil
 	end)
 end
 
--- 2 Molten Twist: the blade goes in, every twist bursts harder, then it is ripped out; the wound keeps smouldering
+-- 2 Molten Twist = THE BITE: wake the jaw, lunge it in, snap, shake, rip it out; the wound keeps smouldering
 CAST.SearingUppercut = function(c)
 	local sk = Config.Skills.SearingUppercut
-	local S = sk.HitDelay
-	local burnT = sk.DotTime or 6
+	local H = sk.HitTimes
+	local last = H[#H] + (sk.DotTime or 6)
 	local fx = newFx()
-	local first = newSplash(fx, 0.8)
-	local twists = {}
-	for i = 1, 4 do
-		twists[i] = newSplash(fx, 0.4 + 0.1 * i)
+	local coat, aura = newCoat(fx, 0.9), newAura(fx, 14, true)
+	local held = newHeld(fx, 0.28, 2.95, { { 0.28, 2 }, { 0.52, 6 }, { 0.66, 26 }, { 0.92, 42 }, { 1.04, 44 }, { 1.1, 0 }, { 1.34, 5 }, { 1.45, 0 },
+		{ 1.58, 5 }, { 1.7, 0 }, { 1.8, 6 }, { 1.9, 0 }, { 1.98, 6 }, { 2.08, 0 }, { 2.3, 0 }, { 2.4, 46 }, { 2.7, 30 }, { 2.95, 5 } })
+	local sizes = { 0.8, 1.5, 0.65, 0.65, 0.65, 0.65, 1.5 }
+	local heights = { 3, 3, 2.6, 2.95, 3.3, 3.65, 4.2 }
+	local splash = {}
+	for i = 1, #H do
+		splash[i] = newSplash(fx, sizes[i] or 0.7)
 	end
-	local rip = newSplash(fx, 1.15)
-	local coat = newCoat(fx, 0.8)
+	local circles, circles2 = newCircles(fx, 3, 3.4), newCircles(fx, 3, 3.0)
 	local wound = {}
 	for i = 1, 10 do
 		wound[i] = { newSpike(fx, i % 2 == 0 and CRIM or BLOOD, 0.15), random() * TAU, random() * 1.1, random() }
 	end
-	bladeCut(c.char, S, c.spd, 0.6)
-	bladeCut(c.char, 1.24, c.spd, 1.0, 0.1, 0.04)
-	local last = S + burnT
+	bladeCut(c.char, 0.92, c.spd, 0.7, 0.1, 0.03)
+	bladeCut(c.char, 2.4, c.spd, 1.3, 0.14, 0.05)
 	fx:run(last + 0.2, c.spd, function(t)
 		if not rootOf(c.char) then
 			return true
 		end
 		local has = c.look()
-		local T = has and c.T or c.cp(c.from, 0, 0, -4)
-		coat(t, c.char, window(t, 0.14, 1.34, 0.08, 0.15))
-		first(t, S, T + V(0, 3, 0) - c.dir * 0.6, c.dir, c.rot)
-		c.shake(t, S, 0.35, 0.12)
-		for i, sp in ipairs(twists) do
-			local s = 0.46 + 0.16 * (i - 1)
-			sp(t, s, T + V(0, 2.8 + 0.25 * i, 0) - c.dir * 0.5, c.dir, c.rot)
-			c.shake(t, s, 0.2, 0.08)
+		local T = has and c.T or c.cp(c.from, 0, 0, -5)
+		coat(t, c.char, window(t, 0.1, 0.55, 0.08, 0.15))
+		aura(t, c.char, window(t, 0.1, 0.75, 0.12, 0.2), 0.8)
+		held(t, c.char)
+		for i, s in ipairs(H) do
+			splash[i](t, s, T + V(0, heights[i] or 3, 0) - c.dir * 0.5, c.dir, c.rot)
+			c.shake(t, s, (i == 2 or i == #H) and 0.6 or 0.22, 0.1)
 		end
-		rip(t, 1.22, T + V(0, 3.6, 0), UP, c.rot)
-		c.shake(t, 1.22, 0.55, 0.14)
-		local on = has and rootOf(c.target) and window(t, 1.3, last, 0.2, 0.4) or 0
+		circles(t, H[2], T + V(0, 3, 0) - c.dir * 0.4, c.dir)
+		circles2(t, H[#H], T + V(0, 4.2, 0), c.dir)
+		local on = has and rootOf(c.target) and window(t, H[#H] + 0.1, last, 0.2, 0.4) or 0
 		for _, w in ipairs(wound) do
 			local u = (t * 1.7 + w[4]) % 1
 			local s = sin(pi * u) * on
 			spike(w[1], T + V(cos(w[2]) * w[3], 0.4 + 2.6 * u, sin(w[2]) * w[3]), UP, 1.1 * s, 0.22 * s)
 		end
-		return (not has and t > 2.2) or nil
+		return (not has and t > 3.1) or nil
 	end)
 end
 
--- 3 Magma Crusher: the flat of the blade, rings of pressure, stars over the stunned head
+-- 3 Magma Crusher: a wide hew, then the jaw-headed blade comes down like a hammer; stars over the stunned head
 CAST.MagmaCrusher = function(c)
 	local sk = Config.Skills.MagmaCrusher
-	local S = sk.HitDelay
+	local H = sk.HitTimes
 	local stun = sk.StunDuration or 4
 	local fx = newFx()
-	local coat = newCoat(fx, 1.1)
-	local splash = newSplash(fx, 1.3)
-	local circles = newCircles(fx, 4, 4.0)
-	local floor = newGround(fx, 4.5)
-	local stars = {}
-	for i = 1, 4 do
-		stars[i] = fx:mesh("Dia", i % 2 == 0 and HOT or CRIM, 0, true)
-	end
-	bladeCut(c.char, S, c.spd, 1.2)
-	fx:run(S + stun + 0.3, c.spd, function(t)
+	local coat = newCoat(fx, 1.0)
+	local first, second = newSplash(fx, 1.3), newSplash(fx, 2.0)
+	local circles = newCircles(fx, 3, 3.4)
+	local held = newHeld(fx, 0.94, 2.1, { { 0.94, 6 }, { 1.3, 24 }, { 1.46, 0 }, { 2.1, 4 } }, 3.5)
+	local floor, crown, stars = newGround(fx, 7), newCrown(fx, 10, 2.8, 3.2), newStars(fx)
+	bladeCut(c.char, H[1], c.spd, 1.2, 0.13, 0.03)
+	bladeCut(c.char, H[2], c.spd, 1.4, 0.13, 0.03)
+	fx:run(H[2] + stun + 0.3, c.spd, function(t)
 		if not rootOf(c.char) then
 			return true
 		end
 		local has = c.look()
 		local T = has and c.T or c.cp(c.from, 0, 0, -6)
-		coat(t, c.char, window(t, 0.22, S + 0.02, 0.08, 0.1))
-		splash(t, S, T + V(0, 3, 0) - c.dir * 0.7, c.dir, c.rot)
-		circles(t, S, T + V(0, 3, 0) - c.dir * 0.4, c.dir)
-		floor(t, S, 0.7, T, c.rot)
-		local on = has and rootOf(c.target) and window(t, S + 0.08, S + stun, 0.1, 0.25) or 0
-		for i, o in ipairs(stars) do
-			local a = t * 7 + i * TAU / 4
-			dia(o, at(T + V(cos(a) * 1.2, 5.6, sin(a) * 1.2)), 0.22, 0.42, 0.22, on)
-		end
-		c.shake(t, S, 0.9, 0.16)
-		return (not has and t > 2.2) or nil
+		coat(t, c.char, window(t, 0.15, H[1], 0.1, 0.1))
+		held(t, c.char)
+		first(t, H[1], T + V(0, 3, 0) - c.dir * 0.7, c.dir, c.rot)
+		circles(t, H[1], T + V(0, 3, 0) - c.dir * 0.4, c.dir)
+		second(t, H[2], T + V(0, 2.2, 0) - c.dir * 0.5, c.dir, c.rot)
+		floor(t, H[2], 0.8, T, c.rot)
+		crown(t, H[2], 0.6, T)
+		stars(t, T + V(0, 5.6, 0), has and rootOf(c.target) and window(t, H[2] + 0.1, H[2] + stun, 0.1, 0.25) or 0)
+		c.shake(t, H[1], 0.55, 0.12)
+		c.shake(t, H[2], 1.0, 0.18)
+		return (not has and t > 2.4) or nil
 	end)
 end
 
--- 4 Volcanic Plunge: stab, then three presses - three rings of thorns, each wider
+-- 4 Volcanic Plunge = THE FINISHER: stab, the jaw wakes, two great cuts, then a giant jaw bites up out of the ground
 CAST.PowerSlash = function(c)
 	local sk = Config.Skills.PowerSlash
-	local S = sk.HitTimes
 	local k = (sk.Radius or 11) / 11
 	local fx = newFx()
-	local coat = newCoat(fx, 0.9)
-	local stab = newSplash(fx, 0.8)
-	local crowns = { newCrown(fx, 9, 4 * k, 2.6), newCrown(fx, 14, 7.5 * k, 3.4), newCrown(fx, 20, 11 * k, 4.4) }
-	local floors = { newGround(fx, 4.5 * k), newGround(fx, 8 * k), newGround(fx, 11.5 * k) }
-	local base: Vector3? = nil
-	fx:run(2.8, c.spd, function(t)
+	local aura, coat = newAura(fx, 36, true), newCoat(fx, 1.0)
+	local held = newHeld(fx, 0.62, 3.5, { { 0.62, 4 }, { 0.86, 40 }, { 1.05, 12 }, { 1.38, 34 }, { 1.52, 0 }, { 1.72, 6 }, { 1.92, 32 }, { 2.04, 0 },
+		{ 2.24, 8 }, { 2.92, 38 }, { 3.14, 44 }, { 3.32, 4 }, { 3.5, 0 } })
+	local stab = newGround(fx, 4)
+	local splash = { newSplash(fx, 1.3), newSplash(fx, 1.15), newSplash(fx, 1.35), newSplash(fx, 2.2) }
+	local at_ = { 1.52, 2.04, 3.32, 3.62 }
+	local rings, rings2 = newCircles(fx, 3, 3.6), newCircles(fx, 4, 5.0)
+	local waves = { newGround(fx, 4.5 * k), newGround(fx, 8 * k), newGround(fx, 11 * k) }
+	local great = newGreat(fx, 3.34, 3.62, 4.35, 4.2, 30)
+	local crown = newCrown(fx, 16, 5.5 * k, 3.6)
+	for i, s in ipairs({ 1.52, 2.04, 3.32 }) do
+		bladeCut(c.char, s, c.spd, ({ 1.3, 1.15, 1.35 })[i], 0.13, 0.04)
+	end
+	local pin: Vector3? = nil
+	local spot: Vector3? = nil
+	fx:run(4.6, c.spd, function(t)
 		if not rootOf(c.char) then
 			return true
 		end
-		coat(t, c.char, window(t, 0.14, 1.95, 0.1, 0.15))
-		if not base then
-			if t < 0.42 then
-				return nil
-			end
-			local p = feet(c.char)
-			base = c.cp(V(p.X, ground(p) + 0.1, p.Z), 0, 0, -3.4)
+		local p = feet(c.char)
+		aura(t, c.char, window(t, 0.4, 1.3, 0.15, 0.3), 1.3)
+		coat(t, c.char, window(t, 0.66, 1.25, 0.1, 0.15))
+		held(t, c.char)
+		if t >= 0.34 and not pin then
+			pin = c.cp(V(p.X, ground(p) + 0.1, p.Z), 0, 0, -1.6)
 		end
-		local o = base :: Vector3
-		stab(t, 0.46, o + V(0, 0.8, 0), UP, c.rot)
-		for i, s in ipairs(S) do
-			crowns[i](t, s, i == 3 and 0.95 or 0.55, o)
-			floors[i](t, s, i == 3 and 1.1 or 0.6, o, c.rot)
-			c.shake(t, s, ({ 0.35, 0.55, 0.9 })[i], 0.15)
+		if pin then
+			stab(t, 0.34, 0.6, pin, c.rot)
 		end
+		if t < 1.45 then
+			return nil
+		end
+		if not spot then
+			spot = c.cp(V(p.X, ground(p) + 0.12, p.Z), 0, 0, -5.5)
+		end
+		local o = spot :: Vector3
+		for i, s in ipairs(at_) do
+			splash[i](t, s, o + V(0, ({ 2.6, 2.6, 1.8, 5.0 })[i], 0), c.dir, c.rot)
+			c.shake(t, s, ({ 0.55, 0.5, 0.7, 1.2 })[i], i == 4 and 0.24 or 0.14)
+		end
+		rings(t, 1.52, o + V(0, 3, 0), c.dir)
+		waves[1](t, 1.52, 0.5, o, c.rot)
+		waves[2](t, 2.04, 0.6, o, c.rot)
+		waves[3](t, 3.62, 0.9, o, c.rot)
+		great(t, o, c.rot * TURN)
+		rings2(t, 3.62, o + V(0, 4, 0), c.dir)
+		crown(t, 3.62, 0.7, o)
 		return nil
 	end)
 end
 
--- 5 Flame Wave: a rising cut that throws a crescent of thorns along the ground
+-- 5 Flame Wave: two jaws sent running along the ground, the second bigger, a wave of thorns behind it
 CAST.FlameWave = function(c)
 	local sk = Config.Skills.FlameWave
-	local S = sk.HitDelay
 	local L, W = (sk.LineLength or 16) / 16, (sk.LineWidth or 16) / 16
 	local burnT = math.min(sk.DotTime or 6, 2.2)
 	local fx = newFx()
-	local splash = newSplash(fx, 0.9)
+	local coat = newCoat(fx, 0.9)
+	local small, big = newRunner(fx, 0.55, 0.95, -5, -13 * L, 2.0), newRunner(fx, 1.0, 1.45, -5, -14 * L, 3.4)
+	local floor = newGround(fx, 5)
 	local wave = {}
 	for i = 1, 11 do
 		wave[i] = { newThorn(fx), (i - 6) / 5 }
 	end
-	local tail = newGround(fx, 9, false)
+	local splash, rings = newSplash(fx, 1.8), newCircles(fx, 3, 3.6)
 	local smoulder = {}
 	for i = 1, 20 do
 		smoulder[i] = { newSpike(fx, i % 2 == 0 and CRIM or BLOOD, 0.15), random() * 2 - 1, random(), random() }
 	end
-	bladeCut(c.char, S, c.spd, 1.0, 0.07, 0.08)
+	bladeCut(c.char, 0.52, c.spd, 1.0, 0.12, 0.06)
+	bladeCut(c.char, 0.98, c.spd, 1.35, 0.13, 0.04)
 	local base: Vector3? = nil
-	fx:run(S + burnT + 0.3, c.spd, function(t)
+	fx:run(1.45 + burnT + 0.3, c.spd, function(t)
 		if not rootOf(c.char) then
 			return true
 		end
+		coat(t, c.char, window(t, 0.08, 0.52, 0.08, 0.1))
 		if not base then
-			if t < S - 0.14 then
+			if t < 0.5 then
 				return nil
 			end
 			local p = feet(c.char)
 			base = V(p.X, ground(p) + 0.12, p.Z)
 		end
 		local o = base :: Vector3
-		splash(t, S, c.cp(o, 0, 1.2, -4), UP, c.rot)
-		local u = ramp(t, S + 0.02, S + 0.47)
-		local s = window(t, S + 0.02, S + 0.62, 0.03, 0.18)
+		small(t, o, c.rot)
+		big(t, o, c.rot)
+		floor(t, 0.98, 0.6, c.cp(o, 0, 0, -4.5), c.rot)
+		local u = ramp(t, 1.0, 1.45)
+		local s = window(t, 1.0, 1.6, 0.03, 0.18)
 		for _, w in ipairs(wave) do
 			local x = w[2]
 			local z = -4.5 - (16 * L - 4.5) * u + math.abs(x) * 2.4
 			local h = (4.2 - 2 * math.abs(x)) * (0.6 + 0.4 * sin(pi * math.min(1, u + 0.15)))
 			thorn(w[1], c.cp(o, x * (2.5 + 5.5 * u) * W, 0, z), c.rot:VectorToWorldSpace(V(x * 0.35, 1, -0.55)), h, s)
 		end
-		tail(t, S + 0.05, 0.8, c.cp(o, 0, 0, -4), c.rot)
-		local on = window(t, S + 0.35, S + burnT, 0.2, 0.4)
+		splash(t, 1.45, c.cp(o, 0, 2.5, -14 * L), UP, c.rot)
+		rings(t, 1.45, c.cp(o, 0, 3, -14 * L), c.dir)
+		local on = window(t, 1.35, 1.0 + burnT, 0.2, 0.4)
 		for _, m in ipairs(smoulder) do
 			local v = (t * 1.5 + m[4]) % 1
 			local q = sin(pi * v) * on
 			spike(m[1], c.cp(o, m[2] * 5.5 * W, 0.2 + 1.2 * v, -(3 + m[3] * 12) * L), UP, 1.0 * q, 0.2 * q)
 		end
-		c.shake(t, S, 0.5, 0.13)
+		c.shake(t, 0.55, 0.35, 0.1)
+		c.shake(t, 1.0, 0.65, 0.15)
 		return nil
 	end)
 end
 
--- 6 Leap Slam: the somersault draws a wheel, the landing throws up two crowns
-local LIFT = { { 0, 0 }, { 0.3, 0 }, { 0.46, 2.3 }, { 0.62, 3.6 }, { 0.72, 3.4 }, { 0.8, 0 }, { 3, 0 } }
+-- 6 Leap Slam: spring, hang, come down; four jaws snap shut round the landing spot
 CAST.LeapSlam = function(c)
 	local sk = Config.Skills.LeapSlam
-	local S = sk.HitDelay
+	local H = sk.HitTimes
 	local k = (sk.Radius or 11) / 11
 	local fx = newFx()
-	local coat = newCoat(fx, 0.9)
-	local boom = newSplash(fx, 1.4)
-	local inner, outer = newCrown(fx, 11, 4.2 * k, 3.6), newCrown(fx, 17, 8.6 * k, 4.6)
-	local floor = newGround(fx, 10 * k)
-	local hang = {}
-	for i = 1, 12 do
-		hang[i] = { newSpike(fx, i % 2 == 0 and CRIM or BLACK, 0.15), random() * 1.8 - 0.9, 0.3 + 0.036 * i }
+	local aura, coat = newAura(fx, 12, true), newCoat(fx, 1.1)
+	local boom = newSplash(fx, 1.8)
+	local floor = newGround(fx, 9 * k)
+	local inner, outer = newCrown(fx, 11, 3.0 * k, 2.8), newCrown(fx, 18, 6.4 * k, 3.4)
+	local jaws = {}
+	for i = 0, 3 do
+		local a = i * pi / 2 + pi / 4
+		jaws[i + 1] = { newGreat(fx, H[1] + 0.01, H[2], 1.75, 2.0, 34), a }
 	end
-	bladeCut(c.char, 0.62, c.spd, 0.9, 0.14, 0.02)
-	bladeCut(c.char, 0.78, c.spd, 0.9, 0.1, 0.04)
+	local stars = newStars(fx)
+	bladeCut(c.char, H[1], c.spd, 1.4, 0.15, 0.03)
 	local spot: Vector3? = nil
 	fx:run(2.2, c.spd, function(t)
 		if not rootOf(c.char) then
 			return true
 		end
 		local p = feet(c.char)
-		coat(t, c.char, window(t, 0.2, 0.48, 0.1, 0.08))
-		for _, h in ipairs(hang) do
-			if t >= h[3] and not h[4] then
-				h[4] = p + V(h[2], curveAt(LIFT, t) + 2, 0)
-			end
-			if h[4] then
-				local s = window(t, h[3], h[3] + 0.3, 0.03, 0.2)
-				spike(h[1], h[4], -UP, 2.2 * s, 0.3 * s)
-			end
-		end
+		aura(t, c.char, window(t, 0.1, 0.6, 0.12, 0.15), 0.8)
+		coat(t, c.char, window(t, 0.3, H[1], 0.1, 0.08))
 		if not spot then
-			if t < S - 0.05 then
+			if t < H[1] - 0.05 then
 				return nil
 			end
-			spot = V(p.X, ground(p) + 0.12, p.Z)
+			spot = c.cp(V(p.X, ground(p) + 0.12, p.Z), 0, 0, -3.2)
 		end
 		local o = spot :: Vector3
-		boom(t, S, c.cp(o, 0, 1.2, -3), UP, c.rot)
-		inner(t, S, 0.9, o)
-		outer(t, S + 0.09, 0.9, o)
-		floor(t, S, 1.0, o, c.rot)
-		c.shake(t, S, 1.1, 0.22)
+		boom(t, H[1], o + V(0, 1.4, 0), UP, c.rot)
+		floor(t, H[1], 1.0, o, c.rot)
+		inner(t, H[1], 0.5, o)
+		outer(t, H[2], 0.6, o)
+		for _, j in ipairs(jaws) do
+			local a = j[2]
+			j[1](t, o + c.rot:VectorToWorldSpace(V(cos(a) * 4.6 * k, 0, sin(a) * 4.6 * k)), c.rot * yaw(-a + pi / 2))
+		end
+		stars(t, o + V(0, 5.6, 0), window(t, 1.4, 2.05, 0.1, 0.2))
+		c.shake(t, H[1], 1.2, 0.22)
+		c.shake(t, H[2], 0.6, 0.14)
 		return nil
 	end)
 end
@@ -872,17 +1017,21 @@ end
 CAST.BlazingBlade = function(c)
 	local S = Config.Skills.BlazingBlade.HitDelay
 	local fx = newFx()
-	local coat, aura, floor = newCoat(fx, 1.3), newAura(fx, 10), newGround(fx, 3.5)
+	local coat, aura, floor = newCoat(fx, 1.3), newAura(fx, 16, true), newGround(fx, 4)
+	local held = newHeld(fx, 0.3, 1.7, { { 0.3, 4 }, { 0.56, 42 }, { 0.76, 10 }, { 0.92, 36 }, { 1.18, 0 }, { 1.7, 8 } }, 2.9)
+	local rings = newCircles(fx, 3, 2.6)
 	emblem(c, "SymBlade", HOT, "SymBladeFire", CRIM, S, 2.85)
-	bladeCut(c.char, 0.26, c.spd, 0.6, 0.06, 0.03)
-	bladeCut(c.char, 0.38, c.spd, 0.6, 0.06, 0.03)
-	fx:run(1.4, c.spd, function(t)
+	fx:run(1.8, c.spd, function(t)
 		if not rootOf(c.char) then
 			return true
 		end
-		coat(t, c.char, window(t, 0.4, 1.3, 0.08, 0.2))
-		aura(t, c.char, window(t, 0.4, 1.35, 0.15, 0.25), 0.8)
-		floor(t, S, 0.6, feet(c.char), CFrame.identity)
+		local p = feet(c.char)
+		coat(t, c.char, window(t, 0.1, 0.6, 0.08, 0.2))
+		held(t, c.char)
+		aura(t, c.char, window(t, 0.45, 1.7, 0.15, 0.25), 0.95)
+		floor(t, S, 0.5, p, CFrame.identity)
+		rings(t, S, c.cp(p, 0, 4.2, -1.5), c.dir)
+		c.shake(t, S, 0.35, 0.14)
 		return nil
 	end)
 end
@@ -890,27 +1039,31 @@ end
 CAST.BloodfireRage = function(c)
 	local S = Config.Skills.BloodfireRage.HitDelay
 	local fx = newFx()
-	local aura, coat, floor = newAura(fx, 34, true), newCoat(fx, 1), newGround(fx, 5)
-	local burst = {}
-	for i = 1, 14 do
-		burst[i] = { newSpike(fx, i % 2 == 0 and CRIM or BLACK), (i - 1) / 14 * TAU }
-	end
+	local aura, coat = newAura(fx, 38, true), newCoat(fx, 1.1)
+	local plant, beat1, beat2 = newGround(fx, 4), newGround(fx, 3), newGround(fx, 4)
+	local head = newGreat(fx, 0.95, 1.95, 2.1, 3.6, 34, 1.0) -- a great head rises behind you and roars with you
+	local floor, crown = newGround(fx, 8), newCrown(fx, 12, 3.6, 2.4)
 	emblem(c, "SymFang", HOT, "SymFangLow", BLOOD, S, 2.85)
-	fx:run(1.6, c.spd, function(t)
+	local behind: Vector3? = nil
+	fx:run(2.2, c.spd, function(t)
 		if not rootOf(c.char) then
 			return true
 		end
 		local p = feet(c.char)
-		aura(t, c.char, window(t, 0.1, 1.5, 0.15, 0.3), 1.25 * (1 + 0.6 * window(t, S, S + 0.45, 0.06, 0.3)))
-		coat(t, c.char, window(t, 0.68, 1.5, 0.08, 0.25))
-		floor(t, S, 0.7, p, CFrame.identity)
-		local k = ramp(t, S, S + 0.18)
-		local s = window(t, S, S + 0.4, 0.03, 0.26)
-		for _, b in ipairs(burst) do
-			local d = V(sin(b[2]), 0.35, cos(b[2])).Unit
-			spike(b[1], p + V(0, 0.3, 0) + d * (1.2 + 3.8 * k), d, 2.6 * s, 0.45 * s)
+		plant(t, 0.34, 0.5, c.cp(p, 0, 0, -1.6), c.rot)
+		beat1(t, 0.74, 0.28, p, c.rot)
+		beat2(t, 1.0, 0.28, p, c.rot)
+		aura(t, c.char, window(t, 0.1, 2.05, 0.15, 0.3), 1.35)
+		coat(t, c.char, window(t, 1.2, 2.0, 0.1, 0.2))
+		if t >= 0.95 and not behind then
+			behind = c.cp(p, 0, 0, 3.6)
 		end
-		c.shake(t, S, 0.45, 0.2)
+		if behind then
+			head(t, behind, c.rot * TURN)
+		end
+		floor(t, S, 0.8, p, c.rot)
+		crown(t, S, 0.5, p)
+		c.shake(t, S, 0.6, 0.22)
 		return nil
 	end)
 end
@@ -918,18 +1071,23 @@ end
 CAST.EmberHeart = function(c)
 	local S = Config.Skills.EmberHeart.HitDelay
 	local fx = newFx()
-	local aura = newAura(fx, 16, true)
-	local beats = { { fx:mesh("RingGap", BLOOD, 0.15), 0 }, { fx:mesh("RingThin", CRIM, 0.15), 0.12 }, { fx:mesh("RingThin", DARK, 0.2, true), 0.38 } }
+	local aura = newAura(fx, 20)
+	local chest = { { newCircles(fx, 3, 1.8), 0.4, newGround(fx, 4.3) }, { newCircles(fx, 3, 2.4), 0.74, newGround(fx, 4.9) } }
+	local waves = { { newGround(fx, 7), 0 }, { newGround(fx, 10), 0.14 }, { newGround(fx, 13), 0.28 } }
 	emblem(c, "SymHeart", CRIM, "SymHeartCrack", HOT, S, 2.85)
-	fx:run(1.4, c.spd, function(t)
+	fx:run(2.0, c.spd, function(t)
 		if not rootOf(c.char) then
 			return true
 		end
 		local p = feet(c.char)
-		aura(t, c.char, window(t, 0.2, 1.3, 0.15, 0.3), 0.85)
-		for _, b in ipairs(beats) do
-			local s = S + b[2]
-			ring(b[1], at(p + V(0, 2.6, 0)), (1.2 + 6 * ramp(t, s, s + 0.4)) * window(t, s, s + 0.5, 0.03, 0.3))
+		aura(t, c.char, window(t, 0.3, 1.9, 0.15, 0.3), 0.95)
+		for _, b in ipairs(chest) do
+			b[1](t, b[2], c.cp(p, 0, 3.2, -1), c.dir)
+			b[3](t, b[2], 0.3, p, c.rot)
+			c.shake(t, b[2], 0.2, 0.08)
+		end
+		for _, w in ipairs(waves) do
+			w[1](t, S + w[2], 0.55, p, c.rot)
 		end
 		c.shake(t, S, 0.3, 0.14)
 		return nil
@@ -948,12 +1106,14 @@ CAST.GreatParry = function(c)
 		blades[i] = { newSpike(fx, BLACK), newSpike(fx, CRIM), (i - 1) / 11 * TAU }
 	end
 	local block = newSplash(fx, 1.2)
+	local held = newHeld(fx, 0.24, dur, { { 0.24, 4 }, { 0.46, 16 }, { 1.1, 9 }, { 1.5, 18 }, { 2.2, 9 }, { dur, 14 } }, 2.4)
 	local broke: number? = nil
 	fx:run(dur + 1.2, c.spd, function(t)
 		local r = rootOf(c.char)
 		if not r then
 			return true
 		end
+		held(broke and dur + 1 or t, c.char)
 		local p = feet(c.char)
 		local look = flat(r.CFrame.LookVector)
 		local rot = CFrame.lookAt(Vector3.zero, look)
@@ -979,19 +1139,16 @@ CAST.GreatParry = function(c)
 	end)
 end
 
--- Sanguine Bulwark: a wall of tall thorns in front, a ring round the feet; it shatters when the block ends
+-- Sanguine Bulwark: giant jaws close round YOU like a cage, hold, then burst open when the block ends
 CAST.SanguineBulwark = function(c)
 	local sk = Config.Skills.SanguineBulwark
 	local S = sk.HitDelay
-	local BREAK = S + (sk.BlockTime or 2.5) - 0.05
+	local BREAK = sk.BlockTime or 2.5
 	local fx = newFx()
-	local wall = {}
-	for i = 1, 11 do
-		wall[i] = { newThorn(fx), ((i - 1) / 10 - 0.5) * 2.4, i }
-	end
-	local foot = { fx:mesh("RingGap", BLOOD, 0.15), fx:mesh("RingThin", CRIM, 0.2) }
-	local floor, aura = newGround(fx, 4), newAura(fx, 10)
-	local boom = newSplash(fx, 1.4)
+	local cage = newGreat(fx, 0.34, 0.62, BREAK + 0.3, 3.2, 26, 9, BREAK - 0.02)
+	local floor, aura = newGround(fx, 5), newAura(fx, 16)
+	local pulses = { { newGround(fx, 3.6), 0.9 }, { newGround(fx, 3.6), 1.5 }, { newGround(fx, 3.6), 2.1 } }
+	local crown, wave, rings = newCrown(fx, 14, 4.2, 3.2), newGround(fx, 9), newCircles(fx, 4, 4.0)
 	fx:run(BREAK + 0.9, c.spd, function(t)
 		local r = rootOf(c.char)
 		if not r then
@@ -999,19 +1156,17 @@ CAST.SanguineBulwark = function(c)
 		end
 		local p = feet(c.char)
 		local rot = CFrame.lookAt(Vector3.zero, flat(r.CFrame.LookVector))
-		local on = ramp(t, S - 0.06, S + 0.04) * (1 - ramp(t, BREAK, BREAK + 0.08))
-		for _, w in ipairs(wall) do
-			local a = w[2]
-			local h = (4.6 + 0.4 * sin(t * 9 + w[3])) * ramp(t, S - 0.06, S + 0.14 + 0.01 * math.abs(w[3] - 6))
-			thorn(w[1], p + rot:VectorToWorldSpace(V(sin(a) * 3.8, 0, -cos(a) * 3.8)), UP, h, on)
+		cage(t, p, rot * TURN)
+		floor(t, S, 0.7, p, rot)
+		aura(t, c.char, window(t, 0.5, BREAK, 0.15, 0.2), 0.8)
+		for _, q in ipairs(pulses) do
+			q[1](t, q[2], 0.3, p, rot)
 		end
-		for i, o in ipairs(foot) do
-			ring(o, at(p + V(0, 0.1 * i, 0)) * yaw(t * (i == 2 and 1.4 or -1)), (3.4 + 0.5 * i) * on)
-		end
-		floor(t, S, 0.6, p, rot)
-		aura(t, c.char, on, 0.7)
-		boom(t, BREAK, p + rot.LookVector * 3.4 + V(0, 2.8, 0), rot.LookVector, rot)
-		c.shake(t, S, 0.4, 0.14)
+		crown(t, BREAK, 0.6, p)
+		wave(t, BREAK, 0.75, p, rot)
+		rings(t, BREAK, p + V(0, 3, 0) + rot.LookVector, rot.LookVector)
+		c.shake(t, S, 0.45, 0.14)
+		c.shake(t, BREAK, 0.7, 0.18)
 		return nil
 	end)
 end
@@ -1078,6 +1233,14 @@ local function parryCounter(caster: Player, pos: Vector3, dir: Vector3)
 		st.parryHit = true
 	end
 	WeaponMoves.Play(char, "GsParryCounter", 1)
+	do
+		local fx = newFx()
+		local held = newHeld(fx, 0.32, 1.25, { { 0.32, 8 }, { 0.52, 46 }, { 0.68, 0 }, { 1.25, 6 } }, 3.0)
+		fx:run(1.3, 1, function(t)
+			held(t, char)
+			return nil
+		end)
+	end
 	if caster == player then
 		releaseParry(char)
 		local from = root.Position
@@ -1267,14 +1430,14 @@ Remotes:WaitForChild("AttackFX").OnClientEvent:Connect(function(attacker: Player
 	local spd = a.Speed * (speedMult or 1)
 	local S = a.StrikeAt - (a.StartAt or 0)
 	local fx = newFx()
-	local splash = newSplash(fx, n == 3 and 0.95 or 0.65)
-	local floorFx = n == 3 and newGround(fx, 4.5) or nil
-	local crown = n == 3 and newCrown(fx, 7, 2.2, 2.2) or nil
-	bladeCut(char, S, spd, n == 3 and 1.1 or 0.85)
+	local splash = newSplash(fx, n == 3 and 1.15 or 0.7)
+	local floorFx = n == 3 and newGround(fx, 7) or newGround(fx, 3.2)
+	local crown = n == 3 and newCrown(fx, 11, 3.0, 3.2) or nil
+	bladeCut(char, S, spd, n == 3 and 1.2 or 0.85, 0.12, 0.03)
 	local own = attacker == player
 	local contact: Vector3? = nil
 	local floor: Vector3? = nil
-	local shaken = false
+	local contact_shaken = false
 	fx:run(S + 0.75, spd, function(t)
 		local r = rootOf(char)
 		if not r then
@@ -1284,21 +1447,23 @@ Remotes:WaitForChild("AttackFX").OnClientEvent:Connect(function(attacker: Player
 		local rot = CFrame.lookAt(Vector3.zero, f)
 		local tr = rootOf(target)
 		local near = tr and (tr.Position - r.Position).Magnitude < 12
-		if t >= S and not contact then
+		if t >= S - 0.05 and not contact then
 			contact = near and (tr :: BasePart).Position - f * 0.6 or r.Position + f * 5
 			floor = feet(char) + f * 5
 		end
-		if contact then
+		if contact and floor then
 			if near then
 				splash(t, S, contact, f, rot)
 			end
-			if floor and floorFx and crown then
-				floorFx(t, S, 0.7, floor, rot)
-				crown(t, S, 0.55, floor)
-				if own and not shaken then
-					shaken = true
-					shake(0.45, 0.12)
-				end
+			if n == 3 then
+				floorFx(t, S, 0.8, floor, rot)
+				;(crown :: any)(t, S, 0.65, floor)
+			elseif n == 1 then
+				floorFx(t, S, 0.5, floor, rot)
+			end
+			if own and t >= S and not contact_shaken then
+				contact_shaken = true
+				shake(n == 3 and 0.6 or 0.2, 0.12)
 			end
 		end
 		return nil

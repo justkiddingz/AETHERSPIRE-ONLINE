@@ -103,7 +103,10 @@ def pose(obs, euler, about=None, shift=(0, 0, 0)):
     lo, hi = centre(obs)
     c = about if about is not None else (lo + hi) / 2
     if len(euler) == 2:  # ("view", angle): roll about the camera view axis = tilt inside the picture
-        rot = Matrix.Scale(euler[1], 4) if euler[0] == "scale" else Matrix.Rotation(euler[1], 4, VIEW)
+        if euler[0] == "wide":
+            rot = Matrix.Diagonal((euler[1], 1.4, 1.0, 1.0))
+        else:
+            rot = Matrix.Scale(euler[1], 4) if euler[0] == "scale" else Matrix.Rotation(euler[1], 4, VIEW)
     else:
         rot = Matrix.Rotation(euler[2], 4, "Z") @ Matrix.Rotation(euler[1], 4, "Y") @ Matrix.Rotation(euler[0], 4, "X")
     R = Matrix.Translation(c) @ rot @ Matrix.Translation(-c)
@@ -126,7 +129,9 @@ def compose(fl, key):
         return [(sw, ("scale", 1.45), None, (0, 0, 0)), (sw, ("view", 0.80), None, tuple(move)), (sh, ("view", -0.28), None, (-0.03, -0.1, -0.12))]
     if key == "Daggers":
         r, l = objs(D + "DaggerR_"), objs(D + "DaggerL_")
-        return [(r, (0, 0.55, 0), None, (0.10, 0, 0)), (l, (0, -0.55, 0), None, (-0.10, 0.05, 0))]
+        # the tanto is slim: widen it for the icon only so it still reads in a bag slot
+        return [(r, ("wide", 2.1), None, (0, 0, 0)), (l, ("wide", 2.1), None, (0, 0, 0)),
+                (r, (0, 0.72, 0), None, (0.09, 0, 0)), (l, (0, -0.72, 0), None, (-0.09, 0.05, 0))]
     if key == "Staff":
         return [(objs(I + "Staff_"), (0, 0.75, 0), None, (0, 0, 0))]
     if key == "Spear":
@@ -144,13 +149,14 @@ for fl in floors:
         if only and wk not in only:
             continue
         groups = compose(fl, wk)
-        allobs = [o for g, *_ in groups for o in g]
+        allobs = list(dict.fromkeys(o for g, *_ in groups for o in g))
         orig = {o: o.matrix_world.copy() for o in allobs}
         for o in bpy.data.objects:
             if o.type == "MESH":
                 o.hide_render = o not in orig
         for g, eul, about, shift in groups:
             pose(g, eul, about, shift)
+            bpy.context.view_layer.update()
         bpy.context.view_layer.update()
         lo, hi = centre(allobs)
         c = (lo + hi) / 2

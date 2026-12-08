@@ -1,0 +1,23 @@
+[
+ {
+  "id": "1_Slime_Alert",
+  "title": "เจอเรา (ตอนขึ้น !)",
+  "approach": "บลุ๊บ เด้งตัว",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "2_Slime_Attack",
+  "title": "โจมตี",
+  "approach": "ยุบตัว -> กระโดด -> แปะใส่",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "3_Slime_Death",
+  "title": "ตาย",
+  "approach": "แฟบละลายเป็นน้ำ",
+  "sources": [],
+  "processing": []
+ }
+]

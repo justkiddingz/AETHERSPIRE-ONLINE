@@ -56,20 +56,15 @@ def sws_pose(ph):
 
 
 # ------------------------------------------------------------------ Shadow: Dual Daggers
-DAG_DIR = (1.0, -0.9, -0.7)  # blade direction (x scaled per hand, y down, z forward)
-
-
-def dag_pose(ph):
-    b = S(ph * TAU * 2)  # fast, small
-    sw = S(ph * TAU + 0.3)
-    scan = S(ph * TAU) * 14
+def dag_pose(ph):  # "2B BACK BLADE" (user's pick 2026-12-09): low wide crouch, left blade out front, right hand at the small of the back
+    b, sw = S(ph * TAU * 2), S(ph * TAU + 0.4)
     return {
-        "root": ((0.1 * sw, -0.62 + 0.04 * b, 0.12), (10 + b, -22 + 3 * sw, 0)),
-        "waist": (-10 - b, -12 + 3 * sw, 0), "neck": (6, 26 + scan, 0),
-        "rf": (0.55, 0.65, -50, 0), "lf": (-0.55, -0.55, 25, 0),
-        "Rhold": ((0.8, -0.05 + 0.03 * b, -0.25), (0.15 * DAG_DIR[0], DAG_DIR[1], DAG_DIR[2]), (1, 0, 0.2)),
-        "Lhold": ((-0.8, -0.2 - 0.03 * b, -0.4), (-0.2 * DAG_DIR[0], DAG_DIR[1] - 0.05, DAG_DIR[2]), (1, 0, -0.2)),
-        "rpole": (1, -0.7, 0.2), "lpole": (-1, -0.7, 0.2),
+        "root": ((0.07 * sw, -0.80 + 0.045 * b, 0.1), (12 + b, -24 + 3 * sw, 0)),
+        "waist": (-16 - b, -12 + 3 * sw, 0), "neck": (14, 30 + 6 * sw, 0),
+        "rf": (0.72, 0.72, -55, 0), "lf": (-0.68, -0.68, 20, 0),
+        "Rhold": ((0.62, -1.08 + 0.02 * b, 0.78), (-0.70, 0.66, 0.26), (-0.1302, 0.2408, -0.9618)),
+        "Lhold": ((-0.62, -0.30 + 0.025 * b, -1.0), (0.72, 0.18, -0.68), (0.6239, -0.5989, 0.502)),
+        "rpole": (1.0, -0.2, 0.6), "lpole": (-1, -0.8, 0.2),
     }
 
 
@@ -168,9 +163,9 @@ IDLES = {
                             holdR=dict(grip=(0, 0, 0), shaft=(0, 1, 0), forearm=(0, 0, 1)),
                             holdL=dict(grip=(0, 0, 0), shaft=(1, 0, 0), forearm=(0, 0, 1)),
                             meshesR=("Sword",), meshesL=("Shield",)),
-    "Daggers": IdleSpec("Daggers", "Shadow dual dagger idle", 2.4, 36, dag_pose,
-                        holdR=dict(grip=(0, -0.25, 0), shaft=(0, 1, 0), forearm=(0, 0, 1)),  # shift toward the pommel: shallower grip (-0.42 hid the fists, 0 sank the guard)
-                        holdL=dict(grip=(0, -0.25, 0), shaft=(0, 1, 0), forearm=(0, 0, 1)),
+    "Daggers": IdleSpec("Daggers", "Shadow dual dagger idle", 3.6, 36, dag_pose,
+                        holdR=dict(grip=(0, 0, 0), shaft=(0, 1, 0), forearm=(0, 0, 1)),  # origin = middle of the grip (new tanto)
+                        holdL=dict(grip=(0, 0, 0), shaft=(0, 1, 0), forearm=(0, 0, 1)),
                         meshesR=("DaggerR",), meshesL=("DaggerL",)),
     "Staff": IdleSpec("Staff", "Mage staff idle", 4.0, 40, staff_pose,
                       holdR=dict(grip=(0, 0, 0), shaft=(0, 1, 0), forearm=(0, 0, 1)), meshesR=("Staff",)),

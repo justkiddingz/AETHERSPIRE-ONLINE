@@ -1,0 +1,23 @@
+[
+ {
+  "id": "1_Sproutling_Alert",
+  "title": "เจอเรา (ตอนขึ้น !)",
+  "approach": "ใบไม้สั่น + กิ่งดีด + เสียงจิ๊บในลม",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "2_Sproutling_Attack",
+  "title": "โจมตี",
+  "approach": "ง้างกิ่ง ฟาด ใบไม้กระจาย",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "3_Sproutling_Death",
+  "title": "ตาย",
+  "approach": "กิ่งหัก ใบไม้ร่วง",
+  "sources": [],
+  "processing": []
+ }
+]

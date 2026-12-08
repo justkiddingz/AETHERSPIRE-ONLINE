@@ -1,0 +1,23 @@
+[
+ {
+  "id": "1_Bear_Alert",
+  "title": "เจอเรา (ตอนขึ้น !)",
+  "approach": "คำรามต่ำในอก",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "2_Bear_Attack",
+  "title": "โจมตี",
+  "approach": "ฮึดคำราม ตะปบ 3 เล็บ แล้วกระแทก",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "3_Bear_Death",
+  "title": "ตาย",
+  "approach": "ครางยาวเสียงตก แล้วร่างล้มหนัก",
+  "sources": [],
+  "processing": []
+ }
+]

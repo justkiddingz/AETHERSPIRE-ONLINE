@@ -23,7 +23,7 @@ local BLUE = Color3.fromRGB(18, 55, 170)
 local SKY = Color3.fromRGB(45, 120, 215)
 local WHITE = Color3.fromRGB(150, 190, 235)
 local RED = Color3.fromRGB(200, 35, 60)
-local EMER = Color3.fromRGB(25, 165, 100)
+local EMER = Color3.fromRGB(35, 150, 235) -- stun / bind accent: was emerald, off the bow's blue theme (user 2026-12-09)
 local GOLD = Color3.fromRGB(200, 135, 25)
 local PALEG = Color3.fromRGB(215, 185, 105)
 local SILVER = Color3.fromRGB(105, 130, 170)
@@ -686,7 +686,7 @@ CAST.ShockwaveArrow = function(caster: Player, char: Model, spd: number)
 	local held = {}
 	fx:run(1.35, spd, function(t)
 		local f = (aimDirOf(char))
-		local d = unit(f * 0.82 + V(0, 0.57, 0))
+		local d = unit(f * 0.92 + V(0, -0.38, 0))
 		local nock, center, rot, bowPos = greatFrame(char, held, t, d, REL, 5.4, 30, 0.4)
 		bow.update(center, rot, drawAmount(t, 0.12, 0.34, REL), ramp(t, 0.07, 0.3), 1 - ramp(t, 0.9, 1.15), t <= REL and nock or nil)
 		rings(t, 0.2, REL, center, d)
@@ -726,11 +726,11 @@ IMPACT.ShockwaveArrow = function(caster: Player, origin: Vector3, dir: Vector3, 
 		task.delay(LAND, shake, 0.6, 0.18)
 	end
 	fx:run(LAND + 1.4, 1, function(t)
-		arrow.fly(t, 0, LAND, from, tip, 1, 0.9, 7, 10)
+		arrow.fly(t, 0, LAND, from, tip, 1, 0.9, 0, 10)
 		for k, p in ipairs(trail) do
 			local u = t / LAND - k * 0.07
 			local v = (u >= 0 and u <= 1 and t < LAND + 0.1) and 1 - k / 11 or 0
-			diaPut(p, at(from:Lerp(tip, math.max(0, u)) + V(0, 7 * sin(pi * math.max(0, u)), 0), look(tip - from)), 0.2, 0.2, 0.8, v)
+			diaPut(p, at(from:Lerp(tip, math.max(0, u)), look(tip - from)), 0.2, 0.2, 0.8, v)
 		end
 		local k = ramp(t, LAND, LAND + 0.12)
 		local v = t >= LAND and (0.3 + 0.8 * k) * (1 - ramp(t, LAND + 0.08, LAND + 0.24)) or 0
@@ -1099,7 +1099,10 @@ CAST.RapidNock = function(caster: Player, char: Model, spd: number)
 		{ rec = fx:mesh("SymArrowUp", PALEG), x = -0.52, y = 0, s = 1 },
 		{ rec = fx:mesh("SymArrowUp", PALEG), x = 0.52, y = 0.12, s = 1 },
 	})
-	local held = { newArrow(fx, "mini", PALEG, GOLD, GOLD, 0.8), newArrow(fx, "mini", PALEG, GOLD, GOLD, 0.8) }
+	local held = {}
+	for i = 1, 4 do
+		held[i] = newArrow(fx, "mini", PALEG, GOLD, GOLD, 0.8)
+	end
 	local wrist = { fx:mesh("RingTeeth4", GOLD), fx:mesh("RingTeeth4", PALEG) }
 	local spiral = {}
 	for i = 1, 6 do
@@ -1112,9 +1115,10 @@ CAST.RapidNock = function(caster: Player, char: Model, spd: number)
 		end
 		local hand = partPos(char, "RightHand", r.Position)
 		local g = gripOf(char)
-		local d = t < 0.4 and V(0, 1, 0) or flat(r.CFrame.LookVector)
-		for i, a in ipairs(held) do -- the two arrows of the move itself: held up, never shot
-			a.put(hand + r.CFrame.RightVector * ((i - 1.5) * 0.45), d, window(t, 0.2, ON + 0.1, 0.08, 0.1))
+				for i, a in ipairs(held) do -- a fan of arrows between the fingers, never shot
+			local right = r.CFrame.RightVector
+			local d = unit(right * ((i - 2.5) * 0.45) + V(0, 1, 0) + flat(r.CFrame.LookVector) * 0.15)
+			a.put(hand + right * ((i - 2.5) * 0.12) - V(0, 0.4, 0), d, window(t, 0.36, 1.2, 0.08, 0.2))
 		end
 		frame(t, char, ON)
 		for i, w in ipairs(wrist) do

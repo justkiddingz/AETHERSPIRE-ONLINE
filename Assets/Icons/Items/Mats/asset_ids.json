@@ -7,5 +7,17 @@
   "mat_spore": 100405574920945,
   "mat_boar_tusk": 104697245097543,
   "mat_wolf_pelt": 86215071172577,
-  "_old_flat_ids_replaced": {"mat_spore": 98531654424882, "mat_boar_tusk": 104989261179433, "mat_wolf_pelt": 132136037150136}
+  "_old_flat_ids_replaced": {
+    "mat_spore": 98531654424882,
+    "mat_boar_tusk": 104989261179433,
+    "mat_wolf_pelt": 132136037150136
+  },
+  "mat_toad_wart": 131200712707019,
+  "mat_leech_slime": 139133937262026,
+  "mat_mist_essence": 105947470363424,
+  "mat_lurker_scale": 122624638400328,
+  "mat_bloat_spore": 80541011102489,
+  "mat_stalker_plume": 70476211863438,
+  "mat_bog_clay": 128699759193906,
+  "mat_volt_gill": 85732588070016
 }

@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: Mossguard</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>Mossguard: เปรียบเทียบ 4 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-4 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>1_Mossguard_Alert</td><td>เจอเรา (ตอนขึ้น !)</td><td>0.95</td><td>-6.0</td><td>-18.18</td><td>625</td></tr><tr><td>2</td><td>2_Mossguard_Attack</td><td>โจมตี (ตอนขว้าง)</td><td>0.85</td><td>-3.0</td><td>-16.42</td><td>866</td></tr><tr><td>3</td><td>3_Mossguard_Death</td><td>ตาย</td><td>1.7</td><td>-3.5</td><td>-15.98</td><td>568</td></tr><tr><td>4</td><td>4_Mossguard_Impact</td><td>ก้อนหินโดนเรา</td><td>0.8</td><td>-3.0</td><td>-16.82</td><td>712</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>1_Mossguard_Alert</b> <span class="t">เจอเรา (ตอนขึ้น !)</span>
+  <a href="1_Mossguard_Alert.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.95 s &middot; Peak -6.0 dBFS &middot; RMS -18.18 dBFS
+  &middot; ศูนย์กลางความถี่ 625 Hz</div>
+ <img src="_preview/1_Mossguard_Alert_wave.png"><img src="_preview/1_Mossguard_Alert_spec.png">
+ <div class="rc"><b>แนวทาง:</b> หินครูดกัน ตื่นขึ้น<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a1" src="1_Mossguard_Alert.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>2_Mossguard_Attack</b> <span class="t">โจมตี (ตอนขว้าง)</span>
+  <a href="2_Mossguard_Attack.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.85 s &middot; Peak -3.0 dBFS &middot; RMS -16.42 dBFS
+  &middot; ศูนย์กลางความถี่ 866 Hz</div>
+ <img src="_preview/2_Mossguard_Attack_wave.png"><img src="_preview/2_Mossguard_Attack_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ยกก้อนหิน แล้วทุ่มออกไป<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a2" src="2_Mossguard_Attack.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>3_Mossguard_Death</b> <span class="t">ตาย</span>
+  <a href="3_Mossguard_Death.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.7 s &middot; Peak -3.5 dBFS &middot; RMS -15.98 dBFS
+  &middot; ศูนย์กลางความถี่ 568 Hz</div>
+ <img src="_preview/3_Mossguard_Death_wave.png"><img src="_preview/3_Mossguard_Death_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ร่างหินพังครืนเป็นกอง<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a3" src="3_Mossguard_Death.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>4_Mossguard_Impact</b> <span class="t">ก้อนหินโดนเรา</span>
+  <a href="4_Mossguard_Impact.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.8 s &middot; Peak -3.0 dBFS &middot; RMS -16.82 dBFS
+  &middot; ศูนย์กลางความถี่ 712 Hz</div>
+ <img src="_preview/4_Mossguard_Impact_wave.png"><img src="_preview/4_Mossguard_Impact_spec.png">
+ <div class="rc"><b>แนวทาง:</b> หินแตกกระจาย<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a4" src="4_Mossguard_Impact.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=4)play(k)});</script></body></html>

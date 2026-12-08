@@ -3,9 +3,7 @@ Aetherspire - MONSTER icons as STYLIZED 3D RENDERS of the REAL in-game models (u
 and the AUTO hunt target filter). Same camera / light / shadow setup as damage_icons_3d.py + mat_icons_3d.py
 (docs/ASSET_ART_DIRECTION.md): 3/4 ortho camera from the front-left and a little above, key light top-left, cool rim,
 contact shadow, transparent background.
-Needs the 8 monster build scripts to have been run first (each builds its collections, default colour used here):
-  Hornhare_Brown, Slime_Blue (= Puff Slime), Sproutling_Spring, ThornbackBear_Brown, Capshroom_Crimson,
-  Rotboar_v3_Umber, Mossguard_Granite, Thornwolf_v3_Grey   (the Config.Monsters first colour of each)
+Needs scene "F1Rework" (run f1_rework_concepts.py first).
 Scene "MonIcons3D"; renders -> Assets/Icons/Monsters/<name>.png (256 px). Crop: python tools/icons/mon_icons_crop.py
 Run in Blender: exec(open(r"<repo>/Assets/Blender/scripts/mon_icons_3d.py", encoding="utf-8").read())
 Globals before exec: ONLY = ["mon_bear", ...] renders just those.
@@ -23,17 +21,30 @@ os.makedirs(OUT, exist_ok=True)
 RES = 256
 ONLY = globals().get("ONLY")
 
-# icon file -> (collection of the default colour, frame to show). Frame 1 = Idle pose.
+# icon file -> monster root in scene "F1Rework" (f1_rework_concepts.py, 2026-12-09 set; the colours are the first variant).
 MONSTERS = {
-    "mon_hornhare": "Hornhare_Brown",
-    "mon_puffslime": "Slime_Blue",
-    "mon_sproutling": "Sproutling_Spring",
-    "mon_bear": "ThornbackBear_Brown",
-    "mon_capshroom": "Capshroom_Crimson",
-    "mon_rotboar": "Rotboar_v3_Umber",
-    "mon_mossguard": "Mossguard_Granite",
-    "mon_thornwolf": "Thornwolf_v3_Grey",
+    "mon_hornhare": "Hornhare",
+    "mon_puffslime": "SlimeA_Wing",
+    "mon_sproutling": "Sproutling",
+    "mon_bear": "ThornbackBear",
+    "mon_capshroom": "Capshroom",
+    "mon_rotboar": "Rotboar",
+    "mon_mossguard": "Mossguard",
+    "mon_thornwolf": "Thornwolf",
+    # Floor 2: scene "F2Rework" (f2_rework_concepts.py)
+    "mon_bogtoad": "Bogtoad",
+    "mon_mireleech": "MireLeech",
+    "mon_mistwisp": "Mistwisp",
+    "mon_swamplurker": "SwampLurker",
+    "mon_bloatcap": "Bloatcap",
+    "mon_marshstalker": "MarshStalker",
+    "mon_boggolem": "BogGolem",
+    "mon_voltgilleel": "VoltgillEel",
 }
+F2 = {"mon_bogtoad", "mon_mireleech", "mon_mistwisp", "mon_swamplurker", "mon_bloatcap", "mon_marshstalker",
+      "mon_boggolem", "mon_voltgilleel"}
+# floating dust / glow bits the game export drops as well
+DROP_PARTS = {"Puddle", "Drops", "Motes", "Swirl", "Breath", "Orbs", "Ground"}
 if ONLY:
     MONSTERS = {k: v for k, v in MONSTERS.items() if k in ONLY}
 
@@ -118,13 +129,25 @@ def aim(ob, target):
     ob.rotation_euler = d.to_track_quat("-Z", "Y").to_euler()
 
 
-for name, cname in MONSTERS.items():
-    coll = bpy.data.collections[cname]
-    COLL.children.link(coll)
-    sc.frame_set(1)
+# dark bodies need more light to read on the navy UI (stops)
+EXPOSURE = {"mon_thornwolf": 1.5, "mon_mossguard": 0.8, "mon_rotboar": 0.6, "mon_bear": 0.4, "mon_voltgilleel": 0.8,
+            "mon_mireleech": 0.5, "mon_boggolem": 0.5, "mon_swamplurker": 0.4}
+for name, rname in MONSTERS.items():
+    root = bpy.data.scenes["F2Rework" if name in F2 else "F1Rework"].objects[rname]
+    holder = bpy.data.collections.new("MO_" + rname)
+    COLL.children.link(holder)
+    objs = []
+    for o in root.children:
+        if o.type != "MESH" or o.get("part") in DROP_PARTS:
+            continue
+        d = o.copy()                       # same mesh, placed round the world origin (the root only offsets the line-up)
+        d.parent = None
+        d.matrix_world = o.matrix_basis.copy()
+        d.hide_render = False
+        holder.objects.link(d)
+        objs.append(d)
     bpy.context.view_layer.update()
-    objs = [o for o in coll.all_objects if o.type == "MESH" and not o.hide_render]
-    pts = [o.matrix_world @ Vector(c) for o in objs for c in o.bound_box if max(o.scale) > 0.01 or o.parent]
+    pts = [o.matrix_world @ Vector(c) for o in objs for c in o.bound_box]
     lo = Vector((min(p.x for p in pts), min(p.y for p in pts), min(p.z for p in pts)))
     hi = Vector((max(p.x for p in pts), max(p.y for p in pts), max(p.z for p in pts)))
     c = (lo + hi) / 2
@@ -139,8 +162,11 @@ for name, cname in MONSTERS.items():
     fill.location = c + Vector((2.5, -3.0, -0.5))
     aim(fill, c)
     catcher.location = (c.x, c.y, lo.z - 0.01)
+    sc.view_settings.exposure = EXPOSURE.get(name, 0.0)
     sc.render.filepath = os.path.join(OUT, name + ".png")
     bpy.ops.render.render(write_still=True, scene=sc.name)
     print("rendered", name, "size", tuple(round(v, 2) for v in (hi - lo)))
-    COLL.children.unlink(coll)
+    for o in objs:
+        bpy.data.objects.remove(o, do_unlink=True)
+    bpy.data.collections.remove(holder)
 print("[MonIcons3D] done ->", OUT)

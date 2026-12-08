@@ -1,0 +1,114 @@
+{
+ "F2Bloatcap_Alert": [
+  0.1,
+  0.75
+ ],
+ "F2Bloatcap_Death": [
+  1.35,
+  1.5
+ ],
+ "F2Bloatcap_Heavy": [
+  3.35,
+  2.3
+ ],
+ "F2BogGolem_Alert": [
+  6.15,
+  1.1
+ ],
+ "F2BogGolem_Attack": [
+  7.75,
+  1.2
+ ],
+ "F2BogGolem_Death": [
+  9.45,
+  1.8
+ ],
+ "F2BogGolem_Heavy": [
+  11.75,
+  2.2
+ ],
+ "F2Bogtoad_Alert": [
+  14.45,
+  0.7
+ ],
+ "F2Bogtoad_Attack": [
+  15.65,
+  0.95
+ ],
+ "F2Bogtoad_Death": [
+  17.1,
+  1.3
+ ],
+ "F2Bogtoad_Heavy": [
+  18.9,
+  1.5
+ ],
+ "F2MarshStalker_Alert": [
+  20.9,
+  0.7
+ ],
+ "F2MarshStalker_Attack": [
+  22.1,
+  0.75
+ ],
+ "F2MarshStalker_Death": [
+  23.35,
+  1.5
+ ],
+ "F2MireLeech_Alert": [
+  25.35,
+  0.65
+ ],
+ "F2MireLeech_Attack": [
+  26.5,
+  1.2
+ ],
+ "F2MireLeech_Death": [
+  28.2,
+  1.3
+ ],
+ "F2Mistwisp_Alert": [
+  30.0,
+  0.85
+ ],
+ "F2Mistwisp_Attack": [
+  31.35,
+  0.8
+ ],
+ "F2Mistwisp_Death": [
+  32.65,
+  1.4
+ ],
+ "F2Mistwisp_Impact": [
+  34.55,
+  0.7
+ ],
+ "F2SwampLurker_Alert": [
+  35.75,
+  0.95
+ ],
+ "F2SwampLurker_Attack": [
+  37.2,
+  0.9
+ ],
+ "F2SwampLurker_Death": [
+  38.6,
+  1.6
+ ],
+ "F2SwampLurker_Heavy": [
+  40.7,
+  1.8
+ ],
+ "F2VoltgillEel_Alert": [
+  43.0,
+  0.7
+ ],
+ "F2VoltgillEel_Death": [
+  44.2,
+  1.5
+ ],
+ "F2VoltgillEel_Heavy": [
+  46.2,
+  2.0
+ ]
+}

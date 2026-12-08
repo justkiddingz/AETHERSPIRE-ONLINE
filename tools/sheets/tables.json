@@ -92,27 +92,8 @@
         3.2,
         "สุ่ม Blue/Green/Purple",
         "Blue / Green / Purple",
-        "โมเดล Slime v2 (slime_v2.py, asset 83069406655523) ย่อ 70% (VisualScale = 0.7)",
+        "f1_rework_concepts.py → f1_rework_export.py (asset 84525791968108, ชุดใหม่ 2026-12-09; ท่าอยู่ใน Shared.F1Monsters)",
         "1 (Sunlit Meadow, 9 ตัว / 6 จุดเกิด), เกิดใหม่ 5 วิ, เลิกไล่เมื่อห่างจุดเกิด 60 studs"
-      ],
-      [
-        "Slime",
-        "Moss Slime",
-        3,
-        60,
-        6,
-        4,
-        2.2,
-        22,
-        9,
-        40,
-        "Splat: ย่อตัวแล้วแผ่แบนใส่วงแดง",
-        0.9,
-        4.5,
-        "Blue",
-        "Blue / Green / Purple",
-        "slime_v2.py (asset 83069406655523)",
-        "1"
       ],
       [
         "Bear",
@@ -130,7 +111,7 @@
         5,
         "สุ่ม Brown/Black/White",
         "Brown / Black / White",
-        "bear_lowpoly.py (asset 128297355632589)",
+        "f1_rework_concepts.py → f1_rework_export.py (asset 84525791968108, ชุดใหม่ 2026-12-09; ท่าอยู่ใน Shared.F1Monsters)",
         "2 (Mosswood, 5 ตัว / 5 จุดเกิด), ดุ"
       ],
       [
@@ -149,7 +130,7 @@
         3.5,
         "สุ่ม Spring/Autumn/Blossom",
         "Spring / Autumn / Blossom",
-        "sproutling_lowpoly.py → export_monster.py (asset 109703526061685, 3.3 studs/m)",
+        "f1_rework_concepts.py → f1_rework_export.py (asset 84525791968108, ชุดใหม่ 2026-12-09; ท่าอยู่ใน Shared.F1Monsters)",
         "2 (Mosswood, 16 ตัว / 10 จุดเกิด)"
       ],
       [
@@ -168,7 +149,7 @@
         3.5,
         "สุ่ม Crimson/Azure/Violet",
         "Crimson / Azure / Violet",
-        "capshroom_lowpoly.py → export_monster.py (asset 113315815508058, 3.4 studs/m)",
+        "f1_rework_concepts.py → f1_rework_export.py (asset 84525791968108, ชุดใหม่ 2026-12-09; ท่าอยู่ใน Shared.F1Monsters)",
         "3 (Sporecap Hollow, 11 ตัว / 7 จุดเกิด)"
       ],
       [
@@ -187,7 +168,7 @@
         4,
         "สุ่ม Umber/Ashen/Dusk",
         "Umber / Ashen / Dusk",
-        "rotboar_v3.py (facet_lib) → export_monster.py (asset 123278705950123 v3 Classic+Stylized low-poly, 4.42 studs/m; v2 สำรอง AssetPreview.Rotboar_v2_live)",
+        "f1_rework_concepts.py → f1_rework_export.py (asset 84525791968108, ชุดใหม่ 2026-12-09; ท่าอยู่ใน Shared.F1Monsters)",
         "3 (Sporecap Hollow, 11 ตัว / 8 จุดเกิด)"
       ],
       [
@@ -206,7 +187,7 @@
         5,
         "สุ่ม Granite/Sandstone/Basalt",
         "Granite / Sandstone / Basalt",
-        "mossguard_lowpoly.py → export_monster.py (asset 79948337741023, 4.0 studs/m)",
+        "f1_rework_concepts.py → f1_rework_export.py (asset 84525791968108, ชุดใหม่ 2026-12-09; ท่าอยู่ใน Shared.F1Monsters)",
         "4 (Rootbound Ruins, 5 ตัว / 5 จุดเกิด)"
       ],
       [
@@ -225,12 +206,164 @@
         3.5,
         "สุ่ม Grey/Brown/Shadow",
         "Grey / Brown / Shadow",
-        "thornwolf_v3.py (facet_lib) → export_monster.py (asset 77995104271559 v3 Classic+Stylized low-poly, 3.5 studs/m; ตัวเดิมสำรอง AssetPreview.Thornwolf_v2_live)",
+        "f1_rework_concepts.py → f1_rework_export.py (asset 84525791968108, ชุดใหม่ 2026-12-09; ท่าอยู่ใน Shared.F1Monsters)",
         "4 (Rootbound Ruins, 12 ตัว / 6 จุดเกิด ฝูงละ 2)"
       ],
       [
+        "Bogtoad",
+        "Bogtoad",
+        "16-19",
+        "615 +36.7/เลเวล",
+        "82 +4/เลเวล",
+        4,
+        2.6,
+        "ไม่ดุ",
+        10,
+        "210 +13.4/เลเวล",
+        "กระโดดทับ (ไม่มีวง) / แลบลิ้นดึง (เส้นแดง, ดึงมาหน้าตัว, คูลดาวน์ 9)",
+        "ลิ้น 0.9",
+        "ทับ 4 · ลิ้นยาว 18 กว้าง 3.6",
+        "สุ่ม Moss/Mud/Azure",
+        "Moss / Mud / Azure",
+        "f2_rework_concepts.py → f2_rework_export.py (asset 92944716309867; ท่า+เอฟเฟกต์ใน Shared.F2Monsters)",
+        "2 (Reedmire Shallows, 12 ตัว / 4 จุดเกิด)"
+      ],
+      [
+        "MireLeech",
+        "Mire Leech",
+        "16-19",
+        "460 +28.4/เลเวล",
+        "58 +3/เลเวล",
+        4,
+        2.0,
+        "ดุ 30%",
+        9,
+        "160 +10.1/เลเวล",
+        "ฉกดูดเลือด (ฟื้น 4% HP เมื่อโดน)",
+        "-",
+        3.6,
+        "สุ่ม Violet/Crimson/Teal",
+        "Violet / Crimson / Teal",
+        "f2_rework_concepts.py → f2_rework_export.py (asset 92944716309867; ท่า+เอฟเฟกต์ใน Shared.F2Monsters)",
+        "2 (Reedmire Shallows, 12 ตัว / 4 จุดเกิด)"
+      ],
+      [
+        "Mistwisp",
+        "Mistwisp",
+        "20-23",
+        "485 +41.7/เลเวล",
+        "112 +5/เลเวล",
+        "= ระยะธนู",
+        3.2,
+        "ดุ 50%",
+        9,
+        "170 +8.4/เลเวล",
+        "ตีไกล: ลูกหมอกตามเป้า",
+        "-",
+        "-",
+        "สุ่ม Dusk/Violet/Jade",
+        "Dusk / Violet / Jade",
+        "f2_rework_concepts.py → f2_rework_export.py (asset 92944716309867; ท่า+เอฟเฟกต์ใน Shared.F2Monsters)",
+        "2 (Drowned Grove, 12 ตัว / 4 จุดเกิด)"
+      ],
+      [
+        "SwampLurker",
+        "Swamp Lurker",
+        "20-23",
+        "845 +71.7/เลเวล",
+        "100 +5/เลเวล",
+        4.5,
+        2.4,
+        "ดุ",
+        12,
+        "295 +15.1/เลเวล",
+        "งับ (ไม่มีวง) / ฟาดหางรอบตัว (วงแดง x1.3, คูลดาวน์ 8)",
+        "หาง 1.1",
+        "งับ 3.8 · หาง 8",
+        "สุ่ม Marsh/Mud/Slate",
+        "Marsh / Mud / Slate",
+        "f2_rework_concepts.py → f2_rework_export.py (asset 92944716309867; ท่า+เอฟเฟกต์ใน Shared.F2Monsters)",
+        "2 (Drowned Grove, 12 ตัว / 4 จุดเกิด)"
+      ],
+      [
+        "Bloatcap",
+        "Bloatcap",
+        "24-27",
+        "870 +66.7/เลเวล",
+        "118 +5/เลเวล",
+        4,
+        3.0,
+        "ดุ",
+        8,
+        "280 +11.7/เลเวล",
+        "พองแล้วระเบิดสปอร์รอบตัว (วงแดง, ไม่ตาย ระเบิดซ้ำ)",
+        1.5,
+        8,
+        "สุ่ม Plum/Rust/Teal",
+        "Plum / Rust / Teal",
+        "f2_rework_concepts.py → f2_rework_export.py (asset 92944716309867; ท่า+เอฟเฟกต์ใน Shared.F2Monsters)",
+        "2 (Fungal Bog, 12 ตัว / 4 จุดเกิด)"
+      ],
+      [
+        "MarshStalker",
+        "Marsh Stalker",
+        "24-27",
+        "870 +66.7/เลเวล",
+        "105 +5/เลเวล",
+        5,
+        2.0,
+        "ดุ 70%",
+        14,
+        "280 +11.7/เลเวล",
+        "จิกด้วยจะงอย (ไม่มีวง)",
+        "-",
+        3.6,
+        "สุ่ม Blue/Ash/Russet",
+        "Blue / Ash / Russet",
+        "f2_rework_concepts.py → f2_rework_export.py (asset 92944716309867; ท่า+เอฟเฟกต์ใน Shared.F2Monsters)",
+        "2 (Fungal Bog, 12 ตัว / 4 จุดเกิด)"
+      ],
+      [
+        "BogGolem",
+        "Bog Golem",
+        "28-30",
+        "1250 +40/เลเวล",
+        "165 +7/เลเวล",
+        5.5,
+        3.0,
+        "ดุ",
+        8,
+        "365 +15/เลเวล",
+        "ทุบ (ไม่มีวง) / ขว้างโคลน (วงแดง x1.2, คูลดาวน์ 8)",
+        "โคลน 1.5",
+        "ทุบ 5 · โคลน 5",
+        "สุ่ม Peat/Clay/Slate",
+        "Peat / Clay / Slate",
+        "f2_rework_concepts.py → f2_rework_export.py (asset 92944716309867; ท่า+เอฟเฟกต์ใน Shared.F2Monsters)",
+        "2 (Sunken Shrine, 12 ตัว / 4 จุดเกิด)"
+      ],
+      [
+        "VoltgillEel",
+        "Voltgill Eel",
+        "28-30",
+        "960 +35/เลเวล",
+        "140 +6/เลเวล",
+        18,
+        3.2,
+        "ดุ",
+        10,
+        "280 +12.5/เลเวล",
+        "สายฟ้าเป็นเส้น (เส้นแดง)",
+        1.2,
+        "ยาว 26 กว้าง 3.6",
+        "สุ่ม Violet/Abyss/Crimson",
+        "Violet / Abyss / Crimson",
+        "f2_rework_concepts.py → f2_rework_export.py (asset 92944716309867; ท่า+เอฟเฟกต์ใน Shared.F2Monsters)",
+        "2 (Sunken Shrine, 12 ตัว / 4 จุดเกิด)"
+      ],
+      [
         "(กติการ่วม)",
-        "เกิดใหม่ทุก 5 วิ; ไล่เฉพาะผู้เล่นในโซนตัวเอง (พื้น Floor ใต้จุดเกิด); เลือดรีเซ็ตเฉพาะตอนผู้เล่นออกนอกโซน; ตีโดน 1 ครั้ง = ได้ EXP 100%",
+        "มอน Floor 1 ชุดใหม่เข้าเกมแล้ว 8 ชนิด (2026-12-09, Shared.F1Monsters: ท่า + เอฟเฟกต์ตอนโจมตี, ตาเรืองแสงเท่านั้น) · กติกา: เกิดใหม่ 10-15 วิ; ตัวดุ (aggressive) เห็นรอบตัว 360°; ไล่ได้ไกลจากจุดเกิด 40 studs และเฉพาะผู้เล่นในโซนตัวเอง; กลับถึงจุดแล้วฟื้นเลือด 30%/วิ จนเต็ม; ไม่ลงน้ำลึก (≥1.2 studs) และตีมอนจากในน้ำลึกไม่ได้ (2026-12-09); ตีโดน 1 ครั้ง = ได้ EXP 100% · เสียงประจำตัว เจอเรา/โจมตี/ตาย + หมูป่าพุ่งชน + สปอร์/หินโดน (asset 100680522114319, 2026-12-09) · ไอคอนใหม่จากโมเดลจริง",
         "",
         "",
         "",
@@ -406,7 +539,7 @@
     "note": "ตรวจกับเกมจริง 2026-12-06: ระยะสายใกล้ 6 ทุกอาวุธ สายไกล 30 · คริติคอล 10% ×1.5 · ท่า 3 ของคอมโบ ×1.3 · คอมโบรีเซ็ต 2 วิ · key เดิม 'Axe' ถูกเปลี่ยนเป็น 'Greatsword' ทั้งเกม+เซฟเก่า (migrateLegacy) · Grimoire ยังไม่มีสกิล"
   },
   "Skills": {
-    "note": "ระบบสกิล 5-6 ช่อง: 3 ดาเมจ, บัพ, ป้องกัน · กด K ในเมืองเพื่อจัดสกิล · ล็อคเป้าแล้วกดสกิลโจมตีนอกระยะ = เดินเข้าหาก่อนแล้วค่อยปล่อย · ตอนนี้มีสกิลจริง 6 อาวุธ (ธนู, มีดคู่, ดาบโล่, Greatsword, หอก, Staff) ยกเว้น Grimoire · ค่าทั้งหมดอ่านจาก Config.Skills ของเกมจริง 2026-12-06 (ชุดอาวุธใหม่ตัวเลขเป็นร่างทดลอง) · ป้องกัน = ค่าหลบ (ดาบโล่/Staff บางท่า = โล่) ไม่ใช่อมตะ · Blazing Blade เปลี่ยนเป็น 'ตีมอนที่ติด DoT ของเราแรงขึ้น 30%' (2026-12-06) · ช่อง 'ล็อกตัว' ของ Staff = เวลาร่าย",
+    "note": "ระบบสกิล 5-6 ช่อง: 3 ดาเมจ, บัพ, ป้องกัน · กด K จัดสกิลได้ทุกที่ยกเว้นลานบอส และสกิลในช่องนั้นต้องคูลดาวน์เสร็จก่อน (2026-12-09) · ล็อคเป้าแล้วกดสกิลโจมตีนอกระยะ = เดินเข้าหาก่อนแล้วค่อยปล่อย · ตอนนี้มีสกิลจริง 6 อาวุธ (ธนู, มีดคู่, ดาบโล่, Greatsword, หอก, Staff) ยกเว้น Grimoire · ค่าทั้งหมดอ่านจาก Config.Skills ของเกมจริง 2026-12-06 (ชุดอาวุธใหม่ตัวเลขเป็นร่างทดลอง) · ป้องกัน = ค่าหลบ (ดาบโล่/Staff บางท่า = โล่) ไม่ใช่อมตะ · Blazing Blade เปลี่ยนเป็น 'ตีมอนที่ติด DoT ของเราแรงขึ้น 30%' (2026-12-06) · ช่อง 'ล็อกตัว' ของ Staff = เวลาร่าย",
     "rows": [
       [
         "อาวุธ",
@@ -560,8 +693,8 @@
         5,
         1.6,
         "30 (เดินเข้าอัตโนมัติ หยุดห่าง 1.6)",
-        1.35,
-        "พุ่งเข้าหาเป้า แทง/ฟัน 3 จังหวะ รอยฟันค้างในอากาศแล้วฉีกพร้อมกัน + มีดเงา 5 เล่มปักเข้า (0.28 / 0.40 / 0.58 / ปิด 0.86 วิ · แบ่งดาเมจ 20/20/20/40)",
+        1.5,
+        "พุ่งเข้าหาเป้า แทง 2 จังหวะ แล้วเงานินจา 4 ตัวพุ่งฟันจากรอบทิศ ปิดด้วยรอยฟันฉีกพร้อมกัน (0.28 / 0.40 / 0.52 / 0.64 / 0.76 / ปิด 1.02 วิ · แบ่งดาเมจ 15/15/10/10/10/40)",
         1
       ],
       [
@@ -573,7 +706,7 @@
         1.3,
         "รอบตัว r11 (เดินเข้าอัตโนมัติถึง 9)",
         1.65,
-        "หมุน 3 รอบ รอยฟันเป็นวง 3 ชั้น มีดเงา 8 เล่มวนออกแล้วปักพื้นที่ r11 (0.52 / 0.72 / 0.92 / ปิด 1.18 วิ · 20/20/20/40)",
+        "หมุน 3 รอบ ดาวกระจายวนออก คุไนปักรอบวง r11 แล้วดึงกลับทั้งหมด (0.52 / 0.72 / 0.92 / ปิด 1.38 วิ · 20/20/20/40)",
         5
       ],
       [
@@ -584,8 +717,8 @@
         12,
         1.8,
         "30 (เดินเข้าอัตโนมัติ หยุดห่าง 1.6 ไม่พุ่ง)",
-        1.55,
-        "มีดเงา 3 เล่มปักตรึงเป้า (สตั๊น 5 วิ ตั้งแต่จังหวะแรก) แล้วฟันต้นคอ + ตาข่ายสามเหลี่ยมค้างเท่าเวลาสตั๊น (0.30 / 0.45 / 0.60 / ปิด 1.00 · 15/15/15/55)",
+        1.6,
+        "ปาคุไนตรึงเงาเป้า (สตั๊น 5 วิ ตั้งแต่จังหวะแรก) หายตัวไปโผล่หลังเป้า ฟันต้นคอ แล้วยืนอยู่ตรงนั้น (0.32 / 0.70 / 0.85 / ปิด 1.08 · 15/15/15/55)",
         15
       ],
       [
@@ -819,115 +952,115 @@
       [
         "Greatsword",
         "ดาเมจ · Single · Dash",
-        "Cinder Cleave",
+        "Crimson Rend",
         14,
         7,
         2.4,
         "ระยะ 30 · 3 ฮิต",
-        1.1,
-        "Dash at the target and cleave it three times: a rising cut, a back-hand cut and a heavy downward chop.",
+        1.6,
+        "Dash at the target: cut across, cut back, then the living blade bites through.",
         1
       ],
       [
         "Greatsword",
-        "ดาเมจ · Single · Burn",
-        "Molten Twist",
+        "ดาเมจ · Single · Bleed",
+        "Devouring Bite",
         14,
         8,
         1.6,
-        "ระยะ 8 · DoT 6 วิ (×0.3/วิ)",
-        1.5,
-        "Cut down from the shoulder, drive the blade into the target and twist it twice: the wound is lit with lava and burns for 6 s.",
+        "ระยะ 8 · 7 ฮิต · DoT 6 วิ (×0.3/วิ)",
+        2.75,
+        "Drive the living blade into the target, let its jaws bite and shake it, then rip it out: the wound bleeds for 6 s.",
         5
       ],
       [
         "Greatsword",
         "ดาเมจ · Single · Stun",
-        "Magma Crusher",
+        "Jawbreaker",
         18,
         14,
         2,
-        "ระยะ 8 · สตั๊น 4 วิ",
-        1.25,
-        "Wind up and smash the target flat with the greatsword: stunned for 4 s (lava spikes pin the target for the stun time).",
+        "ระยะ 8 · 2 ฮิต · สตั๊น 4 วิ",
+        1.9,
+        "A wide hew, then the jaw-headed blade comes down like a hammer: stunned for 4 s.",
         15
       ],
       [
         "Greatsword",
         "ดาเมจ · AoE",
-        "Volcanic Plunge",
+        "Abyssal Maw",
         20,
         14,
         2.4,
         "รัศมี 11 · เดินเข้าหา 9 · 3 ฮิต",
-        2.6,
-        "Plunge the blade into the ground and press it deeper three times; each press sends a wave of lava spikes further out (r 4, 7.5, 11) and the lava floor grows with them. Enemies near you are hit by every wave.",
+        4.1,
+        "Wake the blade and strike twice, then a giant jaw bites up out of the earth. Three waves reach further each time (r 4, 7.5, 11).",
         20
       ],
       [
         "Greatsword",
-        "ดาเมจ · AoE · Line · Burn",
-        "Flame Wave",
+        "ดาเมจ · AoE · Line · Bleed",
+        "Hunting Fangs",
         20,
         12,
         1.8,
-        "เดินเข้าหา 12 · DoT 6 วิ (×0.25/วิ)",
-        0.8,
-        "Drive the blade into a wave of flame that bursts out of the ground 16 studs ahead in a cone that widens from narrow to 16 studs and leaves everything it crosses burning for 6 s.",
+        "เดินเข้าหา 12 · 2 ฮิต · DoT 6 วิ (×0.25/วิ)",
+        1.45,
+        "Send two jaws running along the ground, 16 studs ahead in a widening cone; everything they cross bleeds for 6 s.",
         25
       ],
       [
         "Greatsword",
         "ดาเมจ · AoE · Stun",
-        "Leap Slam",
+        "Feeding Frenzy",
         24,
         18,
         2.2,
-        "รัศมี 11 · เดินเข้าหา 9 · สตั๊น 2 วิ",
-        1.6,
-        "Jump and bring the greatsword down: everything around the landing is stunned for 2 s.",
+        "รัศมี 11 · เดินเข้าหา 9 · 2 ฮิต · สตั๊น 2 วิ",
+        1.7,
+        "Leap and bring the greatsword down: four jaws snap shut and everything near is stunned for 2 s.",
         35
       ],
       [
         "Greatsword",
         "บัพ · Bonus vs DoT targets",
-        "Blazing Blade",
+        "Bloodscent",
         12,
         25,
         "-",
         "นาน 15 วิ",
-        1,
-        "Set the blade alight: for 15 s your hits deal 30% more damage to a monster that is under one of your damage-over-time effects (burn, bleed, poison...). Not an element. (changed 2026-12-06, was: basic attacks burn)",
+        1.5,
+        "The blade smells blood: for 15 s your hits deal 30% more damage to a monster that is under one of your damage-over-time effects (bleed, poison...).",
         10
       ],
       [
         "Greatsword",
         "บัพ · Damage · Low-HP bonus",
-        "Bloodfire Rage",
+        "Blood Rage",
         16,
         35,
         "-",
         "นาน 15 วิ",
-        1.1,
+        1.7,
         "+15% damage, and up to +25% more the less HP you have (max +40%) for 15 s.",
         30
       ],
       [
         "Greatsword",
         "บัพ · Lifesteal (party)",
-        "Ember Heart",
+        "Crimson Pact",
         18,
         30,
         "-",
         "นาน 12 วิ",
-        0.9,
-        "A heart of embers: heal 10% of the damage you deal for 12 s (the party buff of the greatsword).",
+        1.5,
+        "A pact in blood: heal 10% of the damage you deal for 12 s (the party buff of the greatsword).",
         45
       ],
       [
         "Greatsword",
         "ป้องกัน · Counter",
-        "Parry",
+        "Blood Parry",
         10,
         12,
         1.6,
@@ -1371,6 +1504,12 @@
         "บอสสตั๊นตรงๆ ไม่ได้ · สตั๊นเติมหลอด: เติม 0.04 + 0.03×วินาที(สูงสุด 3) ต่อครั้ง · เต็ม = Stagger 2.5 วิ (ขัดสกิลที่กำลังร่าย) แล้วกันสตั๊น 20 วิ",
         "",
         "สตั๊นสั้นกว่า 0.5 วิ ไม่เติม · เติมได้ทุก 0.4 วิ · ไม่มีใครเติม 4 วิ หลอดลด 5%/วิ · DoT ไม่กระทบ · หลอดทองบนหัวบอส + ใต้หลอดเลือดบนหน้าจอ"
+      ],
+      [
+        "ค่าร้านตัดชุด (Pippa + Vivienne)",
+        "1 Gold ต่อการซื้อ 1 ครั้ง",
+        "ยังไม่กำหนด (1 = ค่าทดสอบ)",
+        "Config.Tailor.Price · คิดเงินที่ server (DataService.TailorBuy)"
       ]
     ]
   },
@@ -1594,7 +1733,7 @@
         "Thornback Bear",
         "มอนสเตอร์",
         "128297355632589",
-        "bear_lowpoly.py",
+        "f1_rework_concepts.py → f1_rework_export.py (asset 84525791968108, ชุดใหม่ 2026-12-09; ท่าอยู่ใน Shared.F1Monsters)",
         "Assets.Monsters.Bear.{Brown,Black,White}",
         "มาตรฐานมอนสเตอร์ทุกตัว"
       ],
@@ -1676,7 +1815,7 @@
         "121220146120209",
         "camp_v2.py",
         "Workspace.Map.Floor1.Camp",
-        "กลาง Floor 1 (0,3,305): เต็นท์ 3, กองไฟฟื้นพลัง, Waystone วาร์ป, รั้ว = เขตปลอดภัย"
+        "กลาง Floor 1 (0,3,305): เต็นท์ 3, กองไฟฟื้นพลัง (ทุกกองไฟ HP/MP +5%/วิ หลังไม่โดน/ไม่ตี 3 วิ · ในเมือง +10%/วิ, Config.Rest, 2026-12-09), Waystone วาร์ป, รั้ว = เขตปลอดภัย"
       ],
       [
         "Floor 1 Environment Kit",
@@ -1889,10 +2028,10 @@
       [
         "เสียงสกิล Greatsword (ดาเมจ 6 + Sanguine Bulwark + Parry 2 ไฟล์)",
         "SFX",
-        "CinderCleave 137802466232684 · SearingUppercut 107798505387148 · MagmaCrusher 131857698277924 · FlameWave 88368691260693 · PowerSlash 125427361026577 · LeapSlam 92307898650561 · GreatParry_Skill 94271884260417 · GreatParry_Counter 135219312839632 · SanguineBulwark 74946279784747",
+        "ไฟล์เดียว 97557355039446 แบ่งช่วงด้วย PlaybackRegion (Config.Sounds) · audio_research/scripts/gs_jaw_sounds.py (2026-12-09)",
         "audio_research/scripts/greatsword_skill_sounds_v3.py",
         "Config.Sounds.<SkillId>_Skill (SoundClient เล่นตอน '<id>Cast'; Parry Counter ตอน 'GreatParryCounter')",
-        "Molten Twist เหลือเสียงบิด 2 จังหวะ (ผู้ใช้สั่ง); บัฟใช้เสียงบัฟกลาง"
+        "เสียงใหม่ตามท่ากรามอสูร (อิงเสียงเดิม ไม่มีโทนเครื่องดนตรี); บัฟใช้เสียงบัฟกลาง · รอผู้ใช้ฟังในเกม"
       ],
       [
         "ไอคอนบัฟ Greatsword 3 อัน (HUD)",
@@ -3477,6 +3616,54 @@
         "แผน: รีธีม Spear + SwordShield",
         "ผู้ใช้เห็นว่าความเท่ด้อยกว่าอาวุธอื่น เริ่มจากเลือกธีมใหม่",
         "ยังไม่เริ่ม"
+      ],
+      [
+        "2026-12-08",
+        "มอน Floor 2 เข้าเกมครบ 8 ชนิด",
+        "โมเดล 3 สี ท่า เอฟเฟกต์ เสียง 28 ไอคอนมอน+วัตถุดิบ โซน 4 โซน; แก้ EXP/ความดุของมอน Floor 1 ที่หลุดไปอยู่หลังคอมเมนต์ (Sproutling Capshroom Rotboar Mossguard Thornwolf)",
+        "เสร็จ รอทดสอบ"
+      ],
+      [
+        "2026-12-08",
+        "ดาบใหญ่ F1-F7 ใบกว้างขึ้น 2 เท่า",
+        "ทรงเดิม ใบกว้าง 2 เท่า (การ์ดกว้างตาม, ด้ามเท่าเดิม) + ไอคอนใหม่ 7 รูป; สกิลรอบใหม่: กรามอสูรเป็นเอฟเฟกต์ตอนใช้สกิล, จับสองมือ, idle ขยับ, ท่าหนักแน่นหลายจังหวะ",
+        "เสร็จ (v1045) รอทดสอบ"
+      ],
+      [
+        "2026-12-09",
+        "Greatsword รีเวิร์กรอบสอง: กรามอสูร (ดาบมีชีวิต) + ถือสองมือ + เสียงใหม่ 12 เสียง",
+        "ท่าใหม่ทุกท่า + ตีธรรมดา + ยืนพาดบ่าแบบขยับ · ดาเมจรวม/MP/คูลดาวน์เท่าเดิม แต่เวลาล็อกท่ายาวขึ้น · เสียง rbxassetid 97557355039446 (audio_research/scripts/gs_jaw_sounds.py) · place v1050 (ตีธรรมดาคลิกละ 1 จังหวะ รวมคอมโบ 3)",
+        "เข้าเกมแล้ว ทดสอบบนลานซ้อมครบ 11 ท่า รอผู้ใช้ทดสอบ · ชื่อสกิล/ตราบัฟ/ไอคอนยังธีมไฟ"
+      ],
+      [
+        "2026-12-09",
+        "Greatsword เปลี่ยนชื่อสกิลตามธีม Blood Rage + สถานะไฟไหม้ -> เลือดไหล",
+        "Crimson Rend · Devouring Bite · Jawbreaker · Abyssal Maw · Hunting Fangs · Feeding Frenzy · Bloodscent · Blood Rage · Crimson Pact · Blood Parry · Sanguine Bulwark · สถานะ Gored (ไอคอน Bleed) · place v1051",
+        "เข้าเกมแล้ว · ไอคอน/ตราบัฟยังธีมไฟ"
+      ],
+      [
+        "2026-12-09",
+        "ธนู: ท่าใหม่ทั้ง 11 สกิล + ตีธรรมดา (ธีมเดิม) + เสียงเคลื่อนไหว + สีสตั๊นเป็นฟ้า",
+        "กระโดดจริง Arrow Rain/Shockwave/Barbed · Serrated ดีดถอย 4.2 · Pinning สไลด์เข้า 5 (หยุดก่อนถึงเป้า 4) · ดาเมจ/MP/คูลดาวน์/เวลาเท่าเดิม · เสียง rbxassetid 110142816563158 (audio_research/scripts/bow_moves2_sounds.py) · place v1054",
+        "เข้าเกมแล้ว ทดสอบบนลานซ้อมครบ รอผู้ใช้ทดสอบ"
+      ],
+      [
+        "2026-12-09",
+        "Grimoire รีเวิร์คตามพรีวิวที่อนุมัติ: เงาใหม่ 6 ตัว + เอฟเฟกต์ทุกท่า + เสียงใหม่",
+        "เงาประจำท่า (A1 ยมทูต, A2 หน้ากากดาบคู่, A3 ปีกใบมีด, B1 จอมมาร, B2 อัศวิน, B3 ปากยักษ์) · ตีธรรมดา/บัพไม่มีเงา · Gnawing 6 จังหวะ · ดาเมจรวม/MP/คูลดาวน์เท่าเดิม",
+        "ในเกม (v1056) รอทดสอบ"
+      ],
+      [
+        "2026-12-09",
+        "มีดคู่เปลี่ยนเป็นทรงนินจา (Shinobi Tanto) ครบ 7 ชั้น + ไอคอนใหม่ + ท่ายืน 2B (มือขวาไพล่หลัง)",
+        "สี/ของประดับประจำชั้นเดิม · ด้ามยาวขึ้น · ลบโมเดลมีดเก่าออกแล้ว · สคริปต์ ninja_dagger_lib.py (ใช้ร่วมกับ class_weapons.py)",
+        "ในเกม (v1058) รอทดสอบ · ต่อไป: รีเวิร์คสกิลมีด (คุไน + ดาวกระจาย Venom Wheel)"
+      ],
+      [
+        "2026-12-09",
+        "มีดคู่นินจา: ท่ายืน 2F + 11 สกิล + ตีธรรมดา + เสียงใหม่ เข้าเกม",
+        "Shadow Stab มีเงาพุ่งรอบทิศ · Nerve Strike วาร์ปไปหลังเป้าและอยู่ตรงนั้น · คุไน + ดาวกระจาย · ดาเมจรวม/MP/คูลดาวน์เท่าเดิม · เสียง 122014560287234",
+        "ในเกม (v1060) ทดสอบบนลานซ้อมแล้ว รอผู้ใช้ทดสอบ"
       ]
     ]
   },
@@ -3644,9 +3831,42 @@
         "-",
         "Common",
         "-",
-        "(ยังใช้ไม่ได้)",
-        "136815779257655",
-        "ซ้อนได้ 99"
+        "ฟื้น 20% HP · คูลดาวน์ 10 วิ",
+        "-",
+        "ซ้อนได้ 100 · ร้านค้าขาย 1 Gold (ราคาทดสอบ)"
+      ],
+      [
+        "potion_hp_2",
+        "Greater Health Potion",
+        "ใช้",
+        "-",
+        "Uncommon",
+        "-",
+        "ฟื้น 45% HP · คูลดาวน์ 10 วิ",
+        "-",
+        "ซ้อนได้ 100 · ร้านค้าขาย 1 Gold (ราคาทดสอบ)"
+      ],
+      [
+        "potion_hp_3",
+        "Superior Health Potion",
+        "ใช้",
+        "-",
+        "Epic",
+        "-",
+        "ฟื้น 70% HP · คูลดาวน์ 10 วิ",
+        "-",
+        "ซ้อนได้ 100 · ร้านค้าขาย 1 Gold (ราคาทดสอบ)"
+      ],
+      [
+        "potion_hp_4",
+        "Crystal Health Potion",
+        "ใช้",
+        "-",
+        "Legendary",
+        "-",
+        "ฟื้น 100% HP · คูลดาวน์ 10 วิ",
+        "-",
+        "ซ้อนได้ 100 · ร้านค้าขาย 1 Gold (ราคาทดสอบ)"
       ],
       [
         "potion_mp",
@@ -3655,9 +3875,42 @@
         "-",
         "Common",
         "-",
-        "(ยังใช้ไม่ได้)",
-        "108458324762355",
-        "ซ้อนได้ 99"
+        "ฟื้น 20% MP · คูลดาวน์ 10 วิ",
+        "-",
+        "ซ้อนได้ 100 · ร้านค้าขาย 1 Gold (ราคาทดสอบ)"
+      ],
+      [
+        "potion_mp_2",
+        "Greater Mana Potion",
+        "ใช้",
+        "-",
+        "Uncommon",
+        "-",
+        "ฟื้น 45% MP · คูลดาวน์ 10 วิ",
+        "-",
+        "ซ้อนได้ 100 · ร้านค้าขาย 1 Gold (ราคาทดสอบ)"
+      ],
+      [
+        "potion_mp_3",
+        "Superior Mana Potion",
+        "ใช้",
+        "-",
+        "Epic",
+        "-",
+        "ฟื้น 70% MP · คูลดาวน์ 10 วิ",
+        "-",
+        "ซ้อนได้ 100 · ร้านค้าขาย 1 Gold (ราคาทดสอบ)"
+      ],
+      [
+        "potion_mp_4",
+        "Crystal Mana Potion",
+        "ใช้",
+        "-",
+        "Legendary",
+        "-",
+        "ฟื้น 100% MP · คูลดาวน์ 10 วิ",
+        "-",
+        "ซ้อนได้ 100 · ร้านค้าขาย 1 Gold (ราคาทดสอบ)"
       ],
       [
         "mat_wolf_pelt",

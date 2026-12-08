@@ -160,3 +160,21 @@ start (cloth fwomp) -> user picked bubbles only (C) + denser bubbles (D).
 
 ## 12. v2 IN GAME (2026-12-08, place v1009)
 - User: "put the sounds in". Uploaded one file per weapon (ids in `Assets/Audio/Rework/asset_ids.json`), `Config.Sounds` Start / Length rows updated, preload list rebuilt. Not tested in Play (user in a hurry). Pipeline: `rework_sounds_v2.py` -> `rework_listen_v2.py` -> `rework_atlas.py` -> upload -> Config.
+
+## 13. Floor 1 monsters (2026-12-09, in game v1038+)
+- `scripts/f1_monster_sounds_v1.py` (27 foley sounds: alert / attack / death per monster + Rotboar charge + spore / rock impact;
+  no idle or hurt cries) -> listening page `output/f1_monsters_v1/index.html`; user: "put them in the game".
+- `scripts/f1_monster_atlas.py` -> `Assets/Audio/Monsters/F1_Monsters.wav` (one upload, 100680522114319) + `regions.json`.
+- `Config.Sounds["F1<Monster>_<What>"]`; played by the block at the end of `SoundClient` from the monster's attributes
+  (AlertAt / AttackAt / ShotAt / Dead); melee blow sits at 0.45 s in the file. Projectile impact: `SoundClient.MonsterShotHit`.
+- Changing one sound = edit the script, run both scripts, upload again, update the id and every Start / Length row.
+
+
+## 14. Floor 2 monsters (2026-12-09, in game v1043)
+28 sounds: `audio_research/scripts/f2_monster_sounds_v1.py` -> `f2_monster_atlas.py` -> `Assets/Audio/Monsters/F2_Monsters.wav`
+(asset 112805713836701, `Config.Sounds.F2<Monster>_<Alert|Attack|Death|Heavy|Impact>`). Straight into the game at the user's request
+(no listening page). Heavy files are timed from the start of the red warning, so change them if a wind-up time changes.
+Not yet heard by the user (asset was still in moderation review at upload).
+
+## 15. Ninja dagger (2026-12-09, in game v1060)
+`audio_research/scripts/dagger_ninja_sounds_v1.py` (3 basic + 8 skills, foley only, matched to the new beats) -> listening page `output/dagger_ninja_v1/index.html` + `Assets/Audio/Rework/Daggers_Ninja.wav` / `regions_daggers_ninja.json` (asset 122014560287234). Straight into the game at the user's request; not yet judged.

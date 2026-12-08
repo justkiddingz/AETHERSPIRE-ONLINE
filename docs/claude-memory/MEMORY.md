@@ -1,5 +1,5 @@
 - [Dev permission status](design-phase-no-dev.md) — Phase 1 prototype approved, build directly in Studio via MCP; Phase 2+ needs approval
-- [Progress log](progress.md) — READ FIRST (and when asked "ความคืบหน้าล่าสุด"): 2026-12-08 evening HUD/controls polish (unsaved in Studio until user Ctrl+S), HP card redesign paused; earlier: skill rework of all 7 weapons
+- [Progress log](progress.md) — READ FIRST (and when asked "ความคืบหน้าล่าสุด"): 2026-12-09 night ninja dagger in game v1060 + the whole 12-09 day, all waiting for the user test
 - [Progress log on command](progress-log-on-command.md) — update progress.md only when user types "จดความคืบหน้า"
 - [Restart Play after edits](restart-play-after-edits.md) — always end a change by starting a fresh Studio Play session for the user
 - [Game brief summary](game-brief-summary.md) — condensed full design brief: world, floors, combat, gear, bosses, auto hunt, scope
@@ -90,3 +90,10 @@
 - [Port must look like the preview](feedback-smoke-like-preview.md) — use the preview's meshes, not substitute particles; dark see-through = SmoothPlastic
 - [Sounds: no tones, listen first](feedback-sound-no-tones-listen-first.md) — user 2026-12-08: foley only, never instrument-like; listening page before game (v2 in game v1009, verdict pending)
 - [UI kit process](feedback-ui-kit-process.md) — UI frames designed in Blender, navy+gold+white like menu icons, base = B Arcane Orb; first Blender drafts rejected 12-08, paused; docs/UI_KIT_PROCESS.md
+- [UI style APPROVED: Ring Gauge](project-ui-ring-gauge-style.md) — 2026-12-09: flat 2D navy+gold kit for HP card + every window; going in game
+- [Floor 1 monster rework](project-floor1-monster-rework.md) — IN GAME 2026-12-09 (v1031) + rest regen / skill-swap rules (v1032), waiting for the user's test
+- [Warp window + night lights](project-warp-ui-night-lights.md) — WORLD 1/2 tabs in game 12-09; loading screen across worlds later; F3 camp dimmed, boss 1 night fill
+- [Shop + monster rules](project-shop-and-monster-rules.md) — merchants, potion tiers, leash 40 / regen 30% / no deep water; in game 2026-12-09, awaiting test
+- [Floor 2 monster rework](project-floor2-monster-rework.md) — all 8 IN GAME 2026-12-09 (v1043), waiting for the user's test
+- [Dagger ninja rework (DONE)](queue-dagger-ninja-rework.md) — in game v1060 with new sounds 2026-12-09, awaiting the user test
+- [QUEUE: ground FX follow terrain](queue-ground-fx-follow-terrain.md) — rings sink into mounds; segmented raycast helper, do later (2026-12-09)

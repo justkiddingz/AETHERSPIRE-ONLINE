@@ -4,7 +4,10 @@
 > memory folder, or Roblox Studio / Blender MCP tools are not connected), walk the user through
 > **[SETUP.md](SETUP.md)** step by step **before doing any other work**. The user prefers Thai, so explain in Thai.
 
-## LATEST (2026-12-08 evening)
+## LATEST (2026-12-09 night)
+Ninja dagger (2F idle, 11 skills, new sounds) is in the game (**v1060**), plus the rest of 12-09 (Ring Gauge UI, Floor 1+2 monsters, Grimoire / Bow reworks, shops, warp window). All waiting for the user's test. Details: progress.md "NEWEST (2026-12-09 night)".
+
+## EARLIER (2026-12-08 evening)
 HUD/controls polish (ALT toggle cursor + right-drag camera, red target outline, top icon row `Shared.TopBar`, target box, MOUSE/LOCK/RIDE next to AUTO,
 floor names, mount-on-bridge fix, "press any key to skip"), Blender all-skills viewer. HP-card redesign paused (user disliked the Blender drafts),
 see `docs/UI_KIT_PROCESS.md`. Details: progress.md "NEWEST (2026-12-08 evening)".

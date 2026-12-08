@@ -1,0 +1,58 @@
+{
+ "Bow_Shot1": [
+  0.1,
+  0.6
+ ],
+ "Bow_Shot2": [
+  1.2,
+  0.6
+ ],
+ "Bow_Shot3": [
+  2.3,
+  0.6
+ ],
+ "SerratedArrow_Skill": [
+  3.4,
+  1.4
+ ],
+ "ArrowRain_Skill": [
+  5.3,
+  2.7
+ ],
+ "ShockwaveArrow_Skill": [
+  8.5,
+  1.6
+ ],
+ "SomersaultVolley_Skill": [
+  10.6,
+  1.2
+ ],
+ "PinningShot_Skill": [
+  12.3,
+  1.5
+ ],
+ "BarbedVolley_Skill": [
+  14.3,
+  1.8
+ ],
+ "EvasiveRoll_Skill": [
+  16.6,
+  0.9
+ ],
+ "MirageStep_Skill": [
+  18.0,
+  1.1
+ ],
+ "HawkEye_Skill": [
+  19.6,
+  1.0
+ ],
+ "RapidNock_Skill": [
+  21.1,
+  1.0
+ ],
+ "SnipersFocus_Skill": [
+  22.6,
+  1.2
+ ]
+}

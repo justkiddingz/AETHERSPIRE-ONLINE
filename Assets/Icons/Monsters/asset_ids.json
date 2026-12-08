@@ -1,11 +1,19 @@
 {
-  "_note": "key = Config.Monsters key; icon = 3D render of the real model, default colour (Hornhare Brown, Puff Slime Blue, Sproutling Spring, Bear Brown, Capshroom Crimson, Rotboar Umber, Mossguard Granite, Thornwolf Grey)",
-  "Hornhare": 121067167281876,
-  "PuffSlime": 77485201137439,
-  "Sproutling": 105640430845562,
-  "Bear": 80076630414821,
-  "Capshroom": 90021272351231,
-  "Rotboar": 108365918520607,
-  "Mossguard": 108168287360561,
-  "Thornwolf": 97978139625079
+  "_note": "key = Config.Monsters key; 3D render of the 2026-12-09 models (mon_icons_3d.py)",
+  "Hornhare": 108625846056811,
+  "PuffSlime": 87524190093899,
+  "Sproutling": 138873812073822,
+  "Bear": 110923111977863,
+  "Capshroom": 117759923964956,
+  "Rotboar": 77359869771876,
+  "Mossguard": 91314008135779,
+  "Thornwolf": 80391124233957,
+  "Bogtoad": 118296485292749,
+  "MireLeech": 101548908661912,
+  "Mistwisp": 133026633017512,
+  "SwampLurker": 103711907772668,
+  "Bloatcap": 113559611893265,
+  "MarshStalker": 125797378349166,
+  "BogGolem": 102997085408138,
+  "VoltgillEel": 103507131367357
 }

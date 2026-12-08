@@ -1,0 +1,110 @@
+{
+ "F1Bear_Alert": [
+  0.1,
+  0.95
+ ],
+ "F1Bear_Attack": [
+  1.55,
+  1.0
+ ],
+ "F1Bear_Death": [
+  3.05,
+  1.7
+ ],
+ "F1Capshroom_Alert": [
+  5.25,
+  0.55
+ ],
+ "F1Capshroom_Attack": [
+  6.3,
+  0.6
+ ],
+ "F1Capshroom_Death": [
+  7.4,
+  1.2
+ ],
+ "F1Capshroom_Impact": [
+  9.1,
+  0.7
+ ],
+ "F1Hornhare_Alert": [
+  10.3,
+  0.62
+ ],
+ "F1Hornhare_Attack": [
+  11.42,
+  0.75
+ ],
+ "F1Hornhare_Death": [
+  12.67,
+  1.1
+ ],
+ "F1Mossguard_Alert": [
+  14.27,
+  0.95
+ ],
+ "F1Mossguard_Attack": [
+  15.72,
+  0.85
+ ],
+ "F1Mossguard_Death": [
+  17.07,
+  1.7
+ ],
+ "F1Mossguard_Impact": [
+  19.27,
+  0.8
+ ],
+ "F1Rotboar_Alert": [
+  20.57,
+  0.62
+ ],
+ "F1Rotboar_Attack": [
+  21.69,
+  0.9
+ ],
+ "F1Rotboar_Death": [
+  23.09,
+  1.4
+ ],
+ "F1Rotboar_Charge": [
+  24.99,
+  2.2
+ ],
+ "F1Slime_Alert": [
+  27.69,
+  0.5
+ ],
+ "F1Slime_Attack": [
+  28.69,
+  0.85
+ ],
+ "F1Slime_Death": [
+  30.04,
+  1.2
+ ],
+ "F1Sproutling_Alert": [
+  31.74,
+  0.55
+ ],
+ "F1Sproutling_Attack": [
+  32.79,
+  0.8
+ ],
+ "F1Sproutling_Death": [
+  34.09,
+  1.2
+ ],
+ "F1Thornwolf_Alert": [
+  35.79,
+  0.85
+ ],
+ "F1Thornwolf_Attack": [
+  37.14,
+  0.95
+ ],
+ "F1Thornwolf_Death": [
+  38.59,
+  1.35
+ ]
+}

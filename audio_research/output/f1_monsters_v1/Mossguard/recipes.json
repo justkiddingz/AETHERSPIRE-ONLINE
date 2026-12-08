@@ -1,0 +1,30 @@
+[
+ {
+  "id": "1_Mossguard_Alert",
+  "title": "เจอเรา (ตอนขึ้น !)",
+  "approach": "หินครูดกัน ตื่นขึ้น",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "2_Mossguard_Attack",
+  "title": "โจมตี (ตอนขว้าง)",
+  "approach": "ยกก้อนหิน แล้วทุ่มออกไป",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "4_Mossguard_Impact",
+  "title": "ก้อนหินโดนเรา",
+  "approach": "หินแตกกระจาย",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "3_Mossguard_Death",
+  "title": "ตาย",
+  "approach": "ร่างหินพังครืนเป็นกอง",
+  "sources": [],
+  "processing": []
+ }
+]

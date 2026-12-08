@@ -391,9 +391,165 @@ def make_pelt():
     return r
 
 
+# ---------------------------------------------------------------- Floor 2 materials (2026-12-09)
+WART = mat("wart", lin((104, 148, 62)), rough=0.35, sss=0.35, coat=0.5)
+WART_TIP = mat("wart_tip", lin((214, 190, 96)), rough=0.3, sss=0.4, coat=0.6)
+WART_UNDER = mat("wart_under", lin((226, 208, 140)), rough=0.5, sss=0.3)
+LGEL = mat("lgel", lin((196, 52, 92)), rough=0.04, trans=0.6, emit=lin((150, 30, 70)), emit_k=0.4, coat=1.0, ior=1.38)
+LGEL_DK = mat("lgel_dk", lin((88, 36, 100)), rough=0.06, trans=0.4, coat=1.0)
+MIST = mat("mist", lin((120, 188, 240)), rough=0.08, trans=0.55, emit=lin((70, 165, 235)), emit_k=0.45, coat=1.0, ior=1.2)
+MIST_CORE = mat("mist_core", lin((225, 250, 255)), emit=lin((170, 240, 255)), emit_k=1.8)
+SCALE_A = mat("scale_a", lin((92, 136, 86)), rough=0.3, coat=0.8)
+SCALE_B = mat("scale_b", lin((58, 94, 68)), rough=0.35, coat=0.7)
+SCALE_RIM = mat("scale_rim", lin((206, 184, 118)), metal=0.4, rough=0.35)
+POD = mat("pod", lin((150, 66, 128)), rough=0.5, sss=0.35, coat=0.3)
+POD_GLOW = mat("pod_glow", lin((190, 235, 60)), rough=0.15, emit=lin((160, 230, 40)), emit_k=1.5, coat=0.8)
+PLUME = mat("plume", lin((92, 122, 172)), rough=0.65, sss=0.2)
+PLUME_DK = mat("plume_dk", lin((44, 56, 96)), rough=0.7)
+PLUME_RED = mat("plume_red", lin((200, 64, 70)), rough=0.6, sss=0.2)
+QUILL = mat("quill", lin((236, 236, 240)), rough=0.35, coat=0.4)
+CLAY = mat("clay", lin((132, 92, 60)), rough=0.6, coat=0.25)
+CLAY_DK = mat("clay_dk", lin((86, 58, 40)), rough=0.5, coat=0.4)
+PETAL = mat("petal", lin((250, 158, 194)), rough=0.5, sss=0.4)
+FIN = mat("fin", lin((172, 92, 250)), rough=0.25, trans=0.25, emit=lin((120, 60, 220)), emit_k=0.4, coat=0.8)
+FIN_RIB = mat("fin_rib", lin((52, 40, 92)), rough=0.4, coat=0.5)
+VOLT = mat("volt", lin((255, 220, 50)), rough=0.2, emit=lin((255, 210, 30)), emit_k=4.0)
+
+
+def ball(r, name, center, rad, m, sq=(1, 1, 1), sub=2, jitter=0.0, seed=1, smooth=True):
+    bm = bmesh.new()
+    blob(bm, center, rad, sq=sq, sub=sub, jitter=jitter, seed=seed)
+    return mesh_obj(name, bm, m, r, smooth=smooth)
+
+
+def make_wart():
+    r = empty("ICON_toad_wart")
+    ball(r, "body", (0, 0, 0), 0.9, WART, sq=(1.15, 1.0, 0.8), sub=3, jitter=0.03)
+    ball(r, "under", (0, -0.05, -0.38), 0.72, WART_UNDER, sq=(1.15, 1.05, 0.55), sub=3)
+    for i, (x, y, z, s) in enumerate(((-0.35, -0.6, 0.38, 0.27), (0.38, -0.62, 0.2, 0.2), (0.05, -0.3, 0.68, 0.22),
+                                      (0.6, -0.15, 0.48, 0.17), (-0.72, -0.35, 0.05, 0.16), (-0.5, 0.1, 0.62, 0.18), (0.1, -0.84, -0.02, 0.12))):
+        ball(r, "w%d" % i, (x, y, z), s, WART)
+        ball(r, "t%d" % i, (x * 1.13, y * 1.13 - 0.03, z * 1.13 + 0.03), s * 0.55, WART_TIP)
+    return r
+
+
+def make_leech_slime():
+    r = make_gel()
+    r.name = "ICON_leech_slime"
+    for ob in r.children:
+        ob.data.materials[0] = LGEL_DK if ob.name.startswith("puddle") else (BUBBLE if ob.name.startswith("bubble") else LGEL)
+    r.rotation_euler = (0, math.radians(-10), 0)
+    return r
+
+
+def make_mist():
+    r = empty("ICON_mist_essence")
+    ball(r, "orb", (0, 0, 0), 0.72, MIST, sub=3)
+    ball(r, "core", (0, 0, 0), 0.24, MIST_CORE)
+    for k, (turn, h) in enumerate(((0.0, -0.45), (2.6, 0.2))):
+        path = lambda t, turn=turn, h=h: Vector(((1.08 - 0.25 * t) * math.cos(turn + 3.6 * t), (1.08 - 0.25 * t) * math.sin(turn + 3.6 * t), h + 0.7 * t))
+        mesh_obj("swirl%d" % k, sweep(path, lambda t: 0.12 * math.sin(math.pi * min(0.97, t + 0.03)) + 0.004, segs=10, n=40), MIST, r, smooth=True)
+    for i, (x, y, z, s) in enumerate(((0.7, -0.5, 0.75, 0.09), (-0.85, -0.4, 0.5, 0.07), (-0.5, -0.7, -0.75, 0.06))):
+        ball(r, "m%d" % i, (x, y, z), s, MIST_CORE, sub=1)
+    return r
+
+
+def scale_one(r, name, loc, size, m, tilt):
+    bm = bmesh.new()
+    n = 24
+    ring, inner = [], []
+    for k in range(n):
+        a = 2 * math.pi * k / n
+        x, z = math.sin(a), math.cos(a)
+        tip = 1 + 0.35 * max(0.0, -z) ** 4
+        ring.append(bm.verts.new((x * 0.72 * size, 0, z * size * tip)))
+        inner.append(bm.verts.new((x * 0.58 * size, -0.1 * size, z * size * 0.82 * tip)))
+    ridge = bm.verts.new((0, -0.3 * size, -0.1 * size))
+    for k in range(n):
+        j = (k + 1) % n
+        bm.faces.new((ring[k], ring[j], inner[j], inner[k])).material_index = 1
+        bm.faces.new((inner[k], inner[j], ridge)).material_index = 0
+    bm.faces.new(ring[::-1])
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    ob = mesh_obj(name, bm, [m, SCALE_RIM], r)
+    ob.location = loc
+    ob.rotation_euler = (0, math.radians(tilt), 0)
+    return ob
+
+
+def make_scale():
+    r = empty("ICON_lurker_scale")
+    for i, (x, y, z, sz, m, tilt) in enumerate(((-0.52, 0.45, 0.5, 0.62, SCALE_B, 22), (0.52, 0.45, 0.5, 0.62, SCALE_B, -22),
+                                                (0.0, -0.1, -0.2, 0.82, SCALE_A, 0))):
+        scale_one(r, "s%d" % i, (x, y, z), sz, m, tilt)
+        mesh_obj("keel%d" % i, sweep(lambda t, x=x, y=y, z=z, sz=sz: Vector((x, y - (0.2 + 0.16 * math.sin(math.pi * t)) * sz, z + (0.6 - 1.5 * t) * sz)),
+                                     lambda t, sz=sz: (0.09 * math.sin(math.pi * min(0.96, t + 0.04)) + 0.004) * sz, segs=8, n=14),
+                 SCALE_RIM, r, smooth=True)
+    return r
+
+
+def make_bloat_spore():
+    r = empty("ICON_bloat_spore")
+    ball(r, "pod", (0, 0, -0.1), 0.8, POD, sq=(1.05, 1, 0.95), sub=3, jitter=0.05)
+    for i in range(7):
+        a = 2 * math.pi * i / 7
+        ball(r, "lip%d" % i, (0.33 * math.cos(a), 0.33 * math.sin(a) - 0.1, 0.62), 0.17, POD, sq=(1, 1, 1.25))
+    for i, (x, y, z, s) in enumerate(((0, -0.1, 0.75, 0.27), (-0.3, -0.3, 1.1, 0.15), (0.34, -0.2, 1.15, 0.17), (0.05, -0.2, 1.45, 0.1),
+                                      (-0.55, -0.62, -0.1, 0.13), (0.45, -0.68, 0.1, 0.16), (0.1, -0.78, -0.42, 0.11), (0.8, -0.2, 0.75, 0.08))):
+        ball(r, "g%d" % i, (x, y, z), s, POD_GLOW)
+    r.location.z = -0.25
+    return r
+
+
+def make_plume():
+    r = empty("ICON_stalker_plume")
+    up = math.radians(90)
+    leaf("vane", 2.0, 0.4, 0.18, 0.25, PLUME, r, (0, 0, -0.85), (up, 0, 0))
+    leaf("vaneB", 1.45, 0.27, 0.18, 0.25, PLUME_DK, r, (0.05, 0.14, -0.7), (up, math.radians(17), 0))
+    leaf("tip", 0.62, 0.17, 0.2, 0.2, PLUME_RED, r, (0, -0.07, 0.62), (up, 0, 0))
+    mesh_obj("quill", sweep(lambda t: Vector((0.04 * math.sin(3 * t), -0.1, -1.35 + 2.4 * t)), lambda t: 0.055 * (1 - t) + 0.006,
+                            segs=8, n=24), QUILL, r, smooth=True)
+    r.rotation_euler = (0, math.radians(32), 0)
+    return r
+
+
+def make_clay():
+    r = empty("ICON_bog_clay")
+    ball(r, "lump", (0, 0, 0), 0.9, CLAY, sq=(1.15, 0.95, 0.78), sub=2, jitter=0.13, seed=5, smooth=False)
+    ball(r, "lump2", (0.75, -0.25, -0.35), 0.42, CLAY_DK, sq=(1, 1, 0.8), sub=2, jitter=0.15, seed=9, smooth=False)
+    ball(r, "puddle", (0.05, -0.05, -0.64), 1.0, CLAY_DK, sq=(1.4, 1.15, 0.1), sub=3, jitter=0.05, seed=3)
+    for i, (x, y, z, s) in enumerate(((-0.45, 0.0, 0.62, 0.34), (0.05, 0.15, 0.7, 0.24))):
+        ball(r, "moss%d" % i, (x, y, z), s, MOSS if i == 0 else MOSS_DK, sq=(1.25, 1, 0.5), jitter=0.2, seed=30 + i)
+    for i in range(5):
+        a = 2 * math.pi * i / 5
+        ball(r, "p%d" % i, (-0.42 + 0.14 * math.cos(a), -0.16 + 0.14 * math.sin(a), 0.83), 0.12, PETAL, sq=(1, 1, 0.45))
+    ball(r, "pc", (-0.42, -0.16, 0.87), 0.07, WART_TIP)
+    return r
+
+
+def make_volt_gill():
+    r = empty("ICON_volt_gill")
+    for i, ang in enumerate((-62, -31, 0, 31, 62)):
+        ln = 1.65 - 0.22 * abs(i - 2)
+        a = math.radians(ang)
+        leaf("fin%d" % i, ln, 0.3, 0.2, 0.15, FIN, r, (0, 0.03 * abs(i - 2), -0.7), (math.radians(90), a, 0))
+        mesh_obj("rib%d" % i, sweep(lambda t, a=a, ln=ln: Vector((math.sin(a) * ln * t, -0.09, -0.7 + math.cos(a) * ln * t)),
+                                    lambda t: 0.05 * (1 - t) + 0.006, segs=6, n=8), FIN_RIB, r, smooth=True)
+    ball(r, "root", (0, 0, -0.75), 0.3, FIN_RIB, sq=(1.3, 0.9, 0.8))
+    pts = [(-0.75, 0.95), (-0.25, 0.4), (-0.48, 0.34), (0.1, -0.35)]
+    for k in range(3):
+        a, b = Vector((pts[k][0], -0.45, pts[k][1])), Vector((pts[k + 1][0], -0.45, pts[k + 1][1]))
+        mesh_obj("bolt%d" % k, sweep(lambda t, a=a, b=b: a.lerp(b, t), lambda t, k=k: 0.075 * (1 - t * (0.9 if k == 2 else 0.2)),
+                                     segs=6, n=6), VOLT, r)
+    return r
+
+
 ICONS = {"mat_boar_tusk": make_tusk, "mat_spore": make_spore, "mat_wolf_pelt": make_pelt,
          "mat_hare_horn": make_horn, "mat_slime_gel": make_gel, "mat_sprout_leaf": make_sprout,
-         "mat_bear_claw": make_claw, "mat_moss_core": make_core}
+         "mat_bear_claw": make_claw, "mat_moss_core": make_core,
+         "mat_toad_wart": make_wart, "mat_leech_slime": make_leech_slime, "mat_mist_essence": make_mist,
+         "mat_lurker_scale": make_scale, "mat_bloat_spore": make_bloat_spore, "mat_stalker_plume": make_plume,
+         "mat_bog_clay": make_clay, "mat_volt_gill": make_volt_gill}
 if ONLY:
     ICONS = {k: v for k, v in ICONS.items() if k in ONLY}
 roots = {k: fn() for k, fn in ICONS.items()}

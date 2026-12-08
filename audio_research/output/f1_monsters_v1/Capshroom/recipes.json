@@ -1,0 +1,30 @@
+[
+ {
+  "id": "1_Capshroom_Alert",
+  "title": "เจอเรา (ตอนขึ้น !)",
+  "approach": "พ่นลมนุ่มๆ จากหมวกเห็ด",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "2_Capshroom_Attack",
+  "title": "โจมตี (ตอนยิง)",
+  "approach": "อัดลม แล้วยิงลูกสปอร์ ปุ๊",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "4_Capshroom_Impact",
+  "title": "สปอร์โดนเรา",
+  "approach": "แตกฟุ้ง + ซู่เบาๆ",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "3_Capshroom_Death",
+  "title": "ตาย",
+  "approach": "แฟบลง หมวกหลุด สปอร์ฟุ้ง",
+  "sources": [],
+  "processing": []
+ }
+]

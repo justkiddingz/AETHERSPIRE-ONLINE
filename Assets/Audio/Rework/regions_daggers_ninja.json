@@ -1,0 +1,46 @@
+{
+ "Dagger_Slash1": [
+  0.1,
+  0.6
+ ],
+ "Dagger_Slash2": [
+  1.2,
+  0.6
+ ],
+ "Dagger_Slash3": [
+  2.3,
+  0.85
+ ],
+ "ShadowStab_Skill": [
+  3.65,
+  1.9
+ ],
+ "DancingBlades_Skill": [
+  6.05,
+  2.3
+ ],
+ "NerveStrike_Skill": [
+  8.85,
+  2.0
+ ],
+ "VenomCyclone_Skill": [
+  11.35,
+  2.2
+ ],
+ "Hemorrhage_Skill": [
+  14.05,
+  2.1
+ ],
+ "UmbralFlash_Skill": [
+  16.65,
+  2.3
+ ],
+ "FadeStep_Skill": [
+  19.45,
+  0.9
+ ],
+ "SmokeVeil_Skill": [
+  20.85,
+  1.4
+ ]
+}

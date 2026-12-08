@@ -1,0 +1,23 @@
+[
+ {
+  "id": "1_Thornwolf_Alert",
+  "title": "เจอเรา (ตอนขึ้น !)",
+  "approach": "ขู่ในลำคอ",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "2_Thornwolf_Attack",
+  "title": "โจมตี",
+  "approach": "แยกเขี้ยว กระโจน แล้วงับสองที",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "3_Thornwolf_Death",
+  "title": "ตาย",
+  "approach": "ร้องเอ๋ง เสียงแผ่วลง แล้วล้ม",
+  "sources": [],
+  "processing": []
+ }
+]

@@ -1,0 +1,46 @@
+{
+ "Grimoire_Cast1": [
+  0.1,
+  0.75
+ ],
+ "Grimoire_Cast2": [
+  1.35,
+  0.75
+ ],
+ "Grimoire_Cast3": [
+  2.6,
+  1.1
+ ],
+ "ShadowSwap_Skill": [
+  4.2,
+  2.5
+ ],
+ "GnawingShade_Skill": [
+  7.2,
+  2.2
+ ],
+ "ShadowBind_Skill": [
+  9.9,
+  2.3
+ ],
+ "GiantsFist_Skill": [
+  12.7,
+  2.6
+ ],
+ "DevouringMire_Skill": [
+  15.8,
+  2.8
+ ],
+ "NightClap_Skill": [
+  19.1,
+  2.4
+ ],
+ "GiantsEmbrace_Skill": [
+  22.0,
+  1.6
+ ],
+ "UmbralVeil_Skill": [
+  24.1,
+  1.5
+ ]
+}

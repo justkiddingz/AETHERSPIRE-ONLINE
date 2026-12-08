@@ -202,8 +202,8 @@ ANCHORS = {  # (u, v) anchor, half span, size factor, face planes (y) for flat o
     "Greatsword": dict(c=(0.0, 0.27), span=0.34, s=1.0, faces=(-0.040, 0.040)),
     "Sword": dict(c=(0.0, 0.07), span=0.19, s=0.55, faces=(-0.030, 0.030)),
     "Shield": dict(c=(0.0, 0.30), span=0.26, s=0.75, faces=(-0.062,)),
-    "DaggerR": dict(c=(0.0, 0.07), span=0.11, s=0.33, faces=(-0.022, 0.022)),
-    "DaggerL": dict(c=(0.0, 0.07), span=0.11, s=0.33, faces=(-0.022, 0.022)),
+    "DaggerR": dict(c=(0.0, 0.215), span=0.11, s=0.33, faces=(-0.022, 0.022)),
+    "DaggerL": dict(c=(0.0, 0.215), span=0.11, s=0.33, faces=(-0.022, 0.022)),
     "Staff": dict(c=(0.0, 1.29), span=0.25, s=0.95, faces=(-0.012, 0.012)),
     "GrimoireBack": dict(c=(-0.10, 0.16), span=0.12, s=0.42, faces=(0.046,)),
 }
@@ -467,8 +467,33 @@ def move_to_scene(coll):
         SC.collection.children.link(coll)
 
 
+# (user 2026-12-08) every floor greatsword has a blade twice as wide; the guard grows a little, grip and pommel do not.
+GS_BLADE_WIDE = globals().get("GS_BLADE_WIDE", 2.0)
+
+
+def widen_greatsword(coll, f):
+    if f == 1.0:
+        return
+    k = CW["GREATSWORD_SCALE"]
+    half = 0.130 * k
+    guard = 1 + (f - 1) * 0.4
+    for ob in coll.objects:
+        blade = ob.data.materials[0].name.split("_mat_")[-1] in ("steel", "ember")  # only the blade and its groove use these
+        for v in ob.data.vertices:
+            x, y, z = v.co
+            zz, ax = z / k, abs(x)
+            if blade or zz > 0.5:  # blade from its very root, the back teeth and anything riding on it
+                nx = ax * f if ax <= half + 1e-4 else half * f + (ax - half) * 1.25
+                v.co.x = math.copysign(nx, x)
+                v.co.y = y * (1 + (f - 1) * 0.2)
+            elif zz > 0.20 and ax > 0.06 * k:  # guard and its ornaments
+                v.co.x = math.copysign(0.06 * k + (ax - 0.06 * k) * guard, x)
+        ob.data.update()
+
+
 COLS = {"Greatsword": 0.0, "Sword": 1.3, "Shield": 2.2, "DaggerR": 3.2, "DaggerL": 3.6, "Bow": 4.8, "Staff": 6.0, "GrimoireBack": 7.3, "Spear": 9.0}
 ROW = 3.2
+NINJA_ROLES = {"flat": "navy", "edge": "steel", "spine": "o_dark", "fit": "gold", "wrap": "iron", "cross": "leather", "venom": "ember"}
 floors = globals().get("WF_FLOORS") or [1, 2, 3, 4, 5, 6, 7]
 built = {}
 for fl in floors:
@@ -480,11 +505,12 @@ for fl in floors:
         CUR["prefix"] = prefix
         if stat == "STR":
             CW["greatsword"](COLS["Greatsword"])
+            widen_greatsword(bpy.data.collections[prefix + "Greatsword"], GS_BLADE_WIDE)
             CW["sword"](COLS["Sword"])
             CW["shield"](COLS["Shield"])
         elif stat == "DEX":
-            CW["dagger"]("DaggerR", COLS["DaggerR"], +1)
-            CW["dagger"]("DaggerL", COLS["DaggerL"], -1)
+            CW["dagger"]("DaggerR", COLS["DaggerR"], +1, NINJA_ROLES)
+            CW["dagger"]("DaggerL", COLS["DaggerL"], -1, NINJA_ROLES)
             build_bow(prefix, pal0, fl, COLS["Bow"], 0.0)
             build_spear(prefix, pal0, fl, COLS["Spear"], 0.0)  # DEX line (light + fast, wind spear)
         else:

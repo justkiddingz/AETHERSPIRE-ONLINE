@@ -1,0 +1,23 @@
+[
+ {
+  "id": "1_Hornhare_Alert",
+  "title": "เจอเรา (ตอนขึ้น !)",
+  "approach": "สูดจมูกฟืดๆ แล้วกระทืบเท้า (กระต่ายเตือนภัย)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "2_Hornhare_Attack",
+  "title": "โจมตี",
+  "approach": "ถีบตัว พุ่ง แล้วขวิดด้วยเขา",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "3_Hornhare_Death",
+  "title": "ตาย",
+  "approach": "ร้องสั้นๆ แล้วล้มลง",
+  "sources": [],
+  "processing": []
+ }
+]

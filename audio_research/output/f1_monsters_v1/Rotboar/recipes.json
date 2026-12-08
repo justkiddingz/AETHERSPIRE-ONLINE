@@ -1,0 +1,30 @@
+[
+ {
+  "id": "1_Rotboar_Alert",
+  "title": "เจอเรา (ตอนขึ้น !)",
+  "approach": "ฟึดฟัดสองที",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "2_Rotboar_Attack",
+  "title": "โจมตี",
+  "approach": "ฮึ่ด ก้มหัว แล้วเสยด้วยงา",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "4_Rotboar_Charge",
+  "title": "พุ่งชน (ตะกุยดิน -> วิ่ง -> เบรก)",
+  "approach": "ตามจังหวะท่า: เตรียม 1.1 วิ วิ่ง 0.45 วิ",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "3_Rotboar_Death",
+  "title": "ตาย",
+  "approach": "ร้องอู๊ดเสียงตก แล้วล้ม",
+  "sources": [],
+  "processing": []
+ }
+]

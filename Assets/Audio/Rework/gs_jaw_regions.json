@@ -1,0 +1,50 @@
+{
+ "Greatsword_Chop": [
+  0.1,
+  1.0
+ ],
+ "Greatsword_Sweep": [
+  1.6,
+  1.0
+ ],
+ "Greatsword_Slam": [
+  3.1,
+  1.6
+ ],
+ "CinderCleave_Skill": [
+  5.2,
+  1.9
+ ],
+ "SearingUppercut_Skill": [
+  7.6,
+  3.1
+ ],
+ "MagmaCrusher_Skill": [
+  11.2,
+  2.2
+ ],
+ "PowerSlash_Skill": [
+  13.9,
+  4.8
+ ],
+ "FlameWave_Skill": [
+  19.2,
+  2.1
+ ],
+ "LeapSlam_Skill": [
+  21.8,
+  2.3
+ ],
+ "GreatParry_Skill": [
+  24.6,
+  2.8
+ ],
+ "GreatParry_Counter": [
+  27.9,
+  1.4
+ ],
+ "SanguineBulwark_Skill": [
+  29.8,
+  3.1
+ ]
+}

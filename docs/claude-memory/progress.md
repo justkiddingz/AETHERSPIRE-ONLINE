@@ -1,14 +1,36 @@
 ---
 name: progress
-description: "Aetherspire Online build progress log. READ FIRST when resuming or when asked for the latest progress (updated 2026-12-08 evening: HUD/controls polish - ALT toggle, red target outline, top icon row, zone names, mount bridge fix; HP card redesign paused)."
+description: "Aetherspire Online build progress log. READ FIRST when resuming or when asked for the latest progress (updated 2026-12-09 night: ninja dagger in game v1060; 2026-12-08 evening: HUD/controls polish - ALT toggle, red target outline, top icon row, zone names, mount bridge fix; HP card redesign paused)."
 metadata:
   node_type: memory
   type: project
   originSessionId: df67483f-9fec-40cd-ae6b-a4dd40b42e57
-  modified: 2026-12-08T06:01:26.100Z
+  modified: 2026-12-08T20:00:00.000Z
 ---
 
 # Aetherspire Online — Progress (updated 2026-12-08: skill rework of all 7 weapons; before: 2026-12-07: Boss 1 arena B, sky walls, gate push-back, element stats removed; before 2026-12-06: Greatsword complete; before: 2026-12-04 night: boss Grovewarden wired in; 7th weapon SPEAR, 49 floor weapons + icons, weapon skins tab)
+
+## NEWEST (2026-12-09 night) - NINJA DAGGER DONE IN GAME (place v1060) + the whole 12-09 day. READ THIS FIRST
+**When the user asks "ความคืบหน้าล่าสุด", answer from this section (in Thai).** The user went to sleep and will test tomorrow.
+
+**Ninja dagger (last job of the day), saved v1060, tested by Claude on DevArena with real keys, user has NOT tested yet:**
+- Idle 2F (right dagger reversed in front, edge forward; twirls to forward grip for attacks via `GripMotor`), all 11 skills +
+  basic combo from the approved preview (`dagger_ninja_skills.py` -> `dagger_ninja_export.py`, `dagger_ninja_kit.py`,
+  `tools/studio/DaggerReworkClient.lua`). Nerve Strike blinks behind the target and stays there.
+- New foley sounds (`audio_research/scripts/dagger_ninja_sounds_v1.py`, asset 122014560287234, 3 basic + 8 skills; buffs use
+  the shared buff sound). Listening page `audio_research/output/dagger_ninja_v1/index.html`. Put straight in, not yet judged.
+- Backup `ServerStorage.Backup_NinjaSkills_2026-12-09`.
+- Not tested: character-select idle with daggers equipped, Nerve Strike against a target with a wall / water behind it
+  (no check for that), another player's view, PvP.
+- 5 small IK "out of reach" warnings in the export (Stab, Cyclone, Hemo, Smoke), same poses as the approved preview.
+
+**Also done 2026-12-09 (all waiting for the user's test; details in their own memory notes):** Ring Gauge UI for HP card +
+windows; Floor 1 monster rework + sounds + icons; Floor 2 monster rework (8) + sounds; rest regen + skill swapping rules;
+merchants + potion tiers + monster leash / regen / water rules; warp window WORLD 1/2 + night lights, tent glow removed;
+Grimoire rework (v1056); Bow moves rework (v1054); ninja tanto dagger models F1-F7 + icons (v1058).
+
+**Next / open:** user tests of all of the above; ground rings sinking into uneven terrain (noted, do later); party buffs
+(deferred); skill-bar icons; HP-card / UI inner panels still old style; DEV pieces to remove before publishing.
 
 ## NEWEST (2026-12-08 evening) - HUD / CONTROLS POLISH, ALL-SKILLS BLENDER VIEWER (Studio edits NOT YET SAVED by the user - Stop + Ctrl+S)
 Done in Studio this session (backups in ServerStorage `Backup_BeforeZoneNames_2026-12-08`, `Backup_BeforeAltToggleOutline_2026-12-08`,

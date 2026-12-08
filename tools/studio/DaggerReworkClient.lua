@@ -2,7 +2,8 @@
 -- (user 2026-12-08 "ดำ + เขียวพิษ", A + C ... "เอาเข้าเกมได้เลย").
 -- Port of the approved Blender preview Assets/Blender/scripts/dagger_rework_all.py (same times, in "preview seconds" = move seconds).
 -- Replaces DaggerSkillClient (disabled, backup in ServerStorage) and SkillFXClient's old dagger basic effects.
--- Meshes: Assets.FX.DaggerReworkFX (dagger_rw_kit.py).
+-- Meshes: Assets.FX.DaggerReworkFX (dagger_rw_kit.py + dagger_ninja_kit.py).
+-- NINJA set (user 2026-12-09, preview dagger_ninja_skills.py): kunai, Venom Wheel shuriken, shadow ninjas, Nerve Strike blinks behind.
 -- Events (Remotes.SkillFX): "<id>Cast" {Speed, Target} = the move starts; "<id>" = every strike
 -- (single: {hit, hits, target}; area: {radius, hits = models}).
 local Players = game:GetService("Players")
@@ -277,6 +278,82 @@ local function newSplash(fx, size: number, n: number?)
 	end
 end
 
+-- ----- NINJA: kunai, Venom Wheel shuriken, small smoke bursts, shadow ninjas
+local function newKunai(fx, length: number)
+	local shape = { base = V(1, 1, 1) * length, items = {
+		fx:rec("KunaiBody", BLACK, 0.02), fx:rec("KunaiEdge", ACID, 0.05), fx:rec("KunaiSpine", VENOM, 0.1),
+		fx:rec("KunaiGrip", SHADE, 0), fx:rec("KunaiRing", MOSS, 0) } }
+	return function(p: Vector3, d: Vector3, s: number, roll: number?)
+		d = unit(d)
+		put(shape, along(p - d * length * 0.6 * s, d, roll), s)
+	end
+end
+local function newWheel(fx, radius: number)
+	local plate = { base = V(1, 1, 1) * radius, items = { fx:rec("WheelPlate", BLACK, 0), fx:rec("WheelEdge", ACID, 0.08) } }
+	local hub, band = fx:torus(radius * 0.3, radius * 0.045, ACID), fx:torus(radius * 0.52, radius * 0.025, VENOM, 6)
+	return function(p: Vector3, s: number, spin: number, normal: Vector3?)
+		local cf = along(p, normal or UP, spin)
+		put(plate, cf, s)
+		put(hub, cf, s)
+		put(band, cf, s)
+	end
+end
+local function newBurst(fx, n: number, r: number, size: number)
+	local list = {}
+	for i = 1, n do
+		local green = i % 2 == 0
+		local shape = fx:one("SmokeBlob" .. (i % 3 + 1), green and Color3.fromRGB(36, 86, 48) or Color3.fromRGB(16, 26, 20), green and 0.6 or 0.45)
+		local part = shape.items[1].p
+		part.Material = Enum.Material.SmoothPlastic
+		part:SetAttribute("NoTop", true)
+		local u = unit(V(random() * 2 - 1, random() * 1.3 - 0.3, random() * 2 - 1)) * r * (0.3 + 0.7 * random())
+		list[i] = { shape, u, (0.5 + 0.5 * random()) * size }
+	end
+	return function(t: number, t0: number, p: Vector3, life: number?)
+		local l = life or 0.55
+		local k = ramp(t, t0, t0 + 0.2)
+		local v = window(t, t0, t0 + l, 0.04, l * 0.6) * (0.5 + 0.5 * k)
+		for _, q in ipairs(list) do
+			put(q[1], CFrame.new(p + q[2] * k) * CFrame.Angles(0, t, 0), v * q[3])
+		end
+	end
+end
+-- a frozen copy of the body in its current pose, parts kept relative to the root so it can be placed anywhere
+local function snapshot(fx, char: Model)
+	local root = rootOf(char)
+	local list = {}
+	if not root then
+		return nil
+	end
+	local inv = root.CFrame:Inverse()
+	for _, d in ipairs(char:GetDescendants()) do
+		if d:IsA("BasePart") and d.Name ~= "HumanoidRootPart" and d.Transparency < 0.95 and not d:FindFirstAncestorOfClass("Folder") then
+			local c = d:Clone()
+			c:ClearAllChildren()
+			c.Anchored, c.CanCollide, c.CanQuery, c.CanTouch, c.CastShadow, c.Massless = true, false, false, false, false, true
+			c.Material = Enum.Material.SmoothPlastic
+			c.Color = Color3.fromRGB(7, 20, 11)
+			c.Transparency = 1
+			if c:IsA("MeshPart") then
+				c.TextureID = ""
+			end
+			c.Parent = folder
+			table.insert(fx.parts, c)
+			table.insert(list, { c, inv * d.CFrame })
+		end
+	end
+	return function(base: CFrame?, tr: number)
+		for _, e in ipairs(list) do
+			if base then
+				e[1].CFrame = base * e[2]
+				e[1].Transparency = tr
+			else
+				e[1].Transparency = 1
+			end
+		end
+	end
+end
+
 -- ----- own-lifetime effects
 local function loop(dur: number, step: (number) -> boolean?, done: (() -> ())?)
 	local t0 = os.clock()
@@ -472,7 +549,7 @@ local function newEdges(fx)
 			local grip = g[i]
 			for _, n in ipairs(o[i]) do
 				if grip and v > 0.02 then
-					local a, b = grip.CFrame * V(0, 0.3, 0), grip.CFrame * V(0, 1.6, 0)
+					local a, b = grip.CFrame * V(0, 0.55, 0), grip.CFrame * V(0, 2.05, 0)
 					put(n, along((a + b) / 2, b - a), v, (b - a).Magnitude * 1.1, v)
 				else
 					put(n, CFrame.identity, 0)
@@ -497,7 +574,7 @@ local function newTrail(fx, n: number?)
 			local h = hist[s]
 			local use = on and g[s] and (hands == nil or hands == (s == 1 and "R" or "L"))
 			if use then
-				table.insert(h, 1, g[s].CFrame * V(0, 1.4, 0))
+				table.insert(h, 1, g[s].CFrame * V(0, 1.85, 0))
 				h[count + 2] = nil
 			elseif h[1] then
 				table.remove(h)
@@ -570,51 +647,80 @@ end
 local BUILD = {}
 
 BUILD.ShadowStab = function(c, fx)
-	local beats, fin = { 0.28, 0.40, 0.58 }, 0.86
+	local beats, fin = { 0.28, 0.40, 0.52, 0.64, 0.76 }, 1.02
+	local FROM = { rad(35), rad(155), rad(285), rad(215) }
+	local WHEN = { 0.44, 0.52, 0.64, 0.76 }
 	local runs = { newCut(fx, 12, 0.16), newCut(fx, 12, 0.16), newCut(fx, 12, 0.16) }
 	local stabs = { newCut(fx, 5.5, 0.22), newCut(fx, 5.5, 0.22) }
-	local cross = { newCut(fx, 7, 0.26), newCut(fx, 7, 0.26) }
-	local late = { newCut(fx, 8, 0.3), newCut(fx, 8, 0.3) }
-	local blades = {}
-	for i = 1, 5 do
-		blades[i] = newBlade(fx, 3.2)
+	local lunges, marks, smokes = {}, {}, {}
+	for i = 1, 4 do
+		lunges[i] = newCut(fx, 11, 0.2)
+		marks[i] = fx:torus(1, 0.07, ACID, 4)
+		smokes[i] = newBurst(fx, 5, 1.1, 0.8)
 	end
-	local hits = { newSplash(fx, 0.55), newSplash(fx, 0.55), newSplash(fx, 0.8), newSplash(fx, 1.7, 14) }
+	local late = { newCut(fx, 9, 0.34), newCut(fx, 9, 0.34) }
+	local hitAt = { 0.28, 0.40, 0.48, 0.52, 0.64, 0.76, fin }
+	local hits = {}
+	for i = 1, 7 do
+		hits[i] = i == 7 and newSplash(fx, 1.9, 16) or newSplash(fx, i <= 2 and 0.55 or 0.6, 5)
+	end
+	local groundRing = fx:torus(1, 0.05, ACID)
 	local trail = newTrail(fx)
-	return 1.6, function(t: number)
+	local ninjas, hover = nil, 3
+	return 1.9, function(t: number)
 		local T = targetPoint(c)
 		local C = frame(c.start, c.dir)
 		local R = T.Rotation
 		local mid = T.Position + V(0, 2.9, 0)
 		ghostsAt(c, t, { 0.14, 0.19, 0.23 }, 0.28)
 		trail(c.char, t > 0.2 and t < fin + 0.1)
+		if t >= 0.29 and once(c, "snap") then -- the lunge pose, used for the four shadows
+			ninjas = {}
+			for i = 1, 4 do
+				ninjas[i] = snapshot(fx, c.char)
+			end
+			local r = rootOf(c.char)
+			if r then
+				hover = math.clamp(r.Position.Y - ground(r.Position), 2, 4)
+			end
+		end
 		local dist = flat(T.Position - C.Position).Magnitude
 		local len = math.max(3, (V(T.X, C.Y, T.Z) - C.Position).Magnitude - 2)
 		for i = 1, 3 do
 			runs[i].len = len
 			local side = C:VectorToWorldSpace(V((i - 2) * 1.1, 0, 0))
 			local p = c.start:Lerp(V(T.X, c.start.Y, T.Z), 0.45) + side + V(0, 1.2 + 1.3 * (i % 2), 0)
-			runs[i].play(t, 0.20 + 0.02 * (i - 1), i == 2 and fin or nil, p, unit(T.Position - c.start, c.dir), dist > 1 and 1 or 0)
+			runs[i].play(t, 0.20 + 0.02 * (i - 1), nil, p, unit(T.Position - c.start, c.dir), dist > 1 and 1 or 0)
 		end
 		stabs[1].play(t, beats[1], fin, mid + R:VectorToWorldSpace(V(0.35, 0.2, 0)), R:VectorToWorldSpace(V(0.25, 0.05, -1)))
 		stabs[2].play(t, beats[2], fin, mid + R:VectorToWorldSpace(V(-0.35, -0.4, 0)), R:VectorToWorldSpace(V(-0.25, -0.05, -1)))
+		for i = 1, 4 do
+			local b = WHEN[i]
+			local out = R:VectorToWorldSpace(circ(FROM[i], 1))
+			lunges[i].play(t, b, fin, mid + V(0, -0.3 + 0.35 * (i - 1), 0), -out + V(0, 0.07 * (i % 2 == 0 and -1 or 1), 0))
+			smokes[i](t, b - 0.14, T.Position + out * 7 + V(0, 2.2, 0), 0.4)
+			put(marks[i], at(T.Position + out * 7 + V(0, 0.2, 0)), (0.5 + 1.7 * ramp(t, b - 0.14, b + 0.11)) * window(t, b - 0.14, b + 0.31, 0.02, 0.2))
+			if ninjas and ninjas[i] then
+				if t >= b - 0.14 and t < b + 0.12 then
+					local r = 7 - 11 * sm((t - (b - 0.06)) / 0.09)
+					local pos = T.Position + out * r + V(0, hover, 0)
+					ninjas[i](CFrame.lookAt(pos, pos - out), 0.18)
+				else
+					ninjas[i](nil, 1)
+				end
+			end
+		end
 		for i = 1, 2 do
-			cross[i].play(t, beats[3] + 0.01 * (i - 1), fin, mid + R:VectorToWorldSpace(V(0, 0.2, 1.2)), R:VectorToWorldSpace(arcDir(i == 1 and 8 or -22)))
 			late[i].play(t, fin, nil, mid + R:VectorToWorldSpace(V(0, 0.2, 1.4 - 0.2 * (i - 1))), R:VectorToWorldSpace(arcDir(i == 1 and 55 or 125)), 1.1)
 		end
-		for i = 1, 5 do -- blades gather behind the target, then drive in on the finisher
-			local a = rad(-10 + (i - 1) * 50)
-			local off = R:VectorToWorldSpace(V(cos(a) * 4.2, sin(a) * 4.2 + 0.4, -1.6))
-			local k = ramp(t, fin - 0.09, fin)
-			blades[i](mid + off * (1 - 0.7 * k), -off, window(t, 0.40 + 0.07 * (i - 1), fin + 0.45, 0.08, 0.15), 0.4)
+		for i = 1, 7 do
+			hits[i](t, hitAt[i], mid, R.LookVector)
 		end
-		for i = 1, 4 do
-			hits[i](t, i == 4 and fin or beats[i], mid, R.LookVector)
+		put(groundRing, at(T.Position + V(0, 0.2, 0)), (1 + 7 * ramp(t, fin, fin + 0.27)) * window(t, fin, fin + 0.5, 0.02, 0.22))
+		for i = 1, 5 do
+			quake(c, t, beats[i], 0.22, 0.08)
 		end
-		for i = 1, 3 do
-			quake(c, t, beats[i], 0.25, 0.08)
-		end
-		quake(c, t, fin, 0.6, 0.12)
+		quake(c, t, fin, 0.65, 0.12)
 	end
 end
 
@@ -624,113 +730,166 @@ BUILD.DancingBlades = function(c, fx)
 	local k_ = R_ / 11
 	local area = fx:torus(R_, 0.1, MOSS, 6)
 	local rings = {}
-	for i, d in ipairs({ { 5.0, 2.2 }, { 8.0, 3.4 }, { 10.5, 2.8 } }) do
+	for i, r in ipairs({ 5.0, 8.0, 10.5 }) do
 		local cuts = {}
 		for j = 1, 6 do
-			cuts[j] = newCut(fx, d[1] * 0.9 * k_, 0.17)
+			cuts[j] = newCut(fx, r * 0.9 * k_, 0.14)
 		end
-		rings[i] = { d[1] * k_, d[2], beats[i], cuts }
+		rings[i] = { r * k_, beats[i], cuts }
 	end
-	local blades, spokes = {}, {}
-	for i = 1, 8 do
-		blades[i] = newBlade(fx, 4.2)
-		spokes[i] = newCut(fx, 9 * k_, 0.2)
+	local wheels, kunai, wires = {}, {}, {}
+	for i = 1, 5 do
+		wheels[i] = newWheel(fx, 1.5)
 	end
-	local g1, g2 = fx:torus(1, 0.03, ACID), fx:torus(1, 0.045, BLACK)
-	local END = 2.3
-	return 2.35, function(t: number)
+	for i = 1, 10 do
+		kunai[i] = newKunai(fx, 3.4)
+		wires[i] = newCut(fx, 1, 0.1)
+	end
+	local boom = newSplash(fx, 1.6, 14)
+	local END = 2.4
+	return 2.45, function(t: number)
 		if t < beats[1] or not c.center then
 			c.center = feetOf(c)
 		end
 		local centre = c.center
 		put(area, at(centre + V(0, 0.1, 0), t), window(t, 0.15, END, 0.2, 0.3))
+		for i = 1, 5 do -- shuriken spiral out while you spin, then come home
+			local k = ramp(t, 0.4, 0.9)
+			local back = ramp(t, fin + 0.06, fin + 0.24)
+			local a = i / 5 * TAU + t * 8
+			local r = ((1.5 + 8.5 * k) * (1 - back) + 0.6 * back) * k_
+			wheels[i](centre + V(cos(a) * r, 2.6 + 0.5 * sin(a * 2), sin(a) * r), window(t, 0.36, fin + 0.3, 0.08, 0.06), t * 34)
+		end
 		for _, ring in ipairs(rings) do
-			local r, y, b = ring[1], ring[2], ring[3]
-			for j, cut in ipairs(ring[4]) do
+			local r, b = ring[1], ring[2]
+			for j, cut in ipairs(ring[3]) do
 				local a = j / 6 * TAU + r
-				local p = centre + V(cos(a) * r, y + 0.5 * sin(a * 2), sin(a) * r)
-				cut.play(t, b - 0.08 + 0.025 * (j - 1), fin + 0.02, p, V(-sin(a), 0.14, cos(a)))
+				cut.play(t, b - 0.08 + 0.025 * (j - 1), nil, centre + V(cos(a) * r, 2.7, sin(a) * r), V(-sin(a), 0.14, cos(a)))
 			end
 		end
-		for i = 1, 8 do
-			local grow = ramp(t, 0.4, fin - 0.1)
-			local stop = ramp(t, fin - 0.1, fin)
-			local a = i / 8 * TAU + t * 9 * (1 - stop) + stop * (fin * 9)
-			local r = (2.2 + 8.8 * grow) * k_
-			local out, tan = circ(a, 1), V(-sin(a), 0, cos(a))
-			local down = ramp(t, fin - 0.08, fin + 0.02)
-			local p = centre + out * r + V(0, 3 * (1 - down) + 1.1 * down, 0)
-			blades[i](p, tan:Lerp(V(out.X * 0.25, -1, out.Z * 0.25), down), window(t, 0.32, END, 0.1, 0.25), 1.57 * (1 - down))
-			spokes[i].play(t, fin + 0.03, fin + 0.3, centre + out * 6 * k_ + V(0, 0.2, 0), out)
+		local home = centre + V(0, 3, 0)
+		for i = 1, 10 do -- kunai planted round the edge, then pulled back on their wires
+			local a = i / 10 * TAU + 0.3
+			local out = circ(a, 1)
+			local born = beats[1] + 0.05 * (i - 1)
+			local fall = ramp(t, born - 0.1, born)
+			local back = ramp(t, fin + 0.02 + 0.008 * i, fin + 0.2 + 0.008 * i)
+			local p = (centre + out * 9.2 * k_ + V(0, 1.2 + 5 * (1 - fall), 0)):Lerp(home, back * back)
+			local d = V(out.X * 0.25, -1, out.Z * 0.25):Lerp(out, math.min(1, back * 3))
+			kunai[i](p, d, window(t, born - 0.1, fin + 0.24, 0.03, 0.05))
+			wires[i].len = math.max(0.1, (p - home).Magnitude)
+			wires[i].play(t, fin, fin + 0.18, (p + home) / 2, p - home)
 		end
-		local r = 1 + (R_ - 0.5) * ramp(t, fin, fin + 0.22)
-		local v = window(t, fin, fin + 0.5, 0.02, 0.2)
-		put(g1, at(centre + V(0, 0.2, 0)), r * v)
-		put(g2, at(centre + V(0, 0.25, 0)), r * v * 0.92)
+		boom(t, fin + 0.2, home, UP)
 		for i = 1, 3 do
 			quake(c, t, beats[i], 0.2, 0.08)
 		end
-		quake(c, t, fin, 0.7, 0.14)
+		quake(c, t, fin + 0.2, 0.7, 0.14)
+	end
+end
+
+-- Nerve Strike: the caster's own character jumps behind the target at 0.50 and STAYS there
+local function blinkBehind(c)
+	local r = rootOf(c.char)
+	local tr = alive(c.target) and rootOf(c.target)
+	local tpos = tr and tr.Position or c.tpos
+	if not (r and tpos) then
+		return
+	end
+	local rp = RaycastParams.new()
+	rp.FilterType = Enum.RaycastFilterType.Exclude
+	local ex: { Instance } = { folder }
+	local en = workspace:FindFirstChild("Enemies")
+	if en then
+		table.insert(ex, en)
+	end
+	for _, pl in ipairs(Players:GetPlayers()) do
+		if pl.Character then
+			table.insert(ex, pl.Character)
+		end
+	end
+	rp.FilterDescendantsInstances = ex
+	rp.RespectCanCollide = true
+	local hover = math.clamp(r.Position.Y - ground(r.Position), 2, 4)
+	local floor = ground(tpos)
+	local reach = ((c.target and c.target:GetAttribute("Radius")) or 1.5) + 2.4
+	local away = flat(tpos - r.Position)
+	for _, turn in ipairs({ 0, 55, -55, 100, -100 }) do -- straight behind, else behind to one side
+		local d = CFrame.Angles(0, rad(turn), 0):VectorToWorldSpace(away)
+		local want = tpos + d * reach
+		if not workspace:Raycast(tpos, V(want.X - tpos.X, 0, want.Z - tpos.Z), rp) then
+			local down = workspace:Raycast(V(want.X, tpos.Y + 5, want.Z), V(0, -20, 0), rp)
+			if down and down.Material ~= Enum.Material.Water and math.abs(down.Position.Y - floor) < 5 then
+				local pos = V(want.X, down.Position.Y + hover, want.Z)
+				r.CFrame = CFrame.lookAt(pos, V(tpos.X, pos.Y, tpos.Z))
+				r.AssemblyLinearVelocity = Vector3.zero
+				return
+			end
+		end
 	end
 end
 
 BUILD.NerveStrike = function(c, fx)
-	local beats, fin = { 0.30, 0.45, 0.60 }, 1.00
+	local beats, fin = { 0.32, 0.70, 0.85 }, 1.08
 	local stunEnd = beats[1] + Config.Skills.NerveStrike.StunDuration * c.spd
-	local pins, jabs, marks, net = {}, {}, {}, {}
-	local dirs = { unit(V(-0.85, 0.45, -0.2)), unit(V(0.85, -0.15, -0.2)), unit(V(-0.2, 0.95, 0.25)) }
-	for i = 1, 3 do
-		pins[i] = newBlade(fx, 3.4)
-		jabs[i] = newCut(fx, 4.2, 0.2)
-		marks[i] = newSplash(fx, 0.5)
-		net[i] = newCut(fx, 1, 0.34)
+	local thrown, pin = newKunai(fx, 3.2), newKunai(fx, 2.6)
+	local pool1, pool2 = fx:torus(2.2, 0.35, BLACK), fx:torus(2.9, 0.09, ACID, 6)
+	local tendrils = {}
+	for i = 1, 6 do
+		tendrils[i] = fx:needle(0.22, 0.22, BLACK)
 	end
-	local neck1, neck2 = newCut(fx, 7, 0.34), newCut(fx, 5, 0.24)
-	local big = newSplash(fx, 1.6, 14)
-	local bind1, bind2 = fx:torus(2.0, 0.08, ACID, 5), fx:torus(1.6, 0.12, BLACK, 4)
+	local gone1, gone2 = newBurst(fx, 12, 2.0, 1.1), newBurst(fx, 12, 2.0, 1.1)
+	local jabs = { newCut(fx, 4.6, 0.22), newCut(fx, 4.6, 0.22) }
+	local nape = { newCut(fx, 7.5, 0.34), newCut(fx, 7.5, 0.34) }
+	local hits = { newSplash(fx, 0.6), newSplash(fx, 0.7), newSplash(fx, 0.7), newSplash(fx, 1.8, 14) }
 	local trail = newTrail(fx)
-	local hung = false
+	local behind
 	return stunEnd, function(t: number)
 		local T = targetPoint(c)
 		local R = T.Rotation
 		local mid = T.Position + V(0, 2.9, 0)
-		trail(c.char, t > 0.22 and t < fin + 0.08)
+		local C = frame(c.start, c.dir)
+		trail(c.char, t > 0.6 and t < fin + 0.08)
+		if t >= 0.46 and once(c, "vanish") then
+			ghost(c.char, 0.3 / c.spd, 0.25)
+		end
+		if t >= 0.50 and once(c, "blink") then
+			if c.own then
+				blinkBehind(c)
+			end
+			behind = T.Position + R:VectorToWorldSpace(V(0, 0, -3.7))
+		end
 		if t > beats[1] + 0.2 and not alive(c.target) then
-			c.cut = c.cut or t + 0.25
+			c.cut = c.cut or math.max(t + 0.25, fin + 0.4)
 		end
 		local finish = math.min(stunEnd, c.cut or stunEnd)
-		local ends = {}
-		for i = 1, 3 do
-			local b = beats[i]
-			local d = R:VectorToWorldSpace(dirs[i])
-			local fly = ramp(t, b - 0.1, b)
-			pins[i](mid + d * (2.5 + 7 * (1 - fly)), -d, window(t, b - 0.1, finish, 0.03, 0.25), 0.3)
-			ends[i] = mid + d * 4
-			jabs[i].play(t, b, nil, mid + R:VectorToWorldSpace(V(0.5 - 0.5 * (i - 1), 0.9 - 0.8 * (i - 1), 0.9)), R:VectorToWorldSpace(V(0.15 * (2 - i), 0.05, -1)))
-			marks[i](t, b, mid + d * 0.8, d)
+		local from = C * V(0.4, 3.6, -0.8)
+		local stickAt = T.Position + R:VectorToWorldSpace(V(0, 0.8, 1.3))
+		thrown(from:Lerp(stickAt, ramp(t, 0.2, beats[1])), stickAt - from, window(t, 0.18, finish, 0.03, 0.25))
+		local v = window(t, beats[1], finish, 0.1, 0.25)
+		put(pool1, at(T.Position + V(0, 0.05, 0)), v, v * 0.2, v)
+		put(pool2, at(T.Position + V(0, 0.15, 0), t * 2), v)
+		for i = 1, 6 do -- the pinned shadow climbs the target = the stun
+			local a = i / 6 * TAU + t * 1.5
+			local top = mid + V(cos(a + 0.9) * 0.9, 0.6 * sin(t * 4 + i), sin(a + 0.9) * 0.9)
+			local low = T.Position + V(cos(a) * 2.1, 0, sin(a) * 2.1)
+			put(tendrils[i], along((low + top) / 2, top - low), v, v > 0.02 and (top - low).Magnitude * ramp(t, beats[1], beats[1] + 0.2) or 0, v)
 		end
-		-- the pins are joined into a triangle = the stun; the lines stay as long as the stun does
-		if t >= fin - 0.1 then
-			hung = true
+		gone1(t, 0.46, C * V(0, 2.6, 0))
+		if behind then
+			gone2(t, 0.50, behind + V(0, 2.6, 0))
 		end
-		for i = 1, 3 do
-			local p, q = ends[i], ends[i % 3 + 1]
-			net[i].len = (q - p).Magnitude
-			local born = fin + 0.04 * (i - 1)
-			-- held: freeze the cut's own clock while it hangs, release it for the last 0.14 s
-			local clock = t < born + 0.1 and t or math.min(born + 0.12, t)
-			if t > finish - 0.14 then
-				clock = born + 0.12 + (t - (finish - 0.14))
-			end
-			net[i].play(clock, born, born + 0.14, (p + q) / 2, q - p, hung and 1 or 0)
+		jabs[1].play(t, beats[2], fin, mid + R:VectorToWorldSpace(V(-0.2, 1.1, -0.9)), R:VectorToWorldSpace(V(0.15, -0.1, 1)))
+		jabs[2].play(t, beats[3], fin, mid + R:VectorToWorldSpace(V(0.2, 0.9, -0.9)), R:VectorToWorldSpace(V(-0.15, -0.1, 1)))
+		for i = 1, 2 do
+			nape[i].play(t, fin, nil, mid + R:VectorToWorldSpace(V(0, 1.0, -1.1)), R:VectorToWorldSpace(arcDir(i == 1 and 60 or 120)))
 		end
-		neck1.play(t, fin, nil, mid + R:VectorToWorldSpace(V(0, 1.2, 1.0)), R:VectorToWorldSpace(arcDir(-28)))
-		neck2.play(t, fin + 0.03, nil, mid + R:VectorToWorldSpace(V(0, 1.2, 0.9)), R:VectorToWorldSpace(arcDir(40)))
-		big(t, fin, mid + R:VectorToWorldSpace(V(0, 1.2, 0.6)), R.LookVector)
-		local v = window(t, fin + 0.1, finish, 0.15, 0.25)
-		put(bind1, at(T.Position + V(0, 1.4, 0), t * 3), v)
-		put(bind2, at(T.Position + V(0, 5.2, 0), -t * 3), v)
-		quake(c, t, fin, 0.6, 0.12)
+		pin(mid + R:VectorToWorldSpace(V(0, 2.1, -0.4)), R:VectorToWorldSpace(V(0, -1, 0.35)), window(t, fin, finish, 0.03, 0.25))
+		for i = 1, 4 do
+			hits[i](t, i == 4 and fin or beats[i], mid + V(0, 0.8, 0), R.LookVector)
+		end
+		quake(c, t, beats[2], 0.25, 0.08)
+		quake(c, t, fin, 0.7, 0.14)
 		return c.cut ~= nil and t > c.cut
 	end
 end
@@ -739,23 +898,20 @@ BUILD.VenomCyclone = function(c, fx)
 	local beats, fin = { 0.58, 0.81, 1.04 }, 1.38
 	local R_ = Config.Skills.VenomCyclone.Radius
 	local k_ = R_ / 11
-	local area = fx:torus(R_, 0.1, MOSS, 6)
-	local fans = {}
-	for k, d in ipairs({ { 4.0, 5 }, { 7.5, 7 }, { 11.0, 9 } }) do
-		local group = {}
-		for i = 1, d[2] do
-			group[i] = { newBlade(fx, 2.8), (i - 1) / d[2] * TAU + (k - 1) * 0.45, fx:torus(1, 0.08, ACID), newSplash(fx, 0.45, 3) }
-		end
-		fans[k] = { d[1] * k_, beats[k], group }
-	end
-	local web, spokes = {}, {}
-	for i = 1, 9 do
-		web[i] = newCut(fx, 1, 0.18)
-		spokes[i] = newCut(fx, 1, 0.14)
+	local big = newWheel(fx, 3.4)
+	local small = { newWheel(fx, 1.1), newWheel(fx, 1.1), newWheel(fx, 1.1) }
+	local tail = {}
+	for i = 1, 20 do
+		tail[i] = newCut(fx, 7.5, 0.36)
 	end
 	local spikes = {}
-	for i = 1, 22 do
-		spikes[i] = { fx:crystal(2.0 + random() * 2.2, 0.45, i % 3 == 0 and BLACK or i % 3 == 1 and MOSS or VENOM), random() * TAU, math.sqrt(random()) * R_ * 0.95 }
+	for i = 1, 28 do
+		spikes[i] = { fx:crystal(2.0 + random() * 2.4, 0.45, i % 3 == 0 and BLACK or i % 3 == 1 and MOSS or VENOM), i / 28 * TAU, (8 - 1.6 + random() * 3.4) * k_ }
+	end
+	local poison, edge = fx:torus(8 * k_, 0.5, MOSS, 5), fx:torus(9.8 * k_, 0.09, ACID, 6)
+	local t0, t1 = 0.40, fin - 0.08
+	local function ang(u: number): number
+		return clamp((u - t0) / (t1 - t0), 0, 1) * TAU * 3 - 1.57
 	end
 	local END = 2.8
 	return 2.85, function(t: number)
@@ -763,39 +919,31 @@ BUILD.VenomCyclone = function(c, fx)
 			c.center = feetOf(c)
 		end
 		local centre = c.center
-		local C = frame(centre, c.dir)
-		put(area, at(centre + V(0, 0.1, 0), -t), window(t, 0.2, END, 0.25, 0.3))
-		for _, fan in ipairs(fans) do
-			local r, b = fan[1], fan[2]
-			for _, it in ipairs(fan[3]) do
-				local out = C:VectorToWorldSpace(circ(it[2], 1))
-				local goal = centre + out * r + V(0, 1, 0)
-				local k = clamp((t - b) / 0.17, 0, 1)
-				local p = (centre + V(0, 4, 0)):Lerp(goal, k) + V(0, 1.6 * sin(pi * k), 0)
-				local d = out + V(0, -0.2 - 2.4 * ramp(t, b + 0.08, b + 0.17), 0)
-				it[1](p, d, t >= b and 1 - ramp(t, END - 0.25, END) or 0, t < b + 0.17 and t * 18 or 0)
-				put(it[3], at(centre + out * r + V(0, 0.2, 0)), (0.4 + 1.4 * ramp(t, b + 0.17, b + 0.4)) * window(t, b + 0.17, b + 0.5, 0.02, 0.2))
-				it[4](t, b + 0.17, centre + out * r + V(0, 0.5, 0), UP)
-			end
+		local r = 8 * k_ * ramp(t, t0 - 0.05, t0 + 0.18)
+		local a = ang(t)
+		local p = t < t0 and centre + V(0, 6, 0) or centre + V(cos(a) * r, 2.6, sin(a) * r)
+		big(p, window(t, 0.22, t1 + 0.1, 0.18, 0.1), t * 30)
+		for i = 1, 3 do
+			local b = a - 0.9 - 0.7 * (i - 1)
+			small[i](centre + V(cos(b) * r, 2.2 + 0.5 * (i - 1), sin(b) * r), window(t, t0 + 0.1, t1 + 0.1, 0.1, 0.1), t * 40)
 		end
-		local outer = fans[3][3]
-		for i = 1, 9 do
-			local p = centre + C:VectorToWorldSpace(circ(outer[i][2], R_, 0.45))
-			local q = centre + C:VectorToWorldSpace(circ(outer[(i + 3) % 9 + 1][2], R_, 0.45))
-			web[i].len = (q - p).Magnitude
-			web[i].play(t, fin - 0.14 + 0.012 * (i - 1), fin + 0.42, (p + q) / 2, q - p)
-			spokes[i].len = (p - centre).Magnitude
-			spokes[i].play(t, fin - 0.12 + 0.012 * (i - 1), fin + 0.42, (p + centre + V(0, 0.5, 0)) / 2, p - centre)
+		for i = 1, 20 do -- the torn path stays in the air until the eruption
+			local when = t0 + (t1 - t0) * (i - 0.5) / 20
+			local d = ang(when)
+			tail[i].play(t, when, fin, centre + V(cos(d) * 8 * k_, 2.6 + 0.7 * sin(d * 2), sin(d) * 8 * k_), V(-sin(d), 0.1, cos(d)))
 		end
+		local v = window(t, t0 + 0.3, END, 0.4, 0.3)
+		put(poison, at(centre + V(0, 0.12, 0), t), v, v * 0.25, v)
+		put(edge, at(centre + V(0, 0.2, 0), -t * 1.5), v)
 		for _, s in ipairs(spikes) do
-			local born = fin + 0.10 * s[3] / R_
+			local born = fin + 0.12 * s[2] / TAU
 			local up = ramp(t, born, born + 0.1)
-			local v = (t >= born and t < fin + 0.95) and up * (1 - 0.7 * ramp(t, fin + 0.55, fin + 0.95)) or 0
+			local w = (t >= born and t < fin + 0.95) and up * (1 - 0.8 * ramp(t, fin + 0.55, fin + 0.95)) or 0
 			local out = circ(s[2], 1)
-			put(s[1], along(centre + out * s[3] + V(0, -0.4, 0), V(out.X * 0.35, 1, out.Z * 0.35)), v)
+			put(s[1], along(centre + out * s[3] + V(0, -0.4, 0), V(out.X * 0.35, 1, out.Z * 0.35)), w)
 		end
 		for i = 1, 3 do
-			quake(c, t, beats[i] + 0.17, 0.2, 0.08)
+			quake(c, t, beats[i] + 0.17, 0.25, 0.08)
 		end
 		quake(c, t, fin, 0.65, 0.14)
 	end
@@ -816,6 +964,11 @@ BUILD.Hemorrhage = function(c, fx)
 	end
 	local hits = { newSplash(fx, 0.7), newSplash(fx, 0.7), newSplash(fx, 0.7), newSplash(fx, 1.9, 16) }
 	local land = fx:torus(1, 0.05, ACID)
+	local rain = {}
+	for i = 0, 8 do
+		local a, rr = i / 9 * TAU, 0.7 + 0.75 * (i % 3)
+		table.insert(rain, { newKunai(fx, 2.8), V(cos(a) * rr, -2.9, sin(a) * rr), beats[2] + 0.035 * i, newCut(fx, 5, 0.12) })
+	end
 	local trail = newTrail(fx)
 	local END = 2.7
 	return 2.75, function(t: number)
@@ -843,6 +996,14 @@ BUILD.Hemorrhage = function(c, fx)
 		for i = 1, 4 do
 			hits[i](t, i == 4 and fin or beats[i], mid + R:VectorToWorldSpace(V(0, 0, 0.8)), R.LookVector)
 		end
+		for _, q in ipairs(rain) do
+			local off = R:VectorToWorldSpace(q[2])
+			local low = mid + off + V(0, 0.9, 0)
+			local high = low + V(off.X * 0.8, 8, off.Z * 0.8)
+			local fall = ramp(t, q[3] - 0.12, q[3])
+			q[1](high:Lerp(low, fall * fall), low - high, window(t, q[3] - 0.12, END, 0.03, 0.25))
+			q[4].play(t, q[3], nil, (high + low) / 2, low - high, 0.9)
+		end
 		put(land, at(T.Position + R:VectorToWorldSpace(V(0, 0.2, 1.8))), (1 + 3.5 * ramp(t, beats[1], beats[1] + 0.2)) * window(t, beats[1], beats[1] + 0.4, 0.02, 0.2))
 		for i = 1, 3 do
 			quake(c, t, beats[i], 0.3, 0.09)
@@ -855,54 +1016,52 @@ BUILD.UmbralFlash = function(c, fx)
 	local beats, fin = { 0.80, 0.94, 1.06 }, 1.34
 	local R_ = Config.Skills.UmbralFlash.Radius
 	local k_ = R_ / 11
-	local area = fx:torus(R_, 0.1, MOSS, 6)
-	local air, waves, lines = {}, {}, {}
+	local air, kunai, lines, shadows = {}, {}, {}, {}
 	for i = 1, 6 do
-		air[i] = newCut(fx, 7, 0.26)
+		air[i] = newWheel(fx, 1.3)
+		lines[i] = newCut(fx, 18 * k_, 0.22)
 	end
-	for k, d in ipairs({ { 10.5, 10, beats[2] }, { 7.0, 8, beats[3] } }) do
-		local group = {}
-		for i = 1, d[2] do
-			group[i] = { newBlade(fx, 3.2), (i - 1) / d[2] * TAU + (k - 1) * 0.3 }
-		end
-		waves[k] = { d[1] * k_, d[3], group }
+	for i = 1, 12 do
+		kunai[i] = newKunai(fx, 3.8)
 	end
-	for i = 1, 5 do
-		lines[i] = newCut(fx, 21 * k_, 0.3)
+	local seals = { fx:torus(9.5 * k_, 0.12, ACID, 4), fx:torus(6 * k_, 0.09, VENOM, 6), fx:torus(R_, 0.1, MOSS, 5) }
+	for i = 1, 18 do
+		shadows[i] = { fx:needle(0.36, 0.36, BLACK), fx:needle(0.2, 0.2, ACID), random() * TAU, math.sqrt(random()) * 9 * k_, 5 + random() * 4.5 }
 	end
-	local r1, r2 = fx:torus(1, 0.025, ACID), fx:torus(1, 0.05, BLACK)
 	local END = 2.9
 	return 2.95, function(t: number)
 		if t < beats[1] or not c.center then
 			c.center = feetOf(c)
 		end
 		local centre = c.center
-		put(area, at(centre + V(0, 0.1, 0), t * 0.7), window(t, 0.2, END, 0.25, 0.3))
-		for i, cut in ipairs(air) do -- the fling at the apex
-			local a = i / 6 * TAU
-			local out = circ(a, 1)
-			cut.play(t, beats[1] + 0.008 * (i - 1), fin, centre + out * 4.2 + V(0, 6.4, 0), V(-sin(a), 0.35 * (i % 2 == 0 and 1 or -1), cos(a)))
+		for i = 1, 6 do -- shuriken thrown out at the top of the leap
+			local a = i / 6 * TAU + t * 7
+			local r = 2 + 5 * ramp(t, beats[1] - 0.1, beats[2])
+			air[i](centre + V(cos(a) * r, 7, sin(a) * r), window(t, beats[1] - 0.15, beats[3], 0.08, 0.12), t * 36)
 		end
-		for _, w in ipairs(waves) do
-			local r, b = w[1], w[2]
-			for _, it in ipairs(w[3]) do
-				local out = circ(it[2], 1)
-				local hang = centre + out * r * 0.6 + V(0, 9.5, 0)
-				local p = (centre + V(0, 7, 0)):Lerp(hang, ramp(t, beats[1] - 0.04, beats[1] + 0.1))
-				p = p:Lerp(centre + out * r + V(0, 0.9, 0), ramp(t, b - 0.1, b + 0.02))
-				local d = out:Lerp(V(out.X * 0.2, -1, out.Z * 0.2), ramp(t, b - 0.18, b - 0.06))
-				it[1](p, d, window(t, beats[1] - 0.05, END, 0.05, 0.25))
-			end
+		for i = 1, 12 do -- a ring of kunai slams down
+			local out = circ(i / 12 * TAU, 1)
+			local when = beats[2] + 0.012 * (i - 1)
+			local fall = ramp(t, when - 0.16, when)
+			local p = (centre + out * 2 + V(0, 8, 0)):Lerp(centre + out * 9.5 * k_ + V(0, 1.2, 0), fall)
+			kunai[i](p, V(out.X * 0.7, -1, out.Z * 0.7), window(t, beats[1], END, 0.05, 0.25))
 		end
-		for i, cut in ipairs(lines) do -- cuts across the whole circle, laid down by the landing, ripped by the rise
-			local a = (i - 1) / 5 * pi
-			cut.play(t, beats[3] + 0.025 * (i - 1), fin, centre + V(0, 0.35 + 0.03 * i, 0), V(cos(a), 0, sin(a)))
+		for i = 1, 3 do
+			put(seals[i], at(centre + V(0, 0.15 + 0.04 * i, 0), t * (2.4 - i)), window(t, beats[3] - 0.08, END, 0.15, 0.3))
 		end
-		local r = 1 + (R_ - 0.2) * ramp(t, fin, fin + 0.22)
-		local v = window(t, fin, fin + 0.55, 0.02, 0.22)
-		put(r1, at(centre + V(0, 0.25, 0)), r * v)
-		put(r2, at(centre + V(0, 0.3, 0)), r * v * 0.9)
-		quake(c, t, beats[1], 0.45, 0.12)
+		for i = 1, 6 do
+			local a = (i - 1) / 6 * pi
+			lines[i].play(t, beats[3] + 0.02 * (i - 1), fin, centre + V(0, 0.35, 0), V(cos(a), 0, sin(a)))
+		end
+		for _, s in ipairs(shadows) do -- black thorns flash up out of the circle
+			local when = fin + 0.012 * s[4]
+			local v = window(t, when, when + 0.5, 0.05, 0.28)
+			local p = centre + V(cos(s[3]) * s[4], 0, sin(s[3]) * s[4])
+			local len = s[5] * ramp(t, when, when + 0.1)
+			put(s[1], along(p + V(0, len / 2, 0), UP), v, v > 0.02 and len or 0, v)
+			put(s[2], along(p + V(0, len * 0.62, 0), UP), v, v > 0.02 and len * 0.8 or 0, v)
+		end
+		quake(c, t, beats[2], 0.45, 0.12)
 		quake(c, t, fin, 0.9, 0.18)
 	end
 end
@@ -936,6 +1095,7 @@ BUILD.PhantomTempo = function(c, fx)
 	end
 	local bands = { fx:torus(2.6, 0.055, ACID, 5), fx:torus(2.2, 0.05, VENOM, 6) }
 	local pulse = { fx:torus(1, 0.06, ACID), fx:torus(1, 0.06, ACID) }
+	local stars = { newWheel(fx, 0.8), newWheel(fx, 0.8), newWheel(fx, 0.8) }
 	return END + 0.05, function(t: number)
 		local f = feetOf(c)
 		local v = window(t, fin - 0.2, END, 0.2, 0.3)
@@ -950,6 +1110,10 @@ BUILD.PhantomTempo = function(c, fx)
 		for i, o in ipairs(pulse) do
 			local b = i == 1 and 0.40 or fin
 			put(o, at(f + V(0, 0.16, 0)), (0.8 + 3.4 * ramp(t, b, b + 0.25)) * window(t, b, b + 0.35, 0.02, 0.2))
+		end
+		for i = 1, 3 do
+			local a = i / 3 * TAU - t * 8
+			stars[i](f + V(cos(a) * 3.6, 3.6 + 0.8 * sin(a), sin(a) * 3.6), v, t * 30)
 		end
 		feet(f, t, v)
 		emblem(f + V(0, 10.5, 0), t, fin, END)
@@ -988,14 +1152,34 @@ BUILD.FadeStep = function(c, fx)
 	for i = 1, 4 do
 		streaks[i] = newCut(fx, 8.6, 0.17)
 	end
-	local guard = { newBlade(fx, 2.2), newBlade(fx, 2.2), newBlade(fx, 2.2) }
+	local guard = { newKunai(fx, 2.2), newKunai(fx, 2.2), newKunai(fx, 2.2) }
 	local left = fx:torus(2.0, 0.09, VENOM, 5)
+	local puffs = newBurst(fx, 18, 2.4, 1.2)
+	local cuts = { newCut(fx, 4.5, 0.2), newCut(fx, 4.5, 0.2) }
+	local log = Instance.new("Part")
+	log.Shape = Enum.PartType.Cylinder
+	log.Size = V(3.6, 2, 2)
+	log.Anchored, log.CanCollide, log.CanQuery, log.CanTouch, log.CastShadow = true, false, false, false, false
+	log.Material, log.Color, log.Transparency = Enum.Material.Wood, Color3.fromRGB(124, 90, 48), 1
+	log.Parent = folder
+	table.insert(fx.parts, log)
+	local rings = { fx:torus(0.92, 0.09, SHADE), fx:torus(0.55, 0.06, SHADE) }
 	return END, function(t: number)
 		local C = frame(c.start, c.dir)
 		ghostsAt(c, t, { 0.13, 0.18, 0.22, 0.27 }, 0.55)
 		if t >= 0.19 and once(c, "fade") then
 			fadeBody(c.char, 0.8, math.max(0.3, prot - 0.4), 0.3)
-			smoke(c.start + V(0, 2.5, 0), 12, 3.0, 1.1, 8, 1.5)
+		end
+		puffs(t, 0.12, c.start + V(0, 2.4, 0), 0.8)
+		local show = window(t, 0.14, 1.5, 0.03, 0.35)
+		local hop = ramp(t, 0.14, 0.34)
+		local base = CFrame.new(c.start + V(0, 1.8 + 1.2 * sin(pi * hop), 0)) * CFrame.Angles(0, 0.4, 0) * CFrame.Angles(0, 0, 0.5 * ramp(t, 0.5, 0.9))
+		log.CFrame = base * CFrame.Angles(0, 0, pi / 2)
+		log.Transparency = 1 - show
+		put(rings[1], base * CFrame.new(0, 1.82, 0), show)
+		put(rings[2], base * CFrame.new(0, 1.84, 0), show)
+		for i = 1, 2 do
+			cuts[i].play(t, 0.55, nil, c.start + V(0, 3, 0), C:VectorToWorldSpace(arcDir(45 + 90 * (i - 1))))
 		end
 		for i = 1, 4 do
 			streaks[i].play(t, 0.17 + 0.015 * (i - 1), 0.55, C * V((i - 2.5) * 0.8, 0.9 + 1.4 * ((i - 1) % 3), -4.5), C.LookVector)
@@ -1043,8 +1227,27 @@ BUILD.SmokeVeil = function(c, fx)
 	local bomb = newSplash(fx, 1.4, 14)
 	local streaks = { newCut(fx, 8, 0.15), newCut(fx, 8, 0.15), newCut(fx, 8, 0.15) }
 	local puffs = newPuffs(fx, 64)
+	local ball = Instance.new("Part")
+	ball.Shape = Enum.PartType.Ball
+	ball.Size = V(1.1, 1.1, 1.1)
+	ball.Anchored, ball.CanCollide, ball.CanQuery, ball.CanTouch, ball.CastShadow = true, false, false, false, false
+	ball.Material, ball.Color, ball.Transparency = Enum.Material.SmoothPlastic, BLACK, 1
+	ball.Parent = folder
+	table.insert(fx.parts, ball)
+	local fuse = fx:torus(0.62, 0.08, ACID)
+	local inside = { newKunai(fx, 2.4), newKunai(fx, 2.4), newKunai(fx, 2.4), newKunai(fx, 2.4) }
 	return END + 0.05, function(t: number)
 		local C = frame(c.start, c.dir)
+		local fly = ramp(t, 0.08, S)
+		local at_ = (C * V(1, 4, -0.4)):Lerp(C * V(0.5, 0.5, -1.2), fly * fly)
+		local held = t >= 0.08 and t < S
+		ball.CFrame = CFrame.new(at_)
+		ball.Transparency = held and 0 or 1
+		put(fuse, CFrame.new(at_) * CFrame.Angles(0.5, t * 9, 0), held and 1 or 0)
+		for i = 1, 4 do
+			local a = i / 4 * TAU + t * 3.2
+			inside[i](c.start + V(cos(a) * 6, 2.8 + sin(a * 2), sin(a) * 6), V(-sin(a), 0, cos(a)), window(t, S + 0.3, END - 0.3, 0.2, 0.3))
+		end
 		bomb(t, S, C * V(0.5, 0.5, -1.2), UP)
 		if t >= S and once(c, "cloud") then
 			ghost(c.char, 1.9 / c.spd, 0.12)
@@ -1149,6 +1352,8 @@ local function basic(attacker: Player, target: Model?, step: number, mult: numbe
 	else
 		cuts = { newCut(fx, 4.6, 0.2) }
 	end
+	local extra = step < 3 and newCut(fx, 3.8, 0.12) or nil
+	local stars = step == 3 and { newWheel(fx, 0.75), newWheel(fx, 0.75) } or {}
 	local trail = newTrail(fx, 5)
 	local rip = strike + 0.22
 	local mid, rot
@@ -1178,12 +1383,22 @@ local function basic(attacker: Player, target: Model?, step: number, mult: numbe
 				blade(from:Lerp(to, ramp(t, strike - 0.02, rip)), to - from, window(t, strike - 0.05, rip + 0.06, 0.03, 0.08), t * 20)
 			end
 			hit(t, rip, mid, rot.LookVector)
+			local u = clamp((t - (strike - 0.05)) / 0.22, 0, 1)
+			for i, star in ipairs(stars) do
+				local sgn = i == 1 and 1 or -1
+				local a = mid + rot:VectorToWorldSpace(V(sgn * 1.2, 0.2, 2.9))
+				local b = mid + rot:VectorToWorldSpace(V(sgn * 0.5, 0, 0.3))
+				star(a:Lerp(b, u) + rot:VectorToWorldSpace(V(sgn * 2.2 * sin(pi * u), 0, 0)), window(t, strike - 0.05, strike + 0.3, 0.03, 0.08), t * 30 * sgn, rot:VectorToWorldSpace(V(0.25 * sgn, 1, 0.5)))
+			end
 			if own and t >= strike then
 				shake(0.3, 0.09)
 				own = false -- shake once
 			end
 		else
 			cuts[1].play(t, strike, nil, mid + rot:VectorToWorldSpace(V(0, 0.1, 0.9)), rot:VectorToWorldSpace(arcDir(step == 1 and 142 or 38)))
+			if extra then
+				extra.play(t, strike + 0.04, nil, mid + rot:VectorToWorldSpace(V(step == 1 and 0.2 or -0.2, -0.5, 1.0)), rot:VectorToWorldSpace(arcDir(step == 1 and 142 or 38)))
+			end
 			hit(t, strike, mid, rot.LookVector)
 		end
 	end, function()
@@ -1255,29 +1470,37 @@ local function startTempo(char: Model): () -> () -- shadow ribbons behind the to
 		end)
 	end
 end
-local function startDance(char: Model): () -> () -- the shadow clone: copies the body's pose ~0.15 s late, 2.6 studs to the right
-	local parts, clones = {}, {}
+local function startDance(char: Model): () -> () -- two shadow clones copy the body a beat late (left 0.12 s, right 0.22 s)
+	local parts, clones = {}, { {}, {} }
 	for _, d in ipairs(char:GetDescendants()) do
 		if d:IsA("BasePart") and d.Name ~= "HumanoidRootPart" and d.Transparency < 0.95 and not d:FindFirstAncestorOfClass("Folder") then
-			local c = d:Clone()
-			c:ClearAllChildren()
-			c.Anchored, c.CanCollide, c.CanQuery, c.CanTouch, c.CastShadow, c.Massless = true, false, false, false, false, true
-			c.Material = Enum.Material.Neon
-			c.Color = Color3.fromRGB(24, 74, 34) -- lighter than SHADE: near-black read as a solid body double
-			c.Transparency = 1
-			c.Parent = folder
 			table.insert(parts, d)
-			table.insert(clones, c)
+			for s = 1, 2 do
+				local c = d:Clone()
+				c:ClearAllChildren()
+				c.Anchored, c.CanCollide, c.CanQuery, c.CanTouch, c.CastShadow, c.Massless = true, false, false, false, false, true
+				c.Material = Enum.Material.SmoothPlastic
+				c.Color = Color3.fromRGB(10, 34, 18)
+				if c:IsA("MeshPart") then
+					c.TextureID = ""
+				end
+				c.Transparency = 1
+				c.Parent = folder
+				table.insert(clones[s], c)
+			end
 		end
 	end
+	local DELAY, SIDE = { 0.12, 0.22 }, { -3.6, 3.6 }
 	local hist = {}
 	local alpha = 0
 	local ending = false
 	local conn
 	local function clear()
 		conn:Disconnect()
-		for _, c in ipairs(clones) do
-			c:Destroy()
+		for s = 1, 2 do
+			for _, c in ipairs(clones[s]) do
+				c:Destroy()
+			end
 		end
 	end
 	conn = RunService.RenderStepped:Connect(function(dt)
@@ -1287,19 +1510,27 @@ local function startDance(char: Model): () -> () -- the shadow clone: copies the
 			return
 		end
 		alpha = clamp(alpha + (ending and -dt / 0.5 or dt / 0.4), 0, 1)
-		local snap = { t = os.clock(), cf = {} }
+		local now = os.clock()
+		local snap = { t = now, cf = {} }
 		for i, p in ipairs(parts) do
 			snap.cf[i] = p.CFrame
 		end
 		table.insert(hist, snap)
-		while #hist > 2 and os.clock() - hist[2].t > 0.15 do
+		while #hist > 2 and now - hist[2].t > 0.22 do
 			table.remove(hist, 1)
 		end
-		local use = hist[1]
-		local off = root.CFrame.RightVector * 2.6
-		for i, c in ipairs(clones) do
-			c.CFrame = use.cf[i] + off
-			c.Transparency = 1 - 0.4 * alpha
+		for s = 1, 2 do
+			local use = hist[1]
+			for _, h in ipairs(hist) do
+				if now - h.t >= DELAY[s] then
+					use = h
+				end
+			end
+			local off = root.CFrame.RightVector * SIDE[s] - root.CFrame.LookVector * 1.4
+			for i, c in ipairs(clones[s]) do
+				c.CFrame = use.cf[i] + off
+				c.Transparency = 1 - 0.5 * alpha
+			end
 		end
 		if ending and alpha <= 0 then
 			clear()
