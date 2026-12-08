@@ -158,5 +158,5 @@ start (cloth fwomp) -> user picked bubbles only (C) + denser bubbles (D).
 - **Hard rule for any new layer: noise or foley sources only. No `np.sin` oscillators, no string models, moving-band Q about 2.5 or lower.** "Design all and put them in the game" still means: make them all, then let the user listen first, unless they say again to skip listening.
 - v2: `scripts/rework_sounds_v2.py` (skills + Grimoire basics, tone-free) + `scripts/rework_listen_v2.py` (basics of the other 6 weapons = the recipes the user had picked before) -> `output/rework_v2/_listen/index.html`. **Not in the game yet** (the game still plays v1). After the user's OK: point `rework_atlas.py` at `rework_v2`, upload per weapon, update ids and Start / Length rows in Config.
 
-## 12. v2 IN GAME (2026-12-08)
+## 12. v2 uploaded, NOT yet in the saved place (2026-12-08): run `tools/studio/apply_sounds_v2.lua`, save, rebuild preload list
 - User: "put the sounds in". Uploaded one file per weapon (ids in `Assets/Audio/Rework/asset_ids.json`), `Config.Sounds` Start / Length rows updated, preload list rebuilt. Not tested in Play (user in a hurry). Pipeline: `rework_sounds_v2.py` -> `rework_listen_v2.py` -> `rework_atlas.py` -> upload -> Config.

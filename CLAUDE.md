@@ -10,7 +10,7 @@ Answer in Thai from **`docs/claude-memory/progress.md` section "NEWEST (2026-12-
 - **How skills are made now (the user loves this process): `docs/SKILL_REWORK_PLAYBOOK.md`.** Status per weapon: `docs/SKILL_REWORK_CHECKLIST.md`.
 - **Spear re-theme "thunder dragon" (gold + black) is in the game (v998). SwordShield "Heavenly Judge" (white-silver + navy) is in the game too (v1003)** (`SwsJudgeClient`, preview `sws_judge_all.py`).
 - **Loading screen has 3 tiers (2026-12-08)**: essentials (UI, sounds, character, weapons, skill FX, surroundings) load first, SKIP appears only after them; then monsters / outfits; then music. After new ids in code: `require(game.ServerStorage.PreloadListBuilder:Clone()).Build()` (sorts ids by type, ~80 s). Old weapon sounds are deleted.
-- **Sounds v2 (noise / foley only, 78 sounds) are IN GAME, not yet tested** (v1 rejected as instrument-like): `docs/audio/SOUND_WORKFLOW.md` sections 11-12.
+- **Sounds v2 (noise / foley only, 78 sounds) are uploaded but NOT yet in the saved place: run `tools/studio/apply_sounds_v2.lua`** (v1 rejected as instrument-like): `docs/audio/SOUND_WORKFLOW.md` sections 11-12.
 - Old note: all 7 weapons got new sounds v1 (2026-12-08): `docs/audio/SOUND_WORKFLOW.md` section 10. Effects are now kept in front of targets by `FxOnTopClient`; dagger Smoke Veil uses the preview's puff meshes (place **v996**).
 - Greatsword is now the **"Blood Rage"** theme, one-handed, bigger sword (some names / icons / sounds are still fire-themed).
 
