@@ -1,0 +1,130 @@
+[
+ {
+  "id": "H1_Solid",
+  "title": "ฟาดหินแน่น",
+  "approach": "สั้น แน่น 'ชึก' ปลายอีเต้อกัดหิน ฝุ่นร่วงนิดเดียว",
+  "sources": [
+   "procedural foley, impact at 0.00 s"
+  ],
+  "processing": [
+   "HPF 60",
+   "LPF 6000",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "cave room 0.2",
+   "peak -1.5 dBFS"
+  ]
+ },
+ {
+  "id": "H2_Crumbly",
+  "title": "ฟาดแล้วกรวดร่วง",
+  "approach": "แห้ง กรอบ มีเศษกรวดกระเด็นตกตาม",
+  "sources": [
+   "procedural foley, impact at 0.00 s"
+  ],
+  "processing": [
+   "HPF 60",
+   "LPF 6000",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "cave room 0.2",
+   "peak -1.5 dBFS"
+  ]
+ },
+ {
+  "id": "H3_DeepCave",
+  "title": "ฟาดหนัก ก้องถ้ำ",
+  "approach": "ทุ้ม หนัก มีก้องในถ้ำ",
+  "sources": [
+   "procedural foley, impact at 0.00 s"
+  ],
+  "processing": [
+   "HPF 60",
+   "LPF 4200",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "cave room 0.55",
+   "peak -1.5 dBFS"
+  ]
+ },
+ {
+  "id": "H4_IronOnStone",
+  "title": "เหล็กกระทบหิน (ทื่อ)",
+  "approach": "มีเนื้อเหล็กของอีเต้อ 'แชะ' สั้นๆ แต่ไม่กังวาน",
+  "sources": [
+   "procedural foley, impact at 0.00 s"
+  ],
+  "processing": [
+   "HPF 60",
+   "LPF 6000",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "cave room 0.2",
+   "peak -1.5 dBFS"
+  ]
+ },
+ {
+  "id": "K1_Rubble",
+  "title": "หินถล่มร่วง",
+  "approach": "ก้อนหินแตกเป็นท่อนๆ แล้วกองลงพื้น",
+  "sources": [
+   "procedural foley, impact at 0.00 s"
+  ],
+  "processing": [
+   "HPF 60",
+   "LPF 6000",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "cave room 0.35",
+   "peak -1.5 dBFS"
+  ]
+ },
+ {
+  "id": "K2_Crystal",
+  "title": "คริสตัลแตกร่วน",
+  "approach": "แตกแล้วมีเศษคริสตัลร่วนกรุ๊งกริ๊งแบบแห้ง (ไม่เป็นเสียงกระดิ่ง)",
+  "sources": [
+   "procedural foley, impact at 0.00 s"
+  ],
+  "processing": [
+   "HPF 60",
+   "LPF 6000",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "cave room 0.35",
+   "peak -1.5 dBFS"
+  ]
+ },
+ {
+  "id": "K3_DustBurst",
+  "title": "แตกฟุ้งฝุ่น",
+  "approach": "'ฟุ่บ' ฝุ่นระเบิดออก นุ่มกว่าแบบอื่น",
+  "sources": [
+   "procedural foley, impact at 0.00 s"
+  ],
+  "processing": [
+   "HPF 60",
+   "LPF 5000",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "cave room 0.3",
+   "peak -1.5 dBFS"
+  ]
+ },
+ {
+  "id": "K4_CrackThenBreak",
+  "title": "ร้าว แล้วแตก",
+  "approach": "รอยร้าวลั่น 2 ที แล้วค่อยแตกโครม",
+  "sources": [
+   "procedural foley, impact at 0.00 s"
+  ],
+  "processing": [
+   "HPF 60",
+   "LPF 6000",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "cave room 0.4",
+   "peak -1.5 dBFS"
+  ]
+ }
+]

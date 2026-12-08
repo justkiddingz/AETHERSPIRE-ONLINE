@@ -1,0 +1,470 @@
+[
+ {
+  "weapon": "SwordShield",
+  "key": "SwordShield_Slash1",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\SwordShield\\SwordShield_Slash1.wav",
+  "seconds": 0.65
+ },
+ {
+  "weapon": "SwordShield",
+  "key": "SwordShield_Slash2",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\SwordShield\\SwordShield_Slash2.wav",
+  "seconds": 0.65
+ },
+ {
+  "weapon": "SwordShield",
+  "key": "SwordShield_Bash",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\SwordShield\\SwordShield_Bash.wav",
+  "seconds": 0.9
+ },
+ {
+  "weapon": "SwordShield",
+  "key": "ShieldCharge_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\SwordShield\\ShieldCharge_Skill.wav",
+  "seconds": 1.55
+ },
+ {
+  "weapon": "SwordShield",
+  "key": "RadiantSmite_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\SwordShield\\RadiantSmite_Skill.wav",
+  "seconds": 2.1
+ },
+ {
+  "weapon": "SwordShield",
+  "key": "ShieldBash_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\SwordShield\\ShieldBash_Skill.wav",
+  "seconds": 1.6
+ },
+ {
+  "weapon": "SwordShield",
+  "key": "SanctifiedCleave_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\SwordShield\\SanctifiedCleave_Skill.wav",
+  "seconds": 1.8
+ },
+ {
+  "weapon": "SwordShield",
+  "key": "Consecration_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\SwordShield\\Consecration_Skill.wav",
+  "seconds": 2.5
+ },
+ {
+  "weapon": "SwordShield",
+  "key": "BastionSlam_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\SwordShield\\BastionSlam_Skill.wav",
+  "seconds": 2.7
+ },
+ {
+  "weapon": "SwordShield",
+  "key": "HoldTheLine_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\SwordShield\\HoldTheLine_Skill.wav",
+  "seconds": 1.6
+ },
+ {
+  "weapon": "SwordShield",
+  "key": "GuardedRetreat_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\SwordShield\\GuardedRetreat_Skill.wav",
+  "seconds": 1.1
+ },
+ {
+  "weapon": "Spear",
+  "key": "Spear_Thrust1",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Spear\\Spear_Thrust1.wav",
+  "seconds": 0.65
+ },
+ {
+  "weapon": "Spear",
+  "key": "Spear_Thrust2",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Spear\\Spear_Thrust2.wav",
+  "seconds": 0.65
+ },
+ {
+  "weapon": "Spear",
+  "key": "Spear_Thrust3",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Spear\\Spear_Thrust3.wav",
+  "seconds": 1.0
+ },
+ {
+  "weapon": "Spear",
+  "key": "GaleLunge_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Spear\\GaleLunge_Skill.wav",
+  "seconds": 1.5
+ },
+ {
+  "weapon": "Spear",
+  "key": "CycloneSweep_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Spear\\CycloneSweep_Skill.wav",
+  "seconds": 2.0
+ },
+ {
+  "weapon": "Spear",
+  "key": "PinningThrust_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Spear\\PinningThrust_Skill.wav",
+  "seconds": 1.8
+ },
+ {
+  "weapon": "Spear",
+  "key": "RazorGale_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Spear\\RazorGale_Skill.wav",
+  "seconds": 1.8
+ },
+ {
+  "weapon": "Spear",
+  "key": "RendingFlurry_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Spear\\RendingFlurry_Skill.wav",
+  "seconds": 2.1
+ },
+ {
+  "weapon": "Spear",
+  "key": "Skyfall_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Spear\\Skyfall_Skill.wav",
+  "seconds": 2.2
+ },
+ {
+  "weapon": "Spear",
+  "key": "WindVault_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Spear\\WindVault_Skill.wav",
+  "seconds": 0.85
+ },
+ {
+  "weapon": "Spear",
+  "key": "GaleWall_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Spear\\GaleWall_Skill.wav",
+  "seconds": 1.6
+ },
+ {
+  "weapon": "Daggers",
+  "key": "Dagger_Slash1",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Daggers\\Dagger_Slash1.wav",
+  "seconds": 0.6
+ },
+ {
+  "weapon": "Daggers",
+  "key": "Dagger_Slash2",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Daggers\\Dagger_Slash2.wav",
+  "seconds": 0.6
+ },
+ {
+  "weapon": "Daggers",
+  "key": "Dagger_Slash3",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Daggers\\Dagger_Slash3.wav",
+  "seconds": 0.8
+ },
+ {
+  "weapon": "Daggers",
+  "key": "ShadowStab_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Daggers\\ShadowStab_Skill.wav",
+  "seconds": 1.6
+ },
+ {
+  "weapon": "Daggers",
+  "key": "DancingBlades_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Daggers\\DancingBlades_Skill.wav",
+  "seconds": 2.0
+ },
+ {
+  "weapon": "Daggers",
+  "key": "NerveStrike_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Daggers\\NerveStrike_Skill.wav",
+  "seconds": 1.8
+ },
+ {
+  "weapon": "Daggers",
+  "key": "Hemorrhage_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Daggers\\Hemorrhage_Skill.wav",
+  "seconds": 2.1
+ },
+ {
+  "weapon": "Daggers",
+  "key": "VenomCyclone_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Daggers\\VenomCyclone_Skill.wav",
+  "seconds": 2.2
+ },
+ {
+  "weapon": "Daggers",
+  "key": "UmbralFlash_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Daggers\\UmbralFlash_Skill.wav",
+  "seconds": 2.2
+ },
+ {
+  "weapon": "Daggers",
+  "key": "FadeStep_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Daggers\\FadeStep_Skill.wav",
+  "seconds": 0.9
+ },
+ {
+  "weapon": "Daggers",
+  "key": "SmokeVeil_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Daggers\\SmokeVeil_Skill.wav",
+  "seconds": 1.4
+ },
+ {
+  "weapon": "Bow",
+  "key": "Bow_Shot1",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Bow\\Bow_Shot1.wav",
+  "seconds": 0.65
+ },
+ {
+  "weapon": "Bow",
+  "key": "Bow_Shot2",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Bow\\Bow_Shot2.wav",
+  "seconds": 0.65
+ },
+ {
+  "weapon": "Bow",
+  "key": "Bow_Shot3",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Bow\\Bow_Shot3.wav",
+  "seconds": 0.95
+ },
+ {
+  "weapon": "Bow",
+  "key": "SerratedArrow_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Bow\\SerratedArrow_Skill.wav",
+  "seconds": 1.4
+ },
+ {
+  "weapon": "Bow",
+  "key": "ArrowRain_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Bow\\ArrowRain_Skill.wav",
+  "seconds": 2.7
+ },
+ {
+  "weapon": "Bow",
+  "key": "ShockwaveArrow_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Bow\\ShockwaveArrow_Skill.wav",
+  "seconds": 1.6
+ },
+ {
+  "weapon": "Bow",
+  "key": "SomersaultVolley_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Bow\\SomersaultVolley_Skill.wav",
+  "seconds": 1.2
+ },
+ {
+  "weapon": "Bow",
+  "key": "PinningShot_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Bow\\PinningShot_Skill.wav",
+  "seconds": 1.5
+ },
+ {
+  "weapon": "Bow",
+  "key": "BarbedVolley_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Bow\\BarbedVolley_Skill.wav",
+  "seconds": 1.8
+ },
+ {
+  "weapon": "Bow",
+  "key": "EvasiveRoll_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Bow\\EvasiveRoll_Skill.wav",
+  "seconds": 0.9
+ },
+ {
+  "weapon": "Bow",
+  "key": "MirageStep_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Bow\\MirageStep_Skill.wav",
+  "seconds": 1.1
+ },
+ {
+  "weapon": "Greatsword",
+  "key": "Greatsword_Chop",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Greatsword\\Greatsword_Chop.wav",
+  "seconds": 0.9
+ },
+ {
+  "weapon": "Greatsword",
+  "key": "Greatsword_Sweep",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Greatsword\\Greatsword_Sweep.wav",
+  "seconds": 0.9
+ },
+ {
+  "weapon": "Greatsword",
+  "key": "Greatsword_Slam",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Greatsword\\Greatsword_Slam.wav",
+  "seconds": 1.2
+ },
+ {
+  "weapon": "Greatsword",
+  "key": "CinderCleave_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Greatsword\\CinderCleave_Skill.wav",
+  "seconds": 1.6
+ },
+ {
+  "weapon": "Greatsword",
+  "key": "SearingUppercut_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Greatsword\\SearingUppercut_Skill.wav",
+  "seconds": 2.2
+ },
+ {
+  "weapon": "Greatsword",
+  "key": "MagmaCrusher_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Greatsword\\MagmaCrusher_Skill.wav",
+  "seconds": 1.8
+ },
+ {
+  "weapon": "Greatsword",
+  "key": "PowerSlash_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Greatsword\\PowerSlash_Skill.wav",
+  "seconds": 2.9
+ },
+ {
+  "weapon": "Greatsword",
+  "key": "FlameWave_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Greatsword\\FlameWave_Skill.wav",
+  "seconds": 1.6
+ },
+ {
+  "weapon": "Greatsword",
+  "key": "LeapSlam_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Greatsword\\LeapSlam_Skill.wav",
+  "seconds": 2.0
+ },
+ {
+  "weapon": "Greatsword",
+  "key": "GreatParry_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Greatsword\\GreatParry_Skill.wav",
+  "seconds": 1.5
+ },
+ {
+  "weapon": "Greatsword",
+  "key": "GreatParry_Counter",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Greatsword\\GreatParry_Counter.wav",
+  "seconds": 1.4
+ },
+ {
+  "weapon": "Greatsword",
+  "key": "SanguineBulwark_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Greatsword\\SanguineBulwark_Skill.wav",
+  "seconds": 1.6
+ },
+ {
+  "weapon": "Staff",
+  "key": "Staff_OrbLight",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Staff\\Staff_OrbLight.wav",
+  "seconds": 0.65
+ },
+ {
+  "weapon": "Staff",
+  "key": "Staff_OrbCurve",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Staff\\Staff_OrbCurve.wav",
+  "seconds": 0.65
+ },
+ {
+  "weapon": "Staff",
+  "key": "Staff_OrbBig",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Staff\\Staff_OrbBig.wav",
+  "seconds": 1.0
+ },
+ {
+  "weapon": "Staff",
+  "key": "AetherOrb_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Staff\\AetherOrb_Skill.wav",
+  "seconds": 2.1
+ },
+ {
+  "weapon": "Staff",
+  "key": "ArcaneComet_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Staff\\ArcaneComet_Skill.wav",
+  "seconds": 2.3
+ },
+ {
+  "weapon": "Staff",
+  "key": "Blizzard_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Staff\\Blizzard_Skill.wav",
+  "seconds": 2.6
+ },
+ {
+  "weapon": "Staff",
+  "key": "GlacialSlam_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Staff\\GlacialSlam_Skill.wav",
+  "seconds": 1.7
+ },
+ {
+  "weapon": "Staff",
+  "key": "IceShackle_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Staff\\IceShackle_Skill.wav",
+  "seconds": 1.7
+ },
+ {
+  "weapon": "Staff",
+  "key": "RimeNeedle_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Staff\\RimeNeedle_Skill.wav",
+  "seconds": 1.6
+ },
+ {
+  "weapon": "Staff",
+  "key": "FrostBarrier_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Staff\\FrostBarrier_Skill.wav",
+  "seconds": 1.4
+ },
+ {
+  "weapon": "Staff",
+  "key": "BlinkAway_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Staff\\BlinkAway_Skill.wav",
+  "seconds": 0.9
+ },
+ {
+  "weapon": "Grimoire",
+  "key": "Grimoire_Cast1",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Grimoire\\Grimoire_Cast1.wav",
+  "seconds": 0.65
+ },
+ {
+  "weapon": "Grimoire",
+  "key": "Grimoire_Cast2",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Grimoire\\Grimoire_Cast2.wav",
+  "seconds": 0.65
+ },
+ {
+  "weapon": "Grimoire",
+  "key": "Grimoire_Cast3",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Grimoire\\Grimoire_Cast3.wav",
+  "seconds": 1.0
+ },
+ {
+  "weapon": "Grimoire",
+  "key": "GnawingShade_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Grimoire\\GnawingShade_Skill.wav",
+  "seconds": 1.4
+ },
+ {
+  "weapon": "Grimoire",
+  "key": "NightClap_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Grimoire\\NightClap_Skill.wav",
+  "seconds": 1.7
+ },
+ {
+  "weapon": "Grimoire",
+  "key": "ShadowBind_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Grimoire\\ShadowBind_Skill.wav",
+  "seconds": 1.8
+ },
+ {
+  "weapon": "Grimoire",
+  "key": "DevouringMire_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Grimoire\\DevouringMire_Skill.wav",
+  "seconds": 2.3
+ },
+ {
+  "weapon": "Grimoire",
+  "key": "ShadowSwap_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Grimoire\\ShadowSwap_Skill.wav",
+  "seconds": 1.8
+ },
+ {
+  "weapon": "Grimoire",
+  "key": "GiantsFist_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Grimoire\\GiantsFist_Skill.wav",
+  "seconds": 2.0
+ },
+ {
+  "weapon": "Grimoire",
+  "key": "UmbralVeil_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Grimoire\\UmbralVeil_Skill.wav",
+  "seconds": 1.4
+ },
+ {
+  "weapon": "Grimoire",
+  "key": "GiantsEmbrace_Skill",
+  "file": "C:\\Users\\taego\\Desktop\\AETHERSPIRE ONLINE\\audio_research\\output\\rework_v1\\Grimoire\\GiantsEmbrace_Skill.wav",
+  "seconds": 1.5
+ }
+]

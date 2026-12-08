@@ -1,0 +1,79 @@
+[
+ {
+  "id": "01_Dagger_Slash1",
+  "title": "ตีธรรมดา จังหวะ 1",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "02_Dagger_Slash2",
+  "title": "ตีธรรมดา จังหวะ 2",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "03_Dagger_Slash3",
+  "title": "ตีธรรมดา จังหวะ 3",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "04_DancingBlades_Skill",
+  "title": "Dancing Blades",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "05_FadeStep_Skill",
+  "title": "Fade Step",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "06_Hemorrhage_Skill",
+  "title": "Hemorrhage",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "07_NerveStrike_Skill",
+  "title": "Nerve Strike",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "08_ShadowStab_Skill",
+  "title": "Shadow Stab",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "09_SmokeVeil_Skill",
+  "title": "Smoke Veil",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "10_UmbralFlash_Skill",
+  "title": "Umbral Flash",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "11_VenomCyclone_Skill",
+  "title": "Venom Cyclone",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ }
+]

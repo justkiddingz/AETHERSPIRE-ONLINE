@@ -1,0 +1,290 @@
+{
+ "HouseA": {
+  "tris": 1631,
+  "raw": 2464,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 30,
+  "zfight_left": 0,
+  "hidden_removed": 427,
+  "biggest_mesh": 1631
+ },
+ "HouseB": {
+  "tris": 3029,
+  "raw": 4776,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 58,
+  "zfight_left": 0,
+  "hidden_removed": 881,
+  "biggest_mesh": 3029
+ },
+ "HouseC": {
+  "tris": 2290,
+  "raw": 3528,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 46,
+  "zfight_left": 0,
+  "hidden_removed": 632,
+  "biggest_mesh": 2290
+ },
+ "HouseRed": {
+  "tris": 2118,
+  "raw": 3296,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 38,
+  "zfight_left": 0,
+  "hidden_removed": 598,
+  "biggest_mesh": 2118
+ },
+ "HouseShopTeal": {
+  "tris": 2143,
+  "raw": 3368,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 38,
+  "zfight_left": 0,
+  "hidden_removed": 621,
+  "biggest_mesh": 2143
+ },
+ "HouseShopRed": {
+  "tris": 2145,
+  "raw": 3368,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 38,
+  "zfight_left": 0,
+  "hidden_removed": 620,
+  "biggest_mesh": 2145
+ },
+ "Smithy": {
+  "tris": 2410,
+  "raw": 3452,
+  "parts": 2,
+  "flipped": 0,
+  "zfight_found": 17,
+  "zfight_left": 0,
+  "hidden_removed": 628,
+  "biggest_mesh": 2370
+ },
+ "Shop": {
+  "tris": 3871,
+  "raw": 4788,
+  "parts": 2,
+  "flipped": 0,
+  "zfight_found": 52,
+  "zfight_left": 0,
+  "hidden_removed": 687,
+  "biggest_mesh": 3515
+ },
+ "Boutique": {
+  "tris": 3566,
+  "raw": 4688,
+  "parts": 3,
+  "flipped": 0,
+  "zfight_found": 12,
+  "zfight_left": 0,
+  "hidden_removed": 559,
+  "biggest_mesh": 3536
+ },
+ "Vault": {
+  "tris": 2529,
+  "raw": 3468,
+  "parts": 2,
+  "flipped": 0,
+  "zfight_found": 16,
+  "zfight_left": 0,
+  "hidden_removed": 466,
+  "biggest_mesh": 2489
+ },
+ "WorldMarket": {
+  "tris": 2048,
+  "raw": 2592,
+  "parts": 2,
+  "flipped": 0,
+  "zfight_found": 16,
+  "zfight_left": 0,
+  "hidden_removed": 308,
+  "biggest_mesh": 2036
+ },
+ "GuildHall": {
+  "tris": 3305,
+  "raw": 6256,
+  "parts": 2,
+  "flipped": 0,
+  "zfight_found": 62,
+  "zfight_left": 0,
+  "hidden_removed": 1494,
+  "biggest_mesh": 3285
+ },
+ "Gate": {
+  "tris": 856,
+  "raw": 944,
+  "parts": 2,
+  "flipped": 0,
+  "zfight_found": 2,
+  "zfight_left": 0,
+  "hidden_removed": 63,
+  "biggest_mesh": 836
+ },
+ "Wall8m": {
+  "tris": 264,
+  "raw": 276,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 3,
+  "zfight_left": 0,
+  "hidden_removed": 6,
+  "biggest_mesh": 264
+ },
+ "Tower": {
+  "tris": 390,
+  "raw": 462,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 0,
+  "zfight_left": 0,
+  "hidden_removed": 15,
+  "biggest_mesh": 390
+ },
+ "WaterGate": {
+  "tris": 404,
+  "raw": 432,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 0,
+  "zfight_left": 0,
+  "hidden_removed": 14,
+  "biggest_mesh": 404
+ },
+ "Spire": {
+  "tris": 2574,
+  "raw": 2992,
+  "parts": 2,
+  "flipped": 0,
+  "zfight_found": 4,
+  "zfight_left": 0,
+  "hidden_removed": 210,
+  "biggest_mesh": 2452
+ },
+ "SpireRings": {
+  "tris": 1152,
+  "raw": 1152,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 0,
+  "zfight_left": 0,
+  "hidden_removed": 0,
+  "biggest_mesh": 1152
+ },
+ "Bridge": {
+  "tris": 652,
+  "raw": 676,
+  "parts": 2,
+  "flipped": 0,
+  "zfight_found": 0,
+  "zfight_left": 0,
+  "hidden_removed": 64,
+  "biggest_mesh": 572
+ },
+ "Lamp": {
+  "tris": 76,
+  "raw": 74,
+  "parts": 2,
+  "flipped": 0,
+  "zfight_found": 0,
+  "zfight_left": 0,
+  "hidden_removed": 3,
+  "biggest_mesh": 56
+ },
+ "BannerBlue": {
+  "tris": 110,
+  "raw": 124,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 0,
+  "zfight_left": 0,
+  "hidden_removed": 4,
+  "biggest_mesh": 110
+ },
+ "BannerRed": {
+  "tris": 110,
+  "raw": 124,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 0,
+  "zfight_left": 0,
+  "hidden_removed": 4,
+  "biggest_mesh": 110
+ },
+ "Planter": {
+  "tris": 42,
+  "raw": 44,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 0,
+  "zfight_left": 0,
+  "hidden_removed": 1,
+  "biggest_mesh": 42
+ },
+ "TreeBed": {
+  "tris": 44,
+  "raw": 56,
+  "parts": 1,
+  "flipped": 0,
+  "zfight_found": 0,
+  "zfight_left": 0,
+  "hidden_removed": 2,
+  "biggest_mesh": 44
+ },
+ "TreeRound": {
+  "tris": 2540,
+  "parts": 1,
+  "biggest_mesh": 2540,
+  "double_sided": true
+ },
+ "TreeTall": {
+  "tris": 2576,
+  "parts": 1,
+  "biggest_mesh": 2576,
+  "double_sided": true
+ },
+ "TreeTier": {
+  "tris": 2386,
+  "parts": 1,
+  "biggest_mesh": 2386,
+  "double_sided": true
+ },
+ "Bush": {
+  "tris": 326,
+  "parts": 1,
+  "biggest_mesh": 326,
+  "double_sided": true
+ },
+ "FlowersPink": {
+  "tris": 524,
+  "parts": 1,
+  "biggest_mesh": 524,
+  "double_sided": true
+ },
+ "FlowersYellow": {
+  "tris": 524,
+  "parts": 1,
+  "biggest_mesh": 524,
+  "double_sided": true
+ },
+ "GrassClump": {
+  "tris": 46,
+  "parts": 1,
+  "biggest_mesh": 46,
+  "double_sided": true
+ },
+ "Fern": {
+  "tris": 702,
+  "parts": 1,
+  "biggest_mesh": 702,
+  "double_sided": true
+ }
+}

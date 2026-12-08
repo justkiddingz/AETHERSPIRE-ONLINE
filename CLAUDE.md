@@ -4,6 +4,16 @@
 > memory folder, or Roblox Studio / Blender MCP tools are not connected), walk the user through
 > **[SETUP.md](SETUP.md)** step by step **before doing any other work**. The user prefers Thai, so explain in Thai.
 
+## LATEST (2026-12-08) - read this when the user asks "ความคืบหน้าล่าสุด"
+Answer in Thai from **`docs/claude-memory/progress.md` section "NEWEST (2026-12-08)"** (full status table, open items, next steps, how to resume on another computer). Short version:
+- **All 7 weapons have 11 skills and all 7 are reworked** (new effects + new basic attack) and in the game; dagger was last (place **v991**). Waiting for the user's in-game tests; skill-bar icons not made.
+- **How skills are made now (the user loves this process): `docs/SKILL_REWORK_PLAYBOOK.md`.** Status per weapon: `docs/SKILL_REWORK_CHECKLIST.md`.
+- **Spear re-theme "thunder dragon" (gold + black) is in the game (v998). SwordShield "Heavenly Judge" (white-silver + navy) is in the game too (v1003)** (`SwsJudgeClient`, preview `sws_judge_all.py`).
+- **Loading screen has 3 tiers (2026-12-08)**: essentials (UI, sounds, character, weapons, skill FX, surroundings) load first, SKIP appears only after them; then monsters / outfits; then music. After new ids in code: `require(game.ServerStorage.PreloadListBuilder:Clone()).Build()` (sorts ids by type, ~80 s). Old weapon sounds are deleted.
+- **Sounds v2 (noise / foley only, 78 sounds) are IN GAME, not yet tested** (v1 rejected as instrument-like): `docs/audio/SOUND_WORKFLOW.md` sections 11-12.
+- Old note: all 7 weapons got new sounds v1 (2026-12-08): `docs/audio/SOUND_WORKFLOW.md` section 10. Effects are now kept in front of targets by `FxOnTopClient`; dagger Smoke Veil uses the preview's puff meshes (place **v996**).
+- Greatsword is now the **"Blood Rage"** theme, one-handed, bigger sword (some names / icons / sounds are still fire-themed).
+
 ## What this project is
 A Roblox MMORPG prototype (Aetherspire Online). Design brief, locked decisions and workflow rules are in
 `docs/claude-memory/` (a snapshot of the original machine's Claude memory). Install them as your memory
@@ -53,9 +63,18 @@ foliage (rotated leaf copies on scaled trees / bushes), big props that block the
 Walk-through props (no collider) fade while you stand in them: `StarterPlayerScripts.WalkThroughFadeClient`, scenery folders must be
 named `Nature` / `Env` / `GroundCover` under `Workspace.Map.<Floor>` (separate from the Occluder system in `WorldFXClient`).
 
+## Bridge / floor junction standard (read before building or moving ANY floor or bridge) - user 2026-12-07
+`docs/claude-memory/feedback-bridge-junction-standard.md`: bridge ends exactly at the map edge, each deck end level with that floor,
+one continuous ground in that floor's own material (no raised or brick strips), zone name + music + condition gate on the line where
+you step off the bridge going forward. Check the look in Play, then walk both ways.
+
+## Anti-climb standard (every prop, every floor) - user 2026-12-07
+`docs/claude-memory/feedback-anticlimb-check-every-prop.md`: anything taller than the character gets a straight vertical blocking wall
+round it (too tall to jump on, no steps / ledges). Run a climb audit over ALL placed props before saying a floor or prop is done.
+
 ## Multi-place plan (read before building ANY floor / town / gate / warp) - user 2026-12-06
-One place for now, but the game will be cut into **Place A = Village + Floors 1-3** and **Place B = Town (unnumbered) + Floors 4-7**,
-**12 players per server**, to keep players concentrated. Seam = bridge `Floor3Boss_to_Town` (Z 2857). Everything under `Workspace.Map`
+One place for now, but the game will be cut into **Place A = Village + Floors 1-3 + WarpPlazaA + Mine** and **Place B = WarpPlazaB + Town (unnumbered) + Floors 4-7**,
+**12 players per server**, to keep players concentrated. Seam = bridge `Bridge_WarpA_to_WarpB` (Z 3092.9, dev walkway only). Everything under `Workspace.Map`
 needs the attribute `PlaceGroup` = A / B / SEAM (new things too); no cross-seam references; floors by name, never by coordinates;
 saves carry no map positions. Full rules + split procedure: **`docs/MULTIPLACE_PLAN.md`**, `Config.Places`.
 
@@ -76,6 +95,9 @@ saves carry no map positions. Full rules + split procedure: **`docs/MULTIPLACE_P
   the **DEV MENU** (`DevMenuClient`, `DevPosClient`, `ServerScriptService.DevCooldownService`, the DevGive / DevSkins blocks in
   LootService / SkinService; or keep `DevAuth.ALLOW_LIVE = false`) and `ServerStorage.SkillMenuClient_OLD` (old skill window backup). Also the DEV "All skills on bar" toggle
   (`DevAllSkills`: remote in `DevCooldownService`, check in `Shared.Loadout.IsEquipped`, slots 6-12 in `SkillFXClient` hotbar).
+
+## Skill rework standard (user 2026-12-07, finished 2026-12-08)
+Method: **`docs/SKILL_REWORK_PLAYBOOK.md`** (read before any skill work), checklist `docs/SKILL_REWORK_CHECKLIST.md`: copy the method, never the look; one weapon at a time; the user picks the look and approves the Blender preview first.
 
 ## Newest (2026-12-07) - see docs/claude-memory/progress.md "NEWEST (2026-12-07)"
 - **Element STATS are removed from the game** (affixes, passive nodes, element numbers; numbers are white). Skills, themes, icons and DoT effects are untouched; never re-add element stats unasked (`feedback-skill-theme-not-element.md`). Old saves are cleaned by `DataService.migrateLegacy`. `tools/design/passive_tree.py` is outdated - the Studio `Shared.PassiveTree` is the truth.

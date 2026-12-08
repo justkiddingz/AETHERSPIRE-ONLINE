@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: mining_v1</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>mining_v1: เปรียบเทียบ 8 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-8 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>H1_Solid</td><td>ฟาดหินแน่น</td><td>0.42</td><td>-1.5</td><td>-19.49</td><td>333</td></tr><tr><td>2</td><td>H2_Crumbly</td><td>ฟาดแล้วกรวดร่วง</td><td>0.6</td><td>-1.5</td><td>-19.65</td><td>1396</td></tr><tr><td>3</td><td>H3_DeepCave</td><td>ฟาดหนัก ก้องถ้ำ</td><td>0.9</td><td>-1.5</td><td>-19.27</td><td>294</td></tr><tr><td>4</td><td>H4_IronOnStone</td><td>เหล็กกระทบหิน (ทื่อ)</td><td>0.45</td><td>-1.5</td><td>-19.63</td><td>511</td></tr><tr><td>5</td><td>K1_Rubble</td><td>หินถล่มร่วง</td><td>1.2</td><td>-1.5</td><td>-17.01</td><td>726</td></tr><tr><td>6</td><td>K2_Crystal</td><td>คริสตัลแตกร่วน</td><td>1.05</td><td>-1.5</td><td>-19.15</td><td>2094</td></tr><tr><td>7</td><td>K3_DustBurst</td><td>แตกฟุ้งฝุ่น</td><td>1.1</td><td>-1.5</td><td>-16.54</td><td>1637</td></tr><tr><td>8</td><td>K4_CrackThenBreak</td><td>ร้าว แล้วแตก</td><td>1.25</td><td>-1.5</td><td>-18.16</td><td>819</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>H1_Solid</b> <span class="t">ฟาดหินแน่น</span>
+  <a href="H1_Solid.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.42 s &middot; Peak -1.5 dBFS &middot; RMS -19.49 dBFS
+  &middot; ศูนย์กลางความถี่ 333 Hz</div>
+ <img src="_preview/H1_Solid_wave.png"><img src="_preview/H1_Solid_spec.png">
+ <div class="rc"><b>แนวทาง:</b> สั้น แน่น &#x27;ชึก&#x27; ปลายอีเต้อกัดหิน ฝุ่นร่วงนิดเดียว<br><b>วัตถุดิบ:</b><ul><li>procedural foley, impact at 0.00 s</li></ul><b>Processing:</b> HPF 60 &rarr; LPF 6000 &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; cave room 0.2 &rarr; peak -1.5 dBFS</div>
+ <audio id="a1" src="H1_Solid.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>H2_Crumbly</b> <span class="t">ฟาดแล้วกรวดร่วง</span>
+  <a href="H2_Crumbly.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.6 s &middot; Peak -1.5 dBFS &middot; RMS -19.65 dBFS
+  &middot; ศูนย์กลางความถี่ 1396 Hz</div>
+ <img src="_preview/H2_Crumbly_wave.png"><img src="_preview/H2_Crumbly_spec.png">
+ <div class="rc"><b>แนวทาง:</b> แห้ง กรอบ มีเศษกรวดกระเด็นตกตาม<br><b>วัตถุดิบ:</b><ul><li>procedural foley, impact at 0.00 s</li></ul><b>Processing:</b> HPF 60 &rarr; LPF 6000 &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; cave room 0.2 &rarr; peak -1.5 dBFS</div>
+ <audio id="a2" src="H2_Crumbly.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>H3_DeepCave</b> <span class="t">ฟาดหนัก ก้องถ้ำ</span>
+  <a href="H3_DeepCave.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.9 s &middot; Peak -1.5 dBFS &middot; RMS -19.27 dBFS
+  &middot; ศูนย์กลางความถี่ 294 Hz</div>
+ <img src="_preview/H3_DeepCave_wave.png"><img src="_preview/H3_DeepCave_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทุ้ม หนัก มีก้องในถ้ำ<br><b>วัตถุดิบ:</b><ul><li>procedural foley, impact at 0.00 s</li></ul><b>Processing:</b> HPF 60 &rarr; LPF 4200 &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; cave room 0.55 &rarr; peak -1.5 dBFS</div>
+ <audio id="a3" src="H3_DeepCave.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>H4_IronOnStone</b> <span class="t">เหล็กกระทบหิน (ทื่อ)</span>
+  <a href="H4_IronOnStone.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.45 s &middot; Peak -1.5 dBFS &middot; RMS -19.63 dBFS
+  &middot; ศูนย์กลางความถี่ 511 Hz</div>
+ <img src="_preview/H4_IronOnStone_wave.png"><img src="_preview/H4_IronOnStone_spec.png">
+ <div class="rc"><b>แนวทาง:</b> มีเนื้อเหล็กของอีเต้อ &#x27;แชะ&#x27; สั้นๆ แต่ไม่กังวาน<br><b>วัตถุดิบ:</b><ul><li>procedural foley, impact at 0.00 s</li></ul><b>Processing:</b> HPF 60 &rarr; LPF 6000 &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; cave room 0.2 &rarr; peak -1.5 dBFS</div>
+ <audio id="a4" src="H4_IronOnStone.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c5">
+ <div class="head"><button onclick="play(5)">&#9654; 5</button>
+  <b>K1_Rubble</b> <span class="t">หินถล่มร่วง</span>
+  <a href="K1_Rubble.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.2 s &middot; Peak -1.5 dBFS &middot; RMS -17.01 dBFS
+  &middot; ศูนย์กลางความถี่ 726 Hz</div>
+ <img src="_preview/K1_Rubble_wave.png"><img src="_preview/K1_Rubble_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ก้อนหินแตกเป็นท่อนๆ แล้วกองลงพื้น<br><b>วัตถุดิบ:</b><ul><li>procedural foley, impact at 0.00 s</li></ul><b>Processing:</b> HPF 60 &rarr; LPF 6000 &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; cave room 0.35 &rarr; peak -1.5 dBFS</div>
+ <audio id="a5" src="K1_Rubble.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c6">
+ <div class="head"><button onclick="play(6)">&#9654; 6</button>
+  <b>K2_Crystal</b> <span class="t">คริสตัลแตกร่วน</span>
+  <a href="K2_Crystal.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.05 s &middot; Peak -1.5 dBFS &middot; RMS -19.15 dBFS
+  &middot; ศูนย์กลางความถี่ 2094 Hz</div>
+ <img src="_preview/K2_Crystal_wave.png"><img src="_preview/K2_Crystal_spec.png">
+ <div class="rc"><b>แนวทาง:</b> แตกแล้วมีเศษคริสตัลร่วนกรุ๊งกริ๊งแบบแห้ง (ไม่เป็นเสียงกระดิ่ง)<br><b>วัตถุดิบ:</b><ul><li>procedural foley, impact at 0.00 s</li></ul><b>Processing:</b> HPF 60 &rarr; LPF 6000 &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; cave room 0.35 &rarr; peak -1.5 dBFS</div>
+ <audio id="a6" src="K2_Crystal.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c7">
+ <div class="head"><button onclick="play(7)">&#9654; 7</button>
+  <b>K3_DustBurst</b> <span class="t">แตกฟุ้งฝุ่น</span>
+  <a href="K3_DustBurst.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.1 s &middot; Peak -1.5 dBFS &middot; RMS -16.54 dBFS
+  &middot; ศูนย์กลางความถี่ 1637 Hz</div>
+ <img src="_preview/K3_DustBurst_wave.png"><img src="_preview/K3_DustBurst_spec.png">
+ <div class="rc"><b>แนวทาง:</b> &#x27;ฟุ่บ&#x27; ฝุ่นระเบิดออก นุ่มกว่าแบบอื่น<br><b>วัตถุดิบ:</b><ul><li>procedural foley, impact at 0.00 s</li></ul><b>Processing:</b> HPF 60 &rarr; LPF 5000 &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; cave room 0.3 &rarr; peak -1.5 dBFS</div>
+ <audio id="a7" src="K3_DustBurst.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c8">
+ <div class="head"><button onclick="play(8)">&#9654; 8</button>
+  <b>K4_CrackThenBreak</b> <span class="t">ร้าว แล้วแตก</span>
+  <a href="K4_CrackThenBreak.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.25 s &middot; Peak -1.5 dBFS &middot; RMS -18.16 dBFS
+  &middot; ศูนย์กลางความถี่ 819 Hz</div>
+ <img src="_preview/K4_CrackThenBreak_wave.png"><img src="_preview/K4_CrackThenBreak_spec.png">
+ <div class="rc"><b>แนวทาง:</b> รอยร้าวลั่น 2 ที แล้วค่อยแตกโครม<br><b>วัตถุดิบ:</b><ul><li>procedural foley, impact at 0.00 s</li></ul><b>Processing:</b> HPF 60 &rarr; LPF 6000 &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; cave room 0.4 &rarr; peak -1.5 dBFS</div>
+ <audio id="a8" src="K4_CrackThenBreak.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=8)play(k)});</script></body></html>

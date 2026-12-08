@@ -1,0 +1,79 @@
+[
+ {
+  "id": "01_SwordShield_Slash1",
+  "title": "ตีธรรมดา จังหวะ 1",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "02_SwordShield_Slash2",
+  "title": "ตีธรรมดา จังหวะ 2",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "03_SwordShield_Bash",
+  "title": "ตีธรรมดา จังหวะ 3",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "04_BastionSlam_Skill",
+  "title": "Scales of Judgment",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "05_Consecration_Skill",
+  "title": "Chains of Verdict",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "06_GuardedRetreat_Skill",
+  "title": "Knight's Echo",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "07_HoldTheLine_Skill",
+  "title": "Holy Portcullis",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "08_RadiantSmite_Skill",
+  "title": "Sentence Blade",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "09_SanctifiedCleave_Skill",
+  "title": "SanctifiedCleave",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "10_ShieldBash_Skill",
+  "title": "Gavel of Law",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "11_ShieldCharge_Skill",
+  "title": "Aegis Surf",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ }
+]

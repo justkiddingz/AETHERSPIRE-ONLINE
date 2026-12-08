@@ -3,6 +3,9 @@
 > สำหรับ Claude บนเครื่องใหม่: ให้พาผู้ใช้ทำทีละขั้น ตรวจผลแต่ละขั้นก่อนไปขั้นต่อไป และอธิบายเป็นภาษาไทย
 > For Claude on the new machine: guide the user through these steps one at a time and verify each one.
 
+> **อัปเดต 2026-12-08:** ถามความคืบหน้าล่าสุด = อ่าน `docs/claude-memory/progress.md` หัวข้อ NEWEST (2026-12-08) · หัวข้อ 6b (Google Sheet) **ยกเลิกแล้ว** ข้ามได้ (ใช้ board Excalidraw แทน)
+> ถ้า clone ไว้คนละ path ให้ตั้งตัวแปร `AETHERSPIRE_REPO` ก่อนเปิด Blender
+
 ## สรุปสั้น ๆ
 ตัวเกมจริง (โค้ด แผนที่ มอนสเตอร์) **อยู่ใน Roblox cloud** ไม่ได้อยู่ใน git เครื่องใหม่แค่ต้อง
 1. ล็อกอิน Roblox Studio ด้วยบัญชีเดิม แล้วเปิด place เดิม

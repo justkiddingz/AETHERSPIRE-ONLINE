@@ -140,3 +140,23 @@ start (cloth fwomp) -> user picked bubbles only (C) + denser bubbles (D).
 - Skills = `scripts/greatsword_skill_sounds_v3.py`: CinderCleave 137802466232684, SearingUppercut (Molten Twist, 2 twist beats only) 107798505387148, MagmaCrusher 131857698277924, FlameWave 88368691260693, PowerSlash (Volcanic Plunge) 125427361026577, LeapSlam 92307898650561, GreatParry_Skill 94271884260417 + GreatParry_Counter 135219312839632 (dash-in counter, event `GreatParryCounter`), SanguineBulwark 74946279784747. Buffs use the shared buff sound. wavs: `Assets/Audio/Greatsword/`.
 - **User rule: produce ALL of a weapon's skill sounds in one go**, listen once, then put all in game.
 - Done for: Daggers, Bow, SwordShield, Spear, Staff, Greatsword (all in `Config.Sounds`). Grimoire not started. Still missing: DoT tick sounds, debuff sound.
+
+## 9. Mining (2026-12-07)
+- `scripts/mining_sounds_v1.py`: user picked **H1 = pickaxe strike** (`Assets/Audio/Mine/MineHit.wav`, 118699492584737) and **H2 = ore breaking** (`Assets/Audio/Mine/MineBreak.wav`, 129175253531034). Both "Reviewing" at upload.
+- `Config.Sounds.MineHit / MineBreak`; played by `MineClient` at the ore (not SoundClient): strike on every pickaxe landing (speed 0.95-1.05 at random), break when the ore is depleted.
+
+## 10. All weapons remade for the rework themes (2026-12-08) - the current sounds
+- User: "design all weapon sounds anew to match the themes and moves, put them in the game, I will test" (one-time go-ahead without the listening page; waiting for the in-game verdict).
+- `scripts/rework_sounds_v1.py` (78 sounds, one voice per weapon; re-render one weapon with its name as argument, but run it with no argument before packing) -> `output/rework_v1/<Weapon>/`.
+- `scripts/rework_atlas.py` -> `Assets/Audio/Rework/<Weapon>_Rework.wav` + `regions.json` + `asset_ids.json`: **one upload per weapon**; `Config.Sounds` entries carry `Start` / `Length` and `SoundClient` plays that PlaybackRegion. All 7 Approved.
+- Every weapon (Grimoire too) now has 3 basic-attack sounds (`BASIC_KEYS` in `SoundClient`, strike at 0.20 s). Buffs still use the shared buff sound.
+- Changing one sound = edit the script, run both scripts, upload that weapon's file again, update its id AND all its `Start` / `Length` rows in Config.
+- **Old weapon sounds were removed (user 2026-12-08)**: from Config, from `SoundClient` (legacy placeholder sounds too) and their WAV files / listening rounds from the repo. Sections 6-8 are history; the files they name no longer exist (git history and `ServerStorage.Backup_BeforeReworkSounds_2026-12-08` still hold the old versions).
+
+## 11. v1 REJECTED, v2 waiting for the user's ears (2026-12-08)
+- User on section 10: the bow shot "still sounds like an instrument", "not like this any more", redo every sound. Cause: v1 layers used sine partials (thud, wood, chain, glass), a plucked-string model for the bowstring and high-Q ringing bands = notes / bells / drums / metal, which the rules at the top forbid. It also skipped the listening step.
+- **Hard rule for any new layer: noise or foley sources only. No `np.sin` oscillators, no string models, moving-band Q about 2.5 or lower.** "Design all and put them in the game" still means: make them all, then let the user listen first, unless they say again to skip listening.
+- v2: `scripts/rework_sounds_v2.py` (skills + Grimoire basics, tone-free) + `scripts/rework_listen_v2.py` (basics of the other 6 weapons = the recipes the user had picked before) -> `output/rework_v2/_listen/index.html`. **Not in the game yet** (the game still plays v1). After the user's OK: point `rework_atlas.py` at `rework_v2`, upload per weapon, update ids and Start / Length rows in Config.
+
+## 12. v2 IN GAME (2026-12-08)
+- User: "put the sounds in". Uploaded one file per weapon (ids in `Assets/Audio/Rework/asset_ids.json`), `Config.Sounds` Start / Length rows updated, preload list rebuilt. Not tested in Play (user in a hurry). Pipeline: `rework_sounds_v2.py` -> `rework_listen_v2.py` -> `rework_atlas.py` -> upload -> Config.

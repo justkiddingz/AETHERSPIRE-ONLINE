@@ -19,3 +19,5 @@ Roster agreed in discussion 2026-12-05 (nothing built yet; start with Gale Lunge
 **Range standard:** melee self-centred AoE radius 11, dash 30, basic 6 ([[design-range-standards]]). Open: Razor Gale cone angle (~90 suggested), numbers (MP / cooldown / damage / unlock Lv), party buff choice.
 
 **Why:** user wants the spear to be a DEX+ATK hybrid without breaking balance. **How to apply:** build skills one at a time, user approves the Blender preview first; keep numbers in Config.
+
+**Rework 2026-12-08:** the 11 skills are in game already; user picked rework style C "the wind itself" (each skill its own wind shape) + new basic 3-hit. All 12 previews are in Blender scene `SpearRework` (`Assets/Blender/scripts/spear_rework_all.py`, new basic moves in `SpearMoves/spear_basic_moves.lua`). User approved; IN GAME 2026-12-08 (v966): StarterPlayerScripts.SpearReworkClient replaces SpearSkillClient (disabled), backup ServerStorage.Backup_BeforeSpearRework_2026-12-08. Waiting for the user's in-game test; sounds still old. See [[feedback-rework-includes-basic-attack]].

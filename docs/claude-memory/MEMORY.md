@@ -1,5 +1,5 @@
 - [Dev permission status](design-phase-no-dev.md) — Phase 1 prototype approved, build directly in Studio via MCP; Phase 2+ needs approval
-- [Progress log](progress.md) — READ FIRST: 2026-12-07 Boss 1 arena B, sky walls, gate push-back, ELEMENT STATS REMOVED; 2026-12-06 Greatsword complete (skills/sounds/icons/emblems, Blazing Blade = +30% vs DoT), 6 of 7 weapons have skills (Grimoire none), Axe key purged in game; earlier: 2026-12-04 night: boss Grovewarden wired in (zones/skills/VFX/Walk-Run-skill clips), window frames; next = boss balance + death clip, monsters' instant basic attack; earlier: 7th weapon SPEAR, weapon skins
+- [Progress log](progress.md) — READ FIRST (and when asked "ความคืบหน้าล่าสุด"): 2026-12-08 skill rework of ALL 7 weapons in game (v991, dagger last); next = user tests, sounds last; older: floors 4-7, capital, mining, element stats removed
 - [Progress log on command](progress-log-on-command.md) — update progress.md only when user types "จดความคืบหน้า"
 - [Restart Play after edits](restart-play-after-edits.md) — always end a change by starting a fresh Studio Play session for the user
 - [Game brief summary](game-brief-summary.md) — condensed full design brief: world, floors, combat, gear, bosses, auto hunt, scope
@@ -10,7 +10,7 @@
 - [Stats plan (parked)](stats-plan-pending.md) — 13-stat system saved in Sheet tab "Stats (แผน)", build later; magic weapons will come
 - [Skill system plan (5 slots)](skill-system-plan.md) — 3 dmg/1 buff/1 defensive slots, 11 skills per weapon; Sheet tab "Skills (แผน)"; greatsword set proposed
 - [Anim/VFX standard](feedback-anim-vfx-standard.md) — load skill `.claude/skills/anim-vfx-standard` for ANY attack/skill anim, VFX or SOUND; spear = quality bar, not template
-- [Nature prop style](nature-prop-style.md) — Lush Stylized (leaf cards, lush_kit.py) chosen; Layered Foliage kept for fantasy floors
+- [Nature prop style](nature-prop-style.md) — EVERY tree/plant, concept renders too, uses lush_kit.py leaf cards (user upset 12-07 when I used cone pines); x1/x2 mix
 - [QUEUE: fountain statue](queue-fountain-statue.md) — DONE 2026-12-02 (faceted angel chosen)
 - [Always answer in Thai](feedback-thai-always.md) — every message incl. status lines & summaries; user complained when I drifted to English
 - [Floor 1 monsters (imported)](floor1-monsters-import-spec.md) — full roster in game via baked-clip pipeline (export_monster.py); ranged = bow range + red circle
@@ -55,3 +55,37 @@
 - [Live vs Studio split](project-live-vs-studio-split.md) — DEV/test settings Studio-only; real Roblox = release Config + starter kit (7 Lv1 weapons + 10/10 potions); must File>Publish for testers to see changes (2026-12-06)
 - [No climbing tall structures](feedback-no-climbing-tall-structures.md) — scenery taller than the character must never be climbable (HeightGuardService); new collision = vertical walls, no steps (2026-12-06)
 - [Affix crafting redesign (PLAN)](project-affix-crafting-redesign-plan.md) — user 2026-12-07: weapon affixes via crafting stones with % success (hard), fewer stats; NOT built, note only
+- [Monster camp ground standard](feedback-monster-camp-ground.md) — spawn + dark terrain patch (r~14) move together; props clear 20 studs; never on trail / under structures (user 2026-12-07)
+- [Capital city (Place B) plan](project-capital-city-plan.md) — IN GAME 2026-12-07 (Map.Town, real water); mounts now rideable everywhere; safe town + music done; NPCs later all at once; zone-name UI = letter outline not box
+- [Village tailor NPC](project-village-tailor-npc.md) — Pippa + shop props IN GAME 2026-12-07 at the user's spot; talk window empty
+- [Floor 4 Frostveil Peaks](project-floor4-frostveil.md) — prop kit + camp in Blender 2026-12-07 (FrostKit), waiting for feedback, then whole-floor simulation with mountain walls
+- [Boundary walls go deep](feedback-boundary-walls-deep.md) — every invisible wall starts below ground (DeepWalls.Apply); move EndRamps with floors (2026-12-07)
+- [Monster packs](project-monster-packs-floor4plus.md) — all floors camp helps as one (in game 12-07); floor 4+ = 1 ranged + 2 melee per camp, 55 studs apart
+- [Bridge/floor junction STANDARD](feedback-bridges-end-at-map-edge.md) — end at map edge, deck level with floor, one continuous ground, zone line where you step off (2026-12-07)
+
+- [No repeated skulls](feedback-no-repeated-skulls.md) — user 2026-12-07: skull / bone landmarks repeat too much; use varied theme props
+- [Floor 5 Cinder Depths](project-floor5-cinder.md) — IN GAME 12-07 (camp, diagonal lava stream, 5%/s lava); left: boss arena, monsters
+- [Roads clear + hazard streams](feedback-roads-clear-hazards.md) — nothing on roads, bridge in line with road, nothing on lava; streams winding diagonal, not straight across (2026-12-07)
+- [Anti-climb check = standard](feedback-anticlimb-check-every-prop.md) — every prop taller than head gets a vertical wall; audit ALL props before reporting done (user 2026-12-07)
+- [Bosses = fantasy, not animals](feedback-bosses-fantasy-not-animals.md) — user 2026-12-07: redesign every boss, Floor 5 first; concepts before game
+- [Boss 5 arena = throne hall](project-boss5-arena-hall.md) — IN GAME 12-07: both ends identical, walls hide the arena, floor ring r60; F5 night = orange fireflies; boss not sculpted
+- [Floor 6 Stormreach](project-floor6-stormreach.md) — IN GAME 12-07 (violet citadel + storm engine + boss arena v931); left: boss model, monsters
+- [Floor elevation STANDARD](feedback-floor-elevation-standard.md) — every floor needs clear terrain relief (user 12-07: lava floor was flat); measure by raycast before done
+- [Check position before rebuild](feedback-check-position-before-rebuild.md) — stale builder centre built Floor 4 over the capital (12-07); Destroy() defeats undo
+- [All floors same level](project-all-floors-same-level.md) — 12-07: every floor base y=3, bridges flat; old builders are stale; backup LevelBackup_2026-12-07
+- [Floor 6 boss picks](project-boss6-picks.md) — 12-07: arena = A+B, no walls (approved); boss = B Engine Colossus, build later; not every arena needs walls
+- [Floor 7 Aether Sanctum](project-floor7-sanctum.md) — IN GAME 12-07 (flat orderly garden + boss arena); left: monsters, angel boss (on hold)
+- [Floor music](project-floor-music-v1.md) — floors 1-7 new tracks in game 12-07
+- [Bridge theme redesign](project-bridge-theme-redesign.md) — user 12-07: every bridge in its floor's theme; only the first town's bridge stays; Blender first
+- [Low things are jumpable](feedback-low-things-jumpable.md) — solid things <= character height can be stood on, every floor; walk-through props stay walk-through (2026-12-07)
+- [Grimoire skill roster](project-grimoire-skill-roster.md) — shadow summons (hunter = single, giant = AoE), multi-beat combos; party buff open (2026-12-07)
+- [Blender preview buttons](feedback-blender-per-move-buttons.md) — every animation preview: one Play button per move in a side panel (2026-12-07)
+- [Skill REWORK to Grimoire level](feedback-grimoire-skill-bar-rework.md) — all 7 weapons reworked 2026-12-08; method in docs/SKILL_REWORK_PLAYBOOK.md
+- [Buff emblem faces screen](feedback-buff-emblem-faces-screen.md) — emblem parallel to the screen on every buff; buffs never shoot anything (user 2026-12-07)
+- [Rework includes basic attack](feedback-rework-includes-basic-attack.md) — redo basic combo to match new skills; sounds last of all (user 2026-12-08)
+- [VFX light follows lines](feedback-vfx-light-follows-lines.md) — more light = glowing lines along the effect's own shapes, never flashes/pillars (user 2026-12-08)
+- [Skill rework PLAYBOOK](feedback-skill-rework-playbook.md) — the process the user loves: ask look, preview all in Blender, port after OK, real-key test; docs/SKILL_REWORK_PLAYBOOK.md
+- [Effects never sink into targets](feedback-fx-never-sink-into-target.md) — FxOnTopClient pulls only parts inside the hitbox to the front; smoke opts out with NoTop (2026-12-08)
+- [Spear + SwordShield re-theme + sounds](project-spear-sws-retheme.md) — both re-themes and new sounds for all 7 weapons in game 2026-12-08 (v1004); waiting for the user's test
+- [Port must look like the preview](feedback-smoke-like-preview.md) — use the preview's meshes, not substitute particles; dark see-through = SmoothPlastic
+- [Sounds: no tones, listen first](feedback-sound-no-tones-listen-first.md) — user 2026-12-08: foley only, never instrument-like; listening page before game (v2 in game, verdict pending)

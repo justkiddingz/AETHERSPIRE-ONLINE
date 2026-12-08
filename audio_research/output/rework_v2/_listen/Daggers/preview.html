@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: Daggers</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>Daggers: เปรียบเทียบ 11 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-11 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>01_Dagger_Slash1</td><td>ตีธรรมดา จังหวะ 1</td><td>0.32</td><td>-1.5</td><td>-18.04</td><td>3016</td></tr><tr><td>2</td><td>02_Dagger_Slash2</td><td>ตีธรรมดา จังหวะ 2</td><td>0.32</td><td>-1.5</td><td>-18.04</td><td>3016</td></tr><tr><td>3</td><td>03_Dagger_Slash3</td><td>ตีธรรมดา จังหวะ 3</td><td>0.32</td><td>-1.5</td><td>-18.04</td><td>3016</td></tr><tr><td>4</td><td>04_DancingBlades_Skill</td><td>Dancing Blades</td><td>2.0</td><td>-1.5</td><td>-16.5</td><td>2020</td></tr><tr><td>5</td><td>05_FadeStep_Skill</td><td>Fade Step</td><td>0.9</td><td>-1.5</td><td>-16.97</td><td>1518</td></tr><tr><td>6</td><td>06_Hemorrhage_Skill</td><td>Hemorrhage</td><td>2.1</td><td>-1.5</td><td>-16.42</td><td>1722</td></tr><tr><td>7</td><td>07_NerveStrike_Skill</td><td>Nerve Strike</td><td>1.8</td><td>-1.5</td><td>-19.37</td><td>1848</td></tr><tr><td>8</td><td>08_ShadowStab_Skill</td><td>Shadow Stab</td><td>1.6</td><td>-1.5</td><td>-17.62</td><td>1834</td></tr><tr><td>9</td><td>09_SmokeVeil_Skill</td><td>Smoke Veil</td><td>1.4</td><td>-1.5</td><td>-16.27</td><td>1905</td></tr><tr><td>10</td><td>10_UmbralFlash_Skill</td><td>Umbral Flash</td><td>2.2</td><td>-1.5</td><td>-18.19</td><td>1692</td></tr><tr><td>11</td><td>11_VenomCyclone_Skill</td><td>Venom Cyclone</td><td>2.2</td><td>-1.5</td><td>-14.75</td><td>1731</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>01_Dagger_Slash1</b> <span class="t">ตีธรรมดา จังหวะ 1</span>
+  <a href="01_Dagger_Slash1.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.32 s &middot; Peak -1.5 dBFS &middot; RMS -18.04 dBFS
+  &middot; ศูนย์กลางความถี่ 3016 Hz</div>
+ <img src="_preview/01_Dagger_Slash1_wave.png"><img src="_preview/01_Dagger_Slash1_spec.png">
+ <div class="rc"><b>แนวทาง:</b> เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a1" src="01_Dagger_Slash1.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>02_Dagger_Slash2</b> <span class="t">ตีธรรมดา จังหวะ 2</span>
+  <a href="02_Dagger_Slash2.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.32 s &middot; Peak -1.5 dBFS &middot; RMS -18.04 dBFS
+  &middot; ศูนย์กลางความถี่ 3016 Hz</div>
+ <img src="_preview/02_Dagger_Slash2_wave.png"><img src="_preview/02_Dagger_Slash2_spec.png">
+ <div class="rc"><b>แนวทาง:</b> เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a2" src="02_Dagger_Slash2.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>03_Dagger_Slash3</b> <span class="t">ตีธรรมดา จังหวะ 3</span>
+  <a href="03_Dagger_Slash3.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.32 s &middot; Peak -1.5 dBFS &middot; RMS -18.04 dBFS
+  &middot; ศูนย์กลางความถี่ 3016 Hz</div>
+ <img src="_preview/03_Dagger_Slash3_wave.png"><img src="_preview/03_Dagger_Slash3_spec.png">
+ <div class="rc"><b>แนวทาง:</b> เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a3" src="03_Dagger_Slash3.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>04_DancingBlades_Skill</b> <span class="t">Dancing Blades</span>
+  <a href="04_DancingBlades_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 2.0 s &middot; Peak -1.5 dBFS &middot; RMS -16.5 dBFS
+  &middot; ศูนย์กลางความถี่ 2020 Hz</div>
+ <img src="_preview/04_DancingBlades_Skill_wave.png"><img src="_preview/04_DancingBlades_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a4" src="04_DancingBlades_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c5">
+ <div class="head"><button onclick="play(5)">&#9654; 5</button>
+  <b>05_FadeStep_Skill</b> <span class="t">Fade Step</span>
+  <a href="05_FadeStep_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.9 s &middot; Peak -1.5 dBFS &middot; RMS -16.97 dBFS
+  &middot; ศูนย์กลางความถี่ 1518 Hz</div>
+ <img src="_preview/05_FadeStep_Skill_wave.png"><img src="_preview/05_FadeStep_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a5" src="05_FadeStep_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c6">
+ <div class="head"><button onclick="play(6)">&#9654; 6</button>
+  <b>06_Hemorrhage_Skill</b> <span class="t">Hemorrhage</span>
+  <a href="06_Hemorrhage_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 2.1 s &middot; Peak -1.5 dBFS &middot; RMS -16.42 dBFS
+  &middot; ศูนย์กลางความถี่ 1722 Hz</div>
+ <img src="_preview/06_Hemorrhage_Skill_wave.png"><img src="_preview/06_Hemorrhage_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a6" src="06_Hemorrhage_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c7">
+ <div class="head"><button onclick="play(7)">&#9654; 7</button>
+  <b>07_NerveStrike_Skill</b> <span class="t">Nerve Strike</span>
+  <a href="07_NerveStrike_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.8 s &middot; Peak -1.5 dBFS &middot; RMS -19.37 dBFS
+  &middot; ศูนย์กลางความถี่ 1848 Hz</div>
+ <img src="_preview/07_NerveStrike_Skill_wave.png"><img src="_preview/07_NerveStrike_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a7" src="07_NerveStrike_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c8">
+ <div class="head"><button onclick="play(8)">&#9654; 8</button>
+  <b>08_ShadowStab_Skill</b> <span class="t">Shadow Stab</span>
+  <a href="08_ShadowStab_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.6 s &middot; Peak -1.5 dBFS &middot; RMS -17.62 dBFS
+  &middot; ศูนย์กลางความถี่ 1834 Hz</div>
+ <img src="_preview/08_ShadowStab_Skill_wave.png"><img src="_preview/08_ShadowStab_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a8" src="08_ShadowStab_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c9">
+ <div class="head"><button onclick="play(9)">&#9654; 9</button>
+  <b>09_SmokeVeil_Skill</b> <span class="t">Smoke Veil</span>
+  <a href="09_SmokeVeil_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.4 s &middot; Peak -1.5 dBFS &middot; RMS -16.27 dBFS
+  &middot; ศูนย์กลางความถี่ 1905 Hz</div>
+ <img src="_preview/09_SmokeVeil_Skill_wave.png"><img src="_preview/09_SmokeVeil_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a9" src="09_SmokeVeil_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c10">
+ <div class="head"><button onclick="play(10)">&#9654; 10</button>
+  <b>10_UmbralFlash_Skill</b> <span class="t">Umbral Flash</span>
+  <a href="10_UmbralFlash_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 2.2 s &middot; Peak -1.5 dBFS &middot; RMS -18.19 dBFS
+  &middot; ศูนย์กลางความถี่ 1692 Hz</div>
+ <img src="_preview/10_UmbralFlash_Skill_wave.png"><img src="_preview/10_UmbralFlash_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a10" src="10_UmbralFlash_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c11">
+ <div class="head"><button onclick="play(11)">&#9654; 11</button>
+  <b>11_VenomCyclone_Skill</b> <span class="t">Venom Cyclone</span>
+  <a href="11_VenomCyclone_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 2.2 s &middot; Peak -1.5 dBFS &middot; RMS -14.75 dBFS
+  &middot; ศูนย์กลางความถี่ 1731 Hz</div>
+ <img src="_preview/11_VenomCyclone_Skill_wave.png"><img src="_preview/11_VenomCyclone_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a11" src="11_VenomCyclone_Skill.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=11)play(k)});</script></body></html>

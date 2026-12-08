@@ -1,0 +1,392 @@
+{
+ "BastionSlam_Skill": [
+  "SwordShield",
+  0.1,
+  2.7
+ ],
+ "Consecration_Skill": [
+  "SwordShield",
+  3.3,
+  2.5
+ ],
+ "GuardedRetreat_Skill": [
+  "SwordShield",
+  6.3,
+  1.1
+ ],
+ "HoldTheLine_Skill": [
+  "SwordShield",
+  7.9,
+  1.6
+ ],
+ "RadiantSmite_Skill": [
+  "SwordShield",
+  10.0,
+  2.1
+ ],
+ "SanctifiedCleave_Skill": [
+  "SwordShield",
+  12.6,
+  1.8
+ ],
+ "ShieldBash_Skill": [
+  "SwordShield",
+  14.9,
+  1.6
+ ],
+ "ShieldCharge_Skill": [
+  "SwordShield",
+  17.0,
+  1.55
+ ],
+ "SwordShield_Bash": [
+  "SwordShield",
+  19.05,
+  0.8
+ ],
+ "SwordShield_Slash1": [
+  "SwordShield",
+  20.35,
+  0.6
+ ],
+ "SwordShield_Slash2": [
+  "SwordShield",
+  21.45,
+  0.6
+ ],
+ "CycloneSweep_Skill": [
+  "Spear",
+  0.1,
+  2.0
+ ],
+ "GaleLunge_Skill": [
+  "Spear",
+  2.6,
+  1.5
+ ],
+ "GaleWall_Skill": [
+  "Spear",
+  4.6,
+  1.6
+ ],
+ "PinningThrust_Skill": [
+  "Spear",
+  6.7,
+  1.8
+ ],
+ "RazorGale_Skill": [
+  "Spear",
+  9.0,
+  1.8
+ ],
+ "RendingFlurry_Skill": [
+  "Spear",
+  11.3,
+  2.1
+ ],
+ "Skyfall_Skill": [
+  "Spear",
+  13.9,
+  2.2
+ ],
+ "Spear_Thrust1": [
+  "Spear",
+  16.6,
+  0.6
+ ],
+ "Spear_Thrust2": [
+  "Spear",
+  17.7,
+  0.6
+ ],
+ "Spear_Thrust3": [
+  "Spear",
+  18.8,
+  0.8
+ ],
+ "WindVault_Skill": [
+  "Spear",
+  20.1,
+  0.85
+ ],
+ "Dagger_Slash1": [
+  "Daggers",
+  0.1,
+  0.32
+ ],
+ "Dagger_Slash2": [
+  "Daggers",
+  0.92,
+  0.32
+ ],
+ "Dagger_Slash3": [
+  "Daggers",
+  1.74,
+  0.32
+ ],
+ "DancingBlades_Skill": [
+  "Daggers",
+  2.56,
+  2.0
+ ],
+ "FadeStep_Skill": [
+  "Daggers",
+  5.06,
+  0.9
+ ],
+ "Hemorrhage_Skill": [
+  "Daggers",
+  6.46,
+  2.1
+ ],
+ "NerveStrike_Skill": [
+  "Daggers",
+  9.06,
+  1.8
+ ],
+ "ShadowStab_Skill": [
+  "Daggers",
+  11.36,
+  1.6
+ ],
+ "SmokeVeil_Skill": [
+  "Daggers",
+  13.46,
+  1.4
+ ],
+ "UmbralFlash_Skill": [
+  "Daggers",
+  15.36,
+  2.2
+ ],
+ "VenomCyclone_Skill": [
+  "Daggers",
+  18.06,
+  2.2
+ ],
+ "ArrowRain_Skill": [
+  "Bow",
+  0.1,
+  2.7
+ ],
+ "BarbedVolley_Skill": [
+  "Bow",
+  3.3,
+  1.8
+ ],
+ "Bow_Shot1": [
+  "Bow",
+  5.6,
+  0.6
+ ],
+ "Bow_Shot2": [
+  "Bow",
+  6.7,
+  0.6
+ ],
+ "Bow_Shot3": [
+  "Bow",
+  7.8,
+  0.6
+ ],
+ "EvasiveRoll_Skill": [
+  "Bow",
+  8.9,
+  0.9
+ ],
+ "MirageStep_Skill": [
+  "Bow",
+  10.3,
+  1.1
+ ],
+ "PinningShot_Skill": [
+  "Bow",
+  11.9,
+  1.5
+ ],
+ "SerratedArrow_Skill": [
+  "Bow",
+  13.9,
+  1.4
+ ],
+ "ShockwaveArrow_Skill": [
+  "Bow",
+  15.8,
+  1.6
+ ],
+ "SomersaultVolley_Skill": [
+  "Bow",
+  17.9,
+  1.2
+ ],
+ "CinderCleave_Skill": [
+  "Greatsword",
+  0.1,
+  1.6
+ ],
+ "FlameWave_Skill": [
+  "Greatsword",
+  2.2,
+  1.6
+ ],
+ "GreatParry_Counter": [
+  "Greatsword",
+  4.3,
+  1.4
+ ],
+ "GreatParry_Skill": [
+  "Greatsword",
+  6.2,
+  1.5
+ ],
+ "Greatsword_Chop": [
+  "Greatsword",
+  8.2,
+  1.0
+ ],
+ "Greatsword_Slam": [
+  "Greatsword",
+  9.7,
+  1.6
+ ],
+ "Greatsword_Sweep": [
+  "Greatsword",
+  11.8,
+  1.0
+ ],
+ "LeapSlam_Skill": [
+  "Greatsword",
+  13.3,
+  2.0
+ ],
+ "MagmaCrusher_Skill": [
+  "Greatsword",
+  15.8,
+  1.8
+ ],
+ "PowerSlash_Skill": [
+  "Greatsword",
+  18.1,
+  2.9
+ ],
+ "SanguineBulwark_Skill": [
+  "Greatsword",
+  21.5,
+  1.6
+ ],
+ "SearingUppercut_Skill": [
+  "Greatsword",
+  23.6,
+  2.2
+ ],
+ "AetherOrb_Skill": [
+  "Staff",
+  0.1,
+  2.1
+ ],
+ "ArcaneComet_Skill": [
+  "Staff",
+  2.7,
+  2.3
+ ],
+ "BlinkAway_Skill": [
+  "Staff",
+  5.5,
+  0.9
+ ],
+ "Blizzard_Skill": [
+  "Staff",
+  6.9,
+  2.6
+ ],
+ "FrostBarrier_Skill": [
+  "Staff",
+  10.0,
+  1.4
+ ],
+ "GlacialSlam_Skill": [
+  "Staff",
+  11.9,
+  1.7
+ ],
+ "IceShackle_Skill": [
+  "Staff",
+  14.1,
+  1.7
+ ],
+ "RimeNeedle_Skill": [
+  "Staff",
+  16.3,
+  1.6
+ ],
+ "Staff_OrbBig": [
+  "Staff",
+  18.4,
+  1.1
+ ],
+ "Staff_OrbCurve": [
+  "Staff",
+  20.0,
+  0.85
+ ],
+ "Staff_OrbLight": [
+  "Staff",
+  21.35,
+  0.8
+ ],
+ "DevouringMire_Skill": [
+  "Grimoire",
+  0.1,
+  2.3
+ ],
+ "GiantsEmbrace_Skill": [
+  "Grimoire",
+  2.9,
+  1.5
+ ],
+ "GiantsFist_Skill": [
+  "Grimoire",
+  4.9,
+  2.0
+ ],
+ "GnawingShade_Skill": [
+  "Grimoire",
+  7.4,
+  1.4
+ ],
+ "Grimoire_Cast1": [
+  "Grimoire",
+  9.3,
+  0.65
+ ],
+ "Grimoire_Cast2": [
+  "Grimoire",
+  10.45,
+  0.65
+ ],
+ "Grimoire_Cast3": [
+  "Grimoire",
+  11.6,
+  1.0
+ ],
+ "NightClap_Skill": [
+  "Grimoire",
+  13.1,
+  1.7
+ ],
+ "ShadowBind_Skill": [
+  "Grimoire",
+  15.3,
+  1.8
+ ],
+ "ShadowSwap_Skill": [
+  "Grimoire",
+  17.6,
+  1.8
+ ],
+ "UmbralVeil_Skill": [
+  "Grimoire",
+  19.9,
+  1.4
+ ]
+}

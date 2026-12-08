@@ -1,0 +1,79 @@
+[
+ {
+  "id": "01_Bow_Shot1",
+  "title": "ตีธรรมดา จังหวะ 1",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "02_Bow_Shot2",
+  "title": "ตีธรรมดา จังหวะ 2",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "03_Bow_Shot3",
+  "title": "ตีธรรมดา จังหวะ 3",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "04_ArrowRain_Skill",
+  "title": "Arrow Rain",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "05_BarbedVolley_Skill",
+  "title": "Barbed Volley",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "06_EvasiveRoll_Skill",
+  "title": "Evasive Roll",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "07_MirageStep_Skill",
+  "title": "Mirage Step",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "08_PinningShot_Skill",
+  "title": "Pinning Shot",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "09_SerratedArrow_Skill",
+  "title": "Serrated Arrow",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "10_ShockwaveArrow_Skill",
+  "title": "Shockwave Arrow",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "11_SomersaultVolley_Skill",
+  "title": "Somersault Volley",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ }
+]

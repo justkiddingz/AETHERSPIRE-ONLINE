@@ -53,30 +53,31 @@ ATTACKS = {
     "Yetling": "ใกล้: ทุบ", "Frostquill": "ไกล: ยิงหนามน้ำแข็ง",
     "Rime Elk": "ใกล้: พุ่งขวิด", "Frost Lynx": "ใกล้: ตะปบ 2 ครั้ง\nกระโจนเข้าหา",
     "Shardback Tortoise": "ใกล้: หดตัวหมุนชน", "Icicle Bat": "ใกล้: โฉบกัด",
-    "Glacier Brute": "ใกล้: ทุบพื้นน้ำแข็ง (วง)\nไกล: ปาก้อนน้ำแข็ง", "Rime Wraith": "ไกล: ลูกบอลหิมะ (ทำช้า)",
+    "Glacier Brute": "ไกล: ปาก้อนน้ำแข็ง", "Rime Wraith": "ไกล: ลูกบอลหิมะ (ทำช้า)",
     "Rimefang": "ใกล้: ตะปบ\nไกล: หอนลมหนาว (กรวย)\nกระโจนข้ามลาน",
     # floor 5
     "Cinder Imp": "ไกล: ลูกไฟ", "Ember Beetle": "ใกล้: ชน\nระเบิดตอนตาย",
     "Magma Slug": "ใกล้: พ่นลาวา\nทิ้งพื้นไฟ", "Salamander": "ใกล้: ฟาดหางไฟ",
-    "Obsidian Golem": "ใกล้: ทุบ 2 มือ", "Forge Hound": "ใกล้: กัด\nไกล: พ่นถ่านไฟ",
+    "Obsidian Golem": "ใกล้: ทุบ 2 มือ", "Forge Hound": "ไกล: พ่นถ่านไฟ",
     "Flame Wraith": "ไกล: ลูกไฟตามตัว", "Magma Drake": "ใกล้: งับ\nไกล: พ่นไฟ (กรวย)",
     "Magmaw": "ใกล้: งับ\nไกล: ฝนลาวา (วงสุ่ม)\nไกล: มุดดินโผล่",
     # floor 6
-    "Ruin Crawler": "ใกล้: กัด\nไกล: ยิงใยหิน (ทำช้า)", "Gale Harpy": "ไกล: ขนนกลม\nใกล้: โฉบ",
+    "Ruin Crawler": "ใกล้: กัด\nไกล: ยิงใยหิน (ทำช้า)", "Gale Harpy": "ไกล: ขนนกลม",
     "Thunderhorn Ram": "ใกล้: พุ่งชนสายฟ้า", "Storm Sprite": "ไกล: สายฟ้าเด้ง",
     "Rune Sentinel": "ใกล้: ฟันดาบ\nใกล้: โล่ป้องกัน", "Galehawk": "ไกล: ดิ่งโจมตีจากฟ้า",
-    "Voltaic Construct": "ไกล: เลเซอร์ไฟฟ้า (เส้น)\nใกล้: ช็อตรอบตัว", "Tempest Knight": "ใกล้: ฟันหอก\nไกล: คลื่นลม (เส้น)",
+    "Voltaic Construct": "ไกล: เลเซอร์ไฟฟ้า (เส้น)", "Tempest Knight": "ใกล้: ฟันหอก\nไกล: คลื่นลม (เส้น)",
     "Tempest Roc": "ไกล: ฟ้าผ่าวงสุ่ม\nไกล: ลมพัดกระเด็น\nใกล้: ตะปบ",
     # floor 7
-    "Aether Wisp": "ไกล: ลำแสงอีเธอร์", "Prism Sentinel": "ใกล้: ฟาด\nไกล: ลำแสงหักเห",
+    "Aether Wisp": "ไกล: ลำแสงอีเธอร์", "Prism Sentinel": "ใกล้: ฟาด",
     "Echo Phantom": "ใกล้/ไกล: เลียนท่าอาวุธผู้เล่น", "Astral Hound": "ใกล้: กัด\nวาร์ปเข้าหา",
-    "Starbloom Treant": "ใกล้: ฟาดราก\nไกล: ดอกดาวระเบิด", "Seraph Guardian": "ใกล้: ฟันดาบแสง\nฮีลพวกเดียวกัน",
+    "Starbloom Treant": "ไกล: ดอกดาวระเบิด", "Seraph Guardian": "ใกล้: ฟันดาบแสง\nฮีลพวกเดียวกัน",
     "Void Herald": "ไกล: ลูกบอลความมืด\nเรียกมอนเสริม", "Aether Colossus": "ใกล้: ทุบพื้น (วงใหญ่)\nไกล: ปาผลึก",
     "The Spire Sovereign": "หลายเฟส · ใช้ธาตุครบ 5\nใกล้ + ไกล ผสม",
 }
 
 # ---- Floors 2-7: PLANNED by Claude (user 2026-12-03: "คิดชื่อตามตีม ยังไม่ปั้นจริง แก้ทีหลังได้"). Floor names / bosses
-# are the approved ones (design-decisions). 4 zones x 2 monsters per floor like Floor 1. Numbers not designed yet.
+# are the approved ones (design-decisions). Floors 2-3: 4 zones x 2 like Floor 1; floors 4-7: 3 level
+# ranges x (1 melee + 1 ranged), every camp = 2 melee + 1 ranged (user 2026-12-07). Numbers not designed yet.
 # floor, name, theme, gear tier, [(zone, lo, hi, [(monster, look, behaviour, element, material)])], boss (name, look, element, material)
 FLOORS = [
     (2, "Mistfen Marsh", "หนองน้ำ / หมอก", "Adept", [
@@ -100,44 +101,36 @@ FLOORS = [
                                   ("Mirage Djinn", "ภูตลมร่างโปร่ง ครึ่งตัว", "ตีก่อนเสมอ", "Wind", "Mirage Dust")])],
      ("Sandcoil", "งูทรายยักษ์ ขดตัวมุดทราย", "Wind", "Sandcoil Scale")),
     (4, "Frostveil Peaks", "ภูเขาหิมะ", "Elite", [
-        ("Snowdrift Slopes", 46, 49, [("Yetling", "ลูกเยติขนฟู", "ไม่ตีก่อน", "Frost", "Yeti Fluff"),
-                                      ("Frostquill", "เม่นหนามน้ำแข็ง", "ตีก่อน 30%", "Frost", "Frost Quill")]),
-        ("Pine Hollow", 50, 53, [("Rime Elk", "กวางเขาน้ำแข็ง", "ตีก่อน 50%", "Frost", "Rime Antler"),
-                                 ("Frost Lynx", "แมวป่าขนขาว ลายฟ้า", "ตีก่อนเสมอ", "—", "Lynx Pelt")]),
-        ("Crystal Caves", 54, 57, [("Shardback Tortoise", "เต่ากระดองผลึกน้ำแข็ง", "ตีก่อน 70%", "Frost", "Ice Shard"),
-                                   ("Icicle Bat", "ค้างคาวปีกน้ำแข็ง มาเป็นฝูง", "ตีก่อนเสมอ", "Frost", "Bat Wing")]),
-        ("Summit Ridge", 58, 60, [("Glacier Brute", "ยักษ์น้ำแข็งแขนใหญ่", "ตีก่อนเสมอ", "Frost", "Glacier Heart"),
-                                  ("Rime Wraith", "วิญญาณพายุหิมะ", "ตีก่อนเสมอ", "Frost", "Wraith Frost")])],
+        ("Alpine Village", 46, 50, [("Yetling", "ลูกเยติขนฟู", "ไม่ตีก่อน", "Frost", "Yeti Fluff"),
+            ("Frostquill", "เม่นหนามน้ำแข็ง", "ตีก่อน 30%", "Frost", "Frost Quill")]),
+        ("Frozen Ruins", 51, 55, [("Rime Elk", "กวางเขาน้ำแข็ง", "ตีก่อน 50%", "Frost", "Rime Antler"),
+            ("Rime Wraith", "วิญญาณพายุหิมะ", "ตีก่อนเสมอ", "Frost", "Wraith Frost")]),
+        ("Glacier", 56, 60, [("Shardback Tortoise", "เต่ากระดองผลึกน้ำแข็ง", "ตีก่อน 70%", "Frost", "Ice Shard"),
+            ("Glacier Brute", "ยักษ์น้ำแข็งแขนใหญ่", "ตีก่อนเสมอ", "Frost", "Glacier Heart")])],
      ("Rimefang", "เสือเขี้ยวดาบน้ำแข็งยักษ์", "Frost", "Rimefang Tusk")),
     (5, "Cinder Depths", "ลาวา", "Champion", [
-        ("Ashen Tunnels", 61, 64, [("Cinder Imp", "ภูตตัวเล็ก หางไฟ", "ตีก่อน 50%", "Fire", "Imp Horn"),
-                                   ("Ember Beetle", "ด้วงกระดองถ่านเรืองแดง", "ไม่ตีก่อน", "Fire", "Ember Carapace")]),
-        ("Lava Rivers", 65, 68, [("Magma Slug", "ทากลาวา ทิ้งรอยไฟ", "ตีก่อน 70%", "Fire", "Magma Gel"),
-                                 ("Salamander", "ซาลาแมนเดอร์ ตัวลุกเป็นไฟ", "ตีก่อนเสมอ", "Fire", "Salamander Tail")]),
-        ("Obsidian Forge", 69, 72, [("Obsidian Golem", "โกเลมหินออบซิเดียน รอยแตกลาวา", "ตีก่อนเสมอ", "—", "Obsidian Chunk"),
-                                    ("Forge Hound", "หมาหินภูเขาไฟ", "ตีก่อนเสมอ", "Fire", "Hound Cinder")]),
-        ("Molten Core", 73, 75, [("Flame Wraith", "วิญญาณเปลวไฟ", "ตีก่อนเสมอ", "Fire", "Living Flame"),
-                                 ("Magma Drake", "มังกรเล็กลาวา", "ตีก่อนเสมอ", "Fire", "Drake Scale")])],
+        ("Ashen Tunnels", 61, 65, [("Ember Beetle", "ด้วงกระดองถ่านเรืองแดง", "ไม่ตีก่อน", "Fire", "Ember Carapace"),
+            ("Cinder Imp", "ภูตตัวเล็ก หางไฟ", "ตีก่อน 50%", "Fire", "Imp Horn")]),
+        ("Lava Rivers", 66, 70, [("Salamander", "ซาลาแมนเดอร์ ตัวลุกเป็นไฟ", "ตีก่อนเสมอ", "Fire", "Salamander Tail"),
+            ("Forge Hound", "หมาหินภูเขาไฟ", "ตีก่อนเสมอ", "Fire", "Hound Cinder")]),
+        ("Obsidian Forge", 71, 75, [("Obsidian Golem", "โกเลมหินออบซิเดียน รอยแตกลาวา", "ตีก่อนเสมอ", "—", "Obsidian Chunk"),
+            ("Flame Wraith", "วิญญาณเปลวไฟ", "ตีก่อนเสมอ", "Fire", "Living Flame")])],
      ("Magmaw", "หนอนลาวายักษ์ ปากใหญ่", "Fire", "Magmaw Core")),
     (6, "Stormreach Ruins", "ซากปรักหักพัง / พายุ", "Hero", [
-        ("Broken Causeway", 76, 79, [("Ruin Crawler", "แมงมุมหิน ขาเหล็ก", "ตีก่อน 50%", "—", "Crawler Leg"),
-                                     ("Gale Harpy", "ฮาร์ปี้ปีกลม", "ตีก่อนเสมอ", "Wind", "Harpy Feather")]),
-        ("Shattered Plaza", 80, 83, [("Thunderhorn Ram", "แกะเขาสายฟ้า", "ตีก่อน 70%", "Thunder", "Thunder Horn"),
-                                     ("Storm Sprite", "ภูตพายุตัวเล็ก ประกายไฟฟ้า", "ตีก่อนเสมอ", "Thunder", "Sprite Spark")]),
-        ("Windswept Towers", 84, 87, [("Rune Sentinel", "ชุดเกราะว่างเปล่า มีรูน", "ตีก่อนเสมอ", "—", "Rune Plate"),
-                                      ("Galehawk", "เหยี่ยวพายุ", "ตีก่อนเสมอ", "Wind", "Galehawk Talon")]),
-        ("Eye of the Storm", 88, 90, [("Voltaic Construct", "หุ่นกลไกไฟฟ้า", "ตีก่อนเสมอ", "Thunder", "Volt Coil"),
-                                      ("Tempest Knight", "อัศวินวิญญาณพายุ", "ตีก่อนเสมอ", "Wind", "Tempest Sigil")])],
+        ("Broken Causeway", 76, 80, [("Ruin Crawler", "แมงมุมหิน ขาเหล็ก", "ตีก่อน 50%", "—", "Crawler Leg"),
+            ("Gale Harpy", "ฮาร์ปี้ปีกลม", "ตีก่อนเสมอ", "Wind", "Harpy Feather")]),
+        ("Shattered Plaza", 81, 85, [("Thunderhorn Ram", "แกะเขาสายฟ้า", "ตีก่อน 70%", "Thunder", "Thunder Horn"),
+            ("Storm Sprite", "ภูตพายุตัวเล็ก ประกายไฟฟ้า", "ตีก่อนเสมอ", "Thunder", "Sprite Spark")]),
+        ("Eye of the Storm", 86, 90, [("Tempest Knight", "อัศวินวิญญาณพายุ", "ตีก่อนเสมอ", "Wind", "Tempest Sigil"),
+            ("Voltaic Construct", "หุ่นกลไกไฟฟ้า", "ตีก่อนเสมอ", "Thunder", "Volt Coil")])],
      ("Tempest Roc", "นกยักษ์พายุ ปีกสายฟ้า", "Thunder", "Roc Stormfeather")),
     (7, "Aether Sanctum", "ยอดหอคอย", "Legend", [
-        ("Starlit Approach", 91, 93, [("Aether Wisp", "ดวงแสงอีเธอร์ลอยได้", "ตีก่อน 50%", "ผสม", "Aether Mote"),
-                                      ("Prism Sentinel", "ยามผลึกปริซึม", "ตีก่อนเสมอ", "—", "Prism Fragment")]),
-        ("Hall of Echoes", 94, 96, [("Echo Phantom", "ภาพลวงร่างผู้เล่น", "ตีก่อนเสมอ", "ผสม", "Echo Shard"),
-                                    ("Astral Hound", "หมาดวงดาว ตัวโปร่งแสง", "ตีก่อนเสมอ", "Frost", "Astral Fur")]),
-        ("Celestial Garden", 97, 98, [("Starbloom Treant", "ต้นไม้ดอกดาว", "ตีก่อนเสมอ", "Wind", "Starbloom Petal"),
-                                      ("Seraph Guardian", "ผู้พิทักษ์ปีกแสง", "ตีก่อนเสมอ", "Fire", "Seraph Halo")]),
-        ("Throne Steps", 99, 100, [("Void Herald", "ทูตความมืด ถือคทา", "ตีก่อนเสมอ", "Thunder", "Void Ink"),
-                                   ("Aether Colossus", "ยักษ์อีเธอร์ ตัวใหญ่", "ตีก่อนเสมอ", "ผสม", "Colossus Core")])],
+        ("Starlit Approach", 91, 93, [("Prism Sentinel", "ยามผลึกปริซึม", "ตีก่อนเสมอ", "—", "Prism Fragment"),
+            ("Aether Wisp", "ดวงแสงอีเธอร์ลอยได้", "ตีก่อน 50%", "ผสม", "Aether Mote")]),
+        ("Celestial Garden", 94, 97, [("Astral Hound", "หมาดวงดาว ตัวโปร่งแสง", "ตีก่อนเสมอ", "Frost", "Astral Fur"),
+            ("Starbloom Treant", "ต้นไม้ดอกดาว", "ตีก่อนเสมอ", "Wind", "Starbloom Petal")]),
+        ("Throne Steps", 98, 100, [("Seraph Guardian", "ผู้พิทักษ์ปีกแสง", "ตีก่อนเสมอ", "Fire", "Seraph Halo"),
+            ("Void Herald", "ทูตความมืด ถือคทา", "ตีก่อนเสมอ", "Thunder", "Void Ink")])],
      ("The Spire Sovereign", "เจ้าแห่งหอคอย ร่างมนุษย์สวมมงกุฎ", "ผสม", "Sovereign Crown Shard")),
 ]
 
@@ -154,11 +147,12 @@ _ib = _ilu.module_from_spec(_sp); _sp.loader.exec_module(_ib)
 import balance_check_excalidraw as _bc   # monster HP x per floor (topic 10, user approved 2026-12-03)
 def _hpx(L):
     return _bc.floor_mult(min(7, (L - 1) // 15 + 1))
-TANK = {"Swamp Lurker", "Bog Golem", "Sandstone Sentinel", "Scorch Scorpion", "Shardback Tortoise", "Glacier Brute",
+TANK = {"Swamp Lurker", "Bog Golem", "Sandstone Sentinel", "Scorch Scorpion", "Shardback Tortoise",
         "Obsidian Golem", "Magma Drake", "Thunderhorn Ram", "Rune Sentinel", "Prism Sentinel", "Aether Colossus",
-        "Rime Elk", "Starbloom Treant"}
+        "Rime Elk"}
 LIGHT = {"Mire Leech", "Mistwisp", "Sand Jerboa", "Icicle Bat", "Cinder Imp", "Storm Sprite", "Aether Wisp",
-         "Gale Harpy", "Dust Jackal", "Galehawk", "Flame Wraith", "Rime Wraith", "Echo Phantom", "Frostquill"}
+         "Gale Harpy", "Dust Jackal", "Galehawk", "Flame Wraith", "Rime Wraith", "Echo Phantom", "Frostquill",
+         "Glacier Brute", "Forge Hound", "Voltaic Construct", "Starbloom Treant", "Void Herald"}
 BOSS_HP_X = 4000 / (18 * 15 + 20)
 BOSS_EXP_X = 1500 / (11.6 * 15)
 
@@ -309,9 +303,10 @@ for fl, fname, theme, tier, zones, boss in FLOORS:
         xx += w
     Y += 80 + 30
 
-rect(X0, Y, TW, 140, "#fff9db", "#f08c00")
+rect(X0, Y, TW, 165, "#fff9db", "#f08c00")
 text(X0 + 16, Y + 12,
      "หมายเหตุแผนชั้น 2–7\n"
+     "• ชั้น 4–7 = 3 ช่วงเลเวล · ช่วงละ ตีใกล้ 1 + ตีไกล 1 ชนิด · ทุกกองมอน = ตีใกล้ 2 + ตีไกล 1 (ตกลง 2026-12-07)\n"
      "• ชื่อชั้น + ชื่อบอส = ที่ตกลงไว้แล้ว · ชื่อโซน / มอน / รูปลักษณ์ / ธาตุ / วัตถุดิบ = ข้อเสนอของ Claude แก้ได้ทุกช่อง\n"
      "• HP / EXP คำนวณจากโมเดลเดียวกับตาราง EXP (หัวข้อ 1): มอนเฉลี่ยเลเวล L = HP (18L+20) × ตัวคูณอาวุธ (หัวข้อ 8) · EXP 11.6L → ชั่วโมงต่อชั้น ×2 ตรงแผน\n"
      "• ตัวถึก (โกเลม เต่า ยักษ์) ×1.3 · ตัวเบา (ค้างคาว ภูต วิญญาณ) ×0.75 แล้วปรับให้เฉลี่ยในโซน = 1 · บอส = อัตราส่วนเดียวกับ Grovewarden\n"

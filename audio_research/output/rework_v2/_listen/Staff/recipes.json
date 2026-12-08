@@ -1,0 +1,79 @@
+[
+ {
+  "id": "01_Staff_OrbLight",
+  "title": "ตีธรรมดา จังหวะ 1",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "02_Staff_OrbCurve",
+  "title": "ตีธรรมดา จังหวะ 2",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "03_Staff_OrbBig",
+  "title": "ตีธรรมดา จังหวะ 3",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "04_AetherOrb_Skill",
+  "title": "Aether Orb",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "05_ArcaneComet_Skill",
+  "title": "Arcane Comet",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "06_BlinkAway_Skill",
+  "title": "Blink Away",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "07_Blizzard_Skill",
+  "title": "Blizzard",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "08_FrostBarrier_Skill",
+  "title": "Frost Barrier",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "09_GlacialSlam_Skill",
+  "title": "Glacial Slam",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "10_IceShackle_Skill",
+  "title": "Ice Shackle",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "11_RimeNeedle_Skill",
+  "title": "Rime Needle",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ }
+]

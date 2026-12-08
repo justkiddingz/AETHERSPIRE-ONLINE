@@ -40,3 +40,5 @@ Defense (pick 1): 10 Frost Barrier (shield = % max HP, like S&S) | 11 Blink Away
 **Party buff (user 2026-12-05):** the Staff party buff = the COOLDOWN REDUCTION buff (my table row 8 Quickcast, whose cooldown-reduction half is the party part; whether Cast Speed stays in it is open). Same numbers as the owner, no stacking ([[project-party-buff-plan]]).
 **Why:** user's reply 2026-12-05: "เอาสกิลพุ่งเป็นสกิลหมู่ดีกว่า พุ่งไปแล้วคทากระแทกพื้น เป็นคลื่นน้ำแข็ง แล้วสตั๊น".
 **How to apply:** start with skill 1 (Glacial Slam) in Blender; follow [[project-swordshield-skill-roster]] file layout (Config swsSkill-style helper, Shared moves module, server Modules, client FX script).
+
+**Rework 2026-12-08:** look = stacked spell rings + prisms, in game v988 (`StaffReworkClient`, `staff_rework_all.py`), multi-beat attacks; old `StaffSkillClient` disabled. Waiting for the user's test.

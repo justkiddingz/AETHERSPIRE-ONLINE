@@ -1,14 +1,81 @@
 ---
 name: progress
-description: "Aetherspire Online build progress log — what exists in the Studio place, what is in progress, what's next. Read first when resuming work (updated 2026-12-07)."
+description: "Aetherspire Online build progress log. READ FIRST when resuming or when asked for the latest progress (updated 2026-12-08: spear thunder-dragon re-theme in game v998; SwordShield Heavenly Judge preview awaiting review)."
 metadata:
   node_type: memory
   type: project
   originSessionId: df67483f-9fec-40cd-ae6b-a4dd40b42e57
-  modified: 2026-12-06T09:46:18.412Z
+  modified: 2026-12-08T06:01:26.100Z
 ---
 
-# Aetherspire Online — Progress (updated 2026-12-07: Boss 1 arena B, sky walls, gate push-back, element stats removed; before 2026-12-06: Greatsword complete; before: 2026-12-04 night: boss Grovewarden wired in; 7th weapon SPEAR, 49 floor weapons + icons, weapon skins tab)
+# Aetherspire Online — Progress (updated 2026-12-08: skill rework of all 7 weapons; before: 2026-12-07: Boss 1 arena B, sky walls, gate push-back, element stats removed; before 2026-12-06: Greatsword complete; before: 2026-12-04 night: boss Grovewarden wired in; 7th weapon SPEAR, 49 floor weapons + icons, weapon skins tab)
+
+## NEWEST (2026-12-08) - SKILL REWORK OF ALL 7 WEAPONS DONE (place v991). READ THIS FIRST
+**When the user asks "ความคืบหน้าล่าสุด", answer from this section (in Thai).** The user went to sleep after asking for a full record and will continue on another computer or another day.
+
+### UPDATE 2026-12-08 (afternoon) - NEWEST, read this before everything below
+- **SwordShield "Heavenly Judge" is IN GAME** (v1003/1004): `SwsJudgeClient` (repo `tools/studio/SwsJudgeClient.lua`), new buff icons, skills renamed (Aegis Surf, Sentence Blade, Gavel of Law, Orbit Aegis, Chains of Verdict, Scales of Judgment, Iron Mantle, King's Oath, Dawn Bell, Holy Portcullis, Knight's Echo). Gavel / gate / chain tuning not visually checked; "Smited" status flames are still orange.
+- **Sounds v2 IN GAME (78 sounds, all 7 weapons), NOT tested in Play** (user was in a hurry: "just put it in"). v1 was rejected (sounded like instruments). Skills + Grimoire basics = noise / foley only; basics of the other 6 = the recipes the user had picked before. New audio was "Reviewing" at upload, so it can be silent for a while. Rules and pipeline: `docs/audio/SOUND_WORKFLOW.md` sections 11-12, memory `feedback-sound-no-tones-listen-first`. Backup of the v1 Config: `ServerStorage.Backup_ReworkSoundsV1_2026-12-08`.
+- Old unused weapon sounds deleted (game + repo).
+- **Loading screen has 3 tiers** (v1006): essentials first, SKIP only after them (or after 90 s), then monsters / outfits, then music. `PreloadListBuilder.Build()` now sorts ids by type (~80 s).
+- Open: user's test of sounds v2 and SwordShield / Spear, skill-bar icons, DoT tick + debuff sounds, File > Publish for testers.
+- Everything committed and pushed to git on 2026-12-08.
+
+### UPDATE 2026-12-08 (night, place v998) - older
+**Spear re-theme "THUNDER DRAGON" (gold + black) is IN GAME**, saved v998:
+- All moves new + basic 3-hit; `StarterPlayerScripts.SpearDragonClient` (repo `tools/studio/SpearDragonClient.lua`), meshes `Assets.FX.SpearDragonFX`, preview `spear_dragon_all.py` (scene `Idle_SpearDragon`). `SpearReworkClient` is disabled. Backup: `ServerStorage.Backup_BeforeSpearDragon_2026-12-08`.
+- Skills renamed (ids unchanged): Dragon Pierce, Dragon Circle, Heaven Nail, Dragon Fangs, Dragon Coil, Heaven Dive, Dragon Mark, War Banner, Dragon Ascension, Lightning Step, Coiling Guard. Damage / MP / cooldown unchanged; Heaven Dive now hits 3 times (shares .6/.2/.2); basic attack waits for the spear move (CastLock).
+- New gold buff icons (3) in `BuffBarClient` (`Assets/Icons/Buffs/SpearDragon/`).
+- Tested on DevArena: 11 skills + basic + buff icons. Open: user's own test, sounds still old, hotbar shows only part of long names ("Dragon"), skill-bar icons.
+
+**SwordShield re-theme "HEAVENLY JUDGE" (white-silver + deep navy): BLENDER PREVIEW v2, waiting for the user's review. Nothing in the game.**
+- The user rejected sword wings, then asked for ALL moves to be redesigned freely (v2). v2 idea: the REAL sword and shield are the actors + the judge's tools. v1 (swords from the sky, giant knight) kept in `sws_judge_v1_swordfall.py`.
+- `Assets/Blender/scripts/sws_judge_all.py` -> scene `Idle_SwsJudge`, N-panel tab "SwsJudge". Saved `Assets/Blender/SwsJudge/SwsJudge_preview.blend` (git-ignored; the script rebuilds in ~50 s, 0 IK warnings). Move keys: `Assets/Blender/SwsJudge/basic_moves.lua` / `skill_moves.lua`.
+- Names / beats: 1 Aegis Surf (2: .55 .90), 2 Sentence Blade (1: .85), 3 Gavel of Law (1: .70), 4 Orbit Aegis (3: .45 .70 1.10), 5 Chains of Verdict (3: .50 .85 1.25), 6 Scales of Judgment (3: 1.00 1.30 1.70), 7 Iron Mantle, 8 King's Oath, 9 Dawn Bell, 10 Holy Portcullis, 11 Knight's Echo. Basic strike times unchanged (.30/.32/.40).
+- Port notes: Surf and Orbit hide the held shield and fly a copy; Echo flips the whole character; Surf lifts the body onto the shield (these live in `body_at`, so they must be done in game code).
+- Next after the user's OK: port following `docs/SKILL_REWORK_PLAYBOOK.md`, rename skills, damage totals unchanged.
+
+### UPDATE 2026-12-08 (later, place v996) - newer than the table below
+- **Effects no longer sink into targets** (all weapons): `StarterPlayerScripts.FxOnTopClient` (repo `tools/studio/FxOnTopClient.lua`), see [[feedback-fx-never-sink-into-target]]. Tested on DevArena with all 7 weapons (a few skills each + dagger basic), not yet on real monsters or other players. Waiting for the user's test.
+- **Smoke Veil smoke now looks like the Blender preview**: 64 see-through faceted puffs (meshes `SmokeBlob1-3` in `Assets.FX.DaggerReworkFX`, asset 72487935790444) instead of particles. Backup of the previous client: `ServerStorage.Backup_BeforeDaggerRework_2026-12-08.DaggerReworkClient_beforeSmoke`.
+- **NEXT TASK (user 2026-12-08): re-theme Spear and SwordShield** - they look clearly less cool than the other weapons. Follow the playbook from step 1: ask colour + hero options first, Blender preview, port after OK. Nothing built yet. See [[project-spear-sws-retheme]].
+
+### Where we are
+- All 7 weapons have 11 skills, and all 7 have been reworked (new look + new basic 3-hit). The process the user is very happy with is written down in `docs/SKILL_REWORK_PLAYBOOK.md` (see [[feedback-skill-rework-playbook]]). Status table: `docs/SKILL_REWORK_CHECKLIST.md`.
+| weapon | look | in game | still open |
+|---|---|---|---|
+| Soul Grimoire | shadows (blade dancer + horned giant), purple; the quality prototype | yes | user's final test, sounds, skill icons |
+| Bow | magnified arrows (not a summoner) | yes | user test, sounds still old |
+| Spear | "the wind itself", green | yes | user test, sounds still old |
+| SwordShield | "fortress of light", gold-white, LineLight | yes | user test, sounds still old |
+| Greatsword | "Blood Rage" crimson-black energy, one-handed, sword x1.4, shoulder idle (user: "ฉันชอบมาก") | yes (`GreatswordBloodClient`) | real-hit Parry counter test; skill names / buff emblems / icons / sounds / burn mark still fire-themed |
+| Staff | stacked spell rings + prisms, cyan (picked B + C) | yes (v988) | user test, comet body partly hidden between rings, buff icons + sounds old |
+| Dagger | cuts hanging in the air + ghost knives, black + poison green (picked A + C) | yes (v991, 2026-12-08 night) | user test, buff-bar icons still violet, sounds still the old clips (made for the old timing), the poison status balls on monsters are still purple |
+
+### Done in the last session (dagger port)
+- `DaggerReworkClient` (repo `tools/studio/`), `Assets.FX.DaggerReworkFX` (asset 72668227915937), new `Shared.DaggerMoves` / `DaggerSkillMoves` (`dagger_rw_export.py`), Config HitTimes / HitShares / CastLock (damage totals, MP, cooldowns unchanged; timing table in the playbook, section G), `DaggerSkills` multi-beat (stun on first beat, DoT on last), `SkillService` holds the basic attack for the whole CastLock, movement in `WeaponMoves` (Hemorrhage hop back, Umbral hop). Old `DaggerSkillClient` disabled; backup `ServerStorage.Backup_BeforeDaggerRework_2026-12-08`.
+- Tested on DevArena: all 11 skills with real keys / remote + held basic attack, no new console errors.
+- Fixed in every rework client: the Settings screen-shake slider was ignored.
+
+### Also built 2026-12-07 and not logged before (from the game itself)
+- **Mining + Mine cave:** `Workspace.Map.Mine`, `MineService` / `MineClient` / `MineCameraClient`, `Config.Mining` (10 swings), sounds `Assets/Audio/Mine/`.
+- **Hair set:** 13 hairstyles rebuilt in `Assets.Character.Hair` (`hair_set.py` / `hair_silver.py`).
+- **Warp portals** animate (`PortalFXClient`, `portal_a.py`).
+- Floors 4-7, capital city (Town), boss arenas, floor music, bridges: see the project-floor* / project-capital* / project-boss* memories.
+
+### Next (suggested order)
+1. The user tests the reworked weapons one by one (dagger first); fix what they say.
+2. Ask: should the purple poison status balls become poison green? (the user's own parked plan says purple skull for poison, so do not change without asking)
+3. Greatsword: decide whether to rename the fire-themed skill names / emblems / icons / burn mark to Blood Rage.
+4. Sounds, LAST: one weapon at a time, all of that weapon's sounds at once, the user picks (`docs/audio/SOUND_WORKFLOW.md`).
+5. Skill-bar icons (none exist for any weapon) + defense buff-bar icons.
+6. Before publishing: remove the DEV set (CLAUDE.md "Working rules").
+
+### How to continue on another computer
+**Git state 2026-12-08: this record was NOT committed / pushed** (the commit + push was blocked by the permission system while the user slept). Before switching computers, on the old computer: commit and `git push` (the user approves), or copy `Desktop\AETHERSPIRE_handoff_2026-12-08.zip` and unzip it over the clone. The GitHub repo is PUBLIC.
+1. `git pull` (or clone) `https://github.com/justkiddingz/AETHERSPIRE-ONLINE.git`; follow `SETUP.md`; copy `docs/claude-memory/*` into the new memory folder.
+2. Open the place **from Roblox** (placeId 125960142708655). All game code is in the cloud place, saved at v991 or later. Never edit it from two computers at once.
+3. Blender previews are rebuilt by running the scripts (set env `AETHERSPIRE_REPO` if the folder path differs). Studio MCP upload folder = `<repo>/Assets/Blender`.
 
 ## NEWEST (2026-12-07) - BOSS 1 ARENA B IN GAME, SKY WALLS, MOUNTS, GATE PUSH-BACK, ELEMENT STATS REMOVED (place v854)
 - **Boss 1 arena "B"** in game (asset 98200074251308, `boss1_arena_concepts.py` + `export_boss1_glb.py`, `Assets/Blender/Boss1Arena/Boss1Arena_B.glb`), floor apron standardised, FloorGlow / Fireflies restored. Boss 2 / Boss 3 arena concepts exist in Blender (`Boss2Arena`, `Boss3Arena`, `export_boss3_glb.py` removes unseen faces); Boss 3 NOT in game yet.

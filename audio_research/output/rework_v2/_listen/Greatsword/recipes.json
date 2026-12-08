@@ -1,0 +1,86 @@
+[
+ {
+  "id": "01_Greatsword_Chop",
+  "title": "ตีธรรมดา จังหวะ 1",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "02_Greatsword_Sweep",
+  "title": "ตีธรรมดา จังหวะ 2",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "03_Greatsword_Slam",
+  "title": "ตีธรรมดา จังหวะ 3",
+  "approach": "เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "04_CinderCleave_Skill",
+  "title": "Cinder Cleave",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "05_FlameWave_Skill",
+  "title": "Flame Wave",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "06_GreatParry_Counter",
+  "title": "Parry สวนกลับ",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "07_GreatParry_Skill",
+  "title": "Parry",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "08_LeapSlam_Skill",
+  "title": "Leap Slam",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "09_MagmaCrusher_Skill",
+  "title": "Magma Crusher",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "10_PowerSlash_Skill",
+  "title": "Volcanic Plunge",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "11_SanguineBulwark_Skill",
+  "title": "Sanguine Bulwark",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "12_SearingUppercut_Skill",
+  "title": "Molten Twist",
+  "approach": "ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)",
+  "sources": [],
+  "processing": []
+ }
+]

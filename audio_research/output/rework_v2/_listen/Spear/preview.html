@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: Spear</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>Spear: เปรียบเทียบ 11 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-11 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>01_Spear_Thrust1</td><td>ตีธรรมดา จังหวะ 1</td><td>0.6</td><td>-1.5</td><td>-19.76</td><td>2190</td></tr><tr><td>2</td><td>02_Spear_Thrust2</td><td>ตีธรรมดา จังหวะ 2</td><td>0.6</td><td>-1.5</td><td>-19.64</td><td>1950</td></tr><tr><td>3</td><td>03_Spear_Thrust3</td><td>ตีธรรมดา จังหวะ 3</td><td>0.8</td><td>-1.5</td><td>-19.0</td><td>1957</td></tr><tr><td>4</td><td>04_CycloneSweep_Skill</td><td>Dragon Circle</td><td>2.0</td><td>-1.5</td><td>-14.57</td><td>997</td></tr><tr><td>5</td><td>05_GaleLunge_Skill</td><td>Dragon Pierce</td><td>1.5</td><td>-1.5</td><td>-14.17</td><td>878</td></tr><tr><td>6</td><td>06_GaleWall_Skill</td><td>Coiling Guard</td><td>1.6</td><td>-1.5</td><td>-15.78</td><td>1026</td></tr><tr><td>7</td><td>07_PinningThrust_Skill</td><td>Heaven Nail</td><td>1.8</td><td>-1.5</td><td>-14.8</td><td>820</td></tr><tr><td>8</td><td>08_RazorGale_Skill</td><td>Dragon Fangs</td><td>1.8</td><td>-1.5</td><td>-18.56</td><td>897</td></tr><tr><td>9</td><td>09_RendingFlurry_Skill</td><td>Dragon Coil</td><td>2.1</td><td>-1.5</td><td>-13.45</td><td>971</td></tr><tr><td>10</td><td>10_Skyfall_Skill</td><td>Heaven Dive</td><td>2.2</td><td>-1.5</td><td>-15.28</td><td>828</td></tr><tr><td>11</td><td>11_WindVault_Skill</td><td>Lightning Step</td><td>0.85</td><td>-1.5</td><td>-14.91</td><td>861</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>01_Spear_Thrust1</b> <span class="t">ตีธรรมดา จังหวะ 1</span>
+  <a href="01_Spear_Thrust1.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.6 s &middot; Peak -1.5 dBFS &middot; RMS -19.76 dBFS
+  &middot; ศูนย์กลางความถี่ 2190 Hz</div>
+ <img src="_preview/01_Spear_Thrust1_wave.png"><img src="_preview/01_Spear_Thrust1_spec.png">
+ <div class="rc"><b>แนวทาง:</b> เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a1" src="01_Spear_Thrust1.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>02_Spear_Thrust2</b> <span class="t">ตีธรรมดา จังหวะ 2</span>
+  <a href="02_Spear_Thrust2.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.6 s &middot; Peak -1.5 dBFS &middot; RMS -19.64 dBFS
+  &middot; ศูนย์กลางความถี่ 1950 Hz</div>
+ <img src="_preview/02_Spear_Thrust2_wave.png"><img src="_preview/02_Spear_Thrust2_spec.png">
+ <div class="rc"><b>แนวทาง:</b> เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a2" src="02_Spear_Thrust2.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>03_Spear_Thrust3</b> <span class="t">ตีธรรมดา จังหวะ 3</span>
+  <a href="03_Spear_Thrust3.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.8 s &middot; Peak -1.5 dBFS &middot; RMS -19.0 dBFS
+  &middot; ศูนย์กลางความถี่ 1957 Hz</div>
+ <img src="_preview/03_Spear_Thrust3_wave.png"><img src="_preview/03_Spear_Thrust3_spec.png">
+ <div class="rc"><b>แนวทาง:</b> เสียงที่คุณเคยเลือกไว้ (สูตรเดิม ไม่ได้แก้)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a3" src="03_Spear_Thrust3.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>04_CycloneSweep_Skill</b> <span class="t">Dragon Circle</span>
+  <a href="04_CycloneSweep_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 2.0 s &middot; Peak -1.5 dBFS &middot; RMS -14.57 dBFS
+  &middot; ศูนย์กลางความถี่ 997 Hz</div>
+ <img src="_preview/04_CycloneSweep_Skill_wave.png"><img src="_preview/04_CycloneSweep_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a4" src="04_CycloneSweep_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c5">
+ <div class="head"><button onclick="play(5)">&#9654; 5</button>
+  <b>05_GaleLunge_Skill</b> <span class="t">Dragon Pierce</span>
+  <a href="05_GaleLunge_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.5 s &middot; Peak -1.5 dBFS &middot; RMS -14.17 dBFS
+  &middot; ศูนย์กลางความถี่ 878 Hz</div>
+ <img src="_preview/05_GaleLunge_Skill_wave.png"><img src="_preview/05_GaleLunge_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a5" src="05_GaleLunge_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c6">
+ <div class="head"><button onclick="play(6)">&#9654; 6</button>
+  <b>06_GaleWall_Skill</b> <span class="t">Coiling Guard</span>
+  <a href="06_GaleWall_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.6 s &middot; Peak -1.5 dBFS &middot; RMS -15.78 dBFS
+  &middot; ศูนย์กลางความถี่ 1026 Hz</div>
+ <img src="_preview/06_GaleWall_Skill_wave.png"><img src="_preview/06_GaleWall_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a6" src="06_GaleWall_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c7">
+ <div class="head"><button onclick="play(7)">&#9654; 7</button>
+  <b>07_PinningThrust_Skill</b> <span class="t">Heaven Nail</span>
+  <a href="07_PinningThrust_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.8 s &middot; Peak -1.5 dBFS &middot; RMS -14.8 dBFS
+  &middot; ศูนย์กลางความถี่ 820 Hz</div>
+ <img src="_preview/07_PinningThrust_Skill_wave.png"><img src="_preview/07_PinningThrust_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a7" src="07_PinningThrust_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c8">
+ <div class="head"><button onclick="play(8)">&#9654; 8</button>
+  <b>08_RazorGale_Skill</b> <span class="t">Dragon Fangs</span>
+  <a href="08_RazorGale_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.8 s &middot; Peak -1.5 dBFS &middot; RMS -18.56 dBFS
+  &middot; ศูนย์กลางความถี่ 897 Hz</div>
+ <img src="_preview/08_RazorGale_Skill_wave.png"><img src="_preview/08_RazorGale_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a8" src="08_RazorGale_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c9">
+ <div class="head"><button onclick="play(9)">&#9654; 9</button>
+  <b>09_RendingFlurry_Skill</b> <span class="t">Dragon Coil</span>
+  <a href="09_RendingFlurry_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 2.1 s &middot; Peak -1.5 dBFS &middot; RMS -13.45 dBFS
+  &middot; ศูนย์กลางความถี่ 971 Hz</div>
+ <img src="_preview/09_RendingFlurry_Skill_wave.png"><img src="_preview/09_RendingFlurry_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a9" src="09_RendingFlurry_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c10">
+ <div class="head"><button onclick="play(10)">&#9654; 10</button>
+  <b>10_Skyfall_Skill</b> <span class="t">Heaven Dive</span>
+  <a href="10_Skyfall_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 2.2 s &middot; Peak -1.5 dBFS &middot; RMS -15.28 dBFS
+  &middot; ศูนย์กลางความถี่ 828 Hz</div>
+ <img src="_preview/10_Skyfall_Skill_wave.png"><img src="_preview/10_Skyfall_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a10" src="10_Skyfall_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c11">
+ <div class="head"><button onclick="play(11)">&#9654; 11</button>
+  <b>11_WindVault_Skill</b> <span class="t">Lightning Step</span>
+  <a href="11_WindVault_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.85 s &middot; Peak -1.5 dBFS &middot; RMS -14.91 dBFS
+  &middot; ศูนย์กลางความถี่ 861 Hz</div>
+ <img src="_preview/11_WindVault_Skill_wave.png"><img src="_preview/11_WindVault_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a11" src="11_WindVault_Skill.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=11)play(k)});</script></body></html>

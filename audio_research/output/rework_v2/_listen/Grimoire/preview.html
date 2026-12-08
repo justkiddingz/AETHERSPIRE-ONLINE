@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: Grimoire</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>Grimoire: เปรียบเทียบ 11 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-11 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>01_Grimoire_Cast1</td><td>ตีธรรมดา จังหวะ 1</td><td>0.65</td><td>-1.5</td><td>-15.71</td><td>1407</td></tr><tr><td>2</td><td>02_Grimoire_Cast2</td><td>ตีธรรมดา จังหวะ 2</td><td>0.65</td><td>-1.5</td><td>-15.9</td><td>1418</td></tr><tr><td>3</td><td>03_Grimoire_Cast3</td><td>ตีธรรมดา จังหวะ 3</td><td>1.0</td><td>-1.5</td><td>-16.05</td><td>1129</td></tr><tr><td>4</td><td>04_DevouringMire_Skill</td><td>Devouring Mire</td><td>2.3</td><td>-1.5</td><td>-13.16</td><td>1090</td></tr><tr><td>5</td><td>05_GiantsEmbrace_Skill</td><td>Giant&#x27;s Embrace</td><td>1.5</td><td>-1.5</td><td>-15.81</td><td>939</td></tr><tr><td>6</td><td>06_GiantsFist_Skill</td><td>Giant&#x27;s Fist</td><td>2.0</td><td>-1.5</td><td>-13.82</td><td>722</td></tr><tr><td>7</td><td>07_GnawingShade_Skill</td><td>Gnawing Shade</td><td>1.4</td><td>-1.5</td><td>-16.28</td><td>1431</td></tr><tr><td>8</td><td>08_NightClap_Skill</td><td>Night Clap</td><td>1.7</td><td>-1.5</td><td>-14.77</td><td>931</td></tr><tr><td>9</td><td>09_ShadowBind_Skill</td><td>Shadow Bind</td><td>1.8</td><td>-1.5</td><td>-16.39</td><td>1496</td></tr><tr><td>10</td><td>10_ShadowSwap_Skill</td><td>Shadow Swap</td><td>1.8</td><td>-1.5</td><td>-15.22</td><td>1359</td></tr><tr><td>11</td><td>11_UmbralVeil_Skill</td><td>Umbral Veil</td><td>1.4</td><td>-1.5</td><td>-14.37</td><td>1451</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>01_Grimoire_Cast1</b> <span class="t">ตีธรรมดา จังหวะ 1</span>
+  <a href="01_Grimoire_Cast1.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.65 s &middot; Peak -1.5 dBFS &middot; RMS -15.71 dBFS
+  &middot; ศูนย์กลางความถี่ 1407 Hz</div>
+ <img src="_preview/01_Grimoire_Cast1_wave.png"><img src="_preview/01_Grimoire_Cast1_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a1" src="01_Grimoire_Cast1.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>02_Grimoire_Cast2</b> <span class="t">ตีธรรมดา จังหวะ 2</span>
+  <a href="02_Grimoire_Cast2.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.65 s &middot; Peak -1.5 dBFS &middot; RMS -15.9 dBFS
+  &middot; ศูนย์กลางความถี่ 1418 Hz</div>
+ <img src="_preview/02_Grimoire_Cast2_wave.png"><img src="_preview/02_Grimoire_Cast2_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a2" src="02_Grimoire_Cast2.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>03_Grimoire_Cast3</b> <span class="t">ตีธรรมดา จังหวะ 3</span>
+  <a href="03_Grimoire_Cast3.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.0 s &middot; Peak -1.5 dBFS &middot; RMS -16.05 dBFS
+  &middot; ศูนย์กลางความถี่ 1129 Hz</div>
+ <img src="_preview/03_Grimoire_Cast3_wave.png"><img src="_preview/03_Grimoire_Cast3_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a3" src="03_Grimoire_Cast3.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>04_DevouringMire_Skill</b> <span class="t">Devouring Mire</span>
+  <a href="04_DevouringMire_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 2.3 s &middot; Peak -1.5 dBFS &middot; RMS -13.16 dBFS
+  &middot; ศูนย์กลางความถี่ 1090 Hz</div>
+ <img src="_preview/04_DevouringMire_Skill_wave.png"><img src="_preview/04_DevouringMire_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a4" src="04_DevouringMire_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c5">
+ <div class="head"><button onclick="play(5)">&#9654; 5</button>
+  <b>05_GiantsEmbrace_Skill</b> <span class="t">Giant&#x27;s Embrace</span>
+  <a href="05_GiantsEmbrace_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.5 s &middot; Peak -1.5 dBFS &middot; RMS -15.81 dBFS
+  &middot; ศูนย์กลางความถี่ 939 Hz</div>
+ <img src="_preview/05_GiantsEmbrace_Skill_wave.png"><img src="_preview/05_GiantsEmbrace_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a5" src="05_GiantsEmbrace_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c6">
+ <div class="head"><button onclick="play(6)">&#9654; 6</button>
+  <b>06_GiantsFist_Skill</b> <span class="t">Giant&#x27;s Fist</span>
+  <a href="06_GiantsFist_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 2.0 s &middot; Peak -1.5 dBFS &middot; RMS -13.82 dBFS
+  &middot; ศูนย์กลางความถี่ 722 Hz</div>
+ <img src="_preview/06_GiantsFist_Skill_wave.png"><img src="_preview/06_GiantsFist_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a6" src="06_GiantsFist_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c7">
+ <div class="head"><button onclick="play(7)">&#9654; 7</button>
+  <b>07_GnawingShade_Skill</b> <span class="t">Gnawing Shade</span>
+  <a href="07_GnawingShade_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.4 s &middot; Peak -1.5 dBFS &middot; RMS -16.28 dBFS
+  &middot; ศูนย์กลางความถี่ 1431 Hz</div>
+ <img src="_preview/07_GnawingShade_Skill_wave.png"><img src="_preview/07_GnawingShade_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a7" src="07_GnawingShade_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c8">
+ <div class="head"><button onclick="play(8)">&#9654; 8</button>
+  <b>08_NightClap_Skill</b> <span class="t">Night Clap</span>
+  <a href="08_NightClap_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.7 s &middot; Peak -1.5 dBFS &middot; RMS -14.77 dBFS
+  &middot; ศูนย์กลางความถี่ 931 Hz</div>
+ <img src="_preview/08_NightClap_Skill_wave.png"><img src="_preview/08_NightClap_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a8" src="08_NightClap_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c9">
+ <div class="head"><button onclick="play(9)">&#9654; 9</button>
+  <b>09_ShadowBind_Skill</b> <span class="t">Shadow Bind</span>
+  <a href="09_ShadowBind_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.8 s &middot; Peak -1.5 dBFS &middot; RMS -16.39 dBFS
+  &middot; ศูนย์กลางความถี่ 1496 Hz</div>
+ <img src="_preview/09_ShadowBind_Skill_wave.png"><img src="_preview/09_ShadowBind_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a9" src="09_ShadowBind_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c10">
+ <div class="head"><button onclick="play(10)">&#9654; 10</button>
+  <b>10_ShadowSwap_Skill</b> <span class="t">Shadow Swap</span>
+  <a href="10_ShadowSwap_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.8 s &middot; Peak -1.5 dBFS &middot; RMS -15.22 dBFS
+  &middot; ศูนย์กลางความถี่ 1359 Hz</div>
+ <img src="_preview/10_ShadowSwap_Skill_wave.png"><img src="_preview/10_ShadowSwap_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a10" src="10_ShadowSwap_Skill.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c11">
+ <div class="head"><button onclick="play(11)">&#9654; 11</button>
+  <b>11_UmbralVeil_Skill</b> <span class="t">Umbral Veil</span>
+  <a href="11_UmbralVeil_Skill.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.4 s &middot; Peak -1.5 dBFS &middot; RMS -14.37 dBFS
+  &middot; ศูนย์กลางความถี่ 1451 Hz</div>
+ <img src="_preview/11_UmbralVeil_Skill_wave.png"><img src="_preview/11_UmbralVeil_Skill_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ทำใหม่ (ลม / ผ้า / ไม้ / ทราย / น้ำ ไม่มีโน้ต)<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a11" src="11_UmbralVeil_Skill.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=11)play(k)});</script></body></html>

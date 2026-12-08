@@ -1,6 +1,8 @@
 # Blender backups / temp
 *.blend1
 *.blend2
+# 92 MB preview scene file; rebuilt by Assets/Blender/scripts/sws_judge_all.py
+Assets/Blender/SwsJudge/SwsJudge_preview.blend
 __pycache__/
 *.pyc
 
