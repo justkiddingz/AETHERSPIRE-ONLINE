@@ -20,7 +20,7 @@ metadata:
 - New foley sounds (`audio_research/scripts/dagger_ninja_sounds_v1.py`, asset 122014560287234, 3 basic + 8 skills; buffs use
   the shared buff sound). Listening page `audio_research/output/dagger_ninja_v1/index.html`. Put straight in, not yet judged.
 - Backup `ServerStorage.Backup_NinjaSkills_2026-12-09`.
-- Not tested: character-select idle with daggers equipped, Nerve Strike against a target with a wall / water behind it
+- Character-select idle with daggers checked OK. Not tested: Nerve Strike against a target with a wall / water behind it
   (no check for that), another player's view, PvP.
 - 5 small IK "out of reach" warnings in the export (Stab, Cyclone, Hemo, Smoke), same poses as the approved preview.
 
