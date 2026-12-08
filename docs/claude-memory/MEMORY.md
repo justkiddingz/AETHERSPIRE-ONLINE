@@ -1,5 +1,5 @@
 - [Dev permission status](design-phase-no-dev.md) — Phase 1 prototype approved, build directly in Studio via MCP; Phase 2+ needs approval
-- [Progress log](progress.md) — READ FIRST (and when asked "ความคืบหน้าล่าสุด"): 2026-12-08 skill rework of ALL 7 weapons in game (v991, dagger last); next = user tests, sounds last; older: floors 4-7, capital, mining, element stats removed
+- [Progress log](progress.md) — READ FIRST (and when asked "ความคืบหน้าล่าสุด"): 2026-12-08 evening HUD/controls polish (unsaved in Studio until user Ctrl+S), HP card redesign paused; earlier: skill rework of all 7 weapons
 - [Progress log on command](progress-log-on-command.md) — update progress.md only when user types "จดความคืบหน้า"
 - [Restart Play after edits](restart-play-after-edits.md) — always end a change by starting a fresh Studio Play session for the user
 - [Game brief summary](game-brief-summary.md) — condensed full design brief: world, floors, combat, gear, bosses, auto hunt, scope
@@ -89,3 +89,4 @@
 - [Spear + SwordShield re-theme + sounds](project-spear-sws-retheme.md) — both re-themes and new sounds for all 7 weapons in game 2026-12-08 (v1004); waiting for the user's test
 - [Port must look like the preview](feedback-smoke-like-preview.md) — use the preview's meshes, not substitute particles; dark see-through = SmoothPlastic
 - [Sounds: no tones, listen first](feedback-sound-no-tones-listen-first.md) — user 2026-12-08: foley only, never instrument-like; listening page before game (v2 in game v1009, verdict pending)
+- [UI kit process](feedback-ui-kit-process.md) — UI frames designed in Blender, navy+gold+white like menu icons, base = B Arcane Orb; first Blender drafts rejected 12-08, paused; docs/UI_KIT_PROCESS.md

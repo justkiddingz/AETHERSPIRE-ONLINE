@@ -1,6 +1,6 @@
 ---
 name: progress
-description: "Aetherspire Online build progress log. READ FIRST when resuming or when asked for the latest progress (updated 2026-12-08: spear thunder-dragon re-theme in game v998; SwordShield Heavenly Judge preview awaiting review)."
+description: "Aetherspire Online build progress log. READ FIRST when resuming or when asked for the latest progress (updated 2026-12-08 evening: HUD/controls polish - ALT toggle, red target outline, top icon row, zone names, mount bridge fix; HP card redesign paused)."
 metadata:
   node_type: memory
   type: project
@@ -9,6 +9,31 @@ metadata:
 ---
 
 # Aetherspire Online — Progress (updated 2026-12-08: skill rework of all 7 weapons; before: 2026-12-07: Boss 1 arena B, sky walls, gate push-back, element stats removed; before 2026-12-06: Greatsword complete; before: 2026-12-04 night: boss Grovewarden wired in; 7th weapon SPEAR, 49 floor weapons + icons, weapon skins tab)
+
+## NEWEST (2026-12-08 evening) - HUD / CONTROLS POLISH, ALL-SKILLS BLENDER VIEWER (Studio edits NOT YET SAVED by the user - Stop + Ctrl+S)
+Done in Studio this session (backups in ServerStorage `Backup_BeforeZoneNames_2026-12-08`, `Backup_BeforeAltToggleOutline_2026-12-08`,
+`Backup_BeforeTopBarRow_2026-12-08`). `save_place` from Claude is blocked by the auto-mode classifier: the user saves with Ctrl+S.
+- **Zone names**: every floor has a real name in `Config.Zones` (e.g. "Floor 1 — Verdant Glade", "Floor 7 — Sanctum of the Halo" = my
+  placeholder); old names kept as `OldName` so saves still resolve (`DataService`).
+- **Mount fix**: no more "You fell into the water!" on small bridges - `MountService.inWater` raycasts down (IgnoreWater=false) and only
+  counts Terrain Water under the horse (41 bridge decks checked, 0 false hits).
+- **ALT = toggle free cursor** (`CameraClient`, player attr `AimCursor`). With the cursor: left click/hold hits the monster under/near
+  the mouse, else swings toward the mouse; the character turns to the mouse while holding; a Caps-locked target still wins.
+  **Hold right mouse = turn the camera** (cursor freezes, comes back on release). Window-focus loss no longer turns ALT off.
+- **Red outline** along the body of the locked / about-to-be-hit monster (`CombatClient` -> attr `TargetOutline` ->
+  `MonsterVisualClient.applyOutline`; dummies get a Highlight).
+- **Top-right icon row** (`Shared.TopBar`, ORDER = Logout, Settings, Bag, Skins, Passive, Mounts; right -> left, 10 per row then a new
+  row, minimap moves under the last row): the "..." button + tray are gone. Minimap flush to the right edge.
+- **Target box** 320 wide = compass width, monster face inside the same box (`HUDClient`).
+- **MOUSE / LOCK / RIDE buttons** moved next to AUTO (bottom right), styled like AUTO: name under (11 px), key badge top-right, green
+  ring + "X ON" when active. Their icons still have LOCK/RIDE words baked in (new icons offered, not asked yet).
+- **Loading screen**: no SKIP button; big "Press any key to skip" (30 px) once skipping is allowed; any key/click/tap skips.
+- **Blender**: `all_skills_viewer.py` (panel N > AllSkills, one button per weapon's preview scene) + `plain_weapons.py` (plain silver
+  blade / wood handle preview weapons). Viewer uses Solid shading + brighter viewport (Material Preview was blurry/slow on this PC).
+- **HP card / UI kit**: Studio mockups A/B/C then B1/B2/B3 (user liked B "Arcane Orb"); Blender drafts `ui_card_kit.py`
+  (`Assets/Blender/UIKit/card_variants.png`, 3 variants) - **user strongly disliked them, paused**. Process notes in
+  `docs/UI_KIT_PROCESS.md`; theme stays navy + gold + white like the menu icons.
+- Open: user tests of all the above; SanctifiedCleave (SwordShield) frame drop each cast; optional FX warm-up for first-use lag.
 
 ## NEWEST (2026-12-08) - SKILL REWORK OF ALL 7 WEAPONS DONE (place v991). READ THIS FIRST
 **When the user asks "ความคืบหน้าล่าสุด", answer from this section (in Thai).** The user went to sleep after asking for a full record and will continue on another computer or another day.

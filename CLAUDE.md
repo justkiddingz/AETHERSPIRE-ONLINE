@@ -4,7 +4,12 @@
 > memory folder, or Roblox Studio / Blender MCP tools are not connected), walk the user through
 > **[SETUP.md](SETUP.md)** step by step **before doing any other work**. The user prefers Thai, so explain in Thai.
 
-## LATEST (2026-12-08) - read this when the user asks "ความคืบหน้าล่าสุด"
+## LATEST (2026-12-08 evening)
+HUD/controls polish (ALT toggle cursor + right-drag camera, red target outline, top icon row `Shared.TopBar`, target box, MOUSE/LOCK/RIDE next to AUTO,
+floor names, mount-on-bridge fix, "press any key to skip"), Blender all-skills viewer. HP-card redesign paused (user disliked the Blender drafts),
+see `docs/UI_KIT_PROCESS.md`. Details: progress.md "NEWEST (2026-12-08 evening)".
+
+## EARLIER (2026-12-08) - read this when the user asks "ความคืบหน้าล่าสุด"
 Answer in Thai from **`docs/claude-memory/progress.md` section "NEWEST (2026-12-08)"** (full status table, open items, next steps, how to resume on another computer). Short version:
 - **All 7 weapons have 11 skills and all 7 are reworked** (new effects + new basic attack) and in the game; dagger was last (place **v991**). Waiting for the user's in-game tests; skill-bar icons not made.
 - **How skills are made now (the user loves this process): `docs/SKILL_REWORK_PLAYBOOK.md`.** Status per weapon: `docs/SKILL_REWORK_CHECKLIST.md`.
