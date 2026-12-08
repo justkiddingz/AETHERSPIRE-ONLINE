@@ -88,4 +88,4 @@
 - [Effects never sink into targets](feedback-fx-never-sink-into-target.md) — FxOnTopClient pulls only parts inside the hitbox to the front; smoke opts out with NoTop (2026-12-08)
 - [Spear + SwordShield re-theme + sounds](project-spear-sws-retheme.md) — both re-themes and new sounds for all 7 weapons in game 2026-12-08 (v1004); waiting for the user's test
 - [Port must look like the preview](feedback-smoke-like-preview.md) — use the preview's meshes, not substitute particles; dark see-through = SmoothPlastic
-- [Sounds: no tones, listen first](feedback-sound-no-tones-listen-first.md) — user 2026-12-08: foley only, never instrument-like; listening page before game (v2 uploaded, apply to place pending)
+- [Sounds: no tones, listen first](feedback-sound-no-tones-listen-first.md) — user 2026-12-08: foley only, never instrument-like; listening page before game (v2 in game v1009, verdict pending)

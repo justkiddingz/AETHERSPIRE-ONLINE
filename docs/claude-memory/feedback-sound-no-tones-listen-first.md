@@ -9,4 +9,4 @@ User 2026-12-08, angry: the new bow shot "still sounds like a musical instrument
 
 **Why:** rework v1 used sine partials, a plucked-string model and narrow resonant bands, and went into the game without a listening round.
 
-**How to apply:** read `docs/audio/SOUND_WORKFLOW.md` before writing any sound; noise / foley layers only; reuse the layer recipes the user already picked; show the listening page and wait for OK. They ordered v2 into the game the same day (2026-12-08); Studio closed mid-step, see progress for the finishing step. See [[project-spear-sws-retheme]].
+**How to apply:** read `docs/audio/SOUND_WORKFLOW.md` before writing any sound; noise / foley layers only; reuse the layer recipes the user already picked; show the listening page and wait for OK. They ordered v2 into the game the same day (2026-12-08); it is in game since v1009, verdict pending. See [[project-spear-sws-retheme]].
