@@ -1,6 +1,6 @@
 ---
 name: progress
-description: "Aetherspire Online build progress log. READ FIRST when resuming or when asked for the latest progress (updated 2026-12-09 late: Robux shop + EXP boosts + gold packs + EXP bottles + vault Gold, place v1129; 2026-12-09 night: ninja dagger v1060; 2026-12-08 evening: HUD/controls polish - ALT toggle, red target outline, top icon row, zone names, mount bridge fix; HP card redesign paused)."
+description: "Aetherspire Online build progress log. READ FIRST when resuming or when asked for the latest progress (updated 2026-12-10: Floor 6 monsters v5 in game v1176, F5/F6 relief, old monster data cleaned; 2026-12-09 late: Robux shop + EXP boosts + gold packs + EXP bottles + vault Gold, place v1129; 2026-12-09 night: ninja dagger v1060; 2026-12-08 evening: HUD/controls polish - ALT toggle, red target outline, top icon row, zone names, mount bridge fix; HP card redesign paused)."
 metadata:
   node_type: memory
   type: project
@@ -9,6 +9,54 @@ metadata:
 ---
 
 # Aetherspire Online — Progress (updated 2026-12-08: skill rework of all 7 weapons; before: 2026-12-07: Boss 1 arena B, sky walls, gate push-back, element stats removed; before 2026-12-06: Greatsword complete; before: 2026-12-04 night: boss Grovewarden wired in; 7th weapon SPEAR, 49 floor weapons + icons, weapon skins tab)
+
+## NEWEST (2026-12-10 late) - AURELION (Place B capital) DRESSING + WALK-IN AETHER SPIRE (place v1188)
+- 14 dressing props modelled in Blender (`aurelion_props.py`, balloons `aurelion_balloons.py`, export `aurelion_props_export.py`, GLB in `Assets/Blender/AurelionProps/glb`), templates in `ServerStorage.AurelionPropTemplates`, placed in `Workspace.Map.Town.Dressing` (stalls at the 6 street-end DevPos spots, cargo beside stalls NOT on roads, notice boards turned 180 deg - facing unverified) + 2 orbiting balloons (`Town.Sky`, `StarterPlayerScripts.AurelionBalloonsClient`, flying low). Petals (particles) NOT done.
+- **Aether Spire is now walk-in**: 8 doorways (3.6x6.4 m), hall, pedestal, glowing blue orb floating + spinning (own model `Buildings.SpireOrb`, very faint PointLight 0.5 / range 12 - user said too bright before). Built by `aurelion_spire_walkin.py`, exported by `aurelion_spire_export.py` (5 pieces: Body, Glow panes = plain blue, Crystal = Neon, Rings = Spin, Orb). IMPORTANT: do NOT recalc_face_normals on export (flipped faces = missing skin). Old colliders replaced by 8 pillars + 16 jambs + pedestal (`Town.Collision.Spire_*`). Old tower backup: `ServerStorage.Backup_Spire_2026-12-10`.
+- Spire's `Occluder` tag + FadeBoxes removed (it made the tower see-through when standing inside).
+- Waiting for the user's test: walk through all 8 doors, orb brightness, camera inside the hall, notice-board facing, balloon orbit.
+
+## NEWEST (2026-12-10) - FLOOR 6 MONSTERS v5 IN GAME (place v1176), FLOOR 5/6 RELIEF, OLD MONSTER DATA CLEANED. READ THIS FIRST
+**When the user asks "ความคืบหน้าล่าสุด", answer from this section (in Thai).** Everything below waits for the user's test.
+
+**Floor 6 (Stormreach) monsters v5 = in game** ([[project-floor6-monster-rework]]): Cogfang + Rain Wraith (Broken Causeway Lv76-80), Belfry Crab + Skyray (Shattered Plaza 81-85), Tempest Stag + Orrery Eye (Eye of the Storm 86-90).
+Full pipeline done: Blender `f6_v5_monsters_part.py` / `f6_rework_concepts_v5.py` / `f6_rework_moves_v5.py` / `f6_rework_anim_v5.py` (idle/walk/attack/death, N-panel "F6 Monsters") / `f6_rework_export_v5.py` -> `Floor6Rework/F6Monsters.glb` (asset 73748554865497),
+`tools/f6_to_luau.py` + `tools/f6_build_module.py` -> Studio `Shared.F6Monsters` (module asset 75867755089769, storm-themed Strike/Projectile/Impact), templates `F6*` (variants Storm/Dusk/Verdant), `MonsterVisualClient` wired (F6 + AMBIENT_THEME.F6),
+sounds `audio_research/scripts/f6_monster_sounds_v1.py` + `f6_monster_atlas.py` (27 sounds, foley only; audio asset 101950292543783 was "Reviewing" at upload), Config roster (Cogfang, RainWraith, BelfryCrab, Skyray, TempestStag, OrreryEye), zones, 6 new `mat_*` materials (temporary "?" icon), loot, PreloadIds rebuilt.
+81 spawns converted PlannedSpawn -> MonsterSpawn (27 packs), `Workspace.Map.Floor6.MonsterZones` made (3 zone parts), backup `ServerStorage.F6_SpawnsBackup_2026-12-10`. In Play the monsters spawned and rendered with names; the test character (Lv60) died to them.
+**Not verified:** walk / attack as motion, ranged effects in game, flyer heights (Skyray / Wraith / Orrery) vs ground, sounds never heard, HP / Damage / EXP are PLACEHOLDERS. Concept weak spots: Crab shell + claw, Skyray thin.
+
+**Floor 6 / Floor 5 terrain relief (v1166-1171):** Floor 6 central strip (x +-14, z 6848-7120) flat ~y3 with a Sandstone path band; Floor 5 relief reduced 60% (factor 0.4 about y=3), props / spawns re-seated, camp Basalt patches repaired from backup. Backups in ServerStorage: `Floor6_Backup_BeforeFlatten_2026-12-10`, `Floor6_TerrainBackup_2026-12-10`, `Floor5_Backup_BeforeFlatten_2026-12-10`, `Floor5_TerrainBackup_2026-12-10`.
+
+**Other monster sets in game this session:** Floor 7 v7 (Dawnblade, Skyarcher, Bulwark Seraph, Choirmage, Fourfold Duelist, Veil Warden, `Shared.F7Monsters`), Floor 4 sounds v8, Floor 5 sounds v3 (`Config.Sounds`, not heard by the user).
+
+**Cleanup (user asked, v1176):** deleted unused old monster data after checking 0 script references: `F4MonstersSrc_v2old`, `F4Monsters_v2old`, `F5MonstersSrc_old`, `F5Monsters_old`, and in `ServerStorage.AssetPreview` the old Rotboar / Thornwolf versions + clips, Slime / Bear previews, `Floor1MonsterSrc`, `HornhareImport`;
+local superseded audio `F4_Monsters.wav`, `F5_Monsters.wav`, `regions_f4.json`, `f4_rows.txt`, `audio_research/output/f4_monsters_v1` + `f5_monsters_v1`. Kept on purpose: script backups (`MonsterService_OLD_*`, `Backup_Before*`), F4 / F5 / F7 spawn backups, old Blender folders `Bear` / `Slime` / `ThornbackBear` / `Monsters` (in git).
+Verified clean: Config.Monsters / Sounds / Loot / MonsterZones / mat_* items match the 49 templates exactly.
+
+**Roblox upload limits:** no Open Cloud endpoint to read the audio quota (tried `/assets/v1/quotas` = 404); monster sounds are packed 1 atlas per floor so use little quota. User can see the remaining quota in Creator Hub.
+
+## PREVIOUS (2026-12-09 night 2) - ENHANCE (+) FINISHED, F1 MATERIAL ICONS v3, FLOOR 3 MONSTER CONCEPTS + IDLE (place v1138). READ THIS FIRST
+**When the user asks "ความคืบหน้าล่าสุด", answer from this section (in Thai).** The user said "ค่อยมาทำต่อ" - everything below waits for the user's test / answers.
+
+**Enhance (+) system = built and in game** ([[project-enhance-stones]]): +1..+10 (`it.e`), 3 stone tiers, server roll (`InventoryService handlers.Enhance`), fail = stone lost + chance to drop 1 level (never breaks),
+gold "+N" label top-left of bag / storage slots (v1134). New effect (v1137): a hand-drawn anime ANVIL picture floats over the enhancer's head, big hammer hits twice, then green SUCCESS / red FAIL
+(`Shared.EnhanceFx`, `EnhanceFxClient`, remote `Remotes.EnhanceFx`); players within `Config.Enhance.FxRadius = 15` studs (my default, never confirmed) see + hear it; the enhancer himself (window open) only hears it and the window keeps
+the OLD numbers until the 2nd hit (`BlacksmithClient` fxLock). Sounds (user picked): knock E1A, success E2C ping, fail E3A crack (`Config.Sounds.Enhance_Knock/Success/Fail`, files in `Assets/Audio/Enhance/`).
+Blender: `enhance_overhead_anime.py` (chosen style B), `enhance_overhead_glass_v2.py` (kept prototype). NOT tested in game yet: the picture itself (never captured), other players' view, success path of the window, Greater/Superior stones.
+Still open: board / `tables.json` enhance values, test Gold cost is 1 per try (must raise before publishing), radius confirm.
+
+**Floor 1 material icons v3 (v1138)**: 8 new hand-drawn-anime icons replace the temporary "?" icon (`Shared.Items` mat_*), script `Assets/Blender/scripts/mat_f1_anime.py`, renders `Assets/Icons/Items/Mats_v3/`. Floor 2 material icons are still the old set.
+
+**Floor 3 (Sunscar Dunes) monsters - CONCEPTS + IDLE only, nothing in game** ([[project-floor3-monster-rework]]). User rejected 2 rounds as "too cute" then "too animal"; chose direction A+C (relics + glass shards) and wants
+FANTASY CHARACTERS like Floors 1-2 (not plain animals). Current 8: Dune Scuttler (hermit with ziggurat shell), Sand Jerboa (masked imp), Pricklet (cactus shaman), Sunscale Lizard (saurian sun-priest),
+Dust Jackal (jackal warrior), Scorch Scorpion (with brazier), Sandstone Sentinel, Mirage Djinn (from a broken urn). Scripts `f3_rework_concepts.py`, `f3_rework_anim.py` (Blender N-panel "F3 Monsters", idle only), renders `Assets/Blender/Floor3Rework/`.
+User said "ดูดีนะ" after round 3. Open: user's idle feedback, walk + attacks, effects, sounds, icons, game import.
+**New design decision (user, undecided numbers):** replace the board's Element column with "status chance when a monster hits you" (Stun, Freeze, Root, Sleep, Shock, Curse, Weaken, Burn, Poison, Bleed exist as marks in `StatusMarksClient`).
+My proposed table (Bleed 15% scuttler, Stun 10% jerboa, Poison 25% pricklet, Burn lizard/scorpion 30-35%, Bleed 20% jackal, Stun 20% sentinel, Weaken 25% djinn, boss Root/Weaken) is NOT approved and the board is NOT changed.
+Unchecked: whether Bleed / Poison / Burn / Weaken / Root really work on PLAYERS (only Stun is known). Asked the user: same for Floors 1-2? player resistance stat?
+
+Uncommitted in git (user never asked to commit): Assets/Audio/Enhance, EnhanceAnvil, enhance_*.py, mat_f1_anime.py, f3_rework_*.py, Floor3Rework, Mats_v3, audio_research enhance outputs, ref/ninja.jpg.
 
 ## NEWEST (2026-12-09 late) - ROBUX SHOP, EXP BOOSTS, GOLD PACKS, EXP BOTTLES, VAULT GOLD (place v1129). READ THIS FIRST
 **When the user asks "ความคืบหน้าล่าสุด", answer from this section (in Thai).** The user moved to the home machine; all of this waits for the user's own test.
