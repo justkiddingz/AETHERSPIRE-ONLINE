@@ -302,7 +302,40 @@ def ride():
     return glowing(img, s)
 
 
-ICONS = {"menu_ride": ride, "menu_mount": mount, "menu_passive": passive, "menu_wardrobe": wardrobe, "menu_bag": bag, "menu_more": more, "menu_close": close, "menu_settings": settings, "menu_logout": logout, "menu_auto": auto, "menu_alt": alt_mouse, "menu_lock": lock_target}
+def shop():
+    """Shop (user 2026-12-09): a market stall - striped awning (cream / gold) with a scalloped edge, counter below, a gold coin."""
+    img = badge()
+    s = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(s)
+    col = CORE + (255,)
+    gold = GOLD + (255,)
+    dark = (205, 190, 165, 255)
+    # roof ridge + awning (trapezoid, 5 stripes)
+    top_y, bot_y = 136, 236
+    xl_t, xr_t, xl_b, xr_b = 186, 326, 120, 392
+    d.rounded_rectangle((176, 118, 336, 142), radius=10, fill=gold)
+    n = 5
+    for k in range(n):
+        t0, t1 = k / n, (k + 1) / n
+        poly = [(xl_t + (xr_t - xl_t) * t0, top_y), (xl_t + (xr_t - xl_t) * t1, top_y),
+                (xl_b + (xr_b - xl_b) * t1, bot_y), (xl_b + (xr_b - xl_b) * t0, bot_y)]
+        d.polygon(poly, fill=col if k % 2 == 0 else gold)
+        # scallop under each stripe
+        cx, w = xl_b + (xr_b - xl_b) * (t0 + t1) / 2, (xr_b - xl_b) / n
+        d.pieslice((cx - w / 2, bot_y - w / 2, cx + w / 2, bot_y + w / 2), start=0, end=180, fill=col if k % 2 == 0 else gold)
+    # posts
+    for x in (150, 362):
+        d.rounded_rectangle((x - 11, 250, x + 11, 386), radius=6, fill=dark)
+    # counter
+    d.rounded_rectangle((128, 318, 384, 392), radius=16, fill=col)
+    d.rectangle((128, 318, 384, 336), fill=dark)
+    # gold coin on the counter front
+    d.ellipse((222, 336 - 4, 290, 404 - 4), fill=gold)
+    d.ellipse((238, 352 - 4, 274, 388 - 4), outline=(120, 90, 50, 255), width=7)
+    return glowing(img, s)
+
+
+ICONS = {"menu_shop": shop, "menu_ride": ride, "menu_mount": mount, "menu_passive": passive, "menu_wardrobe": wardrobe, "menu_bag": bag, "menu_more": more, "menu_close": close, "menu_settings": settings, "menu_logout": logout, "menu_auto": auto, "menu_alt": alt_mouse, "menu_lock": lock_target}
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)

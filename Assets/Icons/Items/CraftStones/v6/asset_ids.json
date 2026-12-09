@@ -1,0 +1,14 @@
+{
+  "_note": "Craft orb icons v6 EMBLEM (craft_stones_emblem.py, GLASS = dark -> tools/icons/craft_orb_icons_crop.py v6), in game 2026-12-09 (user: 'too cute' -> sharp gold-edged emblems; dawn = radiant sun 6/8/12 rays). These are the IMAGE ids used in game; the Open Cloud Decal ids are in _decal. orb_glow is still the v5 sprite.",
+  "starbirth_orb": 110522755627402, "dawnbirth_orb": 79086128937078, "moonbirth_orb": 79110387262582,
+  "starfall_orb": 117031806781694, "dawnfall_orb": 120412979379584, "moonfall_orb": 112489509819537,
+  "starshift_orb": 85860927787080, "dawnshift_orb": 129983939919261, "moonshift_orb": 105782603434222,
+  "astral_orb": 75598495007838, "bloodsun_orb": 99243008418451,
+  "orb_glow": 91283739329684,
+  "_decal": {
+    "starbirth_orb": 81901247478848, "dawnbirth_orb": 73711234674010, "moonbirth_orb": 88216028651894,
+    "starfall_orb": 83022431042925, "dawnfall_orb": 94070411509710, "moonfall_orb": 115425090704588,
+    "starshift_orb": 136756840670335, "dawnshift_orb": 101203962888384, "moonshift_orb": 114337349440646,
+    "astral_orb": 103670754619501, "bloodsun_orb": 104021102416450, "orb_glow": 79827284705335
+  }
+}

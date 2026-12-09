@@ -1,0 +1,14 @@
+{
+  "_note": "Craft orb icons (craft_stones_anime.py -> tools/icons/craft_orb_icons_crop.py). v6 upload 2026-12-09: inner picture x1.3-1.5 bigger (INNER_SCALE) so it reads as a small icon; old small-picture set in ../v5_smallsymbol_backup. These are the IMAGE ids used in game; the Open Cloud Decal ids are in _decal (an ImageLabel can't show a Decal id). orb_glow = soft white glow sprite for the ground drop.",
+  "starbirth_orb": 94829759468770, "dawnbirth_orb": 126666958448750, "moonbirth_orb": 137039018984696,
+  "starfall_orb": 112098624660207, "dawnfall_orb": 83744953172877, "moonfall_orb": 130350447004596,
+  "starshift_orb": 76581845714849, "dawnshift_orb": 107229157033162, "moonshift_orb": 78187613021503,
+  "astral_orb": 121305757851885, "bloodsun_orb": 104803726600982,
+  "orb_glow": 91283739329684,
+  "_decal": {
+    "starbirth_orb": 122030226151473, "dawnbirth_orb": 139890845954904, "moonbirth_orb": 114991102012535,
+    "starfall_orb": 125621009756643, "dawnfall_orb": 108582780597285, "moonfall_orb": 74591739530482,
+    "starshift_orb": 112991389701803, "dawnshift_orb": 136658069305334, "moonshift_orb": 122488975035460,
+    "astral_orb": 139826200918294, "bloodsun_orb": 110678701176526, "orb_glow": 79827284705335
+  }
+}

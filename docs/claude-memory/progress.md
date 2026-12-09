@@ -1,6 +1,6 @@
 ---
 name: progress
-description: "Aetherspire Online build progress log. READ FIRST when resuming or when asked for the latest progress (updated 2026-12-09 night: ninja dagger in game v1060; 2026-12-08 evening: HUD/controls polish - ALT toggle, red target outline, top icon row, zone names, mount bridge fix; HP card redesign paused)."
+description: "Aetherspire Online build progress log. READ FIRST when resuming or when asked for the latest progress (updated 2026-12-09 late: Robux shop + EXP boosts + gold packs + EXP bottles + vault Gold, place v1129; 2026-12-09 night: ninja dagger v1060; 2026-12-08 evening: HUD/controls polish - ALT toggle, red target outline, top icon row, zone names, mount bridge fix; HP card redesign paused)."
 metadata:
   node_type: memory
   type: project
@@ -10,7 +10,42 @@ metadata:
 
 # Aetherspire Online — Progress (updated 2026-12-08: skill rework of all 7 weapons; before: 2026-12-07: Boss 1 arena B, sky walls, gate push-back, element stats removed; before 2026-12-06: Greatsword complete; before: 2026-12-04 night: boss Grovewarden wired in; 7th weapon SPEAR, 49 floor weapons + icons, weapon skins tab)
 
-## NEWEST (2026-12-09 night) - NINJA DAGGER DONE IN GAME (place v1060) + the whole 12-09 day. READ THIS FIRST
+## NEWEST (2026-12-09 late) - ROBUX SHOP, EXP BOOSTS, GOLD PACKS, EXP BOTTLES, VAULT GOLD (place v1129). READ THIS FIRST
+**When the user asks "ความคืบหน้าล่าสุด", answer from this section (in Thai).** The user moved to the home machine; all of this waits for the user's own test.
+
+**Robux SHOP (top-bar market-stall button, `RobuxShopClient`)** - one scrolling page, category headers EXPANSION / EXP BOOST / GOLD, no tabs;
+small cards 5 per row; items = 3D renders floating up/down with live UI VFX (glow, rays, stars, motes); Robux coin before every price
+(`Shared.RobuxPrice`, also the character-select Unlock buttons). **Hover popup** next to the mouse (name, description, live status,
+bullet details), hidden while the mouse is on a buy button (v1129). Prices / product ids: [[project-robux-shop]].
+- Bag / Storage Expansion 129 then 249 (40 -> 80 -> 120, MAX); character slot 2 = 169, slot 3 = 249.
+- **EXP +100% (49) / +200% (99), 30 min**: ADDED to the base (EXP = base x (1 + bottle + shop), `PlayerService.AddExp`), buy again = +30 min
+  no cap, real expiry on the ACCOUNT (runs offline), +200% runs first, +100% waits. Buff icons above the HP card (`ShopBoostBuffClient`,
+  size 36, hover popup). Open question to the user: same brightness for the waiting icon + a "WAIT" label? (no answer yet)
+- **Gold packs** 1K = 99, 10K = 499, 100K = 2,499, 1M = 9,999 -> the character in play (else account `GoldCredit`, given on next Play).
+- RULE: everything bought with Robux is account-bound (Gold packs = the exception, Gold is per character).
+- Country blocking / PolicyService: NOT applied, user decides later all at once - table `docs/ROBUX_POLICY_TABLE.md`.
+
+**EXP bottles work (v1127)**: right-click / double-click in the bag (`InventoryService handlers.UseItem`), +10/20/30/40%, **10 minutes each**,
+NO stacking at all (no re-drink, no time adding while one runs - [[feedback-exp-bottle-no-stack]]), per character, saved (`ch.ExpBottle`),
+icon + popup in the buff row (`BuffBarClient`). Later: AUTO mode should drink them by itself (user: do AUTO later).
+
+**Vault Gold (v1127)**: the Vault Keeper window has a Gold bar - Your Gold + Deposit / Vault Gold + Withdraw (empty amount = all).
+Vault Gold is ACCOUNT-wide (`acc.Vault.Gold`, handler `StorageGold`), saved in the same UpdateAsync as the characters. Tested:
+amounts, bad input, rejoin. NOT tested: a second character (test account has 1 slot), typing an amount into the box by hand.
+
+**Tested test-data state**: char 1 Gold 1,000, vault 0, no bottle running; shop boosts +200% / +100% still running on the test account.
+Backups in ServerStorage: `Backup_BeforeShopBoostGold_2026-12-09`, `Backup_BeforeExpBottles_2026-12-09`, `Backup_BeforeExpBottleUse_2026-12-09`,
+`Backup_BeforeVaultGold_2026-12-09`, `Backup_BeforeShopTooltip_2026-12-09`.
+Studio gotcha: the character-select PLAY click often fails with the virtual mouse; tests call `Remotes.Account:InvokeServer("Play","1")`
+then hide `PlayerGui.CharacterMenu`. Virtual mouse y is offset by the top-bar inset (~58 px) vs screenshots.
+
+**Also earlier on 2026-12-09 (own memory notes):** stats pass, rarity ladder (no Rare), enhance stones look, craft orbs look + names,
+gem / socket plan, UI text rules, menu windows same height, no whole-game script scan (`docs/studio_script_index.md`).
+
+**Next / open:** user tests of everything above; buff-icon brightness question; country blocking; AUTO drinking EXP bottles; drop rates
+(discuss last); enhance / craft-orb / socket systems not built; board `tables.json` not yet updated for the shop / bottle values.
+
+## PREVIOUS (2026-12-09 night) - NINJA DAGGER DONE IN GAME (place v1060) + the whole 12-09 day. READ THIS FIRST
 **When the user asks "ความคืบหน้าล่าสุด", answer from this section (in Thai).** The user went to sleep and will test tomorrow.
 
 **Ninja dagger (last job of the day), saved v1060, tested by Claude on DevArena with real keys, user has NOT tested yet:**

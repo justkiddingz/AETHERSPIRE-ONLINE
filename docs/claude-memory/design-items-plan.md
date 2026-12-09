@@ -40,12 +40,12 @@ Agreed with the user on 2026-12-03. Shown on board topic 6 and in Sheet tab "Ite
 
 | Group | Any affix | Prefix | Suffix |
 |---|---|---|---|
-| Add +1 (repeat until full; rarity follows the count automatically) | Aether Seed | Dawn Seed | Dusk Seed |
-| Remove 1 at random (no replacement) | Void Shard | Dawn Void Shard | Dusk Void Shard |
-| Remove 1 at random + add 1 new | Chaos Prism | Dawn Chaos Prism | Dusk Chaos Prism |
+| Add +1 (repeat until full; rarity follows the count automatically) | Starbirth Orb | Dawnbirth Orb | Moonbirth Orb |
+| Remove 1 at random (no replacement) | Starfall Orb | Dawnfall Orb | Moonfall Orb |
+| Remove 1 at random + add 1 new | Starshift Orb | Dawnshift Orb | Moonshift Orb |
 
-- **Aether Tear:** rerolls the numbers.
-- **Corrupt Ember** has three possible outcomes:
+- **Astral Orb** (was Aether Tear): rerolls the numbers.  (names renamed to the orb theme, user 2026-12-09)
+- **Bloodsun Orb** (was Corrupt Ember) has three possible outcomes:
   1. Nothing happens.
   2. The numbers go over the cap or drop — the % logic is still to be designed.
   3. A 7th affix line is added in gold text as a special affix.
@@ -160,7 +160,7 @@ Agreed with the user on 2026-12-03. Shown on board topic 6 and in Sheet tab "Ite
   - Move speed base in game = 9 (not 14) → cap ±50% = 4.5–13.5.
   - Board shows PREFIX table left, SUFFIX right, non-affix below suffix (user: one mixed table was hard to read).
 
-- **Enhancement +1..+10 (user 2026-12-03, board topic 6 section ④):** +3% of the base/implicit values per step (+10 = +30%), affixes unchanged, shown as "(+N)" after the base line. Success: +1 100% then −10% per step (+10 = 10%). Fail: drop one step with 10% (target +1..+4) / 20% (+5..+7) / 30% (+8..+10), else stay; item never breaks; 1 stone used per try. 3 NEW stones: Temper Stone (Common), Temper Crystal (Rare), Temper Heart (Epic) — approved 2026-12-03: stone 1 for +1..+4, stone 2 for +5..+7, stone 3 for +8..+10. Expected 0→+10 ≈ 5 / 19 / 47 stones (≈71). Stone names must NOT clash with the affix craft stones (Aether/Dawn/Dusk Seed, Void Shard, Chaos Prism, Aether Tear, Corrupt Ember). Every piece WITH base stats can be enhanced (all 7). Ring/necklace KEEP their base (ring ATK+crit, necklace HP; user chose option 1). NECKLACE base also rolls one of STR/DEX/INT (small) — enhancing it gives HP +3% and +1 point per step. RING gets NO STR/DEX/INT base. Monster HP/armor may need raising later. User wants "lots of systems".
+- **Enhancement +1..+10 (user 2026-12-03, board topic 6 section ④):** +3% of the base/implicit values per step (+10 = +30%), affixes unchanged, shown as "(+N)" after the base line. Success: +1 100% then −10% per step (+10 = 10%). Fail: drop one step with 10% (target +1..+4) / 20% (+5..+7) / 30% (+8..+10), else stay; item never breaks; 1 stone used per try. 3 NEW stones: Temper Stone (Common), Temper Crystal (Rare), Temper Heart (Epic) — approved 2026-12-03: stone 1 for +1..+4, stone 2 for +5..+7, stone 3 for +8..+10. Expected 0→+10 ≈ 5 / 19 / 47 stones (≈71). Stone names must NOT clash with the affix craft stones (Star/Dawn/Moon + birth/fall/shift Orb, Astral Orb, Bloodsun Orb). Every piece WITH base stats can be enhanced (all 7). Ring/necklace KEEP their base (ring ATK+crit, necklace HP; user chose option 1). NECKLACE base also rolls one of STR/DEX/INT (small) — enhancing it gives HP +3% and +1 point per step. RING gets NO STR/DEX/INT base. Monster HP/armor may need raising later. User wants "lots of systems".
 
 - **STR/DEX/INT on ring (affix) + necklace (base) (user 2026-12-03):** small, by tier, sized against item req so players must invest points / craft to wear off-stat gear (not too easy, not too hard). Draft (balance_check topic 10 ⑤): ring per tier e.g. Lv1-5 1–3, Lv6-10 2–4 … Lv96-100 7–15; necklace ≈60% of ring (Lv1-5 1–2 … 4–9). Req stays 1.2×(L−1) single-stat / 0.7×(L−1) hybrid; players get 2 pts/level.
 - **Balance check (board topic 10, `balance_check_excalidraw.py`, 2026-12-03, no passives):** affix max values there are Claude's DRAFT. Result: typical player (Rare mid rolls, +0→+6 by floor) out-damages the old monster-HP plan → proposed monster HP × per floor 1.09 / 1.13 / 1.25 / 1.49 / 1.75 / 2.05 / 2.34 (APPLIED to topic 5 monster table 2026-12-03 via balance_check.floor_mult; HP column widened). Armor kept 0–35% (boss 50%). Normal-only gear ends ~4× slower than plan, best gear ~2.5× faster.

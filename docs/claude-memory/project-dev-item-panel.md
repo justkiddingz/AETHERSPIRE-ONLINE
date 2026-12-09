@@ -15,3 +15,5 @@ Where: Studio `StarterPlayer.StarterPlayerScripts.DevItemPanelClient` (Studio-on
 **Why:** the user asked so they can inspect all icons without me conjuring items by script each time.
 
 **How to apply:** when new items/icons are added, they show up automatically (it reads `Items.Defs`, `Config.Loot` icons, `Config.MonsterIcons`). Do not hand-spawn items for the user any more; point them to the DEV button. Remove the script and the DevGive block before publishing (add to the pre-publish list with TestHooks.GiveItems, Debug flags, test gloves). See [[progress-log-on-command]].
+
+2026-12-09: DEV MENU Loot page has **"Reset my items"** (red RESET, asks first): DevGive "@reset" -> `InventoryService.DevResetToStarter` = `Apply(player, nil)` (new-character starter kit; in Studio that is the Studio kit with gear + 1000 Gold; the account vault is kept). Remove with the rest of the DEV pieces before publishing.

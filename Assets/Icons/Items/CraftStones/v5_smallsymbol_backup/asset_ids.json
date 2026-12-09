@@ -1,0 +1,14 @@
+{
+  "_note": "Craft orb icons (craft_stones_anime.py -> tools/icons/craft_orb_icons_crop.py), uploaded 2026-12-09. These are the IMAGE ids used in game; the Open Cloud Decal ids are in _decal (an ImageLabel can't show a Decal id). orb_glow = soft white glow sprite for the ground drop.",
+  "starbirth_orb": 137293186178747, "dawnbirth_orb": 75664859101292, "moonbirth_orb": 94751686587427,
+  "starfall_orb": 70819067275941, "dawnfall_orb": 93700696434546, "moonfall_orb": 75195915368662,
+  "starshift_orb": 76683453556883, "dawnshift_orb": 115539146083753, "moonshift_orb": 73327567941625,
+  "astral_orb": 124162556659375, "bloodsun_orb": 137561740793760,
+  "orb_glow": 91283739329684,
+  "_decal": {
+    "starbirth_orb": 91712526125149, "dawnbirth_orb": 95548739816820, "moonbirth_orb": 91488191927342,
+    "starfall_orb": 74404193667275, "dawnfall_orb": 137009712918718, "moonfall_orb": 88138956011288,
+    "starshift_orb": 70370220403973, "dawnshift_orb": 72251426867460, "moonshift_orb": 111928006507331,
+    "astral_orb": 128282125284219, "bloodsun_orb": 132151676533696, "orb_glow": 79827284705335
+  }
+}

@@ -4,7 +4,12 @@
 > memory folder, or Roblox Studio / Blender MCP tools are not connected), walk the user through
 > **[SETUP.md](SETUP.md)** step by step **before doing any other work**. The user prefers Thai, so explain in Thai.
 
-## LATEST (2026-12-09 night)
+## LATEST (2026-12-09 late)
+Robux SHOP (bag / storage expansions, character slots, EXP +100% / +200% boosts, Gold packs, hover popups), EXP bottles usable
+(10 min, no stacking), vault Gold shared by every character of the account - place **v1129**, all waiting for the user's test.
+Country blocking not applied yet (`docs/ROBUX_POLICY_TABLE.md`). Details: progress.md "NEWEST (2026-12-09 late)".
+
+## EARLIER (2026-12-09 night)
 Ninja dagger (2F idle, 11 skills, new sounds) is in the game (**v1060**), plus the rest of 12-09 (Ring Gauge UI, Floor 1+2 monsters, Grimoire / Bow reworks, shops, warp window). All waiting for the user's test. Details: progress.md "NEWEST (2026-12-09 night)".
 
 ## EARLIER (2026-12-08 evening)

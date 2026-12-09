@@ -18,3 +18,5 @@ edge-hugging labels repeatedly (see [[feedback-ui-text-and-frames]], wardrobe sl
 boxes, build tick boxes as a centred horizontal group (UIListLayout HorizontalAlignment Center + VerticalAlignment
 Center), lay out relative to the real (UIScale'd) box size, and check a screenshot before showing the user.
 Related: [[feedback-ui-gold-buttons]].
+
+**2026-12-09 (user annoyed: "สั่งไปหลายรอบแล้ว"):** text inside a CARD / box is ONE block centred BOTH ways (horizontal + vertical) by default, every line centred. Never pin card text to the top-left with fixed offsets. Build it as a full-size body Frame + UIListLayout (Vertical, HorizontalAlignment Center, VerticalAlignment Center) with centred labels (example: character-select slot cards in `CharacterMenuClient.refreshSelect`). Check this on every new card before showing the user.
