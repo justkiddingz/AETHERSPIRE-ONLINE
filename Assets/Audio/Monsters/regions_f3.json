@@ -1,0 +1,114 @@
+{
+ "F3DuneScuttler_Alert": [
+  0.1,
+  0.8
+ ],
+ "F3DuneScuttler_Attack": [
+  1.4,
+  0.95
+ ],
+ "F3DuneScuttler_Death": [
+  2.85,
+  1.4
+ ],
+ "F3DustJackal_Alert": [
+  4.75,
+  0.8
+ ],
+ "F3DustJackal_Attack": [
+  6.05,
+  0.9
+ ],
+ "F3DustJackal_Death": [
+  7.45,
+  1.4
+ ],
+ "F3MirageDjinn_Alert": [
+  9.35,
+  0.9
+ ],
+ "F3MirageDjinn_Attack": [
+  10.75,
+  0.85
+ ],
+ "F3MirageDjinn_Death": [
+  12.1,
+  1.5
+ ],
+ "F3MirageDjinn_Impact": [
+  14.1,
+  0.7
+ ],
+ "F3Pricklet_Alert": [
+  15.3,
+  0.8
+ ],
+ "F3Pricklet_Attack": [
+  16.6,
+  0.85
+ ],
+ "F3Pricklet_Death": [
+  17.95,
+  1.3
+ ],
+ "F3Pricklet_Impact": [
+  19.75,
+  0.6
+ ],
+ "F3SandJerboa_Alert": [
+  20.85,
+  0.6
+ ],
+ "F3SandJerboa_Attack": [
+  21.95,
+  0.9
+ ],
+ "F3SandJerboa_Death": [
+  23.35,
+  1.1
+ ],
+ "F3SandstoneSentinel_Alert": [
+  24.95,
+  1.1
+ ],
+ "F3SandstoneSentinel_Death": [
+  26.55,
+  2.0
+ ],
+ "F3SandstoneSentinel_Heavy": [
+  29.05,
+  2.4
+ ],
+ "F3ScorchScorpion_Alert": [
+  31.95,
+  0.9
+ ],
+ "F3ScorchScorpion_Attack": [
+  33.35,
+  0.95
+ ],
+ "F3ScorchScorpion_Death": [
+  34.8,
+  1.5
+ ],
+ "F3ScorchScorpion_Heavy": [
+  36.8,
+  1.8
+ ],
+ "F3SunscaleLizard_Alert": [
+  39.1,
+  0.9
+ ],
+ "F3SunscaleLizard_Attack": [
+  40.5,
+  0.9
+ ],
+ "F3SunscaleLizard_Death": [
+  41.9,
+  1.6
+ ],
+ "F3SunscaleLizard_Heavy": [
+  44.0,
+  2.1
+ ]
+}

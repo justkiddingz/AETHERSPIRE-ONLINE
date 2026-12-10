@@ -1,0 +1,26 @@
+C:\Users\taego\Desktop\AETHERSPIRE ONLINE\.claude\skills\blender-3d-uiverse\scripts\hy3d_shape.py:2: SyntaxWarning: invalid escape sequence '\p'
+  <HY3D>\python_standalone\python.exe -s hy3d_shape.py input.png out.glb [--steps 30] [--octree 380] [--seed 1234] [--faces 40000]
+A matching Triton is not available, some optimizations will not be enabled
+Traceback (most recent call last):
+  File "C:\Users\taego\Hunyuan3D2_WinPortable\python_standalone\Lib\site-packages\xformers\__init__.py", line 57, in _is_triton_available
+    import triton  # noqa
+    ^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'triton'
+[1/4] removing background
+[2/4] loading Hunyuan3D tencent/Hunyuan3D-2mini hunyuan3d-dit-v2-mini-turbo
+2026-12-10 20:45:47,893 - hy3dgen.shapgen - INFO - Try to load model from local path: C:\Users\taego\Hunyuan3D2_WinPortable\HuggingFaceHub\tencent/Hunyuan3D-2mini\hunyuan3d-dit-v2-mini-turbo
+2026-12-10 20:45:47,894 - hy3dgen.shapgen - INFO - Model path not exists, try to download from huggingface
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|##########| 3/3 [00:00<?, ?it/s]
+2026-12-10 20:45:48,359 - hy3dgen.shapgen - INFO - Loading model from C:\Users\taego\Hunyuan3D2_WinPortable\HuggingFaceHub\models--tencent--Hunyuan3D-2mini\snapshots\f90a0f7df7d5e6f71109cf333f6a95a0ae3194a6\hunyuan3d-dit-v2-mini-turbo\model.fp16.safetensors
+2026-12-10 20:45:52,724 - hy3dgen.shapgen - INFO - Try to load model from local path: C:\Users\taego\Hunyuan3D2_WinPortable\HuggingFaceHub\tencent/Hunyuan3D-2mini\hunyuan3d-vae-v2-mini-turbo
+2026-12-10 20:45:52,724 - hy3dgen.shapgen - INFO - Model path not exists, try to download from huggingface
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|##########| 3/3 [00:00<?, ?it/s]
+2026-12-10 20:45:52,999 - hy3dgen.shapgen - INFO - Loading model from C:\Users\taego\Hunyuan3D2_WinPortable\HuggingFaceHub\models--tencent--Hunyuan3D-2mini\snapshots\f90a0f7df7d5e6f71109cf333f6a95a0ae3194a6\hunyuan3d-vae-v2-mini-turbo\model.fp16.safetensors
+[3/4] generating shape
+Diffusion Sampling::   0%|          | 0/30 [00:00<?, ?it/s]Diffusion Sampling::   3%|3         | 1/30 [00:00<00:06,  4.78it/s]Diffusion Sampling::  10%|#         | 3/30 [00:00<00:03,  8.60it/s]Diffusion Sampling::  13%|#3        | 4/30 [00:00<00:03,  7.84it/s]Diffusion Sampling::  17%|#6        | 5/30 [00:00<00:03,  7.43it/s]Diffusion Sampling::  20%|##        | 6/30 [00:00<00:03,  7.21it/s]Diffusion Sampling::  23%|##3       | 7/30 [00:00<00:03,  7.04it/s]Diffusion Sampling::  27%|##6       | 8/30 [00:01<00:03,  6.72it/s]Diffusion Sampling::  30%|###       | 9/30 [00:01<00:03,  6.91it/s]Diffusion Sampling::  33%|###3      | 10/30 [00:01<00:02,  6.84it/s]Diffusion Sampling::  37%|###6      | 11/30 [00:01<00:02,  6.77it/s]Diffusion Sampling::  40%|####      | 12/30 [00:01<00:02,  6.75it/s]Diffusion Sampling::  43%|####3     | 13/30 [00:01<00:02,  6.70it/s]Diffusion Sampling::  47%|####6     | 14/30 [00:02<00:02,  6.71it/s]Diffusion Sampling::  50%|#####     | 15/30 [00:02<00:02,  6.70it/s]Diffusion Sampling::  53%|#####3    | 16/30 [00:02<00:02,  6.71it/s]Diffusion Sampling::  57%|#####6    | 17/30 [00:02<00:01,  6.68it/s]Diffusion Sampling::  60%|######    | 18/30 [00:02<00:01,  6.69it/s]Diffusion Sampling::  63%|######3   | 19/30 [00:02<00:01,  6.68it/s]Diffusion Sampling::  67%|######6   | 20/30 [00:02<00:01,  6.71it/s]Diffusion Sampling::  70%|#######   | 21/30 [00:03<00:01,  6.68it/s]Diffusion Sampling::  73%|#######3  | 22/30 [00:03<00:01,  6.70it/s]Diffusion Sampling::  77%|#######6  | 23/30 [00:03<00:01,  6.68it/s]Diffusion Sampling::  80%|########  | 24/30 [00:03<00:00,  6.68it/s]Diffusion Sampling::  83%|########3 | 25/30 [00:03<00:00,  6.68it/s]Diffusion Sampling::  87%|########6 | 26/30 [00:03<00:00,  6.67it/s]Diffusion Sampling::  90%|######### | 27/30 [00:03<00:00,  6.70it/s]Diffusion Sampling::  93%|#########3| 28/30 [00:04<00:00,  6.68it/s]Diffusion Sampling::  97%|#########6| 29/30 [00:04<00:00,  6.59it/s]Diffusion Sampling:: 100%|##########| 30/30 [00:04<00:00,  6.73it/s]Diffusion Sampling:: 100%|##########| 30/30 [00:04<00:00,  6.80it/s]
+2026-12-10 20:45:59,165 - hy3dgen.shapgen - INFO - FlashVDMVolumeDecoding Resolution: [95, 190, 380]
+FlashVDM Volume Decoding:   0%|          | 0/64 [00:00<?, ?it/s]FlashVDM Volume Decoding: 100%|##########| 64/64 [00:00<00:00, 1002.52it/s]
+C:\Users\taego\Hunyuan3D2_WinPortable\Hunyuan3D-2\hy3dgen\shapegen\models\autoencoders\volume_decoders.py:81: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\python_variable_indexing.cpp:312.)
+  sliced = padded[slice_dims]
+[4/4] cleaning mesh
+done: Assets/Blender/Hunyuan/seeds/cat_s7.glb  faces=40000  32s

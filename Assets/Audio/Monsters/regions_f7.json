@@ -1,0 +1,110 @@
+{
+ "F7Bulwark_Alert": [
+  0.1,
+  1.0
+ ],
+ "F7Bulwark_Attack": [
+  1.6,
+  1.0
+ ],
+ "F7Bulwark_Death": [
+  3.1,
+  1.8
+ ],
+ "F7Bulwark_Heavy": [
+  5.4,
+  2.3
+ ],
+ "F7Choirmage_Alert": [
+  8.2,
+  0.9
+ ],
+ "F7Choirmage_Attack": [
+  9.6,
+  0.85
+ ],
+ "F7Choirmage_Death": [
+  10.95,
+  1.5
+ ],
+ "F7Choirmage_Heavy": [
+  12.95,
+  2.3
+ ],
+ "F7Choirmage_Impact": [
+  15.75,
+  0.6
+ ],
+ "F7Dawnblade_Alert": [
+  16.85,
+  0.9
+ ],
+ "F7Dawnblade_Attack": [
+  18.25,
+  0.95
+ ],
+ "F7Dawnblade_Death": [
+  19.7,
+  1.5
+ ],
+ "F7Dawnblade_Heavy": [
+  21.7,
+  2.2
+ ],
+ "F7Duelist_Alert": [
+  24.4,
+  0.85
+ ],
+ "F7Duelist_Attack": [
+  25.75,
+  0.85
+ ],
+ "F7Duelist_Death": [
+  27.1,
+  1.4
+ ],
+ "F7Duelist_Heavy": [
+  29.0,
+  2.0
+ ],
+ "F7Skyarcher_Alert": [
+  31.5,
+  0.85
+ ],
+ "F7Skyarcher_Attack": [
+  32.85,
+  0.85
+ ],
+ "F7Skyarcher_Death": [
+  34.2,
+  1.3
+ ],
+ "F7Skyarcher_Heavy": [
+  36.0,
+  2.2
+ ],
+ "F7Skyarcher_Impact": [
+  38.7,
+  0.6
+ ],
+ "F7Veilwarden_Alert": [
+  39.8,
+  0.95
+ ],
+ "F7Veilwarden_Attack": [
+  41.25,
+  0.85
+ ],
+ "F7Veilwarden_Death": [
+  42.6,
+  1.6
+ ],
+ "F7Veilwarden_Heavy": [
+  44.7,
+  2.3
+ ],
+ "F7Veilwarden_Impact": [
+  47.4999,
+  0.6
+ ]
+}

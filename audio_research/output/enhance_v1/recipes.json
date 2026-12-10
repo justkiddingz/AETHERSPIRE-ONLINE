@@ -1,0 +1,114 @@
+[
+ {
+  "id": "E1A_Knock_heavy",
+  "title": "E1 Hammer on anvil A - heavy thud + dull tick",
+  "approach": "one strike: low thud, dark metal tick (play it twice: hit 2 is the same sound, pitched a bit lower in game)",
+  "sources": [
+   "procedural foley, laid on the effect timeline"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "E1B_Knock_dull",
+  "title": "E1 Hammer on anvil B - dull, almost no ring",
+  "approach": "one strike: thud-heavy, tiny tick, like a hammer on a padded anvil",
+  "sources": [
+   "procedural foley, laid on the effect timeline"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "E1C_Knock_x2_demo",
+  "title": "E1 Both strikes in a row (A, as in the picture)",
+  "approach": "demo of hit 1 + hit 2 at the picture's rhythm",
+  "sources": [
+   "procedural foley, laid on the effect timeline"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "E2A_Success_glint",
+  "title": "E2 SUCCESS A - soft sparkle grains rising + warm swell",
+  "approach": "grain sparkle going up + airy rise + a few bubbles: 'ติด!'",
+  "sources": [
+   "procedural foley, laid on the effect timeline"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "E2B_Success_bubbles",
+  "title": "E2 SUCCESS B - rising bubbles + light puff",
+  "approach": "like the buff sound family: bubbles rising, lighter puff underneath",
+  "sources": [
+   "procedural foley, laid on the effect timeline"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "E3A_Fail_crack",
+  "title": "E3 FAIL A - dry crack + crumble + low thud",
+  "approach": "item breaks: sharp crack, thud, little pieces falling",
+  "sources": [
+   "procedural foley, laid on the effect timeline"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "E3B_Fail_shatter",
+  "title": "E3 FAIL B - brittle shatter, longer scatter",
+  "approach": "double crack, many pieces scattering, dark whoomp underneath",
+  "sources": [
+   "procedural foley, laid on the effect timeline"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ }
+]

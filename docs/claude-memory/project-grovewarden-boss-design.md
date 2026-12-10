@@ -5,6 +5,8 @@ metadata:
   type: project
 ---
 
+**SUPERSEDED 2026-12-11:** the Floor 1 boss is now the Ancient Mossback beetle, see [[project-boss1-ancient-mossback]]. Skill ids / damage patterns below still apply; the Thornlord model is parked in ServerStorage.Backup_Thornlord_2026-12-11.
+
 User 2026-12-04 picked **design C "Thornlord"** out of 4 stag-tree concepts (A Elder Stag, B Blossom Warden, C Thornlord, D Hollow Oak) - "ชอบแบบ 3 ... C อะไม่ใช่ที่มีต้นไม้". D (tree on its back) is NOT wanted.
 Thornlord: hunched dark green-black stag, spiked armour plates down the spine, forest of thorns on huge antlers with red tips, glowing cracks on the flanks, root claws hanging under the belly, thorn crown.
 Blender: `Assets/Blender/scripts/grovewarden_boss.py`, `DESIGN = "thorn"` (scene GwThorn, variants Thornlord / Cinderbark / Nightshade), lineup scene `Gw_Designs`. ~125 parts with joint chains; IDLE only so far; SIZE 2.5.

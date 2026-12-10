@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 900" width="1800" height="900" font-family="Segoe UI, Tahoma, sans-serif">
+  <rect width="1800" height="900" fill="#dfe9f6"/>
+  <text x="900" y="48" font-size="30" fill="#1d2b49" text-anchor="middle" font-weight="700">FLOOR 4 - แนวคิดมอนสเตอร์ใหม่ 3 ตัว (ภาพร่างเงา ไม่ใช่โมเดล ไม่ใช่งานสุดท้าย)</text>
+
+  <!-- ground lines -->
+  <g stroke="#9fb4d0" stroke-width="3"><line x1="40" y1="760" x2="560" y2="760"/><line x1="620" y1="760" x2="1180" y2="760"/><line x1="1240" y1="760" x2="1760" y2="760"/></g>
+
+  <!-- ============ A  HOARSTALKER : tall hunched lean biped, branching frozen antlers ============ -->
+  <g transform="translate(60,40)" fill="#1f2c4a">
+    <!-- far arm -->
+    <path d="M250 270 L215 390 L190 505 L172 540 L186 542 L200 520 L212 548 L222 540 L222 505 L246 395 L276 280 Z"/>
+    <!-- legs digitigrade -->
+    <path d="M232 450 L282 540 L262 640 L228 700 L196 720 L240 722 L284 722 L292 700 L312 560 L292 440 Z"/>
+    <path d="M200 440 L250 540 L236 650 L205 712 L170 724 L214 724 L252 718 L262 690 L280 560 L250 440 Z" fill="#26375c"/>
+    <!-- torso -->
+    <path d="M165 200 L255 185 L310 245 L300 395 L248 460 L206 450 L196 340 L170 262 Z"/>
+    <!-- frost mantle: spiky fur along back -->
+    <path d="M255 185 L276 160 L286 192 L312 178 L316 214 L346 214 L328 250 L350 270 L312 280 L300 245 Z" fill="#8fb7de"/>
+    <path d="M300 395 L332 400 L322 430 L350 440 L310 462 L290 440 Z" fill="#8fb7de"/>
+    <!-- near arm: very long, knuckle-dragging, frost claws -->
+    <path d="M200 262 L160 380 L124 500 L100 548 L120 552 L128 524 L142 556 L156 548 L152 512 L176 392 L226 282 Z" fill="#2c4170"/>
+    <!-- neck + head: long muzzle -->
+    <path d="M158 196 L206 232 L196 262 L150 220 Z"/>
+    <path d="M62 178 L100 150 L140 138 L176 152 L180 190 L148 204 L98 200 Z"/>
+    <!-- antlers: frozen branching, asymmetric -->
+    <g stroke="#1f2c4a" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M140 140 L120 78 L96 30"/><path d="M120 78 L78 62"/><path d="M128 100 L88 90"/>
+      <path d="M150 140 L176 80 L210 40 L240 22"/><path d="M176 80 L222 86"/><path d="M200 50 L196 14"/>
+    </g>
+    <!-- ice glow: eyes, chest cavity -->
+    <circle cx="118" cy="168" r="7" fill="#7ff4ff"/><circle cx="145" cy="170" r="6" fill="#7ff4ff"/>
+    <ellipse cx="248" cy="330" rx="26" ry="52" fill="#7ff4ff" opacity=".85"/>
+    <g stroke="#7ff4ff" stroke-width="3"><line x1="230" y1="300" x2="268" y2="305"/><line x1="228" y1="330" x2="270" y2="335"/><line x1="232" y1="360" x2="266" y2="365"/></g>
+  </g>
+  <text x="300" y="800" font-size="26" fill="#1d2b49" text-anchor="middle" font-weight="700">A  HOARSTALKER</text>
+  <text x="300" y="832" font-size="18" fill="#3a4d73" text-anchor="middle">นักล่าน้ำค้างแข็ง - สูงผอมหลังค่อม ยิงไกล/ตีใกล้</text>
+
+  <!-- ============ B  RIMEBACK : wide low glacier-shell crab, one giant asymmetric claw ============ -->
+  <g transform="translate(620,120)" fill="#1f2c4a">
+    <!-- legs -->
+    <g stroke="#1f2c4a" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M250 520 L190 560 L160 640"/><path d="M290 530 L250 590 L240 640"/><path d="M340 535 L330 600 L336 640"/>
+      <path d="M430 535 L450 600 L470 640"/><path d="M480 520 L540 570 L570 640"/><path d="M520 500 L590 540 L640 620"/>
+    </g>
+    <!-- glacier shell with crevasse ridges -->
+    <path d="M170 500 L205 400 L290 340 L400 325 L500 360 L560 430 L580 500 L500 540 L260 545 Z"/>
+    <path d="M205 400 L225 330 L262 372 L290 300 L330 352 L362 270 L400 330 L436 292 L456 350 L500 330 L500 360 L400 325 L290 340 Z" fill="#8fb7de"/>
+    <path d="M300 420 L330 470 L360 420 L392 480 L420 425" stroke="#7ff4ff" stroke-width="5" fill="none"/>
+    <!-- eye stalks -->
+    <g stroke="#1f2c4a" stroke-width="10"><line x1="262" y1="360" x2="250" y2="298"/><line x1="296" y1="345" x2="304" y2="282"/></g>
+    <circle cx="248" cy="290" r="14" fill="#7ff4ff"/><circle cx="305" cy="274" r="14" fill="#7ff4ff"/>
+    <!-- giant claw (left) -->
+    <path d="M200 450 L130 400 L96 330 L120 320 L160 380 L214 424 Z"/>
+    <path d="M60 330 L96 200 L166 150 L214 170 L186 236 L216 300 L150 326 L120 270 L96 330 Z"/>
+    <path d="M96 200 L120 110 L160 150 L142 190 Z" fill="#2c4170"/>
+    <path d="M100 250 L150 232" stroke="#7ff4ff" stroke-width="5"/>
+    <!-- small claw (right) -->
+    <path d="M540 440 L600 410 L650 380 L690 400 L664 430 L700 450 L640 460 L600 450 Z"/>
+    <!-- frost beard of icicles under the mouth -->
+    <path d="M330 530 L322 580 L338 540 L348 600 L360 540 L376 590 L384 534 Z" fill="#8fb7de"/>
+  </g>
+  <text x="900" y="800" font-size="26" fill="#1d2b49" text-anchor="middle" font-weight="700">B  RIMEBACK</text>
+  <text x="900" y="832" font-size="18" fill="#3a4d73" text-anchor="middle">ปูธารน้ำแข็ง - เตี้ยกว้าง ก้ามยักษ์ข้างเดียว ตีใกล้</text>
+
+  <!-- ============ C  TUSKMAW : inverted-triangle brute, walrus jaw, glacier-sheet cloak, whale-rib club ============ -->
+  <g transform="translate(1290,60)" fill="#1f2c4a">
+    <!-- legs: short, thick, tree-trunk -->
+    <path d="M170 520 L232 520 L246 640 L252 700 L150 700 L160 640 Z"/>
+    <path d="M250 520 L320 520 L330 640 L342 700 L238 700 L248 640 Z" fill="#26375c"/>
+    <!-- glacier-sheet cloak on back: layered ice slabs -->
+    <path d="M300 170 L360 120 L400 150 L440 120 L470 190 L450 260 L420 340 L330 330 Z" fill="#8fb7de"/>
+    <path d="M330 220 L420 180 L440 250 L360 290 Z" fill="#b7d3ee"/>
+    <!-- barrel chest + belly -->
+    <path d="M100 250 L220 215 L370 240 L392 330 L368 470 L330 540 L170 540 L132 460 L96 340 Z"/>
+    <path d="M150 350 L240 330 L340 360 L330 470 L170 480 Z" fill="#2c4170"/>
+    <!-- huge left arm to the ground -->
+    <path d="M60 250 L130 230 L146 360 L132 470 L130 590 L70 600 L40 570 L46 450 L36 340 Z"/>
+    <path d="M56 590 L36 640 M82 596 L74 650 M108 596 L112 650" stroke="#dfe9f6" stroke-width="7"/>
+    <!-- right arm raised with a whale-rib club -->
+    <path d="M370 250 L430 270 L452 210 L470 150 L444 140 L420 190 L396 220 Z"/>
+    <path d="M440 168 C470 90 500 60 524 24 C540 52 532 92 506 140 C490 176 478 214 470 246 L440 246 Z" fill="#d6e3f3"/>
+    <path d="M470 120 L500 126 M462 160 L494 168 M456 200 L488 210" stroke="#1f2c4a" stroke-width="5"/>
+    <!-- small head on a thick neck, heavy jowl -->
+    <path d="M196 200 L226 150 L284 144 L318 188 L306 246 L262 270 L210 256 Z" fill="#26375c"/>
+    <path d="M214 236 L206 330 L196 392 L216 396 L232 340 L244 262 Z" fill="#e8f1fb"/>
+    <path d="M300 236 L312 330 L324 392 L304 396 L288 340 L276 262 Z" fill="#e8f1fb"/>
+    <path d="M200 176 L170 150 L186 196 Z"/><path d="M312 170 L344 146 L330 194 Z"/>
+    <path d="M232 192 L252 200 M296 192 L276 200" stroke="#1f2c4a" stroke-width="10"/>
+    <circle cx="238" cy="206" r="7" fill="#7ff4ff"/><circle cx="288" cy="206" r="7" fill="#7ff4ff"/>
+    <g stroke="#7ff4ff" stroke-width="4" fill="none"><path d="M240 360 L262 400 L250 440"/><path d="M300 380 L284 420 L300 456"/></g>
+  </g>
+  <text x="1500" y="800" font-size="26" fill="#1d2b49" text-anchor="middle" font-weight="700">C  TUSKMAW</text>
+  <text x="1500" y="832" font-size="18" fill="#3a4d73" text-anchor="middle">นักรบงาธารน้ำแข็ง - ไหล่ใหญ่ขาสั้น กระบองซี่โครงวาฬ ตีใกล้ (แทงค์)</text>
+</svg>

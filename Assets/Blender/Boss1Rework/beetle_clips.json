@@ -1,0 +1,80 @@
+{
+ "Idle": {
+  "start": 1,
+  "end": 49,
+  "loop": true,
+  "impacts": [],
+  "fps": 24
+ },
+ "Walk": {
+  "start": 62,
+  "end": 86,
+  "loop": true,
+  "impacts": [],
+  "fps": 24
+ },
+ "Attack": {
+  "start": 100,
+  "end": 126,
+  "loop": false,
+  "impacts": [
+   111
+  ],
+  "fps": 24
+ },
+ "SporeGust": {
+  "start": 140,
+  "end": 200,
+  "loop": false,
+  "impacts": [
+   161,
+   171,
+   181
+  ],
+  "fps": 24
+ },
+ "AntlerSlam": {
+  "start": 214,
+  "end": 270,
+  "loop": false,
+  "impacts": [
+   236
+  ],
+  "fps": 24
+ },
+ "Charge": {
+  "start": 284,
+  "end": 348,
+  "loop": false,
+  "impacts": [
+   296,
+   314
+  ],
+  "fps": 24
+ },
+ "BloomStorm": {
+  "start": 362,
+  "end": 474,
+  "loop": false,
+  "impacts": [
+   392,
+   438,
+   448
+  ],
+  "fps": 24
+ },
+ "Death": {
+  "start": 488,
+  "end": 560,
+  "loop": false,
+  "impacts": [],
+  "fps": 24
+ },
+ "Run": {
+  "start": 580,
+  "end": 604,
+  "loop": true,
+  "impacts": [],
+  "fps": 24
+ }
+}

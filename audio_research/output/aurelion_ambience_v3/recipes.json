@@ -1,0 +1,37 @@
+[
+ {
+  "id": "WALLA_1_plaza_far",
+  "title": "Walla ลานกว้าง (ไกล)",
+  "approach": "ฝูงชนไกลๆ: เสียงคนซ้อน 36 คน + walla bed (rhubarb) หนาๆ + ฝีเท้าเบา — เสียงอื้ออึงต่อเนื่อง ไม่มีใครเด่น",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "WALLA_2_market_near",
+  "title": "Walla ตลาด (ใกล้)",
+  "approach": "ฝูงชนใกล้ขึ้น + มีคนตะโกน/พูดเด่นขึ้นมาเป็นระยะ + ฝีเท้า เสื้อผ้า ลังไม้ — เหมือนเดินกลางตลาด",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "WALLA_3_fountain_square",
+  "title": "Walla ลานน้ำพุ",
+  "approach": "ฝูงชนระยะกลาง + น้ำพุไหลต่อเนื่อง + ลมเบาๆ — จุดกลางเมือง",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "WALLA_4_festival",
+  "title": "Walla เทศกาล (หนาแน่น)",
+  "approach": "ฝูงชนหนาแน่นสุด 60 คน + เสียงเฮ 'อาาา' เป็นระลอก + หัวเราะ + คนตะโกน — คึกคักสุดๆ",
+  "sources": [],
+  "processing": []
+ },
+ {
+  "id": "WALLA_5_evening",
+  "title": "Walla ค่ำ (เบาบาง)",
+  "approach": "ฝูงชนบางตา 14 คน เสียงนุ่ม + ลมเย็น + น้ำพุไกลๆ + ฝีเท้านานๆ ที",
+  "sources": [],
+  "processing": []
+ }
+]

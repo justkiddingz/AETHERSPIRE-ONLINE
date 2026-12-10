@@ -1,0 +1,19 @@
+-- generated (pet_simple_cat_export.py): clip IdleC from SC_Jump. Per group, per key: 6 values x 12 bit (x,y,z in -2..2 m, qx,qy,qz in -1..1; qw = +sqrt(1-...)), 2 base64 chars each = 12 chars/key, Roblox axes. Times in frames (24 fps). Static identity groups are omitted.
+return {
+	Length = 40, Loop = true, Times = { 0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40 },
+	Groups = {
+		["EarL"] = "gAf/f/f/f/f/gAf2gJfyf/f/gAfggdfTf/f/f/fLgwe0gAf/gAfCg5emf/f/gAfVgnfCf/f/gAgufXg1f/f/gAiSdti9f/f/gAjqcwkLgAf/gAkocwkLgAf/gAlNcwkLgAf/gAlVcwkLgAf/gAlBcwkLgAf/gAkScwkLgAf/gAjKcwkLgAf/gAhtcwkLgAf/gAf1eYiFf/gAgAfVgnfCf/f/gAfCg5emf/f/gAfggdfTf/f/gAf/f/f/f/f/",
+		["EarR"] = "f/f/gAgAgAgAf/f2gJfygAgAf/fggdfTgAgAf/fLgwe0f/gAf/fCg5emgAgAf/fVgnfCgAgAf/gufXg1gAgAf/iSdti9gAgAf/jqcwkLf/gAf/kocwkLf/gAf/lNcwkLf/gAf/lVcwkLf/gAf/lBcwkLf/gAf/kScwkLf/gAf/jKcwkLf/gAf/htcwkLf/gAf/f1eYiFgAf/f/fVgnfCgAgAf/fCg5emgAgAf/fggdfTgAgAf/f/gAgAgAgA",
+		["Head"] = "gAf/f/gAf/f/gAf0gAf9gAf/gAfagCf3f/f/gAfAgEfwf/gAgAe1gEfuf/f/gAfMgDfzgAf/gAg1gBf8gAf/gAijgHfzf/f/gAj6gKfuf/f/gAk4gKfuf/f/gAldgKfuf/f/gAlmgKfuf/f/gAlSgKfuf/f/gAkigKfuf/f/gAjbgKfuf/f/gAh+gKfuf/f/gAgEgFf3f/gAgAfMgDfzgAf/gAe1gEfuf/f/gAfagCf3f/f/gAf/f/gAf/f/",
+		["LegFL"] = "gAgAgAgAgAgAgAfrfyg9gAgAgAfCfSjEgAf/gAeeexlKgAf/gAePeimGf/gAgAeufBkLf/f/gAgifXimgAgAgAh9dmpKgAf/gAjfclswf/f/gAkdclswf/gAgAlCclswf/gAgAlKclswf/f/gAk2clswf/f/gAkHclswf/f/gAi/clswf/f/gAhiclswf/f/gAfgeVmgf/gAgAeufBkLgAf/gAePeimGf/gAgAfCfSjEgAgAgAgAgAgAgAgA",
+		["LegFR"] = "gAgAgAgAgAgAgAfrfyg9gAf/gAfCfSjEgAf/gAeeexlKgAf/gAePeimGgAgAgAeufBkLf/f/gAgifXimf/gAgAh9dmpKf/f/gAjfclswf/f/gAkdclswf/f/gAlCclswf/f/gAlKclswf/f/gAk2clswf/f/gAkHclswf/f/gAi/clswf/f/gAhiclswf/f/gAfgeVmgf/gAgAeufBkLf/f/gAePeimGgAgAgAfCfSjEgAgAgAgAgAgAgAgA",
+		["LegHL"] = "gAf/f/f/f/gAgAgYfmh6gAgAgAhYe+mGf/f/gAigetqLgAf/gAjCeur/gAf/gAh+eyoTf/f/gAgVgdeHgAgAgAhAh2ZUf/f/gAh/iwWpgAf/gAi+iwWpgAf/gAjiiwWpgAf/gAjriwWpgAf/gAjXiwWpgAf/gAioiwWpgAf/gAhgiwWpgAf/gAgDiwWpgAf/gAe5hPbRf/gAgAh+eyoTf/gAgAjCeur/gAf/gAhYe+mGgAf/gAgAf/f/f/gA",
+		["LegHR"] = "gAf/gAf/f/gAgAgYfmh6gAf/gAhYe+mGf/f/gAigetqLgAf/gAjCeur/gAf/gAh+eyoTf/f/gAgVgdeHgAgAgAhAh2ZUf/gAgAh/iwWpgAf/gAi+iwWpf/f/gAjiiwWpf/f/gAjriwWpf/f/gAjXiwWpf/f/gAioiwWpf/f/gAhgiwWpf/f/gAgDiwWpf/f/gAe5hPbRf/gAgAh+eyoTf/gAgAjCeur/gAf/gAhYe+mGgAf/gAf/gAf/f/gA",
+		["Spine"] = "gAf/gAgAgAgAgAf0gCf6gAgAgAfbgGfugAgAgAfCgKfhgAgAgAe3gNfcf/gAgAfOgIfnf/gAgAg1f+gDgAgAgAigf7gMgAgAgAj2f5gRgAgAgAk1f5gRf/gAgAlaf5gRf/gAgAlif5gRf/gAgAlOf5gRf/gAgAkff5gRf/gAgAjXf5gRf/gAgAh6f5gRf/gAgAgCf8gIgAgAgAfOgIfnf/gAgAe3gNfcf/gAgAfbgGfugAgAgAf/gAgAgAgA",
+		["Tail1"] = "gAgAf/gAf/f/gAf0gCf6f/f/gAfbgGfuf/f/gAfCgKfhgAf/gAe3gNfcf/f/gAfOgIfnf/f/gNhLfnhGfVf/f6j3evj8gMf8erl2eelijngHelm0eglij+gQfqnaeWljhDgLhBniebljdQf9hhnNeilibufxgymfeZljdtfxfYlXeXljhlf9egj5ehlikJgLfcg9fGiyhqgEgAfOgIfnf/f/gAe3gNfcf/f/gAfbgGfuf/f/gAgAf/gAf/f/",
+		["Tail2"] = "gAgAgAgAf/f/gAfwgHfvgAgAgAfNgXfKf/f/gAergoelgAf/gAecgveUf/f/gAe7gge2gAgAgahlfQh/e5f+gTlld0nDfNfseHoZdnp2kIfydZpSd2p1l7gVexp8dfp3i2gnhNqGdfp3dZgYimpsd2p1aHf1h4o/dop2bqfafln8dZp3gzffdpmadwp1lRf+e5iFeZk/iwgHgAe7gge2f/f/gAecgveUgAgAgAfNgXfKf/f/gAgAgAgAf/f/",
+		["Tail3"] = "f/f/gAf/f/f/f/frgOfkgAgAf/e+guemf/f/f/eUhQdpgAf/f/eBhgdNf/f/f/enhAeFgAgAgniAe2iwehf+hEngdDptdyfUeBrXdEtcjmfDcNsGdrtZnMgOdbsvdLtbk6hMg1tEc4tceihMjfskdjtaZZgMjTrwdctaZsfCgYq3c1tcfLerdHpWdVtblXfZeSjWdsm6jrgKf/enhAeFf/f/f/eBhgdNgAgAf/e+guemf/f/f/f/gAf/f/f/",
+		["WingL"] = "fbf4gRfcgBe4fbfsgcfFgAe4fbfSgzeUf+e4fbe6hLdjf9e4fbewhVdNf8e4fbfFhAd6f9e4dLgyfygagIaeedi3d8kZeMcchOkOfwgTg9ioYTnWgRgyj0QnaonAddk3ddUSiImie0ivfhkZaxl2gjfikQWIYVnneWjQfEPgg8kNd0lDeahheWhtgXfGi4dCaug0fghFghVmfbfFhAd6f9e4fbewhVdNf8e4fbfSgzeUf+e4fbf4gRfcgBe4",
+		["WingR"] = "gkf4gRfcf+hHgkfsgcfFf/hHgkfSgzeUgBhHgke6hLdjgChHgkewhVdNgDhHgkfFhAd6gChHi0gyfygaf3lhhii3d8kZhzjjexkOfwgTfCdXnsnWgRgycLvYlXnAddk3iirtd3mie0ivgebmlOl2gjfibvp3nqnneWjQg7wffDkNd0lDhleehphtgXfGdHi9lRg0fghFfeqZgkfFhAd6gChHgkewhVdNgDhHgkfSgzeUgBhHgkf4gRfcf+hH",
+	},
+}

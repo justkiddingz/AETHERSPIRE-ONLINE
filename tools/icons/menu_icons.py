@@ -267,6 +267,37 @@ def mount():
     return glowing(img, s)
 
 
+def pets():
+    """PETS (user 2026-12-10): the Peach Poling - a round jelly with a sprout, two shiny eyes and a little gold satchel (same glowing
+    cream-on-navy badge as the other menu icons)."""
+    img = badge()
+    s = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(s)
+    col = CORE + (255,)
+    navy = (22, 32, 62, 255)
+    cx, base = 246, 372
+    # body: a squat dome (flat base, soft top)
+    d.pieslice((cx - 138, base - 200, cx + 138, base + 40), start=180, end=360, fill=col)
+    d.rounded_rectangle((cx - 138, base - 80, cx + 138, base + 2), radius=36, fill=col)
+    d.ellipse((cx - 138, base - 76, cx + 138, base + 26), fill=col)
+    # sprout
+    d.line([(cx, base - 198), (cx + 4, base - 232)], fill=GOLD + (255,), width=12)
+    d.ellipse((cx - 62, base - 262, cx + 2, base - 226), fill=GOLD + (255,))
+    d.ellipse((cx + 2, base - 270, cx + 70, base - 232), fill=GOLD + (255,))
+    # eyes + shine + smile + blush
+    for ex in (-52, 52):
+        d.ellipse((cx + ex - 20, base - 118, cx + ex + 20, base - 56), fill=navy)
+        d.ellipse((cx + ex - 12, base - 108, cx + ex + 2, base - 92), fill=(255, 255, 255, 255))
+        d.ellipse((cx + ex - 84 if ex < 0 else cx + ex + 44, base - 60, cx + ex - 44 if ex < 0 else cx + ex + 84, base - 32), fill=(255, 168, 160, 255))
+    d.arc((cx - 20, base - 70, cx + 20, base - 36), start=20, end=160, fill=navy, width=7)
+    # satchel on the right hip with a strap over the shoulder
+    d.line([(cx + 96, base - 130), (cx + 134, base - 38)], fill=GOLD + (255,), width=14)
+    d.rounded_rectangle((cx + 100, base - 52, cx + 190, base + 22), radius=16, fill=GOLD + (255,))
+    d.rounded_rectangle((cx + 100, base - 52, cx + 190, base - 20), radius=14, fill=(255, 226, 150, 255))
+    d.ellipse((cx + 138, base - 36, cx + 152, base - 22), fill=navy)
+    return glowing(img, s)
+
+
 def ride():
     """RIDE = mount key hint (user 2026-12-05): same badge as LOCK; a rider seated on a horse (side silhouette, gold saddle) with the word
     RIDE written INSIDE the icon under it."""
@@ -335,7 +366,42 @@ def shop():
     return glowing(img, s)
 
 
-ICONS = {"menu_shop": shop, "menu_ride": ride, "menu_mount": mount, "menu_passive": passive, "menu_wardrobe": wardrobe, "menu_bag": bag, "menu_more": more, "menu_close": close, "menu_settings": settings, "menu_logout": logout, "menu_auto": auto, "menu_alt": alt_mouse, "menu_lock": lock_target}
+def merchant():
+    """Merchant (NPC shop window, user 2026-12-10): a coin pouch - cloth body, gold tie with ruffle, a gold coin on the front and
+    two coins spilling out. (menu_shop = the Robux market stall, a different thing.)"""
+    img = badge()
+    s = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(s)
+    col = CORE + (255,)
+    gold = GOLD + (255,)
+    dark = (205, 190, 165, 255)
+    line = (120, 100, 80, 255)
+    coin_dark = (120, 90, 50, 255)
+    # spilled coins on the ground (behind the pouch, right side)
+    d.ellipse((318, 340, 410, 380), fill=gold)
+    d.ellipse((332, 322, 424, 362), fill=gold)
+    d.ellipse((344, 332, 398, 352), outline=coin_dark, width=5)
+    # ruffle above the tie (two cloth lobes)
+    d.polygon([(214, 206), (170, 132), (214, 150), (256, 112), (298, 150), (342, 132), (298, 206)], fill=col)
+    d.polygon([(214, 206), (256, 150), (298, 206)], fill=dark)
+    # pouch body (round) + darker lower shade
+    d.ellipse((136, 204, 376, 424), fill=col)
+    d.pieslice((136, 204, 376, 424), start=20, end=160, fill=dark)
+    d.ellipse((136, 204, 376, 424), outline=line, width=6)
+    # neck narrowing + gold tie band with knot ends
+    d.rounded_rectangle((206, 196, 306, 228), radius=14, fill=gold)
+    d.line([(256, 222), (226, 262)], fill=gold, width=12)
+    d.line([(256, 222), (290, 262)], fill=gold, width=12)
+    d.ellipse((216, 256, 240, 280), fill=gold)
+    d.ellipse((276, 256, 304, 284), fill=gold)
+    # big gold coin on the pouch front
+    d.ellipse((206, 280, 306, 380), fill=gold)
+    d.ellipse((222, 296, 290, 364), outline=coin_dark, width=9)
+    d.rounded_rectangle((248, 314, 264, 348), radius=6, fill=coin_dark)
+    return glowing(img, s)
+
+
+ICONS = {"menu_pets": pets, "menu_merchant": merchant, "menu_shop": shop, "menu_ride": ride, "menu_mount": mount, "menu_passive": passive, "menu_wardrobe": wardrobe, "menu_bag": bag, "menu_more": more, "menu_close": close, "menu_settings": settings, "menu_logout": logout, "menu_auto": auto, "menu_alt": alt_mouse, "menu_lock": lock_target}
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)

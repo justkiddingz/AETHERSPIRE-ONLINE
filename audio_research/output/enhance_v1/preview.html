@@ -1,0 +1,90 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: enhance_v1</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>enhance_v1: เปรียบเทียบ 7 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-7 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>E1A_Knock_heavy</td><td>E1 Hammer on anvil A - heavy thud + dull tick</td><td>0.6</td><td>-1.5</td><td>-18.79</td><td>632</td></tr><tr><td>2</td><td>E1B_Knock_dull</td><td>E1 Hammer on anvil B - dull, almost no ring</td><td>0.6</td><td>-1.5</td><td>-20.68</td><td>181</td></tr><tr><td>3</td><td>E1C_Knock_x2_demo</td><td>E1 Both strikes in a row (A, as in the picture)</td><td>1.6</td><td>-1.5</td><td>-20.8</td><td>556</td></tr><tr><td>4</td><td>E2A_Success_glint</td><td>E2 SUCCESS A - soft sparkle grains rising + warm swell</td><td>0.9</td><td>-1.5</td><td>-15.21</td><td>2651</td></tr><tr><td>5</td><td>E2B_Success_bubbles</td><td>E2 SUCCESS B - rising bubbles + light puff</td><td>0.8</td><td>-1.5</td><td>-15.73</td><td>1717</td></tr><tr><td>6</td><td>E3A_Fail_crack</td><td>E3 FAIL A - dry crack + crumble + low thud</td><td>1.0</td><td>-1.5</td><td>-21.15</td><td>1919</td></tr><tr><td>7</td><td>E3B_Fail_shatter</td><td>E3 FAIL B - brittle shatter, longer scatter</td><td>1.2</td><td>-1.5</td><td>-22.7</td><td>3050</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>E1A_Knock_heavy</b> <span class="t">E1 Hammer on anvil A - heavy thud + dull tick</span>
+  <a href="E1A_Knock_heavy.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.6 s &middot; Peak -1.5 dBFS &middot; RMS -18.79 dBFS
+  &middot; ศูนย์กลางความถี่ 632 Hz</div>
+ <img src="_preview/E1A_Knock_heavy_wave.png"><img src="_preview/E1A_Knock_heavy_spec.png">
+ <div class="rc"><b>แนวทาง:</b> one strike: low thud, dark metal tick (play it twice: hit 2 is the same sound, pitched a bit lower in game)<br><b>วัตถุดิบ:</b><ul><li>procedural foley, laid on the effect timeline</li></ul><b>Processing:</b> HPF 70 &rarr; LPF 6.5k &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; small room 8 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a1" src="E1A_Knock_heavy.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>E1B_Knock_dull</b> <span class="t">E1 Hammer on anvil B - dull, almost no ring</span>
+  <a href="E1B_Knock_dull.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.6 s &middot; Peak -1.5 dBFS &middot; RMS -20.68 dBFS
+  &middot; ศูนย์กลางความถี่ 181 Hz</div>
+ <img src="_preview/E1B_Knock_dull_wave.png"><img src="_preview/E1B_Knock_dull_spec.png">
+ <div class="rc"><b>แนวทาง:</b> one strike: thud-heavy, tiny tick, like a hammer on a padded anvil<br><b>วัตถุดิบ:</b><ul><li>procedural foley, laid on the effect timeline</li></ul><b>Processing:</b> HPF 70 &rarr; LPF 6.5k &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; small room 8 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a2" src="E1B_Knock_dull.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>E1C_Knock_x2_demo</b> <span class="t">E1 Both strikes in a row (A, as in the picture)</span>
+  <a href="E1C_Knock_x2_demo.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.6 s &middot; Peak -1.5 dBFS &middot; RMS -20.8 dBFS
+  &middot; ศูนย์กลางความถี่ 556 Hz</div>
+ <img src="_preview/E1C_Knock_x2_demo_wave.png"><img src="_preview/E1C_Knock_x2_demo_spec.png">
+ <div class="rc"><b>แนวทาง:</b> demo of hit 1 + hit 2 at the picture&#x27;s rhythm<br><b>วัตถุดิบ:</b><ul><li>procedural foley, laid on the effect timeline</li></ul><b>Processing:</b> HPF 70 &rarr; LPF 6.5k &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; small room 8 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a3" src="E1C_Knock_x2_demo.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>E2A_Success_glint</b> <span class="t">E2 SUCCESS A - soft sparkle grains rising + warm swell</span>
+  <a href="E2A_Success_glint.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.9 s &middot; Peak -1.5 dBFS &middot; RMS -15.21 dBFS
+  &middot; ศูนย์กลางความถี่ 2651 Hz</div>
+ <img src="_preview/E2A_Success_glint_wave.png"><img src="_preview/E2A_Success_glint_spec.png">
+ <div class="rc"><b>แนวทาง:</b> grain sparkle going up + airy rise + a few bubbles: &#x27;ติด!&#x27;<br><b>วัตถุดิบ:</b><ul><li>procedural foley, laid on the effect timeline</li></ul><b>Processing:</b> HPF 70 &rarr; LPF 6.5k &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; small room 8 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a4" src="E2A_Success_glint.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c5">
+ <div class="head"><button onclick="play(5)">&#9654; 5</button>
+  <b>E2B_Success_bubbles</b> <span class="t">E2 SUCCESS B - rising bubbles + light puff</span>
+  <a href="E2B_Success_bubbles.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 0.8 s &middot; Peak -1.5 dBFS &middot; RMS -15.73 dBFS
+  &middot; ศูนย์กลางความถี่ 1717 Hz</div>
+ <img src="_preview/E2B_Success_bubbles_wave.png"><img src="_preview/E2B_Success_bubbles_spec.png">
+ <div class="rc"><b>แนวทาง:</b> like the buff sound family: bubbles rising, lighter puff underneath<br><b>วัตถุดิบ:</b><ul><li>procedural foley, laid on the effect timeline</li></ul><b>Processing:</b> HPF 70 &rarr; LPF 6.5k &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; small room 8 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a5" src="E2B_Success_bubbles.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c6">
+ <div class="head"><button onclick="play(6)">&#9654; 6</button>
+  <b>E3A_Fail_crack</b> <span class="t">E3 FAIL A - dry crack + crumble + low thud</span>
+  <a href="E3A_Fail_crack.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.0 s &middot; Peak -1.5 dBFS &middot; RMS -21.15 dBFS
+  &middot; ศูนย์กลางความถี่ 1919 Hz</div>
+ <img src="_preview/E3A_Fail_crack_wave.png"><img src="_preview/E3A_Fail_crack_spec.png">
+ <div class="rc"><b>แนวทาง:</b> item breaks: sharp crack, thud, little pieces falling<br><b>วัตถุดิบ:</b><ul><li>procedural foley, laid on the effect timeline</li></ul><b>Processing:</b> HPF 70 &rarr; LPF 6.5k &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; small room 8 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a6" src="E3A_Fail_crack.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c7">
+ <div class="head"><button onclick="play(7)">&#9654; 7</button>
+  <b>E3B_Fail_shatter</b> <span class="t">E3 FAIL B - brittle shatter, longer scatter</span>
+  <a href="E3B_Fail_shatter.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 1.2 s &middot; Peak -1.5 dBFS &middot; RMS -22.7 dBFS
+  &middot; ศูนย์กลางความถี่ 3050 Hz</div>
+ <img src="_preview/E3B_Fail_shatter_wave.png"><img src="_preview/E3B_Fail_shatter_spec.png">
+ <div class="rc"><b>แนวทาง:</b> double crack, many pieces scattering, dark whoomp underneath<br><b>วัตถุดิบ:</b><ul><li>procedural foley, laid on the effect timeline</li></ul><b>Processing:</b> HPF 70 &rarr; LPF 6.5k &rarr; shelf -3 dB @3k &rarr; comp 3:1 &rarr; small room 8 % &rarr; peak -3 dBFS, limiter</div>
+ <audio id="a7" src="E3B_Fail_shatter.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=7)play(k)});</script></body></html>

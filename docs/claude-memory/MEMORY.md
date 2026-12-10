@@ -1,5 +1,5 @@
 - [Dev permission status](design-phase-no-dev.md) — Phase 1 prototype approved, build directly in Studio via MCP; Phase 2+ needs approval
-- [Progress log](progress.md) — READ FIRST (and when asked "ความคืบหน้าล่าสุด"): 2026-12-09 late Robux shop, EXP boosts, gold packs, EXP bottles, vault Gold (v1129), all waiting for the user test
+- [Progress log](progress.md) — READ FIRST (and when asked "ความคืบหน้าล่าสุด"): 2026-12-11: Floor 1 boss = Ancient Mossback beetle in game v1304 (FX + sounds), before: Floor 6 monsters v5 v1176; all waiting for the user
 - [Progress log on command](progress-log-on-command.md) — update progress.md only when user types "จดความคืบหน้า"
 - [Restart Play after edits](restart-play-after-edits.md) — always end a change by starting a fresh Studio Play session for the user
 - [Game brief summary](game-brief-summary.md) — condensed full design brief: world, floors, combat, gear, bosses, auto hunt, scope
@@ -20,7 +20,7 @@
 - [Basic-attack VFX upgrade](project-basic-attack-vfx-colours.md) — bring Bow/SwordShield/Staff/Grimoire to Dagger level; colours decided, one weapon at a time
 - [Speed stats plan](project-speed-stats-plan.md) — Attack Speed cap 200% done; Combat Speed (phys skills, cap 50%) + Cast Speed (magic, cap 100% = instant) planned
 - [DEV item panel (temporary)](project-dev-item-panel.md) — red DEV button left: every icon, click = give item, drop test bags; don't hand-spawn items; remove before publishing
-- [Storage NPC + vault system](project-storage-npc.md) — Vault Keeper + account vault; vault also holds account-wide GOLD for alt characters (v1127)
+- [Storage NPC + vault system](project-storage-npc.md) — Vault Keeper model awaiting approval, placement = where user stood (30.62,1.8,10.58), no-dupe server rules
 - [Class + skill structure](design-class-skill-structure.md) — melee/range class passive themes; per weapon 3 attack (AOE/single, DoT, stun) + 3 buff + 2 defense; exactly 1 dash-to-target attack skill per weapon (REVISED); defense >=1.5/2.5 s
 - [NPC sign click standard](feedback-npc-click-sign-standard.md) — click NPC name sign -> walk there -> open its window (all NPCs)
 - [QUEUE: status/potion aura VFX](queue-status-aura-vfx.md) — pink heart heal, blue + mana, purple skull poison; Blender first; not started
@@ -29,7 +29,7 @@
 - [7 weapons / 7 classes (spear = Spearmaster)](project-seven-weapons-classes.md) — never forget the SPEAR in weapon lists, icons, skins; stat line (DEX default) unconfirmed
 - [Weapon skin UI rules](feedback-weapon-skin-ui.md) — wardrobe WEAPONS tab: one icon-only row per floor, bag-slot size 54/5, wrong type = whole frame red, nothing sticks out
 - [Boss telegraph (SUPERSEDED 12-04: shortened)](feedback-boss-telegraph-min-3s.md) — was >= 3 s; now ~2-3.8 s, see feedback-basic-attack-no-telegraph
-- [Grovewarden boss = Thornlord](project-grovewarden-boss-design.md) — user picked design C (armoured thorn stag); in game 2026-12-04 night (zones, skills, VFX, clips); left: balance, death clip, sounds
+- [Grovewarden boss = Thornlord (SUPERSEDED by Mossback 12-11)](project-grovewarden-boss-design.md) — user picked design C (armoured thorn stag); in game 2026-12-04 night (zones, skills, VFX, clips); left: balance, death clip, sounds
 - [Basic attack = no telegraph, instant](feedback-basic-attack-no-telegraph.md) — boss done; TODO same for normal monsters' basic attack (no red zone, instant, lower dmg)
 - [Range standards by skill type](design-range-standards.md) — melee basic 6, bow 30 = reference, dash skills 30, AoE radius 11, defense dash 15, lock-on 30
 - [Design for PvP too](feedback-design-for-pvp.md) — combat systems (stealth, damage, targeting, status) must support player-vs-player, not only monsters
@@ -54,7 +54,7 @@
 - [Server load + floor chain](project-server-load-and-floor-chain.md) — 2026-12-06 flat F2-F7+Town built; Nearby.Fire, monster wake/sleep, stream radius 500 done; open list
 - [Live vs Studio split](project-live-vs-studio-split.md) — DEV/test settings Studio-only; real Roblox = release Config + starter kit (7 Lv1 weapons + 10/10 potions); must File>Publish for testers to see changes (2026-12-06)
 - [No climbing tall structures](feedback-no-climbing-tall-structures.md) — scenery taller than the character must never be climbable (HeightGuardService); new collision = vertical walls, no steps (2026-12-06)
-- [Affix crafting redesign (PLAN)](project-affix-crafting-redesign-plan.md) — % success craft ORBS at the blacksmith; anime orb look + names (Starbirth/Dawnfall/Moonshift..., Astral, Bloodsun) approved 2026-12-09; not built
+- [Affix crafting redesign (PLAN)](project-affix-crafting-redesign-plan.md) — user 2026-12-07: weapon affixes via crafting stones with % success (hard), fewer stats; NOT built, note only
 - [Monster camp ground standard](feedback-monster-camp-ground.md) — spawn + dark terrain patch (r~14) move together; props clear 20 studs; never on trail / under structures (user 2026-12-07)
 - [Capital city (Place B) plan](project-capital-city-plan.md) — IN GAME 2026-12-07 (Map.Town, real water); mounts now rideable everywhere; safe town + music done; NPCs later all at once; zone-name UI = letter outline not box
 - [Village tailor NPC](project-village-tailor-npc.md) — Pippa + shop props IN GAME 2026-12-07 at the user's spot; talk window empty
@@ -96,17 +96,17 @@
 - [Shop + monster rules](project-shop-and-monster-rules.md) — merchants, potion tiers, leash 40 / regen 30% / no deep water; in game 2026-12-09, awaiting test
 - [Floor 2 monster rework](project-floor2-monster-rework.md) — all 8 IN GAME 2026-12-09 (v1043), waiting for the user's test
 - [Dagger ninja rework (DONE)](queue-dagger-ninja-rework.md) — in game v1060 with new sounds 2026-12-09, awaiting the user test
-- [Stats pass 2026-12-09](project-stats-pass-2026-12-09.md) — crit base 0, CDR cap 100% = half, monsters always hit (evasion/accuracy PvP), monster crit by floor, Ward, regen live; next: damage rescale 100k DPS + per-floor stat budget
-- [Robux sales rules](feedback-robux-sales-rules.md) — paid random items need odds + PolicyService; no pay-to-win (locked); OBJECT whenever a plan breaks them (user 2026-12-09)
-- [Gem + socket plan](project-gem-socket-plan.md) — PLAN 2026-12-09: weapon/armor sockets only, % gems, 30% drilling, Robux socket 100% (light P2W, user's choice), removal destroys gem
-- [Card text centred BOTH ways](feedback-ui-padding-centered.md) — every card / box: one text block centred horizontally + vertically (user annoyed 12-09); padding >= 6
-- [UI text: uniform sizes + columns](feedback-ui-text-uniform-columns.md) — one size per text kind, wrap never shrink, fixed columns, white line between stats, bright headers; item popups = Shared.ItemTooltip (2026-12-09)
 - [QUEUE: ground FX follow terrain](queue-ground-fx-follow-terrain.md) — rings sink into mounds; segmented raycast helper, do later (2026-12-09)
-- [QUEUE: mobile UI later](queue-mobile-ui-later.md) — user 2026-12-09: phones last, after everything; only the blacksmith has compact tabs (v1089)
-- [Menu windows same height](feedback-menu-window-same-height.md) — user 2026-12-09: all menus same height, bottom edge just above the skill-bar MP numbers; use Shared.WindowFit
-- [No whole-game script scan](feedback-no-whole-game-scan.md) — froze Studio 12-09; script list = docs/studio_script_index.md; numbers use Shared.NumFmt.Commas
-- [Character slots = 129 Robux](project-character-slot-robux.md) — slot 2 = 169, slot 3 = 249 (products 3741946126 / 3741956679), ProcessReceipt saves first (v1111)
-- [Enhance stones (APPROVED look)](project-enhance-stones.md) — style B wrapped whetstone black/red/white, Enhance / Greater / Superior Enhance Stone (Magic blue / Epic / Legendary); icons + item defs in Items; system not built
-- [Rarity ladder (NO Rare)](feedback-rarity-order.md) — Common < Uncommon < Magic(blue) < Epic < Legendary for EVERY item; gear 0/1-2/3-4/5-6 affix; drop rates to discuss last (v1114)
-- [EXP bottles never stack](feedback-exp-bottle-no-stack.md) — one bottle at a time, no re-drink / time adding, every bottle 10 min; AUTO auto-drink later (v1127)
-- [Robux SHOP](project-robux-shop.md) — bag/storage 129→249, slots 169/249, EXP +100%/+200% (49/99, account expiry, stack time), Gold packs 99-9,999; one scroll page; country blocks undecided (v1121)
+- [Floor 3 monster rework](project-floor3-monster-rework.md) — fantasy-character concepts + idle in Blender 12-09, user wants status-on-hit instead of element; not in game
+- [Enhance (+) system](project-enhance-stones.md) — BUILT 12-09 (v1137): stones, anvil picture over head, sounds; open items in progress.md
+- [Floor 4 monster rework](project-floor4-monster-rework.md) — 6 fantasy-character concepts in Blender 12-09, awaiting feedback; not rigged / in game
+- [Floor 5 monster rework](project-floor5-monster-rework.md) — IN GAME 12-09 (v1152) + generic glow/sparkles on F1-F5 monsters (v1153), awaiting test
+- [Floor 6 monster rework](project-floor6-monster-rework.md) — v5 IN GAME 2026-12-10 (v1176): 6 storm monsters, sounds, spawns; awaiting test
+- [Monster master art direction](feedback-monster-master-art-direction.md) — F1 lineup.png is the bar; no round mascot / snowman formula; concept pictures first, user approves (2026-12-09)
+- [Match the reference image](feedback-match-reference-image.md) — ref-driven modelling only, measured IoU >= 0.90 overlay, geometry not texture fixes; angel cat attempts not approved (2026-12-10)
+- [Low-poly blue cat (2 attempts)](project-pet-lowpoly-cat-blender-skills-1.md) — LP_ at x3.9 vs "Blender Skills 1" SM_BS1_ at x5.2, ref new.jpg, IoU 0.85 vs 0.92, awaiting pick (2026-12-10)
+- [TripoSG cat -> low-poly + rig, AssetFurnace](project-tripo-cat-lowpoly-rig-assetfurnace.md) — TG_LowPoly 2,500 tris x9.5, 19 bones, painted; Pixal3D installed, untried (2026-12-10)
+- [Blocky cat IN GAME + baby dragon pet](project-pet-simple-dragon.md) — blocky cat replaced Aether Cat in game v1295 (2026-12-10); dragon from simple_2.jpg built in Blender (33 parts, IoU 0.62-0.79), not rigged / not in game
+- [Boss 1 = Ancient Mossback beetle](project-boss1-ancient-mossback.md) — IN GAME 2026-12-11 (v1304) replacing Grovewarden: model, FX, sounds, rename; awaiting the user test
+- [Logo + Key Art set](project-logo-keyart-set.md) — Blender 2026-12-11: monogram AO picked, wordmark approved, 4 PNG finals in Assets/Blender/LogoKeyArt/Final; open the PNG on screen for the user
+- [Showcase video workflow](project-showcase-video-workflow.md) — 15 s TikTok day + night cuts captured from Studio Play, assembled with cv2; Assets/Showcase, tools/showcase (2026-12-11)

@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: aurelion_ambience_v3</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>aurelion_ambience_v3: เปรียบเทียบ 5 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-5 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>WALLA_1_plaza_far</td><td>Walla ลานกว้าง (ไกล)</td><td>24.0</td><td>-12.0</td><td>-22.69</td><td>915</td></tr><tr><td>2</td><td>WALLA_2_market_near</td><td>Walla ตลาด (ใกล้)</td><td>24.0</td><td>-12.0</td><td>-22.81</td><td>981</td></tr><tr><td>3</td><td>WALLA_3_fountain_square</td><td>Walla ลานน้ำพุ</td><td>24.0</td><td>-12.0</td><td>-22.8</td><td>1202</td></tr><tr><td>4</td><td>WALLA_4_festival</td><td>Walla เทศกาล (หนาแน่น)</td><td>24.0</td><td>-12.0</td><td>-22.29</td><td>995</td></tr><tr><td>5</td><td>WALLA_5_evening</td><td>Walla ค่ำ (เบาบาง)</td><td>24.0</td><td>-12.0</td><td>-23.47</td><td>1062</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>WALLA_1_plaza_far</b> <span class="t">Walla ลานกว้าง (ไกล)</span>
+  <a href="WALLA_1_plaza_far.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 24.0 s &middot; Peak -12.0 dBFS &middot; RMS -22.69 dBFS
+  &middot; ศูนย์กลางความถี่ 915 Hz</div>
+ <img src="_preview/WALLA_1_plaza_far_wave.png"><img src="_preview/WALLA_1_plaza_far_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ฝูงชนไกลๆ: เสียงคนซ้อน 36 คน + walla bed (rhubarb) หนาๆ + ฝีเท้าเบา — เสียงอื้ออึงต่อเนื่อง ไม่มีใครเด่น<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a1" src="WALLA_1_plaza_far.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>WALLA_2_market_near</b> <span class="t">Walla ตลาด (ใกล้)</span>
+  <a href="WALLA_2_market_near.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 24.0 s &middot; Peak -12.0 dBFS &middot; RMS -22.81 dBFS
+  &middot; ศูนย์กลางความถี่ 981 Hz</div>
+ <img src="_preview/WALLA_2_market_near_wave.png"><img src="_preview/WALLA_2_market_near_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ฝูงชนใกล้ขึ้น + มีคนตะโกน/พูดเด่นขึ้นมาเป็นระยะ + ฝีเท้า เสื้อผ้า ลังไม้ — เหมือนเดินกลางตลาด<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a2" src="WALLA_2_market_near.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>WALLA_3_fountain_square</b> <span class="t">Walla ลานน้ำพุ</span>
+  <a href="WALLA_3_fountain_square.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 24.0 s &middot; Peak -12.0 dBFS &middot; RMS -22.8 dBFS
+  &middot; ศูนย์กลางความถี่ 1202 Hz</div>
+ <img src="_preview/WALLA_3_fountain_square_wave.png"><img src="_preview/WALLA_3_fountain_square_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ฝูงชนระยะกลาง + น้ำพุไหลต่อเนื่อง + ลมเบาๆ — จุดกลางเมือง<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a3" src="WALLA_3_fountain_square.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>WALLA_4_festival</b> <span class="t">Walla เทศกาล (หนาแน่น)</span>
+  <a href="WALLA_4_festival.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 24.0 s &middot; Peak -12.0 dBFS &middot; RMS -22.29 dBFS
+  &middot; ศูนย์กลางความถี่ 995 Hz</div>
+ <img src="_preview/WALLA_4_festival_wave.png"><img src="_preview/WALLA_4_festival_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ฝูงชนหนาแน่นสุด 60 คน + เสียงเฮ &#x27;อาาา&#x27; เป็นระลอก + หัวเราะ + คนตะโกน — คึกคักสุดๆ<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a4" src="WALLA_4_festival.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c5">
+ <div class="head"><button onclick="play(5)">&#9654; 5</button>
+  <b>WALLA_5_evening</b> <span class="t">Walla ค่ำ (เบาบาง)</span>
+  <a href="WALLA_5_evening.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 24.0 s &middot; Peak -12.0 dBFS &middot; RMS -23.47 dBFS
+  &middot; ศูนย์กลางความถี่ 1062 Hz</div>
+ <img src="_preview/WALLA_5_evening_wave.png"><img src="_preview/WALLA_5_evening_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ฝูงชนบางตา 14 คน เสียงนุ่ม + ลมเย็น + น้ำพุไกลๆ + ฝีเท้านานๆ ที<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a5" src="WALLA_5_evening.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=5)play(k)});</script></body></html>

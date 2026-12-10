@@ -1,0 +1,130 @@
+[
+ {
+  "id": "D1A_Grind_stone",
+  "title": "D1 Grind A - stone drill biting (gritty, ~16 Hz twist)",
+  "approach": "gritty band noise chopped by a fast twist, pitch creeping up, grit ticks",
+  "sources": [
+   "procedural foley"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D1B_Grind_scrape",
+  "title": "D1 Grind B - soft breathy scrape (sand and wood)",
+  "approach": "moving band-pass sweeping up on noise, slow wobble",
+  "sources": [
+   "procedural foley"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D2A_Open_pop_glint",
+  "title": "D2 Hole opens A - soft pop + tiny glint grains",
+  "approach": "hollow pop, a few sparkle grains, tiny puff",
+  "sources": [
+   "procedural foley"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D2B_Open_pop_sand",
+  "title": "D2 Hole opens B - soft pop + sand trickling out",
+  "approach": "hollow pop, then a little sand falling out of the hole",
+  "sources": [
+   "procedural foley"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D3A_Fail_crumble",
+  "title": "D3 Try fails - small dry crack + crumbs",
+  "approach": "the drill slips: dry crack and a few crumbs",
+  "sources": [
+   "procedural foley"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D4A_Success_full",
+  "title": "D4 Full: grind A + pop & glint (success)",
+  "approach": "what the player hears on a successful try",
+  "sources": [
+   "procedural foley"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D4B_Success_full_sand",
+  "title": "D4 Full: grind B + pop & sand (success)",
+  "approach": "grind B variant of the success sequence",
+  "sources": [
+   "procedural foley"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "D4C_Fail_full",
+  "title": "D4 Full: grind A + crack & crumbs (fail)",
+  "approach": "what the player hears on a failed try",
+  "sources": [
+   "procedural foley"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 6.5k",
+   "shelf -3 dB @3k",
+   "comp 3:1",
+   "small room 7 %",
+   "peak -3 dBFS, limiter"
+  ]
+ }
+]

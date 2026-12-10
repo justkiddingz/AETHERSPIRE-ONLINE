@@ -1,0 +1,110 @@
+{
+ "F4Driftwyrm_Alert": [
+  0.1,
+  1.0
+ ],
+ "F4Driftwyrm_Attack": [
+  1.6,
+  0.95
+ ],
+ "F4Driftwyrm_Death": [
+  3.05,
+  1.8
+ ],
+ "F4Driftwyrm_Heavy": [
+  5.35,
+  2.4
+ ],
+ "F4Gloomwing_Alert": [
+  8.25,
+  0.9
+ ],
+ "F4Gloomwing_Attack": [
+  9.65,
+  0.9
+ ],
+ "F4Gloomwing_Death": [
+  11.05,
+  1.5
+ ],
+ "F4Gloomwing_Heavy": [
+  13.05,
+  2.3
+ ],
+ "F4Gloomwing_Impact": [
+  15.85,
+  0.7
+ ],
+ "F4Hoarstalker_Alert": [
+  17.05,
+  0.9
+ ],
+ "F4Hoarstalker_Attack": [
+  18.45,
+  0.85
+ ],
+ "F4Hoarstalker_Death": [
+  19.8,
+  1.6
+ ],
+ "F4Hoarstalker_Heavy": [
+  21.9,
+  2.2
+ ],
+ "F4Hoarstalker_Impact": [
+  24.6,
+  0.6
+ ],
+ "F4Rimeback_Alert": [
+  25.7,
+  0.9
+ ],
+ "F4Rimeback_Attack": [
+  27.1,
+  0.95
+ ],
+ "F4Rimeback_Death": [
+  28.55,
+  1.6
+ ],
+ "F4Rimeback_Heavy": [
+  30.65,
+  2.3
+ ],
+ "F4Rimecrane_Alert": [
+  33.45,
+  0.9
+ ],
+ "F4Rimecrane_Attack": [
+  34.85,
+  0.85
+ ],
+ "F4Rimecrane_Death": [
+  36.2,
+  1.5
+ ],
+ "F4Rimecrane_Heavy": [
+  38.2,
+  2.2
+ ],
+ "F4Rimecrane_Impact": [
+  40.9,
+  0.6
+ ],
+ "F4Tuskmaw_Alert": [
+  42.0,
+  1.1
+ ],
+ "F4Tuskmaw_Attack": [
+  43.6,
+  1.0
+ ],
+ "F4Tuskmaw_Death": [
+  45.1,
+  2.0
+ ],
+ "F4Tuskmaw_Heavy": [
+  47.6,
+  2.5
+ ]
+}

@@ -1,0 +1,194 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1500px;height:1000px;background:linear-gradient(160deg,#6f8f6a,#9fb6c8);font-family:"Segoe UI",Arial,sans-serif;color:#e9eeff;position:relative;overflow:hidden}
+.note{position:absolute;top:8px;background:#fff;color:#111;border-radius:6px;padding:8px 12px;font-size:14px;font-weight:600;width:290px;line-height:1.25}
+.note b{display:inline-block;background:#d33;color:#fff;border-radius:50%;width:22px;height:22px;text-align:center;line-height:22px;margin-right:6px}
+.win{position:absolute;left:40px;top:100px;width:1420px;height:870px;background:#0c1330;border:4px solid #d6a852;border-radius:22px;box-shadow:0 8px 40px #0008}
+.title{position:absolute;left:100px;top:-30px;width:440px;height:46px;background:#16224f;border:3px solid #d6a852;border-radius:8px;padding:8px 60px;font-weight:800;letter-spacing:2px;font-size:20px;color:#fff}
+.title small{font-weight:600;color:#9db0e8;font-size:13px;margin-left:8px}
+.x{position:absolute;right:-6px;top:-18px;width:34px;height:34px;border-radius:50%;background:#0c1330;border:3px solid #d6a852;text-align:center;font-weight:900;line-height:28px}
+.panel{position:absolute;top:66px;bottom:20px;background:#0e152e;border:2px solid #3b4a85;border-radius:12px}
+.panel h3{position:absolute;left:14px;top:10px;font-size:17px;letter-spacing:1.5px;color:#ffd678;font-weight:900}
+.panel .ln{position:absolute;left:14px;right:14px;top:38px;height:2px;background:#ffd67888}
+.menu{left:20px;width:196px}.ops{left:226px;width:322px}.bench{left:558px;width:482px}.right{left:1050px;width:340px}
+.pg{position:absolute;left:12px;right:12px;height:54px;background:#1a234a;border:2px solid #46528a;border-radius:8px;padding:0 14px;display:flex;align-items:center;font-weight:700;font-size:16px}
+.pg.on{background:#d6a852;color:#2a1d06;border-color:#ffe196}.pg.soon{opacity:.5}.pg small{display:block;font-size:12px;color:#8b97c9;font-weight:600}
+.grp{font-size:13px;font-weight:900;color:#ffd678;letter-spacing:1px;margin:14px 0 6px 4px}
+.ops .in{position:absolute;left:8px;right:8px;top:44px}
+.row{height:58px;background:#1a234a;border:2px solid #323f75;border-radius:9px;margin-bottom:6px;display:flex;align-items:center;padding:0 10px;gap:10px;position:relative}
+.row.on{border-color:#ffd678;background:#232d5e}.row.off{opacity:.45}
+.row img{width:40px;height:40px;object-fit:contain}
+.row .t{font-weight:700;font-size:16px;line-height:1.15}.row .t small{display:block;font-weight:600;color:#9db0e8;font-size:13px}
+.row .r{margin-left:auto;text-align:right;font-weight:800;font-size:15px}.row .r small{display:block;font-size:12px;color:#9db0e8;font-weight:600}
+.pill{border:2px solid #46528a;border-radius:8px;padding:2px 8px;font-size:12px;color:#9db0e8;font-weight:700}
+.slotbig{position:absolute;left:14px;top:48px;width:100px;height:100px;background:#090e22;border:3px solid #b068ff;border-radius:12px;display:flex;align-items:center;justify-content:center}
+.slotbig img{width:84px;height:84px;object-fit:contain}
+.nm{position:absolute;left:128px;top:46px;font-size:21px;font-weight:900}
+.nm small{display:block;font-size:14px;color:#9db0e8;font-weight:600;margin-top:2px}
+.sockets{position:absolute;left:14px;right:14px;top:162px;height:132px;background:#090e22;border-radius:10px;padding:10px 14px}
+.sockets h4,.box h4{font-size:12px;letter-spacing:1.5px;color:#ffd678;font-weight:900;margin-bottom:8px}
+.sk{display:inline-block;width:132px;margin-right:10px;text-align:center;vertical-align:top}
+.dia{width:70px;height:70px;margin:0 auto 4px;transform:rotate(45deg) scale(.8);border:3px solid #46528a;border-radius:10px;background:#101938;display:flex;align-items:center;justify-content:center}
+.dia>*{transform:rotate(-45deg)}
+.dia img{width:64px;height:64px}
+.dia.sel{border-color:#ffd678;box-shadow:0 0 14px #ffd67899}
+.dia.lock{border-color:#6a5a3a;background:#1a1610}.dia.empty{border-style:dashed}
+.sk .l{font-size:13px;font-weight:800;margin-top:6px}.sk .s{font-size:12px;color:#9db0e8;font-weight:600}
+.box{position:absolute;left:14px;right:14px;background:#090e22;border-radius:10px;padding:10px 14px;font-size:15px}
+.kv{display:flex;justify-content:space-between;padding:3px 0}.kv .v{font-weight:800}
+.ok{color:#78eb96}.bad{color:#ff7d73}.gold{color:#ffd678}
+.bar{height:12px;background:#222a4d;border-radius:6px;overflow:hidden;margin:4px 0}.bar i{display:block;height:100%;background:#78eb96}
+.btn{position:absolute;bottom:14px;height:52px;border-radius:8px;text-align:center;font-weight:900;font-size:17px;padding-top:7px;border:2px solid #ffe196}
+.btn small{display:block;font-size:12px;font-weight:700;opacity:.8}
+.gold-b{background:#d6a852;color:#2a1d06;left:14px;width:230px}.blue-b{background:#2a55d8;color:#fff;right:14px;width:208px;border-color:#7fa0ff}
+.tabs span{display:inline-block;background:#1a234a;border:2px solid #46528a;border-radius:8px;padding:3px 10px;margin-right:6px;font-size:13px;font-weight:800}.tabs .on{background:#ffe3a0;color:#2a1d06}
+.grid{position:absolute;left:14px;top:84px;width:316px}
+.cell{display:inline-block;width:56px;height:56px;margin:0 6px 6px 0;background:#141c3f;border:2px solid #3b4a85;border-radius:8px;position:relative;vertical-align:top}
+.cell img{width:100%;height:100%;object-fit:contain}.cell.dim{opacity:.28}.cell.sel{border-color:#ffd678;box-shadow:0 0 10px #ffd67888}
+.cell b{position:absolute;right:3px;bottom:0;font-size:12px;text-shadow:0 0 3px #000}
+.hint{position:absolute;left:14px;right:14px;font-size:12.5px;color:#9db0e8;line-height:1.35}
+.gld{position:absolute;left:14px;bottom:14px;font-weight:800;color:#ffd678;font-size:16px}
+.arrow{font-size:34px;color:#ffd678;margin:0 8px}
+.cs{width:78px;height:78px;background:#090e22;border:3px solid #46528a;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;margin-right:8px;position:relative}
+.cs img{width:66px;height:66px}
+</style></head><body>
+<div id="notes"></div>
+<div class="win"><div class="title">SOCKET / GEMS<small>Brann</small></div><div class="x">X</div>
+<div class="panel menu"><h3>MENU</h3><div class="ln"></div>
+ <div class="pg" style="top:50px">Affix Crafting</div>
+ <div class="pg" style="top:112px">Enhance (+)</div>
+ <div class="pg on" style="top:174px">Socket / Gems</div>
+ <div class="pg soon" style="top:236px"><div>Repair<small>coming soon</small></div></div>
+ <div class="pg soon" style="top:298px"><div>Salvage<small>coming soon</small></div></div>
+</div>
+<div id="stage"></div>
+</div>
+<script>
+const G='file:///C:/Users/taego/Desktop/AETHERSPIRE%20ONLINE/Assets/Icons/Items/Gems/game/';
+const W='file:///C:/Users/taego/Desktop/AETHERSPIRE%20ONLINE/Assets/Icons/Items/Weapons/';
+const F='file:///C:/Users/taego/Desktop/AETHERSPIRE%20ONLINE/Assets/Icons/Items/F2/';
+const C="file:///C:/Users/taego/Desktop/AETHERSPIRE%20ONLINE/Assets/Icons/Items/CraftStones/";
+const s=(location.hash||'#drill').slice(1);
+const notesBy={
+drill:["Same blacksmith window, one more page: <b>1</b>Socket / Gems","What to do: drill, put in, take out, combine. Needed stones are counted for you","The item on the bench with its sockets: drilled, empty, or locked (extra)","Only weapons + armour are shown (no necklace / ring)"],
+gem:["Same blacksmith window, one more page","Pick Put in a gem. Take out costs more Gold, the gem comes back","Pick a socket on the item, then a gem on the right: preview of the stats","Only gems that fit this item are lit (weapon = Attack gems)"],
+combine:["Combine 3 gems into 1","3 gems of the same tier and group go in, the result is random","Slots fill from the right column: click a gem, it goes in the next slot","All your gems, grouped. Click to add (up to 3)"]};
+const pos=[30,340,660,1150];
+document.getElementById('notes').innerHTML=notesBy[s].map((t,i)=>`<div class="note" style="left:${pos[i]}px"><b>${i+1}</b>${t.replace(/<b>.*?<\/b>/,'')}</div>`).join('');
+const eq=(items)=>items.map(i=>`<div class="cell ${i.c||''}"><img src="${i.src}">${i.t?`<b>${i.t}</b>`:''}</div>`).join('');
+let html='';
+if(s==='drill'){
+html=`
+<div class="panel ops"><h3>SOCKET / GEMS</h3><div class="ln"></div><div class="in">
+ <div class="grp" style="margin-top:0">SOCKETS</div>
+ <div class="row on"><img src="${C}chaos_prism.png"><div class="t">Drill a socket<small>Drill Stone + Silver Stone</small></div><div class="r">30%<small>success</small></div></div>
+ <div class="row"><img src="${C}void_shard.png"><div class="t">Extra socket · Boss Stone<small>rare boss drop</small></div><div class="r">10%<small>success</small></div></div>
+ <div class="row"><img src="${C}aether_seed.png"><div class="t">Extra socket · Robux<small>bound to the item</small></div><div class="r">100%<small>no stones</small></div></div>
+ <div class="grp">GEMS</div>
+ <div class="row"><img src="${G}Might_T2.png"><div class="t">Put in a gem<small>into a drilled socket</small></div></div>
+ <div class="row"><img src="${G}Aegis_T3.png"><div class="t">Take a gem out<small>costs Gold, gem is kept</small></div></div>
+ <div class="row"><img src="${G}Ruin_T4.png"><div class="t">Combine 3 gems → 1<small>result is random</small></div></div>
+</div></div>
+<div class="panel bench"><h3>WORKBENCH</h3><div class="ln"></div>
+ <div class="slotbig"><img src="${W}F2_Spear.png"></div>
+ <div class="nm" style="color:#6fb8ff">Mistfen Pike<small>Rare · Spear · Floor 2 · sockets 0 / 1</small></div>
+ <div class="sockets"><h4>SOCKETS</h4>
+  <div class="sk"><div class="dia empty sel"><span style="font-size:22px;color:#ffd678">+</span></div><div class="l">Socket 1</div><div class="s">not drilled</div></div>
+  <div class="sk"><div class="dia lock"><span style="font-size:20px">🔒</span></div><div class="l" style="color:#c9b27a">Extra</div><div class="s">locked · Robux / Boss Stone</div></div>
+  <div class="sk" style="opacity:.35"><div class="dia lock"><span style="font-size:20px">—</span></div><div class="l">no more</div><div class="s">Floor 1-3 item: max 2</div></div>
+ </div>
+ <div class="box" style="top:308px;height:150px"><h4>DRILL SOCKET 1</h4>
+  <div class="kv"><span>Chance</span><span class="v ok">30%</span></div><div class="bar"><i style="width:30%"></i></div>
+  <div class="kv"><span>Drill Stone</span><span class="v ok">✓ you have 4 · uses 1</span></div>
+  <div class="kv"><span>Silver Stone</span><span class="v bad">you have 0 · uses 1</span></div>
+  <div class="kv"><span>Gold</span><span class="v gold">1,500</span></div>
+ </div>
+ <div class="hint" style="top:470px">Fail = the stones and Gold are used up. The item never breaks and the socket can be tried again.<br>Floor 1-3 items: 1 normal socket (+1 extra). Floor 4-7 items: 2 normal (+1 extra).</div>
+ <div class="gld">4,700 Gold</div>
+ <div class="btn gold-b" style="bottom:50px;left:14px">DRILL<small>[F] · 30%</small></div>
+ <div class="btn blue-b" style="bottom:50px">EXTRA SOCKET 100%<small>49 R$ · bound to item</small></div>
+</div>
+<div class="panel right"><h3>YOUR EQUIPMENT</h3><div class="ln"></div>
+ <div style="position:absolute;left:14px;top:48px" class="tabs"><span class="on">All</span><span>Weapon</span><span>Armor</span></div>
+ <div class="grid" style="top:90px">${eq([{src:W+'F2_Spear.png',c:'sel',t:'0/1'},{src:W+'F1_SwordShield.png',t:'1/1'},{src:F+'F2D_Helmet.png',t:'0/1'},{src:F+'F2S_Armor.png',t:'1/1'},{src:F+'F2D_Gloves.png',t:'0/1'},{src:F+'F2S_Boots.png',t:'0/1'},{src:F+'F2D_Necklace.png',c:'dim'},{src:F+'F2D_Ring.png',c:'dim'}])}</div>
+ <div class="hint" style="top:250px">Only items that can have sockets: weapon, helmet, armor, gloves, boots.<br>Number = sockets filled / drilled.<br>Necklace and ring have no sockets (dimmed).</div>
+</div>`;
+}
+if(s==='gem'){
+html=`
+<div class="panel ops"><h3>SOCKET / GEMS</h3><div class="ln"></div><div class="in">
+ <div class="grp" style="margin-top:0">SOCKETS</div>
+ <div class="row"><img src="${C}chaos_prism.png"><div class="t">Drill a socket<small>Drill Stone + Silver Stone</small></div><div class="r">30%</div></div>
+ <div class="row off"><img src="${C}void_shard.png"><div class="t">Extra socket · Boss Stone<small>rare boss drop</small></div><div class="r">10%</div></div>
+ <div class="row off"><img src="${C}aether_seed.png"><div class="t">Extra socket · Robux<small>bound to the item</small></div><div class="r">100%</div></div>
+ <div class="grp">GEMS</div>
+ <div class="row on"><img src="${G}Might_T2.png"><div class="t">Put in a gem<small>into a drilled socket</small></div></div>
+ <div class="row"><img src="${G}Aegis_T3.png"><div class="t">Take a gem out<small>costs Gold, gem is kept</small></div></div>
+ <div class="row"><img src="${G}Ruin_T4.png"><div class="t">Combine 3 gems → 1<small>result is random</small></div></div>
+</div></div>
+<div class="panel bench"><h3>WORKBENCH</h3><div class="ln"></div>
+ <div class="slotbig"><img src="${W}F2_Spear.png"></div>
+ <div class="nm" style="color:#6fb8ff">Mistfen Pike<small>Rare · Spear · Floor 2 · sockets 1 / 2</small></div>
+ <div class="sockets"><h4>SOCKETS</h4>
+  <div class="sk"><div class="dia"><img src="${G}Might_T2.png"></div><div class="l">Socket 1</div><div class="s">Gem T2 Might · +3% Damage</div></div>
+  <div class="sk"><div class="dia empty sel"><span style="font-size:22px;color:#ffd678">+</span></div><div class="l">Extra</div><div class="s">empty · pick a gem →</div></div>
+  <div class="sk" style="opacity:.35"><div class="dia lock"><span>—</span></div><div class="l">no more</div></div>
+ </div>
+ <div class="box" style="top:308px;height:150px"><h4>PUT INTO THE EXTRA SOCKET</h4>
+  <div style="display:flex;align-items:center;gap:10px"><div class="cs" style="width:56px;height:56px"><img style="width:48px;height:48px" src="${G}Precision_T3.png"></div><div><b>Gem T3 Precision</b><br><span style="color:#9db0e8;font-size:13px">Attack gem · Floor 3 · Magic</span></div></div>
+  <div class="kv" style="margin-top:6px"><span>Crit rate</span><span class="v">+0% → <span class="ok">+2%</span></span></div>
+  <div class="kv"><span>Total from gems</span><span class="v">Damage +3% · <span class="ok">Crit rate +2%</span></span></div>
+ </div>
+ <div class="hint" style="top:470px">A socket holds one gem. Putting a gem in costs a little Gold. To swap, take the old gem out first (more Gold) - it goes back to your bag, it is not lost.<br>Gems are not bound: you can trade them.</div>
+ <div class="gld">4,700 Gold</div>
+ <div class="btn gold-b" style="bottom:50px">PUT IN<small>[F] · 500 Gold</small></div>
+ <div class="btn blue-b" style="bottom:50px;background:#46528a;border-color:#8b97c9">TAKE OUT SOCKET 1<small>2,000 Gold · gem returns</small></div>
+</div>
+<div class="panel right"><h3>YOUR GEMS</h3><div class="ln"></div>
+ <div style="position:absolute;left:14px;top:48px" class="tabs"><span class="on">Attack</span><span>Defence</span></div>
+ <div class="grid" style="top:90px">${eq([{src:G+'Might_T1.png',t:'x4'},{src:G+'Might_T3.png',t:'x1'},{src:G+'Precision_T3.png',c:'sel',t:'x2'},{src:G+'Ruin_T2.png',t:'x1'},{src:G+'Swift_T1.png',t:'x3'},{src:G+'Swift_T4.png',t:'x1'},{src:G+'Pierce_T2.png',t:'x2'},{src:G+'Ruin_T7.png',t:'x1'}])}</div>
+ <div class="hint" style="top:260px">Weapon sockets take Attack gems only. Armour takes Defence gems only (tab changes by itself).<br>Hover a gem: name, stat, tier.</div>
+</div>`;
+}
+if(s==='combine'){
+html=`
+<div class="panel ops"><h3>SOCKET / GEMS</h3><div class="ln"></div><div class="in">
+ <div class="grp" style="margin-top:0">SOCKETS</div>
+ <div class="row off"><img src="${C}chaos_prism.png"><div class="t">Drill a socket<small>Drill Stone + Silver Stone</small></div><div class="r">30%</div></div>
+ <div class="row off"><img src="${C}void_shard.png"><div class="t">Extra socket · Boss Stone</div><div class="r">10%</div></div>
+ <div class="row off"><img src="${C}aether_seed.png"><div class="t">Extra socket · Robux</div><div class="r">100%</div></div>
+ <div class="grp">GEMS</div>
+ <div class="row"><img src="${G}Might_T2.png"><div class="t">Put in a gem<small>into a drilled socket</small></div></div>
+ <div class="row"><img src="${G}Aegis_T3.png"><div class="t">Take a gem out<small>costs Gold, gem is kept</small></div></div>
+ <div class="row on"><img src="${G}Ruin_T4.png"><div class="t">Combine 3 gems → 1<small>result is random</small></div></div>
+</div></div>
+<div class="panel bench"><h3>COMBINE</h3><div class="ln"></div>
+ <div style="position:absolute;left:14px;top:60px;right:14px;text-align:center">
+  <div class="cs"><img src="${G}Swift_T1.png"></div><div class="cs"><img src="${G}Swift_T1.png"></div><div class="cs" style="border-style:dashed"><span style="font-size:26px;color:#ffd678">+</span></div>
+  <span class="arrow">→</span>
+  <div class="cs" style="border-color:#ffd678;box-shadow:0 0 14px #ffd67866"><span style="font-size:34px;font-weight:900;color:#ffd678">?</span></div>
+ </div>
+ <div class="box" style="top:170px;height:200px"><h4>RULES</h4>
+  <div class="kv"><span>Put in</span><span class="v">3 gems, same tier</span></div>
+  <div class="kv"><span>Tier</span><span class="v">stays the same (T1 → T1)</span></div>
+  <div class="kv"><span>Group</span><span class="v">Attack stays Attack</span></div>
+  <div class="kv"><span>Result</span><span class="v gold">random gem of that group</span></div>
+  <div class="kv"><span>Gold</span><span class="v gold">800</span></div>
+  <div class="kv"><span>You picked</span><span class="v">2 / 3 · Gem T1 Swift ×2</span></div>
+ </div>
+ <div class="box" style="top:384px;height:110px"><h4>POSSIBLE RESULTS (Attack, T1)</h4>
+  <div style="display:flex;gap:6px"><div class="cs" style="width:54px;height:54px;margin:0"><img style="width:46px;height:46px" src="${G}Might_T1.png"></div><div class="cs" style="width:54px;height:54px;margin:0"><img style="width:46px;height:46px" src="${G}Precision_T1.png"></div><div class="cs" style="width:54px;height:54px;margin:0"><img style="width:46px;height:46px" src="${G}Ruin_T1.png"></div><div class="cs" style="width:54px;height:54px;margin:0"><img style="width:46px;height:46px" src="${G}Swift_T1.png"></div><div class="cs" style="width:54px;height:54px;margin:0"><img style="width:46px;height:46px" src="${G}Pierce_T1.png"></div></div>
+ </div>
+ <div class="hint" style="top:508px">The 3 gems are used up. You get one new gem of the same tier, picked at random. Gems are not bound, so you can sell the ones you do not need.</div>
+ <div class="gld">4,700 Gold</div>
+ <div class="btn gold-b" style="bottom:50px;opacity:.5">COMBINE<small>[F] · pick 3 gems</small></div>
+ <div class="btn blue-b" style="bottom:50px;background:#46528a;border-color:#8b97c9">CLEAR<small>empty the slots</small></div>
+</div>
+<div class="panel right"><h3>YOUR GEMS</h3><div class="ln"></div>
+ <div style="position:absolute;left:14px;top:48px" class="tabs"><span class="on">Attack</span><span>Defence</span></div>
+ <div class="grid" style="top:90px">${eq([{src:G+'Might_T1.png',t:'x4'},{src:G+'Might_T3.png',t:'x1'},{src:G+'Precision_T3.png',t:'x2'},{src:G+'Ruin_T2.png',t:'x1'},{src:G+'Swift_T1.png',c:'sel',t:'x1/3'},{src:G+'Swift_T4.png',c:'dim',t:'x1'},{src:G+'Pierce_T2.png',c:'dim',t:'x2'},{src:G+'Ruin_T7.png',c:'dim',t:'x1'}])}</div>
+ <div class="hint" style="top:260px">Click a gem to put one into the next slot. Gems of another tier or group are dimmed once you pick the first one.</div>
+</div>`;
+}
+document.getElementById('stage').innerHTML=html;
+</script></body></html>

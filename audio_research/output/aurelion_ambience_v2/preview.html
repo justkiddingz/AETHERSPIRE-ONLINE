@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><title>Preview: aurelion_ambience_v2</title>
+<style>body{background:#111318;color:#dde;font-family:Segoe UI,Tahoma,sans-serif;margin:20px}
+.card{background:#1b1e27;border:1px solid #333a4a;border-radius:8px;padding:12px;margin:12px 0;max-width:1180px}
+.vol{position:sticky;top:0;background:#111318;padding:10px 0;font-size:16px;z-index:9} #vol{width:260px;vertical-align:middle}
+.card.on{border-color:#7cc4ff} .head{display:flex;gap:12px;align-items:center} .t{color:#9ab}
+button{background:#2d6cdf;color:#fff;border:0;border-radius:6px;padding:6px 14px;font-size:15px;cursor:pointer}
+a{color:#7cc4ff;margin-left:auto} img{margin:8px 8px 0 0;border:1px solid #333a4a} .stats{color:#bcd;margin:6px 0}
+.rc{font-size:13px;color:#aab} ul{margin:2px 0 4px 18px;padding:0} table{border-collapse:collapse} td,th{border:1px solid #333a4a;padding:4px 8px}</style>
+</head><body><h2>aurelion_ambience_v2: เปรียบเทียบ 5 แบบ</h2>
+<p>กดปุ่ม &#9654; หรือกดเลข 1-5 บนคีย์บอร์ดเพื่อฟัง (กดแบบอื่นจะหยุดอันเดิมทันที, A/B ได้เร็ว) ·
+Spectrogram: แกนตั้ง log 60 Hz-16 kHz, ช่วง 80 dB · เส้นขีดใต้ waveform = ทุก 100 ms</p>
+<div class="vol">&#128264; ระดับเสียง <input id="vol" type="range" min="0" max="100" value="20" oninput="setVol()"> <span id="vv">20%</span></div>
+<table><tr><th>#</th><th>ไฟล์</th><th>แนว</th><th>Duration s</th><th>Peak dBFS</th><th>RMS dBFS</th><th>Centroid Hz</th></tr><tr><td>1</td><td>AUR_1_plaza_murmur</td><td>ลานเมืองเบาๆ</td><td>24.0</td><td>-12.0</td><td>-23.33</td><td>999</td></tr><tr><td>2</td><td>AUR_2_market_busy</td><td>ตลาดคึกคัก</td><td>24.0</td><td>-12.0</td><td>-22.8</td><td>1023</td></tr><tr><td>3</td><td>AUR_3_fountain_plaza</td><td>ลานน้ำพุ</td><td>24.0</td><td>-12.0</td><td>-22.71</td><td>1509</td></tr><tr><td>4</td><td>AUR_4_festival_crowd</td><td>เมืองหลวงคึกคักสุด</td><td>24.0</td><td>-12.0</td><td>-22.63</td><td>1029</td></tr><tr><td>5</td><td>AUR_5_evening_quiet</td><td>ค่ำเงียบสงบ</td><td>24.0</td><td>-12.0</td><td>-24.02</td><td>1186</td></tr></table>
+
+<div class="card" id="c1">
+ <div class="head"><button onclick="play(1)">&#9654; 1</button>
+  <b>AUR_1_plaza_murmur</b> <span class="t">ลานเมืองเบาๆ</span>
+  <a href="AUR_1_plaza_murmur.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 24.0 s &middot; Peak -12.0 dBFS &middot; RMS -23.33 dBFS
+  &middot; ศูนย์กลางความถี่ 999 Hz</div>
+ <img src="_preview/AUR_1_plaza_murmur_wave.png"><img src="_preview/AUR_1_plaza_murmur_spec.png">
+ <div class="rc"><b>แนวทาง:</b> คนคุยไกลๆ ประมาณ 10 คน + ลมแผ่ว + เสียงฝีเท้าบนหินห่างๆ — เงียบสุด ฟังเป็นฉากหลังจริงๆ<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a1" src="AUR_1_plaza_murmur.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c2">
+ <div class="head"><button onclick="play(2)">&#9654; 2</button>
+  <b>AUR_2_market_busy</b> <span class="t">ตลาดคึกคัก</span>
+  <a href="AUR_2_market_busy.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 24.0 s &middot; Peak -12.0 dBFS &middot; RMS -22.8 dBFS
+  &middot; ศูนย์กลางความถี่ 1023 Hz</div>
+ <img src="_preview/AUR_2_market_busy_wave.png"><img src="_preview/AUR_2_market_busy_spec.png">
+ <div class="rc"><b>แนวทาง:</b> คนคุยใกล้ขึ้น 18 คน + ฝีเท้าถี่ + เสื้อผ้าเสียดสี + เสียงลังไม้/เกวียนไกลๆ + เสียงหัวเราะนานๆ ที<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a2" src="AUR_2_market_busy.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c3">
+ <div class="head"><button onclick="play(3)">&#9654; 3</button>
+  <b>AUR_3_fountain_plaza</b> <span class="t">ลานน้ำพุ</span>
+  <a href="AUR_3_fountain_plaza.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 24.0 s &middot; Peak -12.0 dBFS &middot; RMS -22.71 dBFS
+  &middot; ศูนย์กลางความถี่ 1509 Hz</div>
+ <img src="_preview/AUR_3_fountain_plaza_wave.png"><img src="_preview/AUR_3_fountain_plaza_spec.png">
+ <div class="rc"><b>แนวทาง:</b> คนคุยปานกลาง 12 คน + น้ำพุไหลกระทบอ่างต่อเนื่อง + ฝีเท้าเบาๆ — เหมาะกับจุดกลางเมือง<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a3" src="AUR_3_fountain_plaza.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c4">
+ <div class="head"><button onclick="play(4)">&#9654; 4</button>
+  <b>AUR_4_festival_crowd</b> <span class="t">เมืองหลวงคึกคักสุด</span>
+  <a href="AUR_4_festival_crowd.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 24.0 s &middot; Peak -12.0 dBFS &middot; RMS -22.63 dBFS
+  &middot; ศูนย์กลางความถี่ 1029 Hz</div>
+ <img src="_preview/AUR_4_festival_crowd_wave.png"><img src="_preview/AUR_4_festival_crowd_spec.png">
+ <div class="rc"><b>แนวทาง:</b> ฝูงชนหนาแน่น 28 คน + หัวเราะ + ฝีเท้าถี่ + เสื้อผ้า — เสียงอื้ออึงตลอด เหมือนวันเทศกาล<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a4" src="AUR_4_festival_crowd.wav" preload="auto"></audio>
+</div>
+<div class="card" id="c5">
+ <div class="head"><button onclick="play(5)">&#9654; 5</button>
+  <b>AUR_5_evening_quiet</b> <span class="t">ค่ำเงียบสงบ</span>
+  <a href="AUR_5_evening_quiet.wav" download>Export WAV</a></div>
+ <div class="stats">Duration 24.0 s &middot; Peak -12.0 dBFS &middot; RMS -24.02 dBFS
+  &middot; ศูนย์กลางความถี่ 1186 Hz</div>
+ <img src="_preview/AUR_5_evening_quiet_wave.png"><img src="_preview/AUR_5_evening_quiet_spec.png">
+ <div class="rc"><b>แนวทาง:</b> คนคุยน้อย 6 คน เสียงต่ำอุ่น + ลมเย็น + น้ำพุไกลๆ + ฝีเท้านานๆ ที — เมืองตอนค่ำ<br><b>วัตถุดิบ:</b><ul></ul><b>Processing:</b> </div>
+ <audio id="a5" src="AUR_5_evening_quiet.wav" preload="auto"></audio>
+</div>
+<script>let cur=null;
+function setVol(){const v=document.getElementById('vol').value;document.getElementById('vv').textContent=v+'%';
+localStorage.setItem('aeVol',v);document.querySelectorAll('audio').forEach(a=>a.volume=(v/100)**2)}
+(function(){const v=localStorage.getItem('aeVol');if(v!==null)document.getElementById('vol').value=v;setVol()})();function play(k){if(cur){cur.pause();cur.currentTime=0;document.getElementById('c'+cur.id.slice(1)).classList.remove('on')}
+cur=document.getElementById('a'+k);cur.currentTime=0;cur.play();document.getElementById('c'+k).classList.add('on')}
+document.addEventListener('keydown',e=>{const k=parseInt(e.key);if(k>=1&&k<=5)play(k)});</script></body></html>

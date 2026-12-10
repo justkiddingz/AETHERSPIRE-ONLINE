@@ -4,7 +4,16 @@
 > memory folder, or Roblox Studio / Blender MCP tools are not connected), walk the user through
 > **[SETUP.md](SETUP.md)** step by step **before doing any other work**. The user prefers Thai, so explain in Thai.
 
-## LATEST (2026-12-09 late)
+## LATEST (2026-12-11 late)
+Logo + Key Art set made in Blender (`Assets/Blender/LogoKeyArt/`, exports in `Final/`; monogram V1B AO picked, wordmark approved) and showcase videos in `Assets/Showcase/`. No game change. Details: progress.md "NEWEST (2026-12-11 late)".
+
+## EARLIER (2026-12-11)
+Floor 1 boss is now the **Ancient Mossback** (antler beetle) instead of the Grovewarden stag: model + 9 clips from Blender (`boss1_beetle_*.py`, export in `Assets/Blender/Boss1Rework/Export/`), new VFX (`BossFXClient`), 8 new sounds, renamed everywhere (Config key `AncientMossback`), place **v1304**. Waiting for the user's test. Details: progress.md "NEWEST (2026-12-11)".
+
+## EARLIER (2026-12-10)
+Floor 6 monsters v5 (Cogfang, Rain Wraith, Belfry Crab, Skyray, Tempest Stag, Orrery Eye) are in the game with anim + sounds + spawns (place **v1176**), F5/F6 terrain relief reduced, old monster data cleaned. Waiting for the user's test. Details: progress.md "NEWEST (2026-12-10)".
+
+## EARLIER (2026-12-09 late)
 Robux SHOP (bag / storage expansions, character slots, EXP +100% / +200% boosts, Gold packs, hover popups), EXP bottles usable
 (10 min, no stacking), vault Gold shared by every character of the account - place **v1129**, all waiting for the user's test.
 Country blocking not applied yet (`docs/ROBUX_POLICY_TABLE.md`). Details: progress.md "NEWEST (2026-12-09 late)".

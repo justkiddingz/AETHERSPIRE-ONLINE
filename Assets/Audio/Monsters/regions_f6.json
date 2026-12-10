@@ -1,0 +1,110 @@
+{
+ "F6Cogfang_Alert": [
+  0.1,
+  0.9
+ ],
+ "F6Cogfang_Attack": [
+  1.5,
+  0.95
+ ],
+ "F6Cogfang_Death": [
+  2.95,
+  1.5
+ ],
+ "F6Cogfang_Heavy": [
+  4.95,
+  2.2
+ ],
+ "F6Crab_Alert": [
+  7.65,
+  1.0
+ ],
+ "F6Crab_Attack": [
+  9.15,
+  1.0
+ ],
+ "F6Crab_Death": [
+  10.65,
+  1.8
+ ],
+ "F6Crab_Heavy": [
+  12.95,
+  2.3
+ ],
+ "F6Orrery_Alert": [
+  15.75,
+  1.0
+ ],
+ "F6Orrery_Attack": [
+  17.25,
+  0.9
+ ],
+ "F6Orrery_Death": [
+  18.65,
+  1.6
+ ],
+ "F6Orrery_Heavy": [
+  20.75,
+  2.3
+ ],
+ "F6Orrery_Impact": [
+  23.55,
+  0.6
+ ],
+ "F6Skyray_Alert": [
+  24.65,
+  0.9
+ ],
+ "F6Skyray_Attack": [
+  26.05,
+  0.85
+ ],
+ "F6Skyray_Death": [
+  27.4,
+  1.4
+ ],
+ "F6Skyray_Heavy": [
+  29.3,
+  2.2
+ ],
+ "F6Skyray_Impact": [
+  32.0,
+  0.6
+ ],
+ "F6Stag_Alert": [
+  33.1,
+  1.0
+ ],
+ "F6Stag_Attack": [
+  34.6,
+  0.95
+ ],
+ "F6Stag_Death": [
+  36.05,
+  1.8
+ ],
+ "F6Stag_Heavy": [
+  38.35,
+  2.3
+ ],
+ "F6Wraith_Alert": [
+  41.1499,
+  0.95
+ ],
+ "F6Wraith_Attack": [
+  42.5999,
+  0.85
+ ],
+ "F6Wraith_Death": [
+  43.9499,
+  1.6
+ ],
+ "F6Wraith_Heavy": [
+  46.0499,
+  2.3
+ ],
+ "F6Wraith_Impact": [
+  48.8499,
+  0.6
+ ]
+}

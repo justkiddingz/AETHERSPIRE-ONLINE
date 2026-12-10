@@ -1,0 +1,107 @@
+{
+ "SpireBody__stone": {
+  "center": [
+   0.0,
+   0.0,
+   2.8927
+  ],
+  "size": [
+   76.5795,
+   76.5795,
+   5.7855
+  ],
+  "hex": "A99CA6",
+  "glow": false,
+  "tris": 468
+ },
+ "SpireBody__white2": {
+  "center": [
+   0.0,
+   0.0,
+   63.3127
+  ],
+  "size": [
+   69.2051,
+   69.2051,
+   123.4905
+  ],
+  "hex": "D8C8AC",
+  "glow": false,
+  "tris": 584
+ },
+ "SpireBody__gold": {
+  "center": [
+   0.0,
+   0.0,
+   77.3062
+  ],
+  "size": [
+   43.5564,
+   43.4865,
+   145.2075
+  ],
+  "hex": "E8B646",
+  "glow": false,
+  "tris": 1492
+ },
+ "SpireBody__stoneDark": {
+  "center": [
+   0.0,
+   0.0,
+   4.8165
+  ],
+  "size": [
+   25.9785,
+   25.9785,
+   0.114
+  ],
+  "hex": "736880",
+  "glow": false,
+  "tris": 96
+ },
+ "SpireBody__white": {
+  "center": [
+   0.0,
+   0.0,
+   65.9062
+  ],
+  "size": [
+   47.2346,
+   47.2346,
+   122.4075
+  ],
+  "hex": "EDE3CF",
+  "glow": false,
+  "tris": 2344
+ },
+ "SpireBody__roof": {
+  "center": [
+   0.0,
+   0.0,
+   77.8763
+  ],
+  "size": [
+   48.1849,
+   48.1849,
+   105.3075
+  ],
+  "hex": "2D4894",
+  "glow": false,
+  "tris": 132
+ },
+ "SpireBody__glass": {
+  "center": [
+   0.0,
+   0.0,
+   82.0515
+  ],
+  "size": [
+   25.0629,
+   25.0629,
+   81.396
+  ],
+  "hex": "35527F",
+  "glow": false,
+  "tris": 288
+ }
+}

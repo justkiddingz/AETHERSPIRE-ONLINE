@@ -1,6 +1,6 @@
 ---
 name: project-enhance-stones
-description: "Enhance (+) stones look + names APPROVED 2026-12-09 (style B wrapped whetstone, black/red/white); icons uploaded, defs enhance_stone_1..3 in Items (v1106), system not built"
+description: "Enhance (+) system BUILT + in game 2026-12-09 (v1134-1138): stones, server roll, +N labels, anvil picture over the head, sounds; stone look approved (style B wrapped whetstone)"
 metadata:
   node_type: memory
   type: project
@@ -17,3 +17,6 @@ Enhance stones icons APPROVED by the user 2026-12-09 ("OK icon ดูดี"):
 **Why:** the user wants a cool, dark look, with tiers told apart by detail.
 
 **How to apply:** next, upload the 3 icons, add the item defs, then build the Enhance (+) system (rules in design-items-plan / [[project-affix-crafting-redesign-plan]]), reusing the blacksmith chance bar.
+
+**UPDATE 2026-12-09 night: the system is BUILT and in game** (v1134 labels, v1137 anvil effect). +1..+10 on `it.e`, fail = stone lost + chance to drop one level, never breaks.
+Effect: hand-drawn anime anvil + big hammer over the enhancer's head (`Shared.EnhanceFx`), sounds E1A / E2C / E3A, radius `Config.Enhance.FxRadius` 15 (unconfirmed). Details + open items: progress.md "NEWEST (2026-12-09 night 2)".

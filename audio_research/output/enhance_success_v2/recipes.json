@@ -1,0 +1,62 @@
+[
+ {
+  "id": "E2C_Ping_ping",
+  "title": "SUCCESS C - 'ปิ๊ง-ปิ๊ง' two bright chimes (E6 then C7) + sparkle",
+  "approach": "short double ping, second one higher and longer, light sparkle tail",
+  "sources": [
+   "synthesized chimes + foley sparkle"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 11k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "E2D_Arpeggio_up",
+  "title": "SUCCESS D - fast rising arpeggio C-E-G-C + sparkle",
+  "approach": "4-note pentatonic run up, last note rings: classic 'level up' ping",
+  "sources": [
+   "synthesized chimes + foley sparkle"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 11k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "E2E_Ping_bubbles",
+  "title": "SUCCESS E - one ping + chord shimmer + rising bubbles (buff family)",
+  "approach": "ping + octave/third shimmer over bubbles, blends with the game's buff sound",
+  "sources": [
+   "synthesized chimes + foley sparkle"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 11k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ },
+ {
+  "id": "E2F_Soft_ding",
+  "title": "SUCCESS F - soft 'ติ๊ง' single warm chime + tiny sparkle",
+  "approach": "one gentle chime, least busy of the set",
+  "sources": [
+   "synthesized chimes + foley sparkle"
+  ],
+  "processing": [
+   "HPF 70",
+   "LPF 11k",
+   "comp 3:1",
+   "small room 8 %",
+   "peak -3 dBFS, limiter"
+  ]
+ }
+]
