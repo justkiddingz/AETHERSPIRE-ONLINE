@@ -4,7 +4,10 @@
 > memory folder, or Roblox Studio / Blender MCP tools are not connected), walk the user through
 > **[SETUP.md](SETUP.md)** step by step **before doing any other work**. The user prefers Thai, so explain in Thai.
 
-## LATEST (2026-12-11 late)
+## LATEST (2026-12-11 night)
+Bosses of Floors 2-4 are in the game (**Mist Wing Queen, Eclipse Sphinx, Moon Queen Idol**; models, clips, sounds, FX clients `QueenFXClient` / `SphinxFXClient` / `MoonQueenFXClient`), FX made richer like Boss 1 then toned down (no glare), each boss has its own Blender floor props (`Shared.GroundProp`: lotus / obelisk / ice cluster), Moon Queen donut r14, Sphinx now wears a **jackal war mask**, boss face icons for all 4 on the boss bar. Place **v1357**, waiting for the user's test. Details: progress.md "NEWEST (2026-12-11 night)"; boss rules: memory `design-boss-mechanics-ledger.md`.
+
+## EARLIER (2026-12-11 late)
 Logo + Key Art set made in Blender (`Assets/Blender/LogoKeyArt/`, exports in `Final/`; monogram V1B AO picked, wordmark approved) and showcase videos in `Assets/Showcase/`. No game change. Details: progress.md "NEWEST (2026-12-11 late)".
 
 ## EARLIER (2026-12-11)

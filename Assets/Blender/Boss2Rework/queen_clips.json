@@ -1,0 +1,79 @@
+{
+ "Idle": {
+  "start": 1,
+  "end": 49,
+  "beats": {}
+ },
+ "Walk": {
+  "start": 69,
+  "end": 117,
+  "beats": {}
+ },
+ "Run": {
+  "start": 137,
+  "end": 179,
+  "beats": {}
+ },
+ "TwinScythe": {
+  "start": 199,
+  "end": 259,
+  "beats": {
+   "start": 199,
+   "hit1": 215,
+   "hit2": 227,
+   "end": 259
+  }
+ },
+ "GalePursuit": {
+  "start": 279,
+  "end": 405,
+  "beats": {
+   "start": 279,
+   "a1": 285,
+   "h1": 323,
+   "a2": 337,
+   "h2": 375,
+   "end": 405
+  }
+ },
+ "LotusPounce": {
+  "start": 425,
+  "end": 505,
+  "beats": {
+   "start": 425,
+   "a": 431,
+   "crouch": 441,
+   "apex": 454,
+   "hit": 469,
+   "end": 505
+  }
+ },
+ "MirageGrid": {
+  "start": 525,
+  "end": 663,
+  "beats": {
+   "start": 525,
+   "a1": 533,
+   "h1": 581,
+   "a2": 585,
+   "h2": 633,
+   "end": 663
+  }
+ },
+ "MoonveilDrift": {
+  "start": 683,
+  "end": 830,
+  "beats": {
+   "start": 683,
+   "a": 703,
+   "up": 707,
+   "hit": 780,
+   "end": 830
+  }
+ },
+ "Death": {
+  "start": 850,
+  "end": 922,
+  "beats": {}
+ }
+}

@@ -1,5 +1,5 @@
 - [Dev permission status](design-phase-no-dev.md) — Phase 1 prototype approved, build directly in Studio via MCP; Phase 2+ needs approval
-- [Progress log](progress.md) — READ FIRST (and when asked "ความคืบหน้าล่าสุด"): 2026-12-11: Floor 1 boss = Ancient Mossback beetle in game v1304 (FX + sounds), before: Floor 6 monsters v5 v1176; all waiting for the user
+- [Progress log](progress.md) — READ FIRST (and when asked "ความคืบหน้าล่าสุด"): 2026-12-11 night bosses F2-F4 in game + FX + floor props + sphinx jackal mask + boss icons (v1357), waiting for the user test
 - [Progress log on command](progress-log-on-command.md) — update progress.md only when user types "จดความคืบหน้า"
 - [Restart Play after edits](restart-play-after-edits.md) — always end a change by starting a fresh Studio Play session for the user
 - [Game brief summary](game-brief-summary.md) — condensed full design brief: world, floors, combat, gear, bosses, auto hunt, scope
@@ -110,3 +110,21 @@
 - [Boss 1 = Ancient Mossback beetle](project-boss1-ancient-mossback.md) — IN GAME 2026-12-11 (v1304) replacing Grovewarden: model, FX, sounds, rename; awaiting the user test
 - [Logo + Key Art set](project-logo-keyart-set.md) — Blender 2026-12-11: monogram AO picked, wordmark approved, 4 PNG finals in Assets/Blender/LogoKeyArt/Final; open the PNG on screen for the user
 - [Showcase video workflow](project-showcase-video-workflow.md) — 15 s TikTok day + night cuts captured from Studio Play, assembled with cv2; Assets/Showcase, tools/showcase (2026-12-11)
+- [Stats pass 2026-12-09](project-stats-pass-2026-12-09.md) — crit base 0, CDR cap 100% = half, monsters always hit (evasion/accuracy PvP), monster crit by floor, Ward, regen live; next: damage rescale 100k DPS + per-floor stat budget
+- [Robux sales rules](feedback-robux-sales-rules.md) — paid random items need odds + PolicyService; no pay-to-win (locked); OBJECT whenever a plan breaks them (user 2026-12-09)
+- [Gem + socket plan](project-gem-socket-plan.md) — PLAN 2026-12-09: weapon/armor sockets only, % gems, 30% drilling, Robux socket 100% (light P2W, user's choice), removal destroys gem
+- [Card text centred BOTH ways](feedback-ui-padding-centered.md) — every card / box: one text block centred horizontally + vertically (user annoyed 12-09); padding >= 6
+- [UI text: uniform sizes + columns](feedback-ui-text-uniform-columns.md) — one size per text kind, wrap never shrink, fixed columns, white line between stats, bright headers; item popups = Shared.ItemTooltip (2026-12-09)
+- [QUEUE: mobile UI later](queue-mobile-ui-later.md) — user 2026-12-09: phones last, after everything; only the blacksmith has compact tabs (v1089)
+- [Menu windows same height](feedback-menu-window-same-height.md) — user 2026-12-09: all menus same height, bottom edge just above the skill-bar MP numbers; use Shared.WindowFit
+- [No whole-game script scan](feedback-no-whole-game-scan.md) — froze Studio 12-09; script list = docs/studio_script_index.md; numbers use Shared.NumFmt.Commas
+- [Character slots = 129 Robux](project-character-slot-robux.md) — slot 2 = 169, slot 3 = 249 (products 3741946126 / 3741956679), ProcessReceipt saves first (v1111)
+- [Rarity ladder (NO Rare)](feedback-rarity-order.md) — Common < Uncommon < Magic(blue) < Epic < Legendary for EVERY item; gear 0/1-2/3-4/5-6 affix; drop rates to discuss last (v1114)
+- [EXP bottles never stack](feedback-exp-bottle-no-stack.md) — one bottle at a time, no re-drink / time adding, every bottle 10 min; AUTO auto-drink later (v1127)
+- [Numbers = placeholders](feedback-numbers-placeholder-balance-last.md) — HP/EXP/damage temporary; don't ask the user; one balance pass when all systems exist
+- [Boss mechanics ledger](design-boss-mechanics-ledger.md) — repeats OK but each floor needs 1-2 new signature mechanics; crystals to break instead of adds; F1-3 same area sizes; F2 used 4 (track, leap, 2-wave lines, drifting safe); F3-7 reserved plan
+- [Boss barrier + respawn rule](project-boss-barrier-respawn.md) — sealed arena while boss fights, E to join, exit only by death, all floors; F1-3 respawn village, F4-7 capital (v1311)
+- [Robux SHOP](project-robux-shop.md) — bag/storage 129→249, slots 169/249, EXP +100%/+200% (49/99, account expiry, stack time), Gold packs 99-9,999; one scroll page; country blocks undecided (v1121)
+- [Centre notices hold 5 s](feedback-notice-hold-5s.md) — every centre-screen warning stays 5 s (HUDClient showNotice), same text refreshes, max 5 lines (user 2026-12-11)
+- [Boss safe zones = bare floor](feedback-boss-safe-zone-bare-floor.md) — every boss: safe spot = hole in the red showing bare floor + thin white edge; no numbers; no white cones under lasers (2026-12-11)
+- [Bosses: no guide text](feedback-boss-no-guide-text.md) — no move hints on screen for any boss; players learn by feel; Boss:Say is a no-op (2026-12-11)

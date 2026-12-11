@@ -1,0 +1,90 @@
+{
+ "Idle": {
+  "start": 1,
+  "end": 73,
+  "beats": {}
+ },
+ "Float": {
+  "start": 93,
+  "end": 141,
+  "beats": {}
+ },
+ "ClawRake": {
+  "start": 161,
+  "end": 227,
+  "beats": {
+   "start": 161,
+   "hit1": 181,
+   "hit2": 201,
+   "end": 227
+  }
+ },
+ "CrescentRend": {
+  "start": 247,
+  "end": 323,
+  "beats": {
+   "start": 247,
+   "warn": 255,
+   "hit": 293,
+   "end": 323
+  }
+ },
+ "GlacialTalons": {
+  "start": 343,
+  "end": 449,
+  "beats": {
+   "start": 343,
+   "warn": 353,
+   "hit": 415,
+   "end": 449
+  }
+ },
+ "MoonfallShove": {
+  "start": 469,
+  "end": 554,
+  "beats": {
+   "start": 469,
+   "warn": 477,
+   "hit": 520,
+   "end": 554
+  }
+ },
+ "LunarEclipse": {
+  "start": 574,
+  "end": 732,
+  "beats": {
+   "start": 574,
+   "rise": 582,
+   "warn": 596,
+   "hit": 692,
+   "end": 732
+  }
+ },
+ "FrozenDecree": {
+  "start": 752,
+  "end": 870,
+  "beats": {
+   "start": 752,
+   "mark": 768,
+   "end": 840,
+   "f1": 870
+  }
+ },
+ "HaloReaping": {
+  "start": 890,
+  "end": 1016,
+  "beats": {
+   "start": 890,
+   "warn": 900,
+   "go": 938,
+   "out": 962,
+   "back": 986,
+   "end": 1016
+  }
+ },
+ "Death": {
+  "start": 1036,
+  "end": 1126,
+  "beats": {}
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "Idle": {
+  "start": 1,
+  "end": 61,
+  "beats": {}
+ },
+ "Walk": {
+  "start": 81,
+  "end": 145,
+  "beats": {}
+ },
+ "Run": {
+  "start": 165,
+  "end": 219,
+  "beats": {}
+ },
+ "GlaiveSweep": {
+  "start": 239,
+  "end": 293,
+  "beats": {
+   "start": 239,
+   "hit": 261,
+   "end": 293
+  }
+ },
+ "EclipseSweep": {
+  "start": 313,
+  "end": 441,
+  "beats": {
+   "start": 313,
+   "warn": 319,
+   "go": 357,
+   "end": 415,
+   "f1": 441
+  }
+ },
+ "SunfallSequence": {
+  "start": 461,
+  "end": 585,
+  "beats": {
+   "start": 461,
+   "marks": [
+    471,
+    480,
+    489,
+    498
+   ],
+   "hits": [
+    519,
+    531,
+    543,
+    555
+   ],
+   "end": 585
+  }
+ },
+ "WingGale": {
+  "start": 605,
+  "end": 791,
+  "beats": {
+   "start": 605,
+   "w1": 613,
+   "g1": 642,
+   "e1": 695,
+   "w2": 685,
+   "g2": 714,
+   "e2": 767,
+   "end": 791
+  }
+ },
+ "DyingSun": {
+  "start": 811,
+  "end": 959,
+  "beats": {
+   "start": 811,
+   "a": 827,
+   "hit": 923,
+   "end": 959
+  }
+ },
+ "MirageCourt": {
+  "start": 979,
+  "end": 1179,
+  "beats": {
+   "start": 979,
+   "split": 993,
+   "rounds": [
+    {
+     "real": 0,
+     "safe": 1,
+     "a": 1003,
+     "hit": 1061
+    },
+    {
+     "real": 2,
+     "safe": 0,
+     "a": 1087,
+     "hit": 1145
+    }
+   ],
+   "end": 1179
+  }
+ },
+ "Death": {
+  "start": 1199,
+  "end": 1283,
+  "beats": {}
+ }
+}
